@@ -23,6 +23,9 @@ export function aerialSource(level) {
   return { type: 'raster', maxzoom: level, ...PROVIDERS[IMAGERY.provider](IMAGERY.key) };
 }
 
+// The provider's credit line, for pictures shown outside the map.
+export const aerialCredit = hasAerial ? PROVIDERS[IMAGERY.provider](IMAGERY.key).attribution : '';
+
 // A small still picture made of map tiles, centred on the ground, for a card without a photo.
 export function aerialTiles(lat, lon, z, width, height) {
   const n = 2 ** z, x = (lon + 180) / 360 * n, y = (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * n;

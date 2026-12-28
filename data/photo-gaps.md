@@ -16,6 +16,7 @@ Searched on 28 December 2026. Not searched because they block automated readers 
 | 59 | Jinnah Stadium, Sialkot | Wikimedia Commons (name searches and category), Flickr (web search) | One Flickr picture (drift.pking, 2018) is "All rights reserved". Permission could be asked for. |
 | 65 | Jinnah Stadium, Gujranwala | Wikimedia Commons (name searches and category) | The one Commons picture is credited to the Pakistan Cricket Board with a free licence that nothing on the page backs up, so it was not used. |
 | 67 | De Soysa Stadium, Moratuwa | Wikimedia Commons (name searches and category), Flickr (web search) | Nothing free found. |
+| 68 | Harare Sports Club, Harare | Wikimedia Commons (name searches and category) | The one free picture titled "Harare sports club" shows an open field with no pitch, boundary or stand, most likely the club's second field, so it is not used. |
 | 69 | Bulawayo Athletic Club, Bulawayo | Wikimedia Commons (name searches and category), web search, Rhodes University digital archive | Rhodes University has 1928 pictures of a match in Bulawayo, but the ground is not named and a licence must be applied for. |
 | 70 | Southend Club Cricket Stadium, Karachi | Wikimedia Commons (name searches and category) | Nothing free found. |
 | 73 | Queens Sports Club, Bulawayo | Wikimedia Commons (name searches and category), Flickr (web search) | A National Archives (UK) album page shows a thumbnail captioned "Queen's Athletic Club Grounds, Bulawayo". It is too small to use and may not be this ground. |

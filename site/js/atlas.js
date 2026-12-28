@@ -1,6 +1,6 @@
 import * as maplibregl from '../vendor/maplibre-gl.mjs';
 import { loadCSV } from './csv.js';
-import { hasAerial, LEVELS, aerialSource, aerialTiles } from './imagery.js';
+import { hasAerial, LEVELS, aerialSource, aerialTiles, aerialCredit } from './imagery.js';
 import { creditFor, openViewer } from './photo.js';
 
 const $ = id => document.getElementById(id);
@@ -143,7 +143,7 @@ function open(map, g) {
   $('cardWhere').textContent = [g.town, g.country].join(', ');
   const placed = g.lat !== '', photo = g.photo_file !== '';
   $('fly').hidden = !placed || !hasAerial;
-  $('cardPhoto').hidden = $('cardCredit').hidden = !photo;
+  $('cardPhoto').hidden = !photo;
   if (photo) {
     const img = $('cardPhoto').firstElementChild;
     img.src = `img/photos/${g.photo_file.replace('.jpg', '-small.jpg')}`;
@@ -153,6 +153,8 @@ function open(map, g) {
   }
   const aerial = !photo && placed && hasAerial;
   $('cardAerial').hidden = !aerial;
+  $('cardCredit').hidden = !photo && !aerial;
+  if (aerial) $('cardCredit').innerHTML = `Imagery: ${aerialCredit}`;
   $('cardAerial').replaceChildren(...(aerial ? aerialTiles(+g.lat, +g.lon, 17, $('card').clientWidth || 340, 200) : []));
   $('cardNote').textContent = [!placed && 'The position of this ground is still being researched.', !photo && (aerial ? 'No free photo found yet, so this is the view from above.' : 'No free photo found yet.'), g.status && g.status + '.', g.verified !== 'true' && `Unverified: ${g.doubt}`].filter(Boolean).join(' ');
   low(false);

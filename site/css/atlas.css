@@ -37,6 +37,7 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 
 #key{position:fixed;right:16px;top:calc(16px + env(safe-area-inset-top));z-index:2;display:flex;gap:16px;font-size:14px;background:#0d1b16d9;padding:8px 12px;border-radius:6px}
 #card{position:fixed;z-index:4;right:16px;bottom:40px;width:min(340px,calc(100vw - 32px));background:var(--chalk);color:#14221b;border-radius:8px;padding:18px 20px 20px}
+#card.low{bottom:56px}
 #card h2{margin:0 40px 2px 0;font-size:24px;line-height:1.1;font-weight:750;font-stretch:84%}
 #card p{margin:0 0 10px}
 #card p#cardCredit{font-size:13px;line-height:1.35;color:#47584e;margin:0 0 12px}
