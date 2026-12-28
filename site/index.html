@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Cricket Atlas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A 3D Earth of the grounds that have hosted men's Test cricket.">
+<meta name="theme-color" content="#0d1b16">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/atlas.css">
+<script type="module" src="js/atlas.js"></script>
+</head>
+<body>
+<div id="map" role="region" aria-label="3D Earth with cricket grounds"></div>
+
+<aside id="panel" aria-label="Grounds">
+  <button id="panelToggle" aria-expanded="false" aria-controls="panelBody">
+    <span class="grab" aria-hidden="true"></span>
+    <h1>Cricket Atlas</h1>
+    <span id="count" aria-live="polite">Loading grounds</span>
+  </button>
+  <div id="panelBody">
+    <label class="search">Find a ground, town or country
+      <input id="q" type="search" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="filter" role="group" aria-label="Show">
+      <button data-type="all" aria-pressed="true">All</button>
+      <button data-type="test" aria-pressed="false"><i class="dot test"></i>Test</button>
+      <button data-type="warmup" aria-pressed="false"><i class="dot warmup"></i>Warm-up</button>
+    </div>
+    <div id="list"></div>
+  </div>
+</aside>
+
+<div id="key" aria-label="Key"><span><i class="dot test"></i>Test ground</span><span><i class="dot warmup"></i>Warm-up ground</span></div>
+
+<section id="card" hidden aria-live="polite">
+  <button id="cardClose" aria-label="Close">×</button>
+  <h2 id="cardName"></h2>
+  <p id="cardWhere"></p>
+  <p id="cardNote"></p>
+  <button id="fly">Fly down to the ground</button>
+</section>
+
+<p id="fail" hidden></p>
+<noscript>The atlas needs JavaScript to draw the Earth.</noscript>
+</body>
+</html>
