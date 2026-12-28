@@ -235,7 +235,7 @@ function openTour(map, t) {
   onlyStops(map, t);
   const stops = drawRoute(map, t, g => open(map, g)), { clientWidth: wide, clientHeight: high } = map.getContainer();
   // The map credit can grow to 100 pixels once the camera arrives, and lifts the card with it.
-  const free = phone.matches ? { left: 40, right: wide - 88, top: 40, bottom: Math.max(110, high - $('card').offsetHeight - 130) } : { left: 90, right: wide - 400, top: 90, bottom: high - 90 };
+  const free = phone.matches ? { left: 40, right: wide - 104, top: 40, bottom: Math.max(110, high - $('card').offsetHeight - 130) } : { left: 90, right: wide - 400, top: 90, bottom: high - 90 };
   move(map, frame(map, stops, free), 1800);
 }
 

@@ -115,3 +115,56 @@ Warm-up grounds with no photo yet. The atlas shows the view from the air for the
 | Wally Wilson Oval, Cape Town, South Africa | Nothing free found that shows the ground. |
 | Wilton Park, Beaconsfield, England | Nothing free found that shows the ground. |
 | Windward Park, Lucas Street, St Philip, Barbados | Nothing free found that shows the ground. |
+
+## Stage 3: grounds first used 1970 to 1999 (satellite view shown)
+
+Searched on Commons by ground name, town and category on 28 December 2026.
+
+- Aorangi Oval, Timaru: nothing found
+- Ashbrooke, Sunderland: the picture under this name is a street
+- Barlow Park, Cairns: the file named on Wikipedia is not on Commons
+- Brelsford Park, Coffs Harbour: nothing found
+- Burwood Park, Northam: nothing found
+- Cahill Oval, Belmont, New South Wales: nothing found
+- Caringbah Oval, Caringbah, Sydney: nothing found
+- Chichester Road, Cleethorpes: only pictures of the road
+- County Ground, Lakenham, Norwich: only pictures of the houses beside it
+- Dan Qeqe Stadium, Zwide, Gqeberha: nothing found
+- Deakin Reserve, Shepparton: nothing found
+- Exies Oval, Griffith: nothing found
+- Garrison A Cricket Ground, Colchester: nothing found
+- Heritage Oval, Toowoomba: nothing found
+- Highclere Castle Ground, Highclere: nothing found
+- Jan Smuts Stadium, Pietermaritzburg: nothing found
+- Langa Cricket Ground, Langa, Cape Town: nothing found
+- Lichfield Road, Stone, Staffordshire: nothing found
+- Lincoln Green, Lincoln, Canterbury: nothing found
+- McDonald Park, Mount Gambier: nothing found
+- McKittrick Park, South Grafton: nothing found
+- Molyneux Park, Alexandra: nothing found
+- No. 1 Oval, Victoria Park, Dubbo: nothing found
+- Newcastle Number 1 Sports Ground, Newcastle, New South Wales: nothing found
+- Oakes Oval, Lismore: nothing found
+- Owen Delany Park, Taupo: the file named on Wikipedia is not on Commons
+- PAM Brink Stadium, Springs: nothing found
+- Pukekura Park, New Plymouth: only pictures of the lake and gardens, not the cricket ground
+- Ramblers Cricket Club Ground, Bloemfontein: nothing found
+- Reid Oval, Warrnambool: nothing found
+- R. M. Hooper Oval, Hastings: nothing found
+- Rockhampton Cricket Ground, Rockhampton: nothing found
+- Sale Oval, Sale, Victoria: nothing found
+- Salter Oval, Bundaberg: nothing found
+- Shaw Park, Scarborough, Tobago: nothing found
+- Smallbone Park, Rotorua: only hockey pictures at night
+- Sonning Lane, Reading: nothing found
+- Stellenbosch University Ground, Stellenbosch: nothing found
+- Sturge Park, Plymouth: none; the ground lies under the volcano's ash
+- Temuka Oval, Temuka: nothing found
+- The Gnoll, Neath: only pictures of the rugby ground next door
+- Ground not known, Brookton: the pin shows the town, so no photo
+- Ground not known, Caloundra: the pin shows the town, so no photo
+- Ground not known, Fochville: the pin shows the town, so no photo
+- Ground not known, Whyalla: the pin shows the town, so no photo
+- Longton Cricket Club Ground, Longton, Stoke-on-Trent: nothing found
+- Winget Sports Ground, Gloucester: nothing found
+- Witrand Cricket Field, Potchefstroom: nothing found

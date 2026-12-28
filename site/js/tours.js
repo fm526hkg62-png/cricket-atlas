@@ -55,7 +55,11 @@ function outside(m) {
   const url = m.scorecard_url || m.source_url;
   const a = el('a', (m.scorecard_url ? 'Scorecard' : 'Source') + (/cricketarchive\./.test(url) ? ' (may need a subscription)' : ''));
   a.href = url; a.target = '_blank'; a.rel = 'noopener';
-  return a;
+  // Games before 2000 also link to the page that lists the whole tour.
+  if (m.start_date >= '2000' || !m.scorecard_url || !/imgci|wikipedia/.test(m.source_url)) return [a];
+  const b = el('a', /wikipedia/.test(m.source_url) ? 'Wikipedia page of the tour' : 'Cricinfo list of the tour');
+  b.href = m.source_url; b.target = '_blank'; b.rel = 'noopener';
+  return [a, ', ', b];
 }
 
 function game(m, where, badge, when = '') {
@@ -65,7 +69,7 @@ function game(m, where, badge, when = '') {
   if (when) li.append(el('p', `Played ${when}.`));
   li.append(el('p', m.result ? m.result + '.' : 'Result not found.'));
   where_.append(where);
-  const last = el('p'); last.append(outside(m)); li.append(last);
+  const last = el('p'); last.append(...outside(m)); li.append(last);
   if (m.verified !== 'true') li.append(el('p', `Unverified: ${m.doubt}`, 'flag'));
   return li;
 }

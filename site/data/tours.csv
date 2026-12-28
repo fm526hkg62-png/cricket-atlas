@@ -1,4 +1,165 @@
 id,visitor,host,opponent,season,first_test_date,first_test_ground_id,tests,source_url,verified,doubt,later
+australia-in-south-africa-1969-70,Australia,South Africa,South Africa,1969-70,1970-01-22,newlands-cricket-ground-cape-town,4,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1969%E2%80%9370,true,,true
+england-in-australia-1970-71,England,Australia,Australia,1970-71,1970-11-27,the-gabba-brisbane,6,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1970%E2%80%9371,true,,true
+india-in-west-indies-1970-71,India,West Indies,West Indies,1970-71,1971-02-18,sabina-park-kingston,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1970%E2%80%9371,true,,true
+england-in-new-zealand-1970-71,England,New Zealand,New Zealand,1970-71,1971-02-25,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1970%E2%80%9371,true,,true
+pakistan-in-england-1971,Pakistan,England,England,1971,1971-06-03,edgbaston-cricket-ground-birmingham,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1971,true,,true
+india-in-england-1971,India,England,England,1971,1971-07-22,lords-london,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1971,true,,true
+new-zealand-in-west-indies-1971-72,New Zealand,West Indies,West Indies,1971-72,1972-02-16,sabina-park-kingston,5,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_the_West_Indies_in_1971%E2%80%9372,true,,true
+australia-in-england-1972,Australia,England,England,1972,1972-06-08,old-trafford-cricket-ground-manchester,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1972,true,,true
+pakistan-in-australia-1972-73,Pakistan,Australia,Australia,1972-73,1972-12-22,adelaide-oval-adelaide,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1972%E2%80%9373,true,,true
+pakistan-in-new-zealand-1972-73,Pakistan,New Zealand,New Zealand,1972-73,1973-02-02,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_New_Zealand_in_1972%E2%80%9373,true,,true
+australia-in-west-indies-1972-73,Australia,West Indies,West Indies,1972-73,1973-02-16,sabina-park-kingston,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_the_West_Indies_in_1972%E2%80%9373,true,,true
+new-zealand-in-england-1973,New Zealand,England,England,1973,1973-06-07,trent-bridge-nottingham,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1973,true,,true
+west-indies-in-england-1973,West Indies,England,England,1973,1973-07-26,the-oval-london,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1973,true,,true
+new-zealand-in-australia-1973-74,New Zealand,Australia,Australia,1973-74,1973-12-29,melbourne-cricket-ground-melbourne,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1973%E2%80%9374,true,,true
+england-in-west-indies-1973-74,England,West Indies,West Indies,1973-74,1974-02-02,queens-park-oval-port-of-spain,5,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1973%E2%80%9374,true,,true
+australia-in-new-zealand-1973-74,Australia,New Zealand,New Zealand,1973-74,1974-03-01,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1973%E2%80%9374,true,,true
+india-in-england-1974,India,England,England,1974,1974-06-06,old-trafford-cricket-ground-manchester,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1974,true,,true
+pakistan-in-england-1974,Pakistan,England,England,1974,1974-07-25,headingley-cricket-ground-leeds,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1974,true,,true
+england-in-australia-1974-75,England,Australia,Australia,1974-75,1974-11-29,the-gabba-brisbane,6,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1974%E2%80%9375,true,,true
+england-in-new-zealand-1974-75,England,New Zealand,New Zealand,1974-75,1975-02-20,eden-park-auckland,2,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1974%E2%80%9375,true,,true
+australia-in-england-1975,Australia,England,England,1975,1975-07-10,edgbaston-cricket-ground-birmingham,4,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1975,true,,true
+west-indies-in-australia-1975-76,West Indies,Australia,Australia,1975-76,1975-11-28,the-gabba-brisbane,6,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1975%E2%80%9376,true,,true
+india-in-new-zealand-1975-76,India,New Zealand,New Zealand,1975-76,1976-01-24,eden-park-auckland,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_1975%E2%80%9376,true,,true
+india-in-west-indies-1975-76,India,West Indies,West Indies,1975-76,1976-03-10,kensington-oval-bridgetown,4,https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1975%E2%80%9376,true,,true
+west-indies-in-england-1976,West Indies,England,England,1976,1976-06-03,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1976,true,,true
+pakistan-in-australia-1976-77,Pakistan,Australia,Australia,1976-77,1976-12-24,adelaide-oval-adelaide,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1976%E2%80%9377,true,,true
+australia-in-new-zealand-1976-77,Australia,New Zealand,New Zealand,1976-77,1977-02-18,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1976%E2%80%9377,true,,true
+pakistan-in-west-indies-1976-77,Pakistan,West Indies,West Indies,1976-77,1977-02-18,kensington-oval-bridgetown,5,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_the_West_Indies_in_1976%E2%80%9377,true,,true
+england-in-australia-1976-77,England,Australia,Australia,1976-77,1977-03-12,melbourne-cricket-ground-melbourne,1,https://en.wikipedia.org/wiki/Centenary_Test,true,,true
+australia-in-england-1977,Australia,England,England,1977,1977-06-16,lords-london,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1977,true,,true
+india-in-australia-1977-78,India,Australia,Australia,1977-78,1977-12-02,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_1977%E2%80%9378,true,,true
+england-in-new-zealand-1977-78,England,New Zealand,New Zealand,1977-78,1978-02-10,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1977%E2%80%9378,true,,true
+australia-in-west-indies-1977-78,Australia,West Indies,West Indies,1977-78,1978-03-03,queens-park-oval-port-of-spain,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_the_West_Indies_in_1977%E2%80%9378,true,,true
+pakistan-in-england-1978,Pakistan,England,England,1978,1978-06-01,edgbaston-cricket-ground-birmingham,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1978,true,,true
+new-zealand-in-england-1978,New Zealand,England,England,1978,1978-07-27,the-oval-london,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1978,true,,true
+england-in-australia-1978-79,England,Australia,Australia,1978-79,1978-12-01,the-gabba-brisbane,6,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1978%E2%80%9379,true,,true
+pakistan-in-new-zealand-1978-79,Pakistan,New Zealand,New Zealand,1978-79,1979-02-02,lancaster-park-christchurch,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_New_Zealand_in_1978%E2%80%9379,true,,true
+pakistan-in-australia-1978-79,Pakistan,Australia,Australia,1978-79,1979-03-10,melbourne-cricket-ground-melbourne,2,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1978%E2%80%9379,true,,true
+india-in-england-1979,India,England,England,1979,1979-07-12,edgbaston-cricket-ground-birmingham,4,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1979,true,,true
+west-indies-in-australia-1979-80,West Indies,Australia,Australia,1979-80,1979-12-01,the-gabba-brisbane,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1979%E2%80%9380,true,,true
+england-in-australia-1979-80,England,Australia,Australia,1979-80,1979-12-14,waca-ground-perth,3,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1979%E2%80%9380,true,,true
+west-indies-in-new-zealand-1979-80,West Indies,New Zealand,New Zealand,1979-80,1980-02-08,carisbrook-dunedin,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_New_Zealand_in_1979%E2%80%9380,true,,true
+west-indies-in-england-1980,West Indies,England,England,1980,1980-06-05,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1980,true,,true
+australia-in-england-1980,Australia,England,England,1980,1980-08-28,lords-london,1,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1980,true,,true
+new-zealand-in-australia-1980-81,New Zealand,Australia,Australia,1980-81,1980-11-28,the-gabba-brisbane,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1980%E2%80%9381,true,,true
+india-in-australia-1980-81,India,Australia,Australia,1980-81,1981-01-02,sydney-cricket-ground-sydney,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_1980%E2%80%9381,true,,true
+england-in-west-indies-1980-81,England,West Indies,West Indies,1980-81,1981-02-13,queens-park-oval-port-of-spain,4,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1980%E2%80%9381,true,,true
+india-in-new-zealand-1980-81,India,New Zealand,New Zealand,1980-81,1981-02-21,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_1980%E2%80%9381,true,,true
+australia-in-england-1981,Australia,England,England,1981,1981-06-18,trent-bridge-nottingham,6,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1981,true,,true
+pakistan-in-australia-1981-82,Pakistan,Australia,Australia,1981-82,1981-11-13,waca-ground-perth,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1981%E2%80%9382,true,,true
+west-indies-in-australia-1981-82,West Indies,Australia,Australia,1981-82,1981-12-26,melbourne-cricket-ground-melbourne,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1981%E2%80%9382,true,,true
+australia-in-new-zealand-1981-82,Australia,New Zealand,New Zealand,1981-82,1982-02-26,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1981%E2%80%9382,true,,true
+india-in-england-1982,India,England,England,1982,1982-06-10,lords-london,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1982,true,,true
+pakistan-in-england-1982,Pakistan,England,England,1982,1982-07-29,edgbaston-cricket-ground-birmingham,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1982,true,,true
+england-in-australia-1982-83,England,Australia,Australia,1982-83,1982-11-12,waca-ground-perth,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_and_New_Zealand_in_1982%E2%80%9383,true,,true
+india-in-west-indies-1982-83,India,West Indies,West Indies,1982-83,1983-02-23,sabina-park-kingston,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1982%E2%80%9383,true,,true
+sri-lanka-in-new-zealand-1982-83,Sri Lanka,New Zealand,New Zealand,1982-83,1983-03-04,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_Australia_and_New_Zealand_in_1982%E2%80%9383,true,,true
+new-zealand-in-england-1983,New Zealand,England,England,1983,1983-07-14,the-oval-london,4,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1983,true,,true
+pakistan-in-australia-1983-84,Pakistan,Australia,Australia,1983-84,1983-11-11,waca-ground-perth,5,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1983%E2%80%9384,true,,true
+england-in-new-zealand-1983-84,England,New Zealand,New Zealand,1983-84,1984-01-20,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1983%E2%80%9384,true,,true
+australia-in-west-indies-1983-84,Australia,West Indies,West Indies,1983-84,1984-03-02,bourda-georgetown,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_the_West_Indies_in_1983%E2%80%9384,true,,true
+west-indies-in-england-1984,West Indies,England,England,1984,1984-06-14,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1984,true,,true
+sri-lanka-in-england-1984,Sri Lanka,England,England,1984,1984-08-23,lords-london,1,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_England_in_1984,true,,true
+west-indies-in-australia-1984-85,West Indies,Australia,Australia,1984-85,1984-11-09,waca-ground-perth,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1984%E2%80%9385,true,,true
+pakistan-in-new-zealand-1984-85,Pakistan,New Zealand,New Zealand,1984-85,1985-01-18,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_New_Zealand_in_1984%E2%80%9385,true,,true
+new-zealand-in-west-indies-1984-85,New Zealand,West Indies,West Indies,1984-85,1985-03-29,queens-park-oval-port-of-spain,4,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_the_West_Indies_in_1984%E2%80%9385,true,,true
+australia-in-england-1985,Australia,England,England,1985,1985-06-13,headingley-cricket-ground-leeds,6,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1985,true,,true
+new-zealand-in-australia-1985-86,New Zealand,Australia,Australia,1985-86,1985-11-08,the-gabba-brisbane,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1985%E2%80%9386,true,,true
+india-in-australia-1985-86,India,Australia,Australia,1985-86,1985-12-13,adelaide-oval-adelaide,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_1985%E2%80%9386,true,,true
+australia-in-new-zealand-1985-86,Australia,New Zealand,New Zealand,1985-86,1986-02-21,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1985%E2%80%9386,true,,true
+england-in-west-indies-1985-86,England,West Indies,West Indies,1985-86,1986-02-21,sabina-park-kingston,5,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1985%E2%80%9386,true,,true
+india-in-england-1986,India,England,England,1986,1986-06-05,lords-london,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1986,true,,true
+new-zealand-in-england-1986,New Zealand,England,England,1986,1986-07-24,lords-london,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1986,true,,true
+england-in-australia-1986-87,England,Australia,Australia,1986-87,1986-11-14,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1986%E2%80%9387,true,,true
+west-indies-in-new-zealand-1986-87,West Indies,New Zealand,New Zealand,1986-87,1987-02-20,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_New_Zealand_in_1986%E2%80%9387,true,,true
+pakistan-in-england-1987,Pakistan,England,England,1987,1987-06-04,old-trafford-cricket-ground-manchester,5,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1987,true,,true
+new-zealand-in-australia-1987-88,New Zealand,Australia,Australia,1987-88,1987-12-04,the-gabba-brisbane,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1987%E2%80%9388,true,,true
+england-in-australia-1987-88,England,Australia,Australia,1987-88,1988-01-29,sydney-cricket-ground-sydney,1,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1987%E2%80%9388,true,,true
+england-in-new-zealand-1987-88,England,New Zealand,New Zealand,1987-88,1988-02-12,lancaster-park-christchurch,3,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1987%E2%80%9388,true,,true
+sri-lanka-in-australia-1987-88,Sri Lanka,Australia,Australia,1987-88,1988-02-12,waca-ground-perth,1,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_Australia_in_1987%E2%80%9388,true,,true
+pakistan-in-west-indies-1987-88,Pakistan,West Indies,West Indies,1987-88,1988-04-02,bourda-georgetown,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_the_West_Indies_in_1987%E2%80%9388,true,,true
+west-indies-in-england-1988,West Indies,England,England,1988,1988-06-02,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1988,true,,true
+sri-lanka-in-england-1988,Sri Lanka,England,England,1988,1988-08-25,lords-london,1,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_England_in_1988,true,,true
+west-indies-in-australia-1988-89,West Indies,Australia,Australia,1988-89,1988-11-18,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1988%E2%80%9389,true,,true
+pakistan-in-new-zealand-1988-89,Pakistan,New Zealand,New Zealand,1988-89,1989-02-10,basin-reserve-wellington,2,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_New_Zealand_in_1988%E2%80%9389,true,,true
+india-in-west-indies-1988-89,India,West Indies,West Indies,1988-89,1989-03-25,bourda-georgetown,4,https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1988%E2%80%9389,true,,true
+australia-in-england-1989,Australia,England,England,1989,1989-06-08,headingley-cricket-ground-leeds,6,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1989,true,,true
+new-zealand-in-australia-1989-90,New Zealand,Australia,Australia,1989-90,1989-11-24,waca-ground-perth,1,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1989%E2%80%9390,true,,true
+sri-lanka-in-australia-1989-90,Sri Lanka,Australia,Australia,1989-90,1989-12-08,the-gabba-brisbane,2,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_Australia_in_1989%E2%80%9390,true,,true
+pakistan-in-australia-1989-90,Pakistan,Australia,Australia,1989-90,1990-01-12,melbourne-cricket-ground-melbourne,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1989%E2%80%9390,true,,true
+india-in-new-zealand-1989-90,India,New Zealand,New Zealand,1989-90,1990-02-02,lancaster-park-christchurch,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_1989%E2%80%9390,true,,true
+england-in-west-indies-1989-90,England,West Indies,West Indies,1989-90,1990-02-24,sabina-park-kingston,4,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1989%E2%80%9390,true,,true
+australia-in-new-zealand-1989-90,Australia,New Zealand,New Zealand,1989-90,1990-03-15,basin-reserve-wellington,1,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1989%E2%80%9390,true,,true
+new-zealand-in-england-1990,New Zealand,England,England,1990,1990-06-07,trent-bridge-nottingham,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1990,true,,true
+india-in-england-1990,India,England,England,1990,1990-07-26,lords-london,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1990,true,,true
+england-in-australia-1990-91,England,Australia,Australia,1990-91,1990-11-23,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1990%E2%80%9391,true,,true
+sri-lanka-in-new-zealand-1990-91,Sri Lanka,New Zealand,New Zealand,1990-91,1991-01-31,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_New_Zealand_in_1990%E2%80%9391,true,,true
+australia-in-west-indies-1990-91,Australia,West Indies,West Indies,1990-91,1991-03-01,sabina-park-kingston,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_the_West_Indies_in_1990%E2%80%9391,true,,true
+west-indies-in-england-1991,West Indies,England,England,1991,1991-06-06,headingley-cricket-ground-leeds,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1991,true,,true
+sri-lanka-in-england-1991,Sri Lanka,England,England,1991,1991-08-22,lords-london,1,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_England_in_1991,true,,true
+india-in-australia-1991-92,India,Australia,Australia,1991-92,1991-11-29,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_1991%E2%80%9392,true,,true
+england-in-new-zealand-1991-92,England,New Zealand,New Zealand,1991-92,1992-01-18,lancaster-park-christchurch,3,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1991%E2%80%9392,true,,true
+south-africa-in-west-indies-1991-92,South Africa,West Indies,West Indies,1991-92,1992-04-18,kensington-oval-bridgetown,1,https://en.wikipedia.org/wiki/South_African_cricket_team_in_the_West_Indies_in_1992,true,,true
+pakistan-in-england-1992,Pakistan,England,England,1992,1992-06-04,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1992,true,,true
+india-in-south-africa-1992-93,India,South Africa,South Africa,1992-93,1992-11-13,kingsmead-cricket-ground-durban,4,https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_1992%E2%80%9393,true,,true
+west-indies-in-australia-1992-93,West Indies,Australia,Australia,1992-93,1992-11-27,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1992%E2%80%9393,true,,true
+pakistan-in-new-zealand-1992-93,Pakistan,New Zealand,New Zealand,1992-93,1993-01-02,seddon-park-hamilton,1,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_New_Zealand_in_1992%E2%80%9393,true,,true
+australia-in-new-zealand-1992-93,Australia,New Zealand,New Zealand,1992-93,1993-02-25,lancaster-park-christchurch,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1992%E2%80%9393,true,,true
+pakistan-in-west-indies-1992-93,Pakistan,West Indies,West Indies,1992-93,1993-04-16,queens-park-oval-port-of-spain,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_the_West_Indies_in_1992%E2%80%9393,true,,true
+australia-in-england-1993,Australia,England,England,1993,1993-06-03,old-trafford-cricket-ground-manchester,6,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1993,true,,true
+new-zealand-in-australia-1993-94,New Zealand,Australia,Australia,1993-94,1993-11-12,waca-ground-perth,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1993%E2%80%9394,true,,true
+south-africa-in-australia-1993-94,South Africa,Australia,Australia,1993-94,1993-12-26,melbourne-cricket-ground-melbourne,3,https://en.wikipedia.org/wiki/South_African_cricket_team_in_Australia_in_1993%E2%80%9394,true,,true
+pakistan-in-new-zealand-1993-94,Pakistan,New Zealand,New Zealand,1993-94,1994-02-10,eden-park-auckland,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_New_Zealand_in_1993%E2%80%9394,true,,true
+england-in-west-indies-1993-94,England,West Indies,West Indies,1993-94,1994-02-19,sabina-park-kingston,5,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1993%E2%80%9394,true,,true
+australia-in-south-africa-1993-94,Australia,South Africa,South Africa,1993-94,1994-03-04,new-wanderers-stadium-johannesburg,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1993%E2%80%9394,true,,true
+india-in-new-zealand-1993-94,India,New Zealand,New Zealand,1993-94,1994-03-19,seddon-park-hamilton,1,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_1993%E2%80%9394,true,,true
+new-zealand-in-england-1994,New Zealand,England,England,1994,1994-06-02,trent-bridge-nottingham,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1994,true,,true
+south-africa-in-england-1994,South Africa,England,England,1994,1994-07-21,lords-london,3,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1994,true,,true
+england-in-australia-1994-95,England,Australia,Australia,1994-95,1994-11-25,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1994%E2%80%9395,true,,true
+new-zealand-in-south-africa-1994-95,New Zealand,South Africa,South Africa,1994-95,1994-11-25,new-wanderers-stadium-johannesburg,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_South_Africa_in_1994%E2%80%9395,true,,true
+pakistan-in-south-africa-1994-95,Pakistan,South Africa,South Africa,1994-95,1995-01-19,new-wanderers-stadium-johannesburg,1,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_South_Africa_in_1994%E2%80%9395,true,,true
+west-indies-in-new-zealand-1994-95,West Indies,New Zealand,New Zealand,1994-95,1995-02-03,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_New_Zealand_in_1994%E2%80%9395,true,,true
+south-africa-in-new-zealand-1994-95,South Africa,New Zealand,New Zealand,1994-95,1995-03-04,eden-park-auckland,1,https://en.wikipedia.org/wiki/South_African_cricket_team_in_New_Zealand_in_1994%E2%80%9395,true,,true
+sri-lanka-in-new-zealand-1994-95,Sri Lanka,New Zealand,New Zealand,1994-95,1995-03-11,mclean-park-napier,2,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_New_Zealand_in_1994%E2%80%9395,true,,true
+australia-in-west-indies-1994-95,Australia,West Indies,West Indies,1994-95,1995-03-31,kensington-oval-bridgetown,4,https://en.wikipedia.org/wiki/Australian_cricket_team_in_the_West_Indies_in_1994%E2%80%9395,true,,true
+west-indies-in-england-1995,West Indies,England,England,1995,1995-06-08,headingley-cricket-ground-leeds,6,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1995,true,,true
+pakistan-in-australia-1995-96,Pakistan,Australia,Australia,1995-96,1995-11-09,the-gabba-brisbane,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1995%E2%80%9396,true,,true
+england-in-south-africa-1995-96,England,South Africa,South Africa,1995-96,1995-11-16,centurion-park-centurion,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1995%E2%80%9396,true,,true
+pakistan-in-new-zealand-1995-96,Pakistan,New Zealand,New Zealand,1995-96,1995-12-08,lancaster-park-christchurch,1,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_New_Zealand_in_1995%E2%80%9396,true,,true
+sri-lanka-in-australia-1995-96,Sri Lanka,Australia,Australia,1995-96,1995-12-08,waca-ground-perth,3,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_Australia_in_1995%E2%80%9396,true,,true
+zimbabwe-in-new-zealand-1995-96,Zimbabwe,New Zealand,New Zealand,1995-96,1996-01-13,seddon-park-hamilton,2,https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_New_Zealand_in_1995%E2%80%9396,true,,true
+new-zealand-in-west-indies-1995-96,New Zealand,West Indies,West Indies,1995-96,1996-04-19,kensington-oval-bridgetown,2,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_the_West_Indies_in_1995%E2%80%9396,true,,true
+india-in-england-1996,India,England,England,1996,1996-06-06,edgbaston-cricket-ground-birmingham,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1996,true,,true
+pakistan-in-england-1996,Pakistan,England,England,1996,1996-07-25,lords-london,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1996,true,,true
+west-indies-in-australia-1996-97,West Indies,Australia,Australia,1996-97,1996-11-22,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1996%E2%80%9397,true,,true
+india-in-south-africa-1996-97,India,South Africa,South Africa,1996-97,1996-12-26,kingsmead-cricket-ground-durban,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_1996%E2%80%9397,true,,true
+england-in-new-zealand-1996-97,England,New Zealand,New Zealand,1996-97,1997-01-24,eden-park-auckland,3,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1996%E2%80%9397,true,,true
+australia-in-south-africa-1996-97,Australia,South Africa,South Africa,1996-97,1997-02-28,new-wanderers-stadium-johannesburg,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1996%E2%80%9397,true,,true
+india-in-west-indies-1996-97,India,West Indies,West Indies,1996-97,1997-03-06,sabina-park-kingston,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1996%E2%80%9397,true,,true
+sri-lanka-in-new-zealand-1996-97,Sri Lanka,New Zealand,New Zealand,1996-97,1997-03-07,carisbrook-dunedin,2,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_New_Zealand_in_1996%E2%80%9397,true,,true
+australia-in-england-1997,Australia,England,England,1997,1997-06-05,edgbaston-cricket-ground-birmingham,6,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1997,true,,true
+sri-lanka-in-west-indies-1997,Sri Lanka,West Indies,West Indies,1997,1997-06-13,antigua-recreation-ground-st-johns,2,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_the_West_Indies_in_1997,true,,true
+new-zealand-in-australia-1997-98,New Zealand,Australia,Australia,1997-98,1997-11-07,the-gabba-brisbane,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1997%E2%80%9398,true,,true
+south-africa-in-australia-1997-98,South Africa,Australia,Australia,1997-98,1997-12-26,melbourne-cricket-ground-melbourne,3,https://en.wikipedia.org/wiki/South_African_cricket_team_in_Australia_in_1997%E2%80%9398,true,,true
+england-in-west-indies-1997-98,England,West Indies,West Indies,1997-98,1998-01-29,sabina-park-kingston,6,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1997%E2%80%9398,true,,true
+pakistan-in-south-africa-1997-98,Pakistan,South Africa,South Africa,1997-98,1998-02-14,new-wanderers-stadium-johannesburg,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_South_Africa_in_1997%E2%80%9398,true,,true
+zimbabwe-in-new-zealand-1997-98,Zimbabwe,New Zealand,New Zealand,1997-98,1998-02-19,basin-reserve-wellington,2,https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_New_Zealand_in_1997%E2%80%9398,true,,true
+sri-lanka-in-south-africa-1997-98,Sri Lanka,South Africa,South Africa,1997-98,1998-03-19,newlands-cricket-ground-cape-town,2,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_South_Africa_in_1997%E2%80%9398,true,,true
+south-africa-in-england-1998,South Africa,England,England,1998,1998-06-04,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1998,true,,true
+sri-lanka-in-england-1998,Sri Lanka,England,England,1998,1998-08-27,the-oval-london,1,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_England_in_1998,true,,true
+england-in-australia-1998-99,England,Australia,Australia,1998-99,1998-11-20,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1998%E2%80%9399,true,,true
+west-indies-in-south-africa-1998-99,West Indies,South Africa,South Africa,1998-99,1998-11-26,new-wanderers-stadium-johannesburg,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_South_Africa_in_1998%E2%80%9399,true,,true
+india-in-new-zealand-1998-99,India,New Zealand,New Zealand,1998-99,1998-12-26,basin-reserve-wellington,2,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_1998%E2%80%9399,true,,true
+south-africa-in-new-zealand-1998-99,South Africa,New Zealand,New Zealand,1998-99,1999-02-27,eden-park-auckland,3,https://en.wikipedia.org/wiki/South_African_cricket_team_in_New_Zealand_in_1998%E2%80%9399,true,,true
+australia-in-west-indies-1998-99,Australia,West Indies,West Indies,1998-99,1999-03-05,queens-park-oval-port-of-spain,4,https://en.wikipedia.org/wiki/Australian_cricket_team_in_the_West_Indies_in_1998%E2%80%9399,true,,true
+new-zealand-in-england-1999,New Zealand,England,England,1999,1999-07-01,edgbaston-cricket-ground-birmingham,4,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1999,true,,true
+zimbabwe-in-south-africa-1999-00,Zimbabwe,South Africa,South Africa,1999-00,1999-10-29,mangaung-oval-bloemfontein,1,https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_South_Africa_in_1999%E2%80%932000,true,,true
+pakistan-in-australia-1999-00,Pakistan,Australia,Australia,1999-00,1999-11-05,the-gabba-brisbane,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1999%E2%80%932000,true,,true
+england-in-south-africa-1999-00,England,South Africa,South Africa,1999-00,1999-11-25,new-wanderers-stadium-johannesburg,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1999%E2%80%932000,true,,true
+india-in-australia-1999-00,India,Australia,Australia,1999-00,1999-12-10,adelaide-oval-adelaide,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_1999%E2%80%932000,true,,true
+west-indies-in-new-zealand-1999-00,West Indies,New Zealand,New Zealand,1999-00,1999-12-16,seddon-park-hamilton,2,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_New_Zealand_in_1999%E2%80%932000,true,,true
 south-africa-in-india-1999-00,South Africa,India,India,1999-00,2000-02-24,wankhede-stadium-mumbai,2,https://en.wikipedia.org/wiki/South_African_cricket_team_in_India_in_1999%E2%80%932000,true,,false
 sri-lanka-in-pakistan-1999-00,Sri Lanka,Pakistan,Pakistan,1999-00,2000-02-26,rawalpindi-cricket-stadium-rawalpindi,3,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_Pakistan_in_1999%E2%80%932000,true,,false
 australia-in-new-zealand-1999-00,Australia,New Zealand,New Zealand,1999-00,2000-03-11,eden-park-auckland,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1999%E2%80%932000,true,,true
