@@ -1,12 +1,13 @@
 import * as maplibregl from '../vendor/maplibre-gl.mjs';
 import { loadCSV } from './csv.js';
-import { hasAerial, LEVELS, aerialSource } from './imagery.js';
+import { hasAerial, LEVELS, aerialSource, aerialTiles } from './imagery.js';
+import { creditFor, openViewer } from './photo.js';
 
 const $ = id => document.getElementById(id);
 const phone = matchMedia('(max-width:760px)');
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
 
-const state = { grounds: [], type: 'all', query: '', current: null };
+const state = { grounds: [], type: 'all', query: '', year: 2026, current: null };
 
 /* ---------- Earth ---------- */
 
@@ -39,7 +40,7 @@ function startMap() {
 
 // Fit the whole Earth to the smaller side of the map.
 function startZoom() {
-  const w = phone.matches ? innerWidth : innerWidth - 360, h = phone.matches ? innerHeight - 76 : innerHeight;
+  const w = phone.matches ? innerWidth : innerWidth - 360, h = phone.matches ? innerHeight - 132 : innerHeight;
   return Math.log2(Math.min(w, h) * 0.86 * Math.PI / 512);
 }
 
@@ -101,7 +102,7 @@ const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCas
 
 function visible() {
   const words = plain(state.query).split(/\s+/).filter(Boolean);
-  return state.grounds.filter(g => (state.type === 'all' || g.type === state.type) && words.every(w => g.search.includes(w)));
+  return state.grounds.filter(g => (state.type === 'all' || g.type === state.type) && +g.first_year <= state.year && words.every(w => g.search.includes(w)));
 }
 
 function drawList(list) {
@@ -140,19 +141,45 @@ function open(map, g) {
   state.current = g;
   $('cardName').textContent = g.name_current;
   $('cardWhere').textContent = [g.town, g.country].join(', ');
-  const placed = g.lat !== '';
+  const placed = g.lat !== '', photo = g.photo_file !== '';
   $('fly').hidden = !placed || !hasAerial;
-  $('cardNote').textContent = !placed ? 'The position of this ground is still being researched.' : hasAerial ? '' : 'The fly-down to an aerial picture of the ground is not switched on yet.';
+  $('cardPhoto').hidden = $('cardCredit').hidden = !photo;
+  if (photo) {
+    const img = $('cardPhoto').firstElementChild;
+    img.src = `img/photos/${g.photo_file.replace('.jpg', '-small.jpg')}`;
+    img.alt = g.photo_caption || g.name_current;
+    $('cardPhoto').setAttribute('aria-label', `Enlarge the photo of ${g.name_current}`);
+    $('cardCredit').replaceChildren(creditFor(g));
+  }
+  const aerial = !photo && placed && hasAerial;
+  $('cardAerial').hidden = !aerial;
+  $('cardAerial').replaceChildren(...(aerial ? aerialTiles(+g.lat, +g.lon, 17, $('card').clientWidth || 340, 200) : []));
+  $('cardNote').textContent = [!placed && 'The position of this ground is still being researched.', !photo && (aerial ? 'No free photo found yet, so this is the view from above.' : 'No free photo found yet.'), g.status && g.status + '.', g.verified !== 'true' && `Unverified: ${g.doubt}`].filter(Boolean).join(' ');
+  low(false);
   $('card').hidden = false;
   panel(false);
   mark();
-  if (placed) move(map, { center: [+g.lon, +g.lat], zoom: Math.max(3.2, Math.min(map.getZoom(), 5)) });
+  if (placed) move(map, { center: [+g.lon, +g.lat], zoom: Math.max(3.2, Math.min(map.getZoom(), 5)), padding: clear(0.8) });
 }
 
 function fly(map, g) {
   const level = Math.min(19, Math.max(17, +g.imagery_max_zoom || 19));
   if (hasAerial) for (const l of LEVELS) map.setLayoutProperty('aerial' + l, 'visibility', l === level ? 'visible' : 'none');
-  move(map, { center: [+g.lon, +g.lat], zoom: 16.4, pitch: 0, bearing: 0 }, 5200);
+  low(true);
+  move(map, { center: [+g.lon, +g.lat], zoom: 16.4, pitch: 0, bearing: 0, padding: clear() }, 5200);
+}
+
+// Down at the ground the card shrinks, so the field stays in view.
+function low(isLow) {
+  $('card').classList.toggle('low', isLow);
+  $('fly').textContent = isLow ? 'Back to the globe' : 'Fly down to the ground';
+}
+
+// On a phone the card and the sheet cover the bottom of the map, so aim for the middle of what is left.
+// The curved globe exaggerates the shift, so it needs a little less.
+function clear(share = 1) {
+  const covered = phone.matches ? innerHeight - $('card').getBoundingClientRect().top : 0;
+  return { top: 0, left: 0, right: 0, bottom: Math.max(0, covered * share) };
 }
 
 function move(map, to, duration = 1600) {
@@ -195,7 +222,15 @@ async function main() {
   $('cardClose').addEventListener('click', () => { $('card').hidden = true; state.current = null; mark(); });
   const find = id => state.grounds.find(g => g.id === id);
   $('list').addEventListener('click', e => { const b = e.target.closest('button'); if (b) open(map ?? stub, find(b.dataset.id)); });
-  $('fly').addEventListener('click', () => state.current && map && fly(map, state.current));
+  $('cardAerial').addEventListener('click', () => state.current && map && fly(map, state.current));
+  $('cardPhoto').addEventListener('click', () => state.current && openViewer(state.current));
+  $('year').addEventListener('input', e => { state.year = +e.target.value; $('yearOut').textContent = e.target.value; refresh(); });
+  $('fly').addEventListener('click', () => {
+    if (!state.current || !map) return;
+    if (!$('card').classList.contains('low')) return fly(map, state.current);
+    low(false);
+    move(map, { center: [+state.current.lon, +state.current.lat], zoom: 3.2, pitch: 0, bearing: 0, padding: clear(0.8) }, 3200);
+  });
 
   if (!map) return;
   const ready = () => {

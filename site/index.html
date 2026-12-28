@@ -20,6 +20,10 @@
     <h1>Cricket Atlas</h1>
     <span id="count" aria-live="polite">Loading grounds</span>
   </button>
+  <div id="time">
+    <label for="year">Grounds used by <output id="yearOut">2026</output></label>
+    <input id="year" type="range" min="1877" max="2026" value="2026" step="1">
+  </div>
   <div id="panelBody">
     <label class="search">Find a ground, town or country
       <input id="q" type="search" autocomplete="off" spellcheck="false">
@@ -37,11 +41,20 @@
 
 <section id="card" hidden aria-live="polite">
   <button id="cardClose" aria-label="Close">×</button>
+  <button id="cardPhoto" hidden><img alt=""></button>
+  <button id="cardAerial" hidden aria-label="Fly down to the ground"></button>
+  <p id="cardCredit" hidden></p>
   <h2 id="cardName"></h2>
   <p id="cardWhere"></p>
   <p id="cardNote"></p>
   <button id="fly">Fly down to the ground</button>
 </section>
+
+<dialog id="viewer" aria-label="Photo">
+  <div id="stage"><img alt="" draggable="false"></div>
+  <div id="viewerTools"><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">+</button><button id="viewerClose" aria-label="Close photo">×</button></div>
+  <p id="viewerCredit"></p>
+</dialog>
 
 <p id="fail" hidden></p>
 <noscript>The atlas needs JavaScript to draw the Earth.</noscript>
