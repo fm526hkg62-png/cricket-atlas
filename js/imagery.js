@@ -13,6 +13,21 @@ const PROVIDERS = {
   }),
 };
 
+// Roads, towns and villages drawn on a clear background, to lie over the aerial view.
+// The tiles are 512 pixels wide; showing them a little smaller keeps the writing crisp on sharp screens.
+const PLACES = {
+  esri: key => ({
+    tiles: [`https://static-map-tiles-api.arcgis.com/arcgis/rest/services/static-basemap-tiles-service/v1/arcgis/imagery/labels/static/tile/{z}/{y}/{x}?token=${encodeURIComponent(key)}`],
+    tileSize: devicePixelRatio > 1.5 ? 400 : 512,
+    maxzoom: 19,
+    attribution: 'Sources: Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors, and the GIS User Community',
+  }),
+};
+
+export const hasPlaces = Boolean(IMAGERY.key && PLACES[IMAGERY.provider]);
+
+export const placesSource = () => ({ type: 'raster', ...PLACES[IMAGERY.provider](IMAGERY.key) });
+
 export const hasAerial = Boolean(IMAGERY.key && PROVIDERS[IMAGERY.provider]);
 
 // The sharpest level differs by place. Asking for a deeper one returns blank tiles,

@@ -1,6 +1,6 @@
 import * as maplibregl from '../vendor/maplibre-gl.mjs';
 import { loadCSV } from './csv.js';
-import { hasAerial, LEVELS, aerialSource, aerialTiles, aerialCredit } from './imagery.js';
+import { hasAerial, hasPlaces, LEVELS, aerialSource, aerialTiles, aerialCredit, placesSource } from './imagery.js';
 import { creditFor, openViewer } from './photo.js';
 
 const $ = id => document.getElementById(id);
@@ -51,6 +51,11 @@ function addLayers(map) {
       map.addLayer({ id: 'aerial' + level, type: 'raster', source: 'aerial' + level, minzoom: 6, layout: { visibility: level === 19 ? 'visible' : 'none' } }, 'borders');
     }
   }
+  if (hasPlaces) {
+    map.addSource('places', placesSource());
+    map.addLayer({ id: 'places', type: 'raster', source: 'places', minzoom: PLACES_FROM, paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], PLACES_FROM, 0, PLACES_FROM + 0.7, 1] } });
+    placesButton(map);
+  }
   map.addSource('grounds', { type: 'geojson', data: features([]) });
   map.addLayer({
     id: 'pins', type: 'circle', source: 'grounds',
@@ -66,6 +71,21 @@ function addLayers(map) {
   });
   // An invisible wider ring makes the pins easier to tap.
   map.addLayer({ id: 'pins-touch', type: 'circle', source: 'grounds', paint: { 'circle-radius': 16, 'circle-opacity': 0 } });
+}
+
+// Roads and names come in as the visitor zooms, with a button to clear them off the view.
+const PLACES_FROM = 5.5;
+
+function placesButton(map) {
+  const button = $('places');
+  const near = () => { button.hidden = map.getZoom() < PLACES_FROM; };
+  button.addEventListener('click', () => {
+    const on = button.getAttribute('aria-pressed') !== 'true';
+    button.setAttribute('aria-pressed', String(on));
+    map.setLayoutProperty('places', 'visibility', on ? 'visible' : 'none');
+  });
+  map.on('zoom', near);
+  near();
 }
 
 function features(list) {
