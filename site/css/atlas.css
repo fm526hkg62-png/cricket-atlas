@@ -39,6 +39,10 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 .none{padding:12px 20px;color:var(--soft)}
 
 #key{position:fixed;right:16px;top:calc(16px + env(safe-area-inset-top));z-index:2;display:flex;gap:16px;font-size:14px;background:#0d1b16d9;padding:8px 12px;border-radius:6px}
+#places{display:flex;align-items:center;gap:8px;min-height:32px;margin:-6px 0;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+#places[hidden]{display:none}
+#places::before{content:"";width:30px;height:18px;border-radius:9px;background:radial-gradient(circle at 9px 9px,#f4efe2 6px,transparent 6.6px) #5c6b64}
+#places[aria-pressed=true]::before{background:radial-gradient(circle at 21px 9px,#f4efe2 6px,transparent 6.6px) #a51c26}
 #card{position:fixed;z-index:4;right:16px;bottom:60px;width:min(340px,calc(100vw - 32px));background:var(--chalk);color:#14221b;border-radius:8px;overflow:hidden}
 #cardBody{max-height:min(640px,calc(100dvh - 130px));overflow-y:auto;overscroll-behavior:contain;padding:18px 20px 20px}
 #card h2{margin:0 40px 2px 0;font-size:24px;line-height:1.1;font-weight:750;font-stretch:84%}
@@ -83,6 +87,7 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 
 @media (max-width:760px){
   #map{inset:0 0 calc(132px + env(safe-area-inset-bottom)) 0}
+.maplibregl-ctrl-bottom-left .maplibregl-ctrl-group{margin-bottom:58px}
   #panel{inset:auto 0 0 0;width:auto;height:min(78dvh,680px);border-radius:14px 14px 0 0;transform:translateY(calc(100% - 132px - env(safe-area-inset-bottom)));transition:transform .28s ease}
   #panel.open{transform:none}
   #panel:not(.open) #panelBody{visibility:hidden}
@@ -95,6 +100,7 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
   #cardBody{max-height:calc(60dvh - 40px)}
   #card:has(#cardGames h3) :is(#cardPhoto,#cardAerial){height:min(150px,20dvh)}
   #key{left:12px;right:auto;top:calc(12px + env(safe-area-inset-top));flex-direction:column;gap:4px}
+  #places{margin:0;min-height:40px}
   #card{right:12px;left:12px;width:auto;bottom:calc(178px + env(safe-area-inset-bottom))}
   #card.low{bottom:calc(208px + env(safe-area-inset-bottom))}
   #panel.open~#card{display:none}
