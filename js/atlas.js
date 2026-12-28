@@ -235,7 +235,7 @@ function openTour(map, t) {
   onlyStops(map, t);
   const stops = drawRoute(map, t, g => open(map, g)), { clientWidth: wide, clientHeight: high } = map.getContainer();
   // The map credit can grow to 100 pixels once the camera arrives, and lifts the card with it.
-  const free = phone.matches ? { left: 40, right: wide - 88, top: 40, bottom: high - $('card').offsetHeight - 130 } : { left: 90, right: wide - 400, top: 90, bottom: high - 90 };
+  const free = phone.matches ? { left: 40, right: wide - 88, top: 40, bottom: Math.max(110, high - $('card').offsetHeight - 130) } : { left: 90, right: wide - 400, top: 90, bottom: high - 90 };
   move(map, frame(map, stops, free), 1800);
 }
 
@@ -248,12 +248,13 @@ function frame(map, stops, free) {
   const middle = stops.reduce((box, p) => box.extend(p), new maplibregl.LngLatBounds(stops[0], stops[0])).getCenter();
   const { clientWidth, clientHeight } = map.getContainer();
   let view = { ...flat, center: middle, zoom: 3 };
-  for (let i = 0; i < 6; i++) {
+  for (let i = 0; i < 9; i++) {
     map.jumpTo(view);
     const at = stops.map(p => map.project(p)), xs = at.map(p => p.x), ys = at.map(p => p.y);
     const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
     const room = Math.min((free.right - free.left) / Math.max(1, x1 - x0), (free.bottom - free.top) / Math.max(1, y1 - y0));
-    const zoom = Math.min(6, map.getZoom() + Math.log2(room)), grow = 2 ** (zoom - map.getZoom());
+    // Zooming in small steps keeps the aim on the globe when the free part is small.
+    const zoom = Math.min(6, map.getZoom() + Math.max(-0.7, Math.min(1.5, Math.log2(room)))), grow = 2 ** (zoom - map.getZoom());
     const aim = [(x0 + x1) / 2 - ((free.left + free.right) / 2 - clientWidth / 2) / grow, (y0 + y1) / 2 - ((free.top + free.bottom) / 2 - clientHeight / 2) / grow];
     view = { ...flat, center: map.unproject(aim), zoom };
   }

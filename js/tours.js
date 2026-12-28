@@ -72,9 +72,11 @@ function game(m, where, badge, when = '') {
 
 // Every warm-up game at one warm-up ground.
 export function groundGames(g) {
-  const ul = el('ul');
-  for (const m of g.games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), '', WHEN[m.when]));
-  return [el('h3', plural(g.games.length, 'warm-up game')), ul];
+  const ul = el('ul'), seen = new Set();
+  // Two touring sides that met each other share one game: it is listed once, under the first tour.
+  const games = g.games.filter(m => !m.scorecard_url || !seen.has(m.scorecard_url) && seen.add(m.scorecard_url));
+  for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), '', WHEN[m.when]));
+  return [el('h3', plural(games.length, 'warm-up game')), ul];
 }
 
 // "3 warm-up games: 2 before the first Test on 8 July 1999 and 1 between the Tests."
