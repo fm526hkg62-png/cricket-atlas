@@ -155,10 +155,11 @@ function open(map, g) {
   $('cardAerial').hidden = !aerial;
   $('cardCredit').hidden = !photo && !aerial;
   if (aerial) $('cardCredit').innerHTML = `Imagery: ${aerialCredit}`;
-  $('cardAerial').replaceChildren(...(aerial ? aerialTiles(+g.lat, +g.lon, 17, $('card').clientWidth || 340, 200) : []));
   $('cardNote').textContent = [!placed && 'The position of this ground is still being researched.', !photo && (aerial ? 'No free photo found yet, so this is the view from above.' : 'No free photo found yet.'), g.status && g.status + '.', g.verified !== 'true' && `Unverified: ${g.doubt}`].filter(Boolean).join(' ');
   low(false);
   $('card').hidden = false;
+  // Measured only now: a hidden card has no width.
+  $('cardAerial').replaceChildren(...(aerial ? aerialTiles(+g.lat, +g.lon, 17, $('card').clientWidth, $('cardAerial').clientHeight) : []));
   panel(false);
   mark();
   if (placed) move(map, { center: [+g.lon, +g.lat], zoom: Math.max(3.2, Math.min(map.getZoom(), 5)), padding: clear(0.8) });
