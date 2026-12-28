@@ -2,7 +2,7 @@ import * as maplibregl from '../vendor/maplibre-gl.mjs';
 import { loadCSV } from './csv.js';
 import { hasAerial, hasPlaces, LEVELS, aerialSource, aerialTiles, aerialCredit, placesSource } from './imagery.js';
 import { creditFor, openViewer } from './photo.js';
-import { addRouteLayer, clearRoute, dates, drawRoute, findTours, groundGames, link, plain, plural, tourGames } from './tours.js';
+import { addRouteLayer, clearRoute, drawRoute, findTours, groundGames, link, plain, plural, stopsOf, tourGames, tourSummary } from './tours.js';
 
 const $ = id => document.getElementById(id);
 const phone = matchMedia('(max-width:760px)');
@@ -224,7 +224,7 @@ function show() {
 function openTour(map, t) {
   state.tour = t; state.current = null;
   $('cardName').textContent = t.name;
-  $('cardWhere').textContent = t.games.length ? `${plural(t.games.length, 'warm-up game')} before the first Test on ${dates(t.first_test_date)}.` : `No warm-up games found before the first Test on ${dates(t.first_test_date)}.`;
+  $('cardWhere').textContent = tourSummary(t);
   $('cardNote').textContent = t.verified === 'true' ? '' : `Unverified: ${t.doubt}`;
   for (const id of ['cardPhoto', 'cardAerial', 'cardCredit', 'cardBack', 'fly']) $(id).hidden = true;
   $('cardGames').replaceChildren(...tourGames(t));
@@ -263,7 +263,7 @@ function frame(map, stops, free) {
 
 // While a route is drawn, the other pins step aside.
 function onlyStops(map, t) {
-  const ids = t && [t.first_test_ground_id, ...t.games.map(m => m.ground_id)];
+  const ids = t && stopsOf(t).map(x => x.ground.id);
   for (const layer of ['pins', 'pins-touch']) if (map.getLayer(layer)) map.setFilter(layer, t ? ['in', ['get', 'id'], ['literal', ids]] : null);
 }
 
@@ -318,10 +318,10 @@ async function main() {
   let map;
   try { map = startMap(); } catch (e) { console.error(e); fail('This browser cannot draw the 3D Earth. The list of grounds still works.'); }
   try {
-    const [grounds, tours, matches] = await Promise.all(['grounds', 'tours', 'matches'].map(name => loadCSV(new URL(`../data/${name}.csv`, import.meta.url))));
+    const [grounds, tours, matches, tests] = await Promise.all(['grounds', 'tours', 'matches', 'tests'].map(name => loadCSV(new URL(`../data/${name}.csv`, import.meta.url))));
     state.grounds = grounds.map(g => ({ ...g, search: plain([g.name_current, g.names_historic, g.town, g.country, g.team_area].join(' ')) }));
     state.tours = tours;
-    link(tours, matches, state.grounds);
+    link(tours, matches, state.grounds, tests);
   } catch (e) { console.error(e); $('count').textContent = 'The list of grounds did not load. Reload the page to try again.'; return; }
 
   const refresh = () => {
