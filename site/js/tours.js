@@ -47,8 +47,9 @@ const el = (tag, text = '', cls = '') => { const e = document.createElement(tag)
 const pressable = (text, kind, id) => { const b = el('button', text, 'textlink'); b.dataset[kind] = id; return b; };
 
 function outside(m) {
-  const a = el('a', m.scorecard_url ? 'Scorecard' : 'Source');
-  a.href = m.scorecard_url || m.source_url; a.target = '_blank'; a.rel = 'noopener';
+  const url = m.scorecard_url || m.source_url;
+  const a = el('a', (m.scorecard_url ? 'Scorecard' : 'Source') + (/cricketarchive\./.test(url) ? ' (may need a subscription)' : ''));
+  a.href = url; a.target = '_blank'; a.rel = 'noopener';
   return a;
 }
 
