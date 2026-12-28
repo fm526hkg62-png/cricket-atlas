@@ -55,9 +55,11 @@ function outside(m) {
   const url = m.scorecard_url || m.source_url;
   const a = el('a', (m.scorecard_url ? 'Scorecard' : 'Source') + (/cricketarchive\./.test(url) ? ' (may need a subscription)' : ''));
   a.href = url; a.target = '_blank'; a.rel = 'noopener';
-  // Games before 2000 also link to the page that lists the whole tour.
-  if (m.start_date >= '2000' || !m.scorecard_url || !/imgci|wikipedia/.test(m.source_url)) return [a];
-  const b = el('a', /wikipedia/.test(m.source_url) ? 'Wikipedia page of the tour' : 'Cricinfo list of the tour');
+  // Games before 2000 also link to the page that lists the whole tour or season.
+  const list = [[/imgci/, 'Cricinfo list of the tour'], [/espncricinfo\.com\/records/, 'Cricinfo list of the season'], [/wikipedia/, 'Wikipedia page of the tour'],
+    [/cricketarchive\..*\/(Events|Teams)\//, 'CricketArchive list'], [/pcb\.com\.pk/, 'Pakistan Cricket Board list of the tour'], [/windiescricket/, 'Cricket West Indies list of the tour']].find(x => x[0].test(m.source_url));
+  if (m.start_date >= '2000' || !m.scorecard_url || !list) return [a];
+  const b = el('a', list[1]);
   b.href = m.source_url; b.target = '_blank'; b.rel = 'noopener';
   return [a, ', ', b];
 }
