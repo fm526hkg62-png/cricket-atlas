@@ -97,7 +97,7 @@ export function clearRoute(map) {
   map.getSource('route')?.setData(line([]));
 }
 
-// Draws the stops in order and returns the box that holds them.
+// Draws the stops in order and returns where they are.
 export function drawRoute(map, t, open) {
   clearRoute(map);
   const stops = t.games.map((m, i) => ({ ground: m.ground, tag: String(i + 1) }));
@@ -112,7 +112,7 @@ export function drawRoute(map, t, open) {
     b.addEventListener('click', e => { e.stopPropagation(); open(g); });
     markers.push(new maplibregl.Marker({ element: b, opacityWhenCovered: '0' }).setLngLat([+g.lon, +g.lat]).addTo(map));
   }
-  return at.reduce((box, p) => box.extend(p), new maplibregl.LngLatBounds(at[0], at[0]));
+  return at;
 }
 
 // 1, 2, 3 and T become "1–3, T".
