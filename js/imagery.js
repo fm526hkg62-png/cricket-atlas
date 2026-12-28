@@ -22,3 +22,20 @@ export const LEVELS = [17, 18, 19];
 export function aerialSource(level) {
   return { type: 'raster', maxzoom: level, ...PROVIDERS[IMAGERY.provider](IMAGERY.key) };
 }
+
+// A small still picture made of map tiles, centred on the ground, for a card without a photo.
+export function aerialTiles(lat, lon, z, width, height) {
+  const n = 2 ** z, x = (lon + 180) / 360 * n, y = (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * n;
+  const [url] = PROVIDERS[IMAGERY.provider](IMAGERY.key).tiles, out = [];
+  for (let i = Math.floor(x - width / 512); i <= x + width / 512; i++) {
+    for (let j = Math.floor(y - height / 512); j <= y + height / 512; j++) {
+      const img = new Image();
+      img.alt = '';
+      img.src = url.replace('{z}', z).replace('{x}', i).replace('{y}', j);
+      img.style.left = `${Math.round((i - x) * 256 + width / 2)}px`;
+      img.style.top = `${Math.round((j - y) * 256 + height / 2)}px`;
+      out.push(img);
+    }
+  }
+  return out;
+}
