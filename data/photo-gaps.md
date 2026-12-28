@@ -168,3 +168,44 @@ Searched on Commons by ground name, town and category on 28 December 2026.
 - Longton Cricket Club Ground, Longton, Stoke-on-Trent: nothing found
 - Winget Sports Ground, Gloucester: nothing found
 - Witrand Cricket Field, Potchefstroom: nothing found
+- Bassett Park, Roma, Queensland: nothing found
+- Berea Park, Pretoria: nothing found
+- Brighton Grammar School Ground, Melbourne: nothing found
+- Centennial Oval, Albany: nothing found
+- Cleveland Showgrounds, Cleveland, Queensland: nothing found
+- Corrigin Oval, Corrigin: nothing found
+- Danescourt, Wolverhampton: nothing found
+- Feethams, Darlington: nothing found
+- George Jackman Oval, Southport, Queensland: nothing found
+- Geraldton Recreation Ground, Geraldton: nothing found
+- Gold Park, Toowoomba: nothing found
+- Wheely Down Road, Warnford, Hampshire: nothing found
+- Henzell Park (now Roy Henzell Oval), Caloundra: nothing found
+- Ind Coope Brewery Ground, Burton upon Trent: nothing found
+- Indian Gymkhana Ground, Osterley, London: the one free picture is a portrait of a guest at the wicket
+- Ivydene, Worcester Park, Surrey: nothing found
+- Jan Smuts Ground, East London: nothing found
+- Leongatha Recreation Reserve, Leongatha, Victoria: nothing found
+- London Road, Sleaford: nothing found
+- Loxton Oval, Loxton: nothing found
+- Lucas Lane, Hitchin: one free picture, but it shows long grass and a goal frame, not the cricket field
+- Memorial Oval, Port Pirie: nothing found
+- Mildura City Oval, Mildura: nothing found
+- Nambour Showground, Nambour: nothing found
+- Narrogin Racecourse, Narrogin: nothing found
+- North Road Sporting Complex, North Ground, Albany, Western Australia: nothing found
+- Oakes Oval (Recreation Ground), Lismore, New South Wales: nothing found
+- Officers Club Services Ground, Aldershot: nothing found
+- Parramatta Park, Cairns: nothing found
+- Place of Water, Ntselamanzi, Alice: nothing found
+- Pound Lane, Marlow: nothing found
+- Renmark Oval, Renmark, South Australia: nothing found
+- Rose Hall Community Centre Ground, Canje, Berbice: nothing found
+- Rupertswood Cricket Ground, Sunbury, Victoria: nothing found
+- Slade Park, Warwick, Queensland: nothing found
+- Stamford Bridge, London: free pictures show only the football stadium, or are too small
+- Traralgon Showgrounds, Traralgon, Victoria: nothing found
+- Wade Park, Orange: nothing found
+- Wonthella Oval, Geraldton: nothing found
+- Woodward Park, Parkes, New South Wales: nothing found
+- Yea Recreation Reserve, Yea: nothing found
