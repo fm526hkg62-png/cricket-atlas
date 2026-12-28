@@ -1,0 +1,6 @@
+id,name_current,town,country,lat,lon,first_year,type,verified,doubt,source_url
+county-ground-taunton,County Ground,Taunton,England,51.01889,-3.10083,2013,warmup,false,Position from Wikipedia; not yet checked against aerial imagery. First year is from the trial tour only.,"https://en.wikipedia.org/wiki/County_Ground,_Taunton"
+new-road-worcester,New Road,Worcester,England,52.18917,-2.22694,2013,warmup,false,Position from Wikipedia; not yet checked against aerial imagery. First year is from the trial tour only.,"https://en.wikipedia.org/wiki/New_Road,_Worcester"
+gawler-ground-tbc,Ground not named,Gawler,Australia,,,1894,warmup,false,Neither source names the ground in Gawler.,https://cricketarchive.com/Archive/Scorecards/134/134979.html
+moran-oval-armidale,Moran Oval,Armidale,Australia,,,1894,warmup,false,Position still to be found.,https://cricketarchive.com/Archive/Grounds/2/2393.html
+toowoomba-ground-tbc,Ground not named,Toowoomba,Australia,,,1894,warmup,false,The source does not name the ground.,https://archive.acscricket.com/cricket/1895/11/

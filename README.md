@@ -12,4 +12,4 @@ The `gh-pages` branch is a copy of `site/` and is what the public address serves
 git subtree split --prefix site -b gh-pages && git push -f origin gh-pages
 ```
 
-Credits: Earth imagery, NASA Blue Marble. Borders, Natural Earth. Globe, MapLibre GL JS (licence in `site/vendor`). Typeface, Archivo (licence in `site/fonts`).
+Credits: Earth imagery, NASA Earth Observatory (Reto Stöckli), adapted by NordNordWest, public domain. Borders, Natural Earth. Globe, MapLibre GL JS (licence in `site/vendor`). Typeface, Archivo (licence in `site/fonts`).
