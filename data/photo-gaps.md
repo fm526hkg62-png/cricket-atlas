@@ -103,3 +103,15 @@ Warm-up grounds with no photo yet. The atlas shows the view from the air for the
 | Takashinga Cricket Club, Highfield, Harare, Zimbabwe | Nothing free found that shows the ground. |
 | Kwekwe Sports Club, Kwekwe, Zimbabwe | Nothing free found that shows the ground. |
 | Mutare Sports Club, Mutare, Zimbabwe | Nothing free found that shows the ground. |
+| Albert Cricket Ground, South Melbourne, Australia | Nothing free found that shows the ground. |
+| Benjamin's Park, Portsmouth, Dominica | Nothing free found that shows the ground. |
+| Brackenfell Sports Fields, Brackenfell, Cape Town, South Africa | Nothing free found that shows the ground. |
+| Chedwin Park, Spanish Town, Jamaica | Nothing free found that shows the ground. |
+| Crusaders Ground, Durban North, Durban, South Africa | Nothing free found that shows the ground. |
+| Lowveld Country Club, Mbombela (Nelspruit), South Africa | Nothing free found that shows the ground. |
+| Mill Cricket Ground, Bedford, Eastern Cape, South Africa | Nothing free found that shows the ground. |
+| Salem Oval, Salem, Montserrat, Montserrat | Nothing free found that shows the ground. |
+| TAFE Ground, Innisfail, Australia | Nothing free found that shows the ground. |
+| Wally Wilson Oval, Cape Town, South Africa | Nothing free found that shows the ground. |
+| Wilton Park, Beaconsfield, England | Nothing free found that shows the ground. |
+| Windward Park, Lucas Street, St Philip, Barbados | Nothing free found that shows the ground. |
