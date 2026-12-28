@@ -27,3 +27,79 @@ Searched on 28 December 2026. Not searched because they block automated readers 
 | 93 | Shaheed Ria Gope Cricket Stadium, Fatullah | Wikimedia Commons (name searches and category), Flickr (web search) | Nothing free found. |
 | 122 | Tolerance Oval, Abu Dhabi | Wikimedia Commons (name searches and category) | Nothing free found. |
 | 123 | Stormont, Belfast | Wikimedia Commons (name searches and category), Geograph and Flickr (web search) | The one Commons picture is a 450-pixel copy from a fan site whose author claim cannot be checked, so it was not used. |
+
+# Warm-up grounds
+
+Warm-up grounds with no photo yet. The atlas shows the view from the air for these. Each was searched for on Wikimedia Commons by its present and older names on 28 December 2026.
+
+| Ground | What was found |
+|---|---|
+| Coolidge Cricket Ground, Osbourn, Antigua, Antigua and Barbuda | Nothing free found that shows the ground. |
+| Police Recreation Ground, St John's, Antigua and Barbuda | Nothing free found that shows the ground. |
+| Settlers Hill, Baldivis, Australia | Nothing free found that shows the ground. |
+| Ian Healy Oval, Brisbane, Australia | Nothing free found that shows the ground. |
+| Peter Burge Oval, Brisbane, Australia | Nothing free found that shows the ground. |
+| Blacktown International Sportspark, Rooty Hill, Sydney, Australia | Nothing free found that shows the ground. |
+| Riverway Stadium, Townsville, Australia | Nothing free found that shows the ground. |
+| Bashundhara Sports City Cricket Ground, Dhaka, Bangladesh | Nothing free found that shows the ground. |
+| BKSP Ground, Savar, Bangladesh | Nothing free found that shows the ground. |
+| BKSP No 3 Ground, Savar, Bangladesh | Nothing free found that shows the ground. |
+| BKSP No 4 Ground, Savar, Bangladesh | Nothing free found that shows the ground. |
+| Sylhet International Cricket Stadium Academy Ground, Sylhet, Bangladesh | Nothing free found that shows the ground. |
+| Desmond Haynes Oval, Black Rock, Bridgetown, Barbados | Nothing free found that shows the ground. |
+| County Ground (Northlands Road), Southampton, England | Nothing free found that shows the ground. |
+| Progress Park, Grenville, Grenada | Nothing free found that shows the ground. |
+| Everest Cricket Club Ground, Georgetown, Guyana | Nothing free found that shows the ground. |
+| Uitvlugt Community Centre Ground, Uitvlugt, Guyana | Nothing free found that shows the ground. |
+| Guru Nanak College Ground, Chennai, India | Nothing free found that shows the ground. |
+| Palam A Stadium, Delhi, India | Nothing free found that shows the ground. |
+| Nahar Singh Stadium, Faridabad, India | Nothing free found that shows the ground. |
+| Nehru Stadium, Indore, India | Nothing free found that shows the ground. |
+| Sardar Patel Stadium B Ground, Motera, Ahmedabad, India | Nothing free found that shows the ground. |
+| Bandra Kurla Complex Ground, Mumbai, India | Nothing free found that shows the ground. |
+| Madhavrao Scindia Cricket Ground, Rajkot, India | Nothing free found that shows the ground. |
+| Jadavpur University Second Campus Ground, Salt Lake, Kolkata, India | A free picture is chosen and waits for Wikimedia to allow the download. |
+| Gymkhana Ground, Secunderabad, India | Nothing free found that shows the ground. |
+| Reliance Stadium, Vadodara, India | Nothing free found that shows the ground. |
+| Indira Priyadarshini Stadium, Visakhapatnam, India | Nothing free found that shows the ground. |
+| Dr PVG Raju ACA Sports Complex, Vizianagaram, India | Nothing free found that shows the ground. |
+| Sir Frank Worrell Cricket Ground, Kingston, Jamaica | Nothing free found that shows the ground. |
+| Jarrett Park, Montego Bay, Jamaica | Nothing free found that shows the ground. |
+| Colin Maiden Park, Auckland, New Zealand | Nothing free found that shows the ground. |
+| Eden Park Outer Oval, Auckland, New Zealand | Nothing free found that shows the ground. |
+| Village Green (QEII Park), Christchurch, New Zealand | Nothing free found that shows the ground. |
+| Harry Barker Reserve, Gisborne, New Zealand | Nothing free found that shows the ground. |
+| Bay Oval No 2, Mount Maunganui, New Zealand | Nothing free found that shows the ground. |
+| John Davies Oval (Queenstown Events Centre), Queenstown, New Zealand | Nothing free found that shows the ground. |
+| Victoria Park, Whanganui, New Zealand | Nothing free found that shows the ground. |
+| Cobham Oval, Whangārei, New Zealand | Nothing free found that shows the ground. |
+| Islamabad Club Cricket Oval, Islamabad, Pakistan | Nothing free found that shows the ground. |
+| Karachi Gymkhana Ground, Karachi, Pakistan | The one Commons picture names no photographer, so it cannot be credited. |
+| National Bank of Pakistan Sports Complex, Karachi, Pakistan | Nothing free found that shows the ground. |
+| United Bank Limited Sports Complex, Karachi, Pakistan | Nothing free found that shows the ground. |
+| Mindoo Phillip Park, Castries, Saint Lucia | Nothing free found that shows the ground. |
+| University of Fort Hare Ground, Alice, South Africa | Nothing free found that shows the ground. |
+| Willowmoore Park, Benoni, South Africa | Nothing free found that shows the ground. |
+| Chatsworth Stadium, Chatsworth, Durban, South Africa | Nothing free found that shows the ground. |
+| Diamond Oval, Kimberley, South Africa | Nothing free found that shows the ground. |
+| Adcock Stadium, Korsten, Gqeberha, South Africa | Nothing free found that shows the ground. |
+| Lenasia Stadium, Lenasia, Johannesburg, South Africa | Nothing free found that shows the ground. |
+| City Oval, Pietermaritzburg, South Africa | Nothing free found that shows the ground. |
+| Tuks Oval, Pretoria, South Africa | Nothing free found that shows the ground. |
+| NF Oppenheimer Ground, Randjesfontein, South Africa | Nothing free found that shows the ground. |
+| Soweto Cricket Oval, Soweto, South Africa | Nothing free found that shows the ground. |
+| Colombo Police Park Ground, Colombo, Sri Lanka | Nothing free found that shows the ground. |
+| Colts Cricket Club Ground, Colombo, Sri Lanka | Nothing free found that shows the ground. |
+| Nondescripts Cricket Club Ground, Colombo, Sri Lanka | Nothing free found that shows the ground. |
+| FTZ Sports Complex, Katunayake, Sri Lanka | Nothing free found that shows the ground. |
+| Uyanwatte Stadium, Matara, Sri Lanka | Nothing free found that shows the ground. |
+| Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa, Hambantota, Sri Lanka | Nothing free found that shows the ground. |
+| Guaracara Park, Pointe-à-Pierre, Trinidad and Tobago | Nothing free found that shows the ground. |
+| Sir Frank Worrell Memorial Ground, St Augustine, Trinidad and Tobago | Nothing free found that shows the ground. |
+| ICC Academy Ground, Dubai, United Arab Emirates | Nothing free found that shows the ground. |
+| Alexandra Sports Club, Harare, Zimbabwe | Nothing free found that shows the ground. |
+| Harare Country Club, Harare, Zimbabwe | Nothing free found that shows the ground. |
+| Harare South Country Club, Harare South, Zimbabwe | Nothing free found that shows the ground. |
+| Takashinga Cricket Club, Highfield, Harare, Zimbabwe | Nothing free found that shows the ground. |
+| Kwekwe Sports Club, Kwekwe, Zimbabwe | Nothing free found that shows the ground. |
+| Mutare Sports Club, Mutare, Zimbabwe | Nothing free found that shows the ground. |
