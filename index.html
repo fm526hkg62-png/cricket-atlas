@@ -21,11 +21,15 @@
     <span id="count" aria-live="polite">Loading grounds</span>
   </button>
   <div id="time">
-    <label for="year">Grounds used by <output id="yearOut">2026</output></label>
+    <label for="year"><span id="yearLabel">Grounds used by</span> <output id="yearOut">2026</output></label>
     <input id="year" type="range" min="1877" max="2026" value="2026" step="1">
   </div>
   <div id="panelBody">
-    <label class="search">Find a ground, town or country
+    <div class="views" role="group" aria-label="Browse by">
+      <button data-view="grounds" aria-pressed="true">Grounds</button>
+      <button data-view="tours" aria-pressed="false">Tours</button>
+    </div>
+    <label class="search"><span id="qLabel">Find a ground, town or country</span>
       <input id="q" type="search" autocomplete="off" spellcheck="false">
     </label>
     <div class="filter" role="group" aria-label="Show">
@@ -41,6 +45,8 @@
 
 <section id="card" hidden aria-live="polite">
   <button id="cardClose" aria-label="Close">×</button>
+  <div id="cardBody">
+  <button id="cardBack" class="textlink" hidden></button>
   <button id="cardPhoto" hidden><img alt=""></button>
   <button id="cardAerial" hidden aria-label="Fly down to the ground"></button>
   <p id="cardCredit" hidden></p>
@@ -48,6 +54,8 @@
   <p id="cardWhere"></p>
   <p id="cardNote"></p>
   <button id="fly">Fly down to the ground</button>
+  <div id="cardGames"></div>
+  </div>
 </section>
 
 <dialog id="viewer" aria-label="Photo">

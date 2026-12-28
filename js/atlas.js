@@ -2,12 +2,13 @@ import * as maplibregl from '../vendor/maplibre-gl.mjs';
 import { loadCSV } from './csv.js';
 import { hasAerial, hasPlaces, LEVELS, aerialSource, aerialTiles, aerialCredit, placesSource } from './imagery.js';
 import { creditFor, openViewer } from './photo.js';
+import { addRouteLayer, clearRoute, dates, drawRoute, findTours, groundGames, link, plain, plural, tourGames } from './tours.js';
 
 const $ = id => document.getElementById(id);
 const phone = matchMedia('(max-width:760px)');
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
 
-const state = { grounds: [], type: 'all', query: '', year: 2026, current: null };
+const state = { grounds: [], tours: [], view: 'grounds', type: 'all', query: '', year: 2026, current: null, tour: null };
 
 /* ---------- Earth ---------- */
 
@@ -69,6 +70,7 @@ function addLayers(map) {
       'circle-stroke-opacity': ['interpolate', ['linear'], ['zoom'], 14, 1, 15.5, 0],
     },
   });
+  addRouteLayer(map);
   // An invisible wider ring makes the pins easier to tap.
   map.addLayer({ id: 'pins-touch', type: 'circle', source: 'grounds', paint: { 'circle-radius': 16, 'circle-opacity': 0 } });
 }
@@ -118,33 +120,55 @@ function idleSpin(map) {
 
 /* ---------- Names ---------- */
 
-const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-
 function visible() {
   const words = plain(state.query).split(/\s+/).filter(Boolean);
   return state.grounds.filter(g => (state.type === 'all' || g.type === state.type) && +g.first_year <= state.year && words.every(w => g.search.includes(w)));
 }
 
+const group = (list, key) => list.reduce((m, x) => m.set(key(x), [...(m.get(key(x)) ?? []), x]), new Map());
+
+function heading(text, count) {
+  const h = document.createElement('h2'), n = document.createElement('span');
+  h.textContent = text; n.textContent = count; h.append(n);
+  return h;
+}
+
+function entry(name, detail, id) {
+  const li = document.createElement('li'), b = document.createElement('button'), s = document.createElement('small');
+  b.textContent = name; s.textContent = detail; b.append(s); b.dataset.id = id;
+  li.append(b);
+  return li;
+}
+
+function remark(text) {
+  const p = document.createElement('p'); p.className = 'none'; p.textContent = text;
+  return p;
+}
+
+function drawTours(list) {
+  const byYear = group(list, t => t.year), out = document.createDocumentFragment();
+  for (const year of [...byYear.keys()].sort((a, b) => b - a)) {
+    const ul = document.createElement('ul');
+    for (const t of byYear.get(year).sort((a, b) => b.first_test_date.localeCompare(a.first_test_date))) ul.append(entry(t.name, t.games.length ? plural(t.games.length, 'warm-up game') : 'No warm-up games found', t.id));
+    out.append(heading(year, byYear.get(year).length), ul);
+  }
+  const first = Math.min(...state.tours.map(t => t.year));
+  if (!list.length) out.append(remark(state.query ? 'No tour matches that search.' : 'No tours that early yet.'));
+  if (first > 1877) out.append(remark(`Tours before ${first} are still being added.`));
+  $('list').replaceChildren(out);
+  mark();
+}
+
 function drawList(list) {
-  const byArea = Map.groupBy ? Map.groupBy(list, g => g.team_area) : list.reduce((m, g) => m.set(g.team_area, [...(m.get(g.team_area) ?? []), g]), new Map());
+  const byArea = group(list, g => g.team_area);
   const out = document.createDocumentFragment();
   for (const area of [...byArea.keys()].sort((a, b) => a.localeCompare(b))) {
     const items = byArea.get(area).sort((a, b) => a.name_current.localeCompare(b.name_current));
-    const h = document.createElement('h2'), n = document.createElement('span'), ul = document.createElement('ul');
-    h.textContent = area; n.textContent = items.length; h.append(n);
-    for (const g of items) {
-      const li = document.createElement('li'), b = document.createElement('button'), s = document.createElement('small');
-      b.textContent = g.name_current; s.textContent = place(g); b.append(s);
-      b.dataset.id = g.id;
-      li.append(b); ul.append(li);
-    }
-    out.append(h, ul);
+    const ul = document.createElement('ul');
+    for (const g of items) ul.append(entry(g.name_current, place(g), g.id));
+    out.append(heading(area, items.length), ul);
   }
-  if (!list.length) {
-    const p = document.createElement('p'); p.className = 'none';
-    p.textContent = state.type === 'warmup' && !state.query ? 'Warm-up grounds arrive with the first tours.' : 'No ground matches that search.';
-    out.append(p);
-  }
+  if (!list.length) out.append(remark(state.query ? 'No ground matches that search.' : 'No ground on record that early yet.'));
   $('list').replaceChildren(out);
   mark();
 }
@@ -152,7 +176,7 @@ function drawList(list) {
 const place = g => g.team_area === g.country ? g.town : `${g.town}, ${g.country}`;
 
 function mark() {
-  for (const b of $('list').querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.id === state.current?.id));
+  for (const b of $('list').querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.id === (state.view === 'tours' ? state.tour : state.current)?.id));
 }
 
 /* ---------- One ground ---------- */
@@ -176,13 +200,53 @@ function open(map, g) {
   $('cardCredit').hidden = !photo && !aerial;
   if (aerial) $('cardCredit').innerHTML = `Imagery: ${aerialCredit}`;
   $('cardNote').textContent = [!placed && 'The position of this ground is still being researched.', !photo && (aerial ? 'No free photo found yet, so this is the view from above.' : 'No free photo found yet.'), g.status && g.status + '.', g.verified !== 'true' && `Unverified: ${g.doubt}`].filter(Boolean).join(' ');
-  low(false);
-  $('card').hidden = false;
-  panel(false);
+  // A Test ground shows its photo only; a warm-up ground also lists its games.
+  $('cardGames').replaceChildren(...(g.type === 'warmup' ? groundGames(g) : []));
+  $('cardBack').hidden = !state.tour;
+  if (state.tour) $('cardBack').textContent = `Back to ${state.tour.name}`;
+  show();
   // Measured only now: a hidden card, or one behind the open list on a phone, has no width.
   $('cardAerial').replaceChildren(...(aerial ? aerialTiles(+g.lat, +g.lon, 17, $('card').clientWidth, $('cardAerial').clientHeight) : []));
   mark();
   if (placed) move(map, { center: [+g.lon, +g.lat], zoom: Math.max(3.2, Math.min(map.getZoom(), 5)), padding: clear(0.8) });
+}
+
+function show() {
+  low(false);
+  $('card').hidden = false;
+  $('cardBody').scrollTop = 0;
+  panel(false);
+}
+
+/* ---------- One tour ---------- */
+
+function openTour(map, t) {
+  state.tour = t; state.current = null;
+  $('cardName').textContent = t.name;
+  $('cardWhere').textContent = t.games.length ? `${plural(t.games.length, 'warm-up game')} before the first Test on ${dates(t.first_test_date)}.` : `No warm-up games found before the first Test on ${dates(t.first_test_date)}.`;
+  $('cardNote').textContent = t.verified === 'true' ? '' : `Unverified: ${t.doubt}`;
+  for (const id of ['cardPhoto', 'cardAerial', 'cardCredit', 'cardBack', 'fly']) $(id).hidden = true;
+  $('cardGames').replaceChildren(...tourGames(t));
+  show();
+  mark();
+  if (!map.getSource) return;
+  onlyStops(map, t);
+  const box = drawRoute(map, t, g => open(map, g)), side = phone.matches ? 40 : 90;
+  map.stop();
+  map.fitBounds(box, { padding: { ...clear(), top: phone.matches ? 90 : side, left: side, right: phone.matches ? side : 400, bottom: phone.matches ? clear().bottom + 20 : side }, maxZoom: 6, pitch: 0, bearing: 0, animate: !calm.matches, duration: 1800 });
+}
+
+// While a route is drawn, the other pins step aside.
+function onlyStops(map, t) {
+  const ids = t && [t.first_test_ground_id, ...t.games.map(m => m.ground_id)];
+  for (const layer of ['pins', 'pins-touch']) if (map.getLayer(layer)) map.setFilter(layer, t ? ['in', ['get', 'id'], ['literal', ids]] : null);
+}
+
+function closeCard(map) {
+  $('card').hidden = true;
+  state.current = state.tour = null;
+  if (map) { clearRoute(map); onlyStops(map, null); }
+  mark();
 }
 
 function fly(map, g) {
@@ -223,17 +287,39 @@ async function main() {
   let map;
   try { map = startMap(); } catch (e) { console.error(e); fail('This browser cannot draw the 3D Earth. The list of grounds still works.'); }
   try {
-    state.grounds = (await loadCSV(new URL('../data/grounds.csv', import.meta.url))).map(g => ({ ...g, search: plain([g.name_current, g.names_historic, g.town, g.country, g.team_area].join(' ')) }));
+    const [grounds, tours, matches] = await Promise.all(['grounds', 'tours', 'matches'].map(name => loadCSV(new URL(`../data/${name}.csv`, import.meta.url))));
+    state.grounds = grounds.map(g => ({ ...g, search: plain([g.name_current, g.names_historic, g.town, g.country, g.team_area].join(' ')) }));
+    state.tours = tours;
+    link(tours, matches, state.grounds);
   } catch (e) { console.error(e); $('count').textContent = 'The list of grounds did not load. Reload the page to try again.'; return; }
 
   const refresh = () => {
+    if (state.view === 'tours') {
+      const list = findTours(state.tours, state.query, state.year);
+      $('count').textContent = plural(list.length, 'tour');
+      drawTours(list);
+      map?.getSource('grounds')?.setData(features(state.grounds.filter(g => +g.first_year <= state.year || state.tour)));
+      return;
+    }
     const list = visible();
-    $('count').textContent = `${list.length} ${list.length === 1 ? 'ground' : 'grounds'}`;
+    $('count').textContent = plural(list.length, 'ground');
     drawList(list);
     map?.getSource('grounds')?.setData(features(list));
   };
   refresh();
 
+  document.querySelector('.views').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b || b.dataset.view === state.view) return;
+    state.view = b.dataset.view; state.query = $('q').value = '';
+    const tours = state.view === 'tours';
+    for (const x of b.parentNode.children) x.setAttribute('aria-pressed', String(x === b));
+    document.querySelector('.filter').hidden = tours;
+    $('qLabel').textContent = tours ? 'Find a tour, such as India in England 2018' : 'Find a ground, town or country';
+    $('yearLabel').textContent = tours ? 'Tours up to' : 'Grounds used by';
+    closeCard(map);
+    $('list').scrollTop = 0;
+    refresh();
+  });
   $('q').addEventListener('input', e => { state.query = e.target.value; refresh(); });
   document.querySelector('.filter').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -242,9 +328,18 @@ async function main() {
     refresh();
   });
   $('panelToggle').addEventListener('click', () => phone.matches && panel(!$('panel').classList.contains('open')));
-  $('cardClose').addEventListener('click', () => { $('card').hidden = true; state.current = null; mark(); });
-  const find = id => state.grounds.find(g => g.id === id);
-  $('list').addEventListener('click', e => { const b = e.target.closest('button'); if (b) open(map ?? stub, find(b.dataset.id)); });
+  $('cardClose').addEventListener('click', () => closeCard(map));
+  const find = id => state.grounds.find(g => g.id === id), tour = id => state.tours.find(t => t.id === id);
+  $('list').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (state.view === 'tours') openTour(map ?? stub, tour(b.dataset.id)); else open(map ?? stub, find(b.dataset.id));
+  });
+  $('cardGames').addEventListener('click', e => {
+    const { ground, tour: id } = e.target.closest('button')?.dataset ?? {};
+    if (ground) open(map ?? stub, find(ground));
+    if (id) openTour(map ?? stub, tour(id));
+  });
+  $('cardBack').addEventListener('click', () => state.tour && openTour(map ?? stub, state.tour));
   $('cardAerial').addEventListener('click', () => state.current && map && fly(map, state.current));
   $('cardPhoto').addEventListener('click', () => state.current && openViewer(state.current));
   $('year').addEventListener('input', e => { state.year = +e.target.value; $('yearOut').textContent = e.target.value; refresh(); });

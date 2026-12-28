@@ -26,6 +26,9 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 .filter{display:flex;gap:6px;padding:0 20px 12px}
 .filter button{flex:1;min-height:44px;background:none;border:1px solid var(--line);border-radius:6px;white-space:nowrap;padding:0 8px}
 .filter button[aria-pressed=true]{background:var(--chalk);color:var(--night);border-color:var(--chalk);font-weight:600}
+.views{display:flex;margin:0 20px 12px;border-bottom:1px solid var(--line)}
+.views button{flex:1;min-height:44px;border:0;border-bottom:3px solid transparent;background:none;color:var(--soft);font-weight:650}
+.views button[aria-pressed=true]{color:var(--chalk);border-color:var(--ball)}
 #list{overflow-y:auto;flex:1;overscroll-behavior:contain;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 #list h2{position:sticky;top:0;margin:0;padding:8px 20px;font-size:15px;font-weight:700;background:var(--line);display:flex;justify-content:space-between}
 #list ul{list-style:none;margin:0;padding:0}
@@ -40,22 +43,37 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 #places[hidden]{display:none}
 #places::before{content:"";width:30px;height:18px;border-radius:9px;background:radial-gradient(circle at 9px 9px,#f4efe2 6px,transparent 6.6px) #5c6b64}
 #places[aria-pressed=true]::before{background:radial-gradient(circle at 21px 9px,#f4efe2 6px,transparent 6.6px) #a51c26}
-#card{position:fixed;z-index:4;right:16px;bottom:40px;width:min(340px,calc(100vw - 32px));background:var(--chalk);color:#14221b;border-radius:8px;padding:18px 20px 20px}
-#card.low{bottom:56px}
+#card{position:fixed;z-index:4;right:16px;bottom:78px;width:min(340px,calc(100vw - 32px));background:var(--chalk);color:#14221b;border-radius:8px;overflow:hidden}
+#cardBody{max-height:min(640px,calc(100dvh - 150px));overflow-y:auto;overscroll-behavior:contain;padding:18px 20px 20px}
 #card h2{margin:0 40px 2px 0;font-size:24px;line-height:1.1;font-weight:750;font-stretch:84%}
 #card p{margin:0 0 10px}
 #card p#cardCredit{font-size:13px;line-height:1.35;color:#47584e;margin:0 0 12px}
 #card a{color:#8c1420}
 #cardPhoto,#cardAerial{display:block;position:relative;overflow:hidden;width:calc(100% + 40px);margin:-18px -20px 8px;height:200px;padding:0;border:0;border-radius:8px 8px 0 0;background:#d9d5c6}
+#cardBack:not([hidden])~:is(#cardPhoto,#cardAerial){margin-top:0;border-radius:0}
 #cardPhoto img{display:block;width:100%;height:100%;object-fit:cover}
 #cardPhoto{cursor:zoom-in}
 #cardAerial img{position:absolute;width:256px;height:256px;max-width:none}
 #cardPhoto:focus-visible,#cardAerial:focus-visible{outline-offset:-4px}
 #card:has(#cardPhoto:not([hidden]),#cardAerial:not([hidden])) #cardClose{background:#f4efe2;border-radius:50%;right:8px;top:8px}
 #cardNote{font-size:14px;color:#47584e}#cardNote:empty{display:none}
+#card .textlink{all:unset;box-sizing:border-box;cursor:pointer;color:#8c1420;text-decoration:underline;text-underline-offset:2px;padding:4px 0}
+#card .textlink:focus-visible{outline:3px solid #14221b;outline-offset:1px}
+#card #cardBack{display:block;margin:0 40px 6px 0;font-size:15px}
+#cardGames h3{margin:18px 0 0;font-size:17px;font-weight:700}
+#cardGames :is(ul,ol){list-style:none;margin:0;padding:0}
+#cardGames li{position:relative;padding:12px 0;border-top:1px solid #cfc9b5;font-size:15px;line-height:1.35}
+#cardGames ol li{padding-left:42px}
+#cardGames h3+ul li:first-child{border:0}
+#cardGames p{margin:2px 0 0}
+#cardGames .flag{margin-top:6px;padding:6px 8px;background:#f3dfa6;border-radius:4px;font-size:14px}
+.stop{display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:14px;background:var(--willow);color:#14221b;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.stop.test{background:#a81c28;color:#fff}
+#cardGames .stop{position:absolute;left:0;top:10px}
+.stop.pin{border:2px solid var(--night);white-space:nowrap;line-height:1}
 #fly{width:100%;min-height:46px;border:0;border-radius:6px;background:#a81c28;color:#fff;font-weight:650}
 #fly:focus-visible,#cardClose:focus-visible{outline-color:#14221b}
-#card.low :is(#cardPhoto,#cardAerial,#cardCredit,#cardNote){display:none}
+#card.low :is(#cardPhoto,#cardAerial,#cardCredit,#cardNote,#cardGames,#cardBack){display:none}
 #cardClose{position:absolute;z-index:1;right:6px;top:6px;width:44px;height:44px;border:0;background:none;color:#14221b;font-size:26px;line-height:1}
 #viewer{border:0;margin:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#07100c;color:var(--chalk);overflow:hidden}
 #viewer::backdrop{background:#07100c}
@@ -78,6 +96,8 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
   h1{font-size:27px}
   #time{padding:0 20px 8px;height:68px}
   #cardPhoto,#cardAerial{height:min(200px,26dvh)}
+  #cardBody{max-height:calc(60dvh - 40px)}
+  #card:has(#cardGames h3) :is(#cardPhoto,#cardAerial){height:min(150px,20dvh)}
   #key{left:12px;right:auto;top:calc(12px + env(safe-area-inset-top));flex-direction:column;gap:4px}
   #places{margin:0;min-height:40px}
   #card{right:12px;left:12px;width:auto;bottom:calc(178px + env(safe-area-inset-bottom))}
@@ -87,5 +107,5 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 }
 @media (prefers-reduced-motion:reduce){#panel{transition:none}}
 .maplibregl-ctrl-attrib{font:13px/1.4 Archivo,system-ui,sans-serif;color:#14221b}
-.maplibregl-ctrl-bottom-left .maplibregl-ctrl-group{margin-bottom:58px}
+.maplibregl-ctrl-bottom-left .maplibregl-ctrl-group{margin-bottom:76px}
 .maplibregl-ctrl-group button{width:44px;height:44px}
