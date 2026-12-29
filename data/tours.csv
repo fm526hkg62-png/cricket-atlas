@@ -1,4 +1,76 @@
 id,visitor,host,opponent,season,first_test_date,first_test_ground_id,tests,source_url,verified,doubt,later
+australia-in-new-zealand-1945-46,Australia,New Zealand,New Zealand,1945-46,1946-03-29,basin-reserve-wellington,1,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1945%E2%80%9346,true,,true
+india-in-england-1946,India,England,England,1946,1946-06-22,lords-london,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1946,true,,true
+england-in-australia-1946-47,England,Australia,Australia,1946-47,1946-11-29,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1946%E2%80%9347,true,,true
+england-in-new-zealand-1946-47,England,New Zealand,New Zealand,1946-47,1947-03-21,lancaster-park-christchurch,1,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1946%E2%80%9347,true,,true
+south-africa-in-england-1947,South Africa,England,England,1947,1947-06-07,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1947,true,,true
+india-in-australia-1947-48,India,Australia,Australia,1947-48,1947-11-28,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_1947%E2%80%9348,true,,true
+england-in-west-indies-1947-48,England,West Indies,West Indies,1947-48,1948-01-21,kensington-oval-bridgetown,4,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1947%E2%80%9348,true,,true
+australia-in-england-1948,Australia,England,England,1948,1948-06-10,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1948,true,,true
+england-in-south-africa-1948-49,England,South Africa,South Africa,1948-49,1948-12-16,kingsmead-cricket-ground-durban,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1948%E2%80%9349,true,,true
+new-zealand-in-england-1949,New Zealand,England,England,1949,1949-06-11,headingley-cricket-ground-leeds,4,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1949,true,,true
+australia-in-south-africa-1949-50,Australia,South Africa,South Africa,1949-50,1949-12-24,ellis-park-stadium-johannesburg,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1949%E2%80%9350,true,,true
+west-indies-in-england-1950,West Indies,England,England,1950,1950-06-08,old-trafford-cricket-ground-manchester,4,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1950,true,,true
+england-in-australia-1950-51,England,Australia,Australia,1950-51,1950-12-01,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1950%E2%80%9351,true,,true
+england-in-new-zealand-1950-51,England,New Zealand,New Zealand,1950-51,1951-03-17,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1950%E2%80%9351,true,,true
+south-africa-in-england-1951,South Africa,England,England,1951,1951-06-07,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1951,true,,true
+west-indies-in-australia-1951-52,West Indies,Australia,Australia,1951-52,1951-11-09,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1951%E2%80%9352,true,,true
+west-indies-in-new-zealand-1951-52,West Indies,New Zealand,New Zealand,1951-52,1952-02-08,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_New_Zealand_in_1951%E2%80%9352,true,,true
+india-in-england-1952,India,England,England,1952,1952-06-05,headingley-cricket-ground-leeds,4,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1952,true,,true
+south-africa-in-australia-1952-53,South Africa,Australia,Australia,1952-53,1952-12-05,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_Australia_in_1952%E2%80%9353,true,,true
+india-in-west-indies-1952-53,India,West Indies,West Indies,1952-53,1953-01-21,queens-park-oval-port-of-spain,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1952%E2%80%9353,true,,true
+south-africa-in-new-zealand-1952-53,South Africa,New Zealand,New Zealand,1952-53,1953-03-06,basin-reserve-wellington,2,https://en.wikipedia.org/wiki/South_African_cricket_team_in_New_Zealand_in_1952%E2%80%9353,true,,true
+australia-in-england-1953,Australia,England,England,1953,1953-06-11,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1953,true,,true
+new-zealand-in-south-africa-1953-54,New Zealand,South Africa,South Africa,1953-54,1953-12-11,kingsmead-cricket-ground-durban,5,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_South_Africa_in_1953%E2%80%9354,true,,true
+england-in-west-indies-1953-54,England,West Indies,West Indies,1953-54,1954-01-15,sabina-park-kingston,5,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1953%E2%80%9354,true,,true
+pakistan-in-england-1954,Pakistan,England,England,1954,1954-06-10,lords-london,4,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1954,true,,true
+england-in-australia-1954-55,England,Australia,Australia,1954-55,1954-11-26,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1954%E2%80%9355,true,,true
+england-in-new-zealand-1954-55,England,New Zealand,New Zealand,1954-55,1955-03-11,carisbrook-dunedin,2,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1954%E2%80%9355,true,,true
+australia-in-west-indies-1954-55,Australia,West Indies,West Indies,1954-55,1955-03-26,sabina-park-kingston,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_the_West_Indies_in_1954%E2%80%9355,true,,true
+south-africa-in-england-1955,South Africa,England,England,1955,1955-06-09,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1955,true,,true
+west-indies-in-new-zealand-1955-56,West Indies,New Zealand,New Zealand,1955-56,1956-02-03,carisbrook-dunedin,4,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_New_Zealand_in_1955%E2%80%9356,true,,true
+australia-in-england-1956,Australia,England,England,1956,1956-06-07,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1956,true,,true
+england-in-south-africa-1956-57,England,South Africa,South Africa,1956-57,1956-12-24,new-wanderers-stadium-johannesburg,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1956%E2%80%9357,true,,true
+west-indies-in-england-1957,West Indies,England,England,1957,1957-05-30,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1957,true,,true
+australia-in-south-africa-1957-58,Australia,South Africa,South Africa,1957-58,1957-12-23,new-wanderers-stadium-johannesburg,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1957%E2%80%9358,true,,true
+pakistan-in-west-indies-1957-58,Pakistan,West Indies,West Indies,1957-58,1958-01-17,kensington-oval-bridgetown,5,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_the_West_Indies_in_1957%E2%80%9358,true,,true
+new-zealand-in-england-1958,New Zealand,England,England,1958,1958-06-05,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1958,true,,true
+england-in-australia-1958-59,England,Australia,Australia,1958-59,1958-12-05,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1958%E2%80%9359,true,,true
+england-in-new-zealand-1958-59,England,New Zealand,New Zealand,1958-59,1959-02-27,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1958%E2%80%9359,true,,true
+india-in-england-1959,India,England,England,1959,1959-06-04,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1959,true,,true
+england-in-west-indies-1959-60,England,West Indies,West Indies,1959-60,1960-01-06,kensington-oval-bridgetown,5,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1959%E2%80%9360,true,,true
+south-africa-in-england-1960,South Africa,England,England,1960,1960-06-09,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1960,true,,true
+west-indies-in-australia-1960-61,West Indies,Australia,Australia,1960-61,1960-12-09,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1960%E2%80%9361,true,,true
+australia-in-england-1961,Australia,England,England,1961,1961-06-08,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1961,true,,true
+new-zealand-in-south-africa-1961-62,New Zealand,South Africa,South Africa,1961-62,1961-12-08,kingsmead-cricket-ground-durban,5,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_South_Africa_in_1961%E2%80%9362,true,,true
+india-in-west-indies-1961-62,India,West Indies,West Indies,1961-62,1962-02-16,queens-park-oval-port-of-spain,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1961%E2%80%9362,true,,true
+pakistan-in-england-1962,Pakistan,England,England,1962,1962-05-31,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1962,true,,true
+england-in-australia-1962-63,England,Australia,Australia,1962-63,1962-11-30,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1962%E2%80%9363,true,,true
+england-in-new-zealand-1962-63,England,New Zealand,New Zealand,1962-63,1963-02-23,eden-park-auckland,3,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1962%E2%80%9363,true,,true
+west-indies-in-england-1963,West Indies,England,England,1963,1963-06-06,old-trafford-cricket-ground-manchester,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1963,true,,true
+south-africa-in-australia-1963-64,South Africa,Australia,Australia,1963-64,1963-12-06,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_Australia_in_1963%E2%80%9364,true,,true
+south-africa-in-new-zealand-1963-64,South Africa,New Zealand,New Zealand,1963-64,1964-02-21,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/South_African_cricket_team_in_New_Zealand_in_1963%E2%80%9364,true,,true
+australia-in-england-1964,Australia,England,England,1964,1964-06-04,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1964,true,,true
+pakistan-in-australia-1964-65,Pakistan,Australia,Australia,1964-65,1964-12-04,melbourne-cricket-ground-melbourne,1,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_Australia_in_1964%E2%80%9365,true,,true
+england-in-south-africa-1964-65,England,South Africa,South Africa,1964-65,1964-12-04,kingsmead-cricket-ground-durban,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1964%E2%80%9365,true,,true
+pakistan-in-new-zealand-1964-65,Pakistan,New Zealand,New Zealand,1964-65,1965-01-22,basin-reserve-wellington,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_New_Zealand_in_1964%E2%80%9365,true,,true
+australia-in-west-indies-1964-65,Australia,West Indies,West Indies,1964-65,1965-03-03,sabina-park-kingston,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_the_West_Indies_in_1964%E2%80%9365,true,,true
+new-zealand-in-england-1965,New Zealand,England,England,1965,1965-05-27,edgbaston-cricket-ground-birmingham,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1965,true,,true
+south-africa-in-england-1965,South Africa,England,England,1965,1965-07-22,lords-london,3,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1965,true,,true
+england-in-australia-1965-66,England,Australia,Australia,1965-66,1965-12-10,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1965%E2%80%9366,true,,true
+england-in-new-zealand-1965-66,England,New Zealand,New Zealand,1965-66,1966-02-25,lancaster-park-christchurch,3,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1965%E2%80%9366,true,,true
+west-indies-in-england-1966,West Indies,England,England,1966,1966-06-02,old-trafford-cricket-ground-manchester,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1966,true,,true
+australia-in-south-africa-1966-67,Australia,South Africa,South Africa,1966-67,1966-12-23,new-wanderers-stadium-johannesburg,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1966%E2%80%9367,true,,true
+india-in-england-1967,India,England,England,1967,1967-06-08,headingley-cricket-ground-leeds,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1967,true,,true
+pakistan-in-england-1967,Pakistan,England,England,1967,1967-07-27,lords-london,3,https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_England_in_1967,true,,true
+india-in-australia-1967-68,India,Australia,Australia,1967-68,1967-12-23,adelaide-oval-adelaide,4,https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_1967%E2%80%9368,true,,true
+england-in-west-indies-1967-68,England,West Indies,West Indies,1967-68,1968-01-19,queens-park-oval-port-of-spain,5,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1967%E2%80%9368,true,,true
+india-in-new-zealand-1967-68,India,New Zealand,New Zealand,1967-68,1968-02-15,carisbrook-dunedin,4,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_1967%E2%80%9368,true,,true
+australia-in-england-1968,Australia,England,England,1968,1968-06-06,old-trafford-cricket-ground-manchester,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1968,true,,true
+west-indies-in-australia-1968-69,West Indies,Australia,Australia,1968-69,1968-12-06,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_in_1968%E2%80%9369,true,,true
+west-indies-in-new-zealand-1968-69,West Indies,New Zealand,New Zealand,1968-69,1969-02-27,eden-park-auckland,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_New_Zealand_in_1968%E2%80%9369,true,,true
+west-indies-in-england-1969,West Indies,England,England,1969,1969-06-12,old-trafford-cricket-ground-manchester,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1969,true,,true
+new-zealand-in-england-1969,New Zealand,England,England,1969,1969-07-24,lords-london,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1969,true,,true
 australia-in-south-africa-1969-70,Australia,South Africa,South Africa,1969-70,1970-01-22,newlands-cricket-ground-cape-town,4,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1969%E2%80%9370,true,,true
 england-in-australia-1970-71,England,Australia,Australia,1970-71,1970-11-27,the-gabba-brisbane,6,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1970%E2%80%9371,true,,true
 india-in-west-indies-1970-71,India,West Indies,West Indies,1970-71,1971-02-18,sabina-park-kingston,5,https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1970%E2%80%9371,true,,true
