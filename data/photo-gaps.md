@@ -291,4 +291,5 @@ Grounds added with the 1946 to 1969 tours:
 - Glen Innes: a ladies' match of about 1900 is free, but no source says that it was on the ground used in 1897
 - Eclectics Ground, Kimberley; East Rand Proprietary Mines Ground, Boksburg: nothing found
 - Bourke (New South Wales); Wattle Flat, Castlemaine: nothing found
+- Tremorvah Cricket Ground, Truro: nothing found
 - Matjiesfontein: only pictures of the village, none of the cricket field; Back Creek Ground, Bendigo; Manor Ground, Bexhill (today's Manor Gardens only); McQuade's Paddock, Windsor; St Ann's Ground, Barnes; Town Cricket Club Ground, Hull; Wembley Park; Woodhouse Hill Ground, Leeds: nothing found
