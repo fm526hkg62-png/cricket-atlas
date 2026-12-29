@@ -200,7 +200,7 @@ Searched on Commons by ground name, town and category on 28 December 2026.
 - Place of Water, Ntselamanzi, Alice: nothing found
 - Pound Lane, Marlow: nothing found
 - Renmark Oval, Renmark, South Australia: nothing found
-- Rose Hall Community Centre Ground, Canje, Berbice: nothing found
+- Welfare Centre Ground, Rose Hall, Canje, Berbice: nothing found
 - Rupertswood Cricket Ground, Sunbury, Victoria: nothing found
 - Slade Park, Warwick, Queensland: nothing found
 - Stamford Bridge, London: free pictures show only the football stadium, or are too small
@@ -212,4 +212,47 @@ Searched on Commons by ground name, town and category on 28 December 2026.
 - Endeavour Park, Townsville: nothing found
 - Main Oval, Queensland Agricultural College, Lawes: nothing found
 - Wudinna Oval: nothing found
-- Kalgoorlie Oval: nothing found
+- Sir Richard Moore Oval (Kalgoorlie Oval), Kalgoorlie: nothing found
+
+Grounds added with the 1946 to 1969 tours:
+
+- Acklam Park, Middlesbrough: nothing found
+- Albert Park, Gympie: nothing found
+- Albury Sports Ground: nothing found
+- Alexandra Memorial Ground, Umzinto: nothing found
+- Army Ground, Catterick Garrison: nothing found
+- Athletic Oval, Toowoomba: nothing found
+- BBC Sports Ground, Motspur Park, London: nothing found
+- Bathurst Sports Ground: nothing found
+- Berri Oval: nothing found
+- Callie de Wet Sports Ground, Robertson: nothing found
+- Cardiff Arms Park: nothing found
+- Castle Park, Colchester: free pictures show the river and the castle, not the cricket ground
+- De Beers Stadium, Kimberley: nothing found
+- Dick Fourie Stadium, Vereeniging: nothing found
+- Gilbert Park, California: nothing found
+- Goulburn Sportsground: nothing found
+- Government House, Pretoria: nothing found
+- Ground not known, Moora: no photo, the pin shows the town
+- Jubilee Oval, Northam, Western Australia: nothing found
+- Landau Recreation Club, Witbank: nothing found
+- Melbourne Oval, Kingston: nothing found
+- Michelin Ground, Stoke-on-Trent: nothing found
+- Narrandera Park: nothing found
+- No 1 Oval, Tamworth, New South Wales: nothing found
+- Pen Basson Field, Wellington, Western Cape: nothing found
+- Rectory Field, Blackheath, London: one free picture, but it shows the rugby pitch, not the cricket ground
+- Sandringham Ground, Queenstown: nothing found
+- Selwyn Park, Beaudesert, Queensland: nothing found
+- Settlers Park, Ladysmith: nothing found
+- The Oval, Kokstad: nothing found
+- Union Castle Cricket Club Ground, Lee Green, London: nothing found
+- Waitaki Boys' High School, Oamaru: nothing found
+- West Rand Consolidated Mines Ground, Krugersdorp: nothing found
+- Whangarei High School Ground: nothing found
+- Wolseley Park, Gunnedah: nothing found
+- Strathvaal Cricket Club A Ground, Stilfontein: nothing found
+- Harmony Gold Mine Cricket Club A Ground, Virginia: nothing found
+- City Lords, Grahamstown: nothing found
+- Recreation Ground, Oudtshoorn: nothing found
+- St Ann's Bay Sports Club, Jamaica: nothing found
