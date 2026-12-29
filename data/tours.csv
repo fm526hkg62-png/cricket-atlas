@@ -1,4 +1,42 @@
 id,visitor,host,opponent,season,first_test_date,first_test_ground_id,tests,source_url,verified,doubt,later
+england-in-australia-1876-77,England,Australia,Australia,1876-77,1877-03-15,melbourne-cricket-ground-melbourne,2,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_and_New_Zealand_in_1876%E2%80%9377,true,,true
+england-in-australia-1878-79,England,Australia,Australia,1878-79,1879-01-02,melbourne-cricket-ground-melbourne,1,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_and_New_Zealand_in_1878%E2%80%9379,true,,true
+australia-in-england-1880,Australia,England,England,1880,1880-09-06,the-oval-london,1,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1880,true,,true
+england-in-australia-1881-82,England,Australia,Australia,1881-82,1881-12-31,melbourne-cricket-ground-melbourne,4,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_and_New_Zealand_in_1881%E2%80%9382,true,,true
+australia-in-england-1882,Australia,England,England,1882,1882-08-28,the-oval-london,1,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1882,true,,true
+england-in-australia-1882-83,England,Australia,Australia,1882-83,1882-12-30,melbourne-cricket-ground-melbourne,4,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1882%E2%80%9383,true,,true
+australia-in-england-1884,Australia,England,England,1884,1884-07-10,old-trafford-cricket-ground-manchester,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1884,true,,true
+england-in-australia-1884-85,England,Australia,Australia,1884-85,1884-12-12,adelaide-oval-adelaide,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1884%E2%80%9385,true,,true
+australia-in-england-1886,Australia,England,England,1886,1886-07-05,old-trafford-cricket-ground-manchester,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1886,true,,true
+england-in-australia-1886-87,England,Australia,Australia,1886-87,1887-01-28,sydney-cricket-ground-sydney,2,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1886%E2%80%9387,true,,true
+england-in-australia-1887-88,England,Australia,Australia,1887-88,1888-02-10,sydney-cricket-ground-sydney,1,https://en.wikipedia.org/wiki/English_cricket_teams_in_Australia_and_New_Zealand_in_1887%E2%80%9388,true,,true
+australia-in-england-1888,Australia,England,England,1888,1888-07-16,lords-london,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1888,true,,true
+england-in-south-africa-1888-89,England,South Africa,South Africa,1888-89,1889-03-12,st-georges-park-gqeberha,2,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1888%E2%80%9389,true,,true
+australia-in-england-1890,Australia,England,England,1890,1890-07-21,lords-london,2,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1890,true,,true
+england-in-australia-1891-92,England,Australia,Australia,1891-92,1892-01-01,melbourne-cricket-ground-melbourne,3,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1891%E2%80%9392,true,,true
+england-in-south-africa-1891-92,England,South Africa,South Africa,1891-92,1892-03-19,newlands-cricket-ground-cape-town,1,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1891%E2%80%9392,true,,true
+australia-in-england-1893,Australia,England,England,1893,1893-07-17,lords-london,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1893,true,,true
+england-in-australia-1894-95,England,Australia,Australia,1894-95,1894-12-14,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1894%E2%80%9395,true,,true
+england-in-south-africa-1895-96,England,South Africa,South Africa,1895-96,1896-02-13,st-georges-park-gqeberha,3,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1895%E2%80%9396,true,,true
+australia-in-england-1896,Australia,England,England,1896,1896-06-22,lords-london,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1896,true,,true
+england-in-australia-1897-98,England,Australia,Australia,1897-98,1897-12-13,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1897%E2%80%9398,true,,true
+england-in-south-africa-1898-99,England,South Africa,South Africa,1898-99,1899-02-14,old-wanderers-johannesburg,2,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1898%E2%80%9399,true,,true
+australia-in-england-1899,Australia,England,England,1899,1899-06-01,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1899,true,,true
+england-in-australia-1901-02,England,Australia,Australia,1901-02,1901-12-13,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1901%E2%80%9302,true,,true
+australia-in-england-1902,Australia,England,England,1902,1902-05-29,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1902,true,,true
+australia-in-south-africa-1902-03,Australia,South Africa,South Africa,1902-03,1902-10-11,old-wanderers-johannesburg,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1902%E2%80%9303,true,,true
+england-in-australia-1903-04,England,Australia,Australia,1903-04,1903-12-11,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1903%E2%80%9304,true,,true
+australia-in-england-1905,Australia,England,England,1905,1905-05-29,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1905,true,,true
+england-in-south-africa-1905-06,England,South Africa,South Africa,1905-06,1906-01-02,old-wanderers-johannesburg,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1905%E2%80%9306,true,,true
+south-africa-in-england-1907,South Africa,England,England,1907,1907-07-01,lords-london,3,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1907,true,,true
+england-in-australia-1907-08,England,Australia,Australia,1907-08,1907-12-13,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1907%E2%80%9308,true,,true
+australia-in-england-1909,Australia,England,England,1909,1909-05-27,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1909,true,,true
+england-in-south-africa-1909-10,England,South Africa,South Africa,1909-10,1910-01-01,old-wanderers-johannesburg,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1909%E2%80%9310,true,,true
+south-africa-in-australia-1910-11,South Africa,Australia,Australia,1910-11,1910-12-09,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_Australia_in_1910%E2%80%9311,true,,true
+england-in-australia-1911-12,England,Australia,Australia,1911-12,1911-12-15,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1911%E2%80%9312,true,,true
+australia-in-england-1912,Australia,England,England,1912,1912-05-27,old-trafford-cricket-ground-manchester,6,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1912,true,,true
+south-africa-in-england-1912,South Africa,England,England,1912,1912-05-27,old-trafford-cricket-ground-manchester,6,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1912,true,,true
+england-in-south-africa-1913-14,England,South Africa,South Africa,1913-14,1913-12-13,lords-no-1-ground-durban,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1913%E2%80%9314,true,,true
 england-in-australia-1920-21,England,Australia,Australia,1920-21,1920-12-17,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1920%E2%80%9321,true,,true
 australia-in-england-1921,Australia,England,England,1921,1921-05-28,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1921,true,,true
 australia-in-south-africa-1921-22,Australia,South Africa,South Africa,1921-22,1921-11-05,lords-no-1-ground-durban,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1921%E2%80%9322,true,,true
