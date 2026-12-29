@@ -35,14 +35,26 @@ function startMap() {
     maxPitch: 60,
     attributionControl: { compact: true },
   });
-  map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), phone.matches ? 'top-right' : 'bottom-left');
+  // The zoom buttons sit clear of the key, which moves when a phone is turned.
+  const buttons = new maplibregl.NavigationControl({ visualizePitch: true });
+  const seat = () => map.addControl(buttons, phone.matches ? 'top-right' : 'bottom-left');
+  phone.addEventListener('change', () => { map.removeControl(buttons); seat(); });
+  seat();
+  keepFit(map);
   return map;
+}
+
+// A page can start hidden, at a size that is not its own yet. Fit the Earth again until the visitor touches anything.
+function keepFit(map) {
+  const fit = () => map.jumpTo({ zoom: startZoom() });
+  map.on('resize', fit);
+  for (const e of ['pointerdown', 'wheel', 'keydown']) addEventListener(e, () => map.off('resize', fit), { once: true, passive: true });
 }
 
 // Fit the whole Earth to the smaller side of the map.
 function startZoom() {
   const w = phone.matches ? innerWidth : innerWidth - 360, h = phone.matches ? innerHeight - 132 : innerHeight;
-  return Math.log2(Math.min(w, h) * 0.86 * Math.PI / 512);
+  return Math.log2(Math.max(200, Math.min(w, h)) * 0.86 * Math.PI / 512);
 }
 
 function addLayers(map) {
