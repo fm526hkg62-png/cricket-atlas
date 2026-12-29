@@ -27,7 +27,7 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 .filter button{flex:1;min-height:44px;background:none;border:1px solid var(--line);border-radius:6px;white-space:nowrap;padding:0 8px}
 .filter button[aria-pressed=true]{background:var(--chalk);color:var(--night);border-color:var(--chalk);font-weight:600}
 .views{display:flex;margin:0 20px 12px;border-bottom:1px solid var(--line)}
-.views button{flex:1;min-height:44px;border:0;border-bottom:3px solid transparent;background:none;color:var(--soft);font-weight:650}
+.views button{flex:auto;white-space:nowrap;padding:0 4px;min-height:44px;border:0;border-bottom:3px solid transparent;background:none;color:var(--soft);font-weight:650}
 .views button[aria-pressed=true]{color:var(--chalk);border-color:var(--ball)}
 #list{overflow-y:auto;flex:1;overscroll-behavior:contain;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 #list h2{position:sticky;top:0;margin:0;padding:8px 20px;font-size:15px;font-weight:700;background:var(--line);display:flex;justify-content:space-between}

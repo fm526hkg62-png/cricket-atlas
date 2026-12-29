@@ -2,7 +2,7 @@ import * as maplibregl from '../vendor/maplibre-gl.mjs';
 import { loadCSV } from './csv.js';
 import { hasAerial, hasPlaces, LEVELS, aerialSource, aerialTiles, aerialCredit, placesSource } from './imagery.js';
 import { creditFor, openViewer } from './photo.js';
-import { addRouteLayer, clearRoute, drawRoute, findTours, groundGames, link, plain, plural, stopsOf, tourGames, tourSummary } from './tours.js';
+import { addRouteLayer, clearRoute, dates, drawRoute, findTours, groundGames, link, plain, plural, stopsOf, tourGames, tourSummary } from './tours.js';
 
 const $ = id => document.getElementById(id);
 const phone = matchMedia('(max-width:760px)');
@@ -173,10 +173,34 @@ function drawList(list) {
   mark();
 }
 
+// Everything that carries the "unverified" flag, with what is in doubt. A game opens the tour it belongs to.
+function doubts() {
+  const words = plain(state.query).split(/\s+/).filter(Boolean), open = x => x.verified !== 'true';
+  const has = (...texts) => { const all = plain(texts.join(' ')); return words.every(w => all.includes(w)); };
+  return {
+    Grounds: state.grounds.filter(g => open(g) && +g.first_year <= state.year && has(g.search, g.doubt)).sort((a, b) => a.town.localeCompare(b.town)).map(g => [g.name_current.includes(g.town) ? g.name_current : `${g.name_current}, ${g.town}`, g.doubt, g.id, 'ground']),
+    Tours: state.tours.filter(t => open(t) && t.year <= state.year && has(t.search, t.doubt)).sort((a, b) => b.year - a.year).map(t => [t.name, t.doubt, t.id, 'tour']),
+    'Warm-up games': state.tours.flatMap(t => t.games).filter(m => open(m) && m.tour.year <= state.year && has(m.team_a, m.team_b, m.tour.search, m.ground.search, m.doubt)).sort((a, b) => b.start_date.localeCompare(a.start_date))
+      .map(m => [m.team_b ? `${m.team_a} v ${m.team_b}` : m.team_a, `${dates(m.start_date, m.end_date)}, ${m.ground.town}. ${m.doubt}`, m.tour.id, 'tour']),
+  };
+}
+
+function drawDoubts(all) {
+  const out = document.createDocumentFragment();
+  for (const [name, list] of Object.entries(all)) {
+    if (!list.length) continue;
+    const ul = document.createElement('ul');
+    for (const [title, detail, id, kind] of list) { const li = entry(title, detail, id); li.firstChild.dataset.kind = kind; ul.append(li); }
+    out.append(heading(name, list.length), ul);
+  }
+  if (!out.childNodes.length) out.append(remark(state.query ? 'No open question matches that search.' : 'No open questions that early.'));
+  $('list').replaceChildren(out);
+}
+
 const place = g => g.team_area === g.country ? g.town : `${g.town}, ${g.country}`;
 
 function mark() {
-  for (const b of $('list').querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.id === (state.view === 'tours' ? state.tour : state.current)?.id));
+  for (const b of $('list').querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.id === (state.view === 'tours' ? state.tour : state.current ?? state.tour)?.id));
 }
 
 /* ---------- One ground ---------- */
@@ -335,6 +359,13 @@ async function main() {
       map?.getSource('grounds')?.setData(features(state.grounds.filter(g => +g.first_year <= state.year || state.tour)));
       return;
     }
+    if (state.view === 'questions') {
+      const all = doubts();
+      $('count').textContent = plural(Object.values(all).flat().length, 'open question');
+      drawDoubts(all);
+      map?.getSource('grounds')?.setData(features(state.grounds.filter(g => +g.first_year <= state.year || state.tour)));
+      return;
+    }
     const list = visible();
     $('count').textContent = plural(list.length, 'ground');
     drawList(list);
@@ -345,11 +376,11 @@ async function main() {
   document.querySelector('.views').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b || b.dataset.view === state.view) return;
     state.view = b.dataset.view; state.query = $('q').value = '';
-    const tours = state.view === 'tours';
+    const words = { grounds: ['Find a ground, town or country', 'Grounds used by'], tours: ['Find a tour, such as India in England 2018', 'Tours up to'], questions: ['Find an open question by ground, town or tour', 'Questions up to'] }[state.view];
     for (const x of b.parentNode.children) x.setAttribute('aria-pressed', String(x === b));
-    document.querySelector('.filter').hidden = tours;
-    $('qLabel').textContent = tours ? 'Find a tour, such as India in England 2018' : 'Find a ground, town or country';
-    $('yearLabel').textContent = tours ? 'Tours up to' : 'Grounds used by';
+    document.querySelector('.filter').hidden = state.view !== 'grounds';
+    $('qLabel').textContent = words[0];
+    $('yearLabel').textContent = words[1];
     closeCard(map);
     $('list').scrollTop = 0;
     refresh();
@@ -366,7 +397,7 @@ async function main() {
   const find = id => state.grounds.find(g => g.id === id), tour = id => state.tours.find(t => t.id === id);
   $('list').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (state.view === 'tours') openTour(map ?? stub, tour(b.dataset.id)); else open(map ?? stub, find(b.dataset.id));
+    if (state.view === 'tours' || b.dataset.kind === 'tour') openTour(map ?? stub, tour(b.dataset.id)); else open(map ?? stub, find(b.dataset.id));
   });
   $('cardGames').addEventListener('click', e => {
     const { ground, tour: id } = e.target.closest('button')?.dataset ?? {};
