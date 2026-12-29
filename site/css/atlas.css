@@ -67,10 +67,7 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 #cardGames h3+ul li:first-child{border:0}
 #cardGames p{margin:2px 0 0}
 #cardGames .note{margin-top:4px;font-size:14px;color:#47584e}
-.stop{display:grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:14px;background:var(--willow);color:#14221b;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
-.stop.test{background:#a81c28;color:#fff}
-#cardGames .stop{position:absolute;left:0;top:10px}
-.stop.pin{border:2px solid var(--night);white-space:nowrap;line-height:1}
+#cardGames .chip{position:absolute;left:0;top:12px}
 #fly{width:100%;min-height:46px;border:0;border-radius:6px;background:#a81c28;color:#fff;font-weight:650}
 #fly:focus-visible,#cardClose:focus-visible{outline-color:#14221b}
 #card.low :is(#cardPhoto,#cardAerial,#cardCredit,#cardNote,#cardGames,#cardBack){display:none}
@@ -85,6 +82,97 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 #viewerCredit a{color:var(--willow)}
 #fail{position:fixed;inset:auto 16px 40% 376px;text-align:center;z-index:2}
 
+/* Marks for the kinds of match: a colour and a shape each */
+.chip{display:inline-grid;place-items:center;box-sizing:border-box;min-width:24px;height:24px;padding:0 5px;border-radius:12px;font:700 13px/1 Archivo,system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip.test{background:#b51f2c;color:#fff}
+.chip.international{background:#58a6ee;color:#07120e;border-radius:4px}
+.chip.first-class{background:#f0b93f;color:#14221b}
+.chip.other{background:#0d1b16;color:var(--chalk);border:2px solid var(--chalk)}
+.mark{display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:50%;background:#f0b93f}
+.mark.test{width:18px;border-radius:6px;background:var(--ball)}
+.mark.international{border-radius:2px;background:#58a6ee}
+.mark.other{background:none;border:2px solid var(--chalk)}
+
+/* The route on the map */
+#map{transition:opacity .2s}
+#map.turning{opacity:0}
+canvas.route{position:absolute;left:0;top:0;pointer-events:none}
+.pins{position:absolute;left:0;top:0}
+.pin{all:unset;box-sizing:border-box;position:absolute;left:0;top:0;display:grid;grid-auto-flow:row;gap:1px;width:max-content;padding:2px;border-radius:14px;background:#07120e;cursor:pointer;will-change:transform;-webkit-tap-highlight-color:transparent}
+.pin .chip{padding:0}
+.pin.ahead{padding:0;border:2px solid #07120e;border-radius:5px;background:#b9c7bb}
+.pin.ahead::before{content:"";position:absolute;inset:-12px}
+.pin.here{z-index:2;box-shadow:0 0 0 3px #fff7de}
+.pin .chip.now{box-shadow:inset 0 0 0 2px #fff}
+.pin:focus-visible{outline:3px solid var(--willow);outline-offset:3px}
+.town{position:absolute;top:50%;left:100%;padding:0 6px;height:20px;font:600 13px/20px Archivo,system-ui,sans-serif;white-space:nowrap;color:var(--chalk);background:#0a1712d9;border-radius:4px;transform:translate(2px,-50%);transition:opacity .2s;pointer-events:none}
+.town.left{left:auto;right:100%;transform:translate(-2px,-50%)}
+.town.under{top:100%;left:50%;transform:translate(-50%,1px)}
+.town.over{top:auto;bottom:100%;left:50%;transform:translate(-50%,-1px)}
+.town.none{opacity:0}
+
+/* One tour: header, controls and stop card */
+.touring #key .dots{display:none}
+.touring #places{margin:0}
+#base{display:flex;gap:2px;margin:-4px 0}
+#base button{min-height:36px;padding:0 10px;border:0;border-radius:4px;background:none;color:var(--soft)}
+#base button[aria-pressed=true]{background:var(--chalk);color:var(--night);font-weight:650}
+#trip,#dock{position:fixed;z-index:3;background:var(--board)}
+#trip{left:376px;top:16px;width:430px;padding:14px 16px;border-radius:8px}
+.tripTop{display:flex;align-items:center;gap:4px}
+#tripName{flex:1;margin:0;font-size:23px;line-height:1.1;font-weight:750;font-stretch:82%;text-wrap:balance}
+.tripTop button{min-width:44px;min-height:44px;margin:-8px 0;border:0;background:none}
+#share{padding:0 10px;color:var(--willow);font-weight:650}
+#tripClose{margin-right:-10px;font-size:26px;line-height:1}
+#totals{display:flex;justify-content:space-between;gap:10px;margin:10px 0 8px}
+#totals dd{margin:0;font-size:22px;line-height:1.1;font-weight:750;font-stretch:82%;font-variant-numeric:tabular-nums}
+#totals dt{font-size:13px;color:var(--soft)}
+#types{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0;padding:0;list-style:none;font-size:14px;color:var(--soft)}
+#types b{color:var(--chalk);font-variant-numeric:tabular-nums}
+#gamesOpen{display:none}
+#dock{left:376px;right:372px;bottom:16px;padding:12px 16px 10px;border-radius:8px}
+#strip{position:relative;height:58px;touch-action:none;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#strip canvas{display:block;width:100%;height:100%}
+#stripHead{position:absolute;left:0;top:-4px;width:3px;height:46px;border-radius:2px;background:var(--chalk);box-shadow:0 0 0 1.5px var(--board);pointer-events:none}
+#stripDate{position:absolute;bottom:calc(100% + 14px);transform:translateX(-50%);padding:4px 10px;border-radius:6px;background:var(--chalk);color:var(--night);font-size:14px;font-weight:650;white-space:nowrap}
+.controls{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:4px}
+.controls button{display:grid;place-items:center;min-width:48px;height:46px;border:0;border-radius:8px;background:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.controls svg{width:26px;height:26px;fill:currentColor}
+.controls button:disabled{opacity:.35;cursor:default}
+#play{width:64px;background:#a81c28}
+#whole,#speed{width:104px;white-space:nowrap;padding:0 4px;font-stretch:88%;font-weight:650;border:1px solid var(--line)}
+#whole[aria-pressed=true]{background:var(--chalk);color:var(--night);border-color:var(--chalk)}
+.single :is(#whole,#prev,#play,#next,#speed){display:none}
+#straight{position:fixed;z-index:2;left:376px;bottom:158px;margin:0;padding:3px 8px;border-radius:4px;font-size:13px;color:var(--chalk);background:#0a1712d9}
+#esri{margin-left:8px;color:inherit}
+.touring:has(#dock.single) #straight{bottom:112px}
+#stopCard{position:fixed;z-index:4;right:16px;bottom:calc(24px + var(--credit,36px));width:340px;border-radius:8px;overflow:hidden;background:var(--chalk);color:#14221b}
+#stopBody{display:grid;grid-template-columns:1fr;max-height:min(600px,calc(100dvh - 170px));overflow-y:auto;overscroll-behavior:contain;padding:14px 20px 16px}
+#stopBody p{margin:0;font-size:15px;line-height:1.4}
+#stopBody h2{margin:8px 0 2px;font-size:23px;line-height:1.12;font-weight:750;font-stretch:84%}
+#stopBody .stopKind{display:flex;align-items:center;gap:8px;font-size:14px;color:#47584e}
+#stopBody .stopResult{display:flex;align-items:flex-start;margin-top:6px;font-weight:600}
+#stopBody .stopGround{margin-top:6px}
+#stopBody .stopMore{margin-top:8px;font-size:14px}
+#stopBody .note{margin-top:6px;font-size:14px;color:#47584e}
+.badge{display:inline-grid;place-items:center;flex:none;width:24px;height:24px;margin:-1px 8px 0 0;border-radius:4px;background:#47584e;color:#fff;font-size:14px;line-height:1}
+.badge.won{background:#17633f}.badge.lost{background:#8c1420}
+:is(#stopCard) a{color:#8c1420}
+#stopCard .textlink{all:unset;box-sizing:border-box;cursor:pointer;color:#8c1420;text-decoration:underline;text-underline-offset:2px;padding:3px 0}
+#stopCard :is(.textlink,.stopPhoto,a):focus-visible{outline:3px solid #14221b;outline-offset:1px}
+.stopPhoto{order:-1;height:150px;margin:-14px -20px 12px;padding:0;border:0;background:#d9d5c6;overflow:hidden}
+.stopPhoto img{display:block;width:100%;height:100%;object-fit:cover}
+#said{position:fixed;z-index:6;left:50%;top:40%;transform:translate(-50%,-50%);margin:0;padding:10px 18px;border-radius:8px;background:var(--chalk);color:var(--night);font-weight:650}
+.touring .maplibregl-ctrl-bottom-left .maplibregl-ctrl-group{margin-bottom:186px}
+.touring .maplibregl-ctrl-bottom-right{max-width:356px}
+.touring #card{bottom:calc(24px + var(--credit,36px))}
+.touring #card.tour :is(#cardClose){display:none}
+
+@media (max-width:1279px){
+  .touring #panel{display:none}
+  .touring #map{left:0}
+  .touring :is(#trip,#dock,#straight){left:16px}
+}
 @media (max-width:760px){
   #map{inset:0 0 calc(132px + env(safe-area-inset-bottom)) 0}
   #panel{inset:auto 0 0 0;width:auto;height:min(78dvh,680px);border-radius:14px 14px 0 0;transform:translateY(calc(100% - 132px - env(safe-area-inset-bottom)));transition:transform .28s ease}
@@ -101,8 +189,6 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
   #key{left:12px;right:auto;top:calc(12px + env(safe-area-inset-top));flex-direction:column;gap:4px}
   #places{margin:0;min-height:40px}
   #card{right:12px;left:12px;width:auto;bottom:calc(150px + var(--credit,36px) + env(safe-area-inset-bottom))}
-  #card.tour #cardBody{max-height:calc(40dvh - 40px)}
-  body:has(#card.tour:not([hidden])) #key{display:none}
   #panel.open~#card{display:none}
   #fail{left:16px}
 }
@@ -111,3 +197,71 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 @media (max-width:760px){.maplibregl-ctrl-attrib{font-size:12px}}
 .maplibregl-ctrl-bottom-left .maplibregl-ctrl-group{margin-bottom:76px}
 .maplibregl-ctrl-group button{width:44px;height:44px}
+
+/* Phones and upright tablets: header above the map, controls below it, the stop card as a sheet over its foot */
+@media (max-width:900px),(max-height:500px){
+  .touring #map{inset:var(--trip,120px) 0 var(--dock,124px) 0}
+  .touring #trip{left:0;right:0;top:0;width:auto;border-radius:0;padding:calc(10px + env(safe-area-inset-top)) 16px 8px;display:grid;grid-template-columns:1fr auto;align-items:end}
+  .touring :is(.tripTop,#totals){grid-column:1/-1}
+  .touring #totals{margin:6px 0 4px}
+  #tripName{font-size:21px}
+  #totals dd{font-size:20px}
+  #types{gap:0 12px;font-size:13px}
+  #gamesOpen{display:block;min-height:36px;margin:-4px -8px -4px 0;padding:0 8px;border:0;background:none;color:var(--willow);font-size:14px;font-weight:650;white-space:nowrap}
+  .touring #dock{left:0;right:0;bottom:0;border-radius:0;padding:10px 16px calc(8px + env(safe-area-inset-bottom))}
+  .controls{justify-content:space-between;gap:4px}
+  #whole,#speed{width:92px}
+  .touring #key{left:8px;right:auto;top:calc(var(--trip,120px) + 8px);flex-direction:row;gap:12px;padding:4px 6px}
+  .touring .maplibregl-ctrl-top-right{display:none}
+  .touring .maplibregl-ctrl-bottom-left .maplibregl-ctrl-group{display:none}
+  .touring #straight{left:8px;bottom:calc(var(--dock,124px) + 8px);font-size:12px}
+  .touring:has(#stopCard:not([hidden])) #straight{bottom:calc(var(--dock,124px) + var(--sheet,180px) + 6px)}
+  .touring:has(#stopCard:not([hidden])) #straight span{display:none}
+  .touring:has(#stopCard:not([hidden])) #esri{margin:0}
+  .touring:has(#stopCard:not([hidden])) #straight:has(#esri[hidden]){visibility:hidden}
+  .touring:has(#card:not([hidden])) #straight{display:none}
+  .touring #stopCard{left:0;right:0;bottom:var(--dock,124px);width:auto;border-radius:14px 14px 0 0}
+  #stopBody{grid-template-columns:1fr auto;column-gap:14px;grid-template-rows:auto 1fr;max-height:min(38dvh,330px);padding:10px 16px}
+  #stopBody h2{margin-top:6px;font-size:20px}
+  .stopPhoto{order:0;align-self:start;width:104px;height:78px;margin:0;border-radius:6px}
+  #stopBody .stopWords{grid-row:1/3}
+  #stopBody .stopMore{grid-column:2;margin:0;align-self:end;text-align:right}
+  #stopBody .note{grid-column:1/-1}
+  .touring:has(#stopCard:not([hidden])) .maplibregl-ctrl-bottom-right{bottom:var(--sheet,180px)}
+  .touring #card{left:0;right:0;width:auto;bottom:var(--dock,124px);border-radius:14px 14px 0 0}
+  .touring #card #cardBody{max-height:calc(100dvh - var(--trip,120px) - var(--dock,124px) - 60px)}
+  .touring #card.tour #cardClose{display:block}
+}
+@media (prefers-reduced-motion:reduce){#map,.town{transition:none}}
+@media (max-width:500px){
+  #tripName{font-size:20px;font-stretch:76%}
+  #stopBody h2{margin-top:4px;font-size:19px}
+  .pin .chip{min-width:22px;height:22px;font-size:12px}
+  .touring #straight span{display:block}
+  #straight span+#esri{margin:0}
+}
+@media (max-width:500px) and (max-height:760px),(max-height:500px){.touring:has(#stopCard:not([hidden])) #key{display:none}}
+
+/* A phone held sideways: one row above the map, one below, the stop card at the side */
+@media (max-height:500px){
+  .touring #panel{display:none}
+  .touring #trip{grid-template-columns:auto 1fr auto;align-items:center;gap:0 18px;padding:calc(4px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) 4px calc(16px + env(safe-area-inset-left))}
+  .touring .tripTop{display:contents}
+  #tripName{grid-area:1/1;font-size:18px;max-width:200px}
+  .touring #totals{grid-area:1/2;margin:0;justify-content:flex-start;gap:14px}
+  #totals dd{font-size:17px}#totals dt{font-size:12px}
+  #types,#gamesOpen{display:none}
+  .touring #share{grid-area:1/3;margin:0}.touring #tripClose{grid-area:1/4;margin:0 -10px 0 -14px}
+  .touring #dock{display:flex;align-items:center;gap:16px;padding:6px calc(16px + env(safe-area-inset-right)) calc(4px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left))}
+  #strip{flex:1;height:48px}#stripHead{height:36px}
+  .controls{margin:0}
+  .controls button{min-width:44px;height:44px}
+  #whole{width:84px}#speed{width:48px}
+  .touring #stopCard{left:auto;right:0;top:var(--trip,56px);bottom:var(--dock,60px);width:300px;border-radius:0}
+  #stopBody{max-height:100%;grid-template-columns:1fr}
+  #stopBody .stopWords{grid-row:auto}
+  #stopBody .stopMore{grid-column:1;margin-top:6px;text-align:left}
+  .stopPhoto{display:none!important}
+  .touring #key{padding:0 4px}
+  .touring:has(#stopCard:not([hidden])) .maplibregl-ctrl-bottom-right{right:300px}
+}

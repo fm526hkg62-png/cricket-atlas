@@ -41,7 +41,7 @@
   </div>
 </aside>
 
-<div id="key" aria-label="Key"><span><i class="dot test"></i>Test ground</span><span><i class="dot warmup"></i>Warm-up ground</span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
+<div id="key" aria-label="Key"><span class="dots"><i class="dot test"></i>Test ground</span><span class="dots"><i class="dot warmup"></i>Warm-up ground</span><span id="base" role="group" aria-label="Map" hidden><button data-base="satellite">Satellite</button><button data-base="drawn">Drawn map</button></span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
 
 <section id="card" hidden aria-live="polite">
   <button id="cardClose" aria-label="Close">×</button>
@@ -57,6 +57,30 @@
   <div id="cardGames"></div>
   </div>
 </section>
+
+<section id="trip" aria-label="Tour" hidden>
+  <div class="tripTop"><h2 id="tripName"></h2><button id="share">Share</button><button id="tripClose" aria-label="Close the tour">×</button></div>
+  <dl id="totals"></dl>
+  <ul id="types"></ul>
+  <button id="gamesOpen"></button>
+</section>
+
+<section id="stopCard" aria-label="This stop" hidden><div id="stopBody"></div></section>
+
+<p id="straight" hidden><span>Legs and miles are straight lines, not the journeys taken.</span> <a id="esri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a></p>
+
+<section id="dock" aria-label="Film of the tour" hidden>
+  <div id="strip" role="slider" tabindex="0" aria-label="Day of the tour"><canvas></canvas><i id="stripHead" hidden></i><output id="stripDate" hidden></output></div>
+  <div class="controls">
+    <button id="whole">Whole tour</button>
+    <button id="prev" aria-label="Back one stop"><svg viewBox="0 0 24 24"><path d="M6 5h2.6v14H6zM19 5v14L9.5 12z"/></svg></button>
+    <button id="play"><svg viewBox="0 0 24 24"><path d=""/></svg></button>
+    <button id="next" aria-label="Forward one stop"><svg viewBox="0 0 24 24"><path d="M15.4 5H18v14h-2.6zM5 5v14l9.500-7z"/></svg></button>
+    <button id="speed"></button>
+  </div>
+</section>
+
+<p id="said" role="status" hidden></p>
 
 <dialog id="viewer" aria-label="Photo">
   <div id="stage"><img alt="" draggable="false"></div>
