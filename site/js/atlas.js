@@ -80,8 +80,8 @@ function addLayers(map) {
     id: 'pins', type: 'circle', source: 'grounds',
     paint: {
       'circle-radius': ['interpolate', ['linear'], ['zoom'], 0, 3.5, 3, 5.5, 8, 9],
-      'circle-color': ['match', ['get', 'type'], 'test', '#e0404c', '#f0c869'],
-      'circle-stroke-color': ['match', ['get', 'type'], 'test', '#f4efe2', '#3a2c06'],
+      'circle-color': ['match', ['get', 'type'], 'test', '#e0404c', 'international', '#58a6ee', '#f0c869'],
+      'circle-stroke-color': ['match', ['get', 'type'], 'test', '#f4efe2', 'international', '#07120e', '#3a2c06'],
       'circle-stroke-width': 1.5,
       // Fade out close to the ground so the pin does not cover the pitch.
       'circle-opacity': ['interpolate', ['linear'], ['zoom'], 14, 1, 15.5, 0],
@@ -225,8 +225,9 @@ function open(map, g) {
   $('cardCredit').hidden = !photo && !aerial;
   if (aerial) $('cardCredit').innerHTML = `Imagery: ${aerialCredit}`;
   $('cardNote').textContent = [!placed && 'The position of this ground is still being researched.', !photo && (aerial ? 'No free photo found yet, so this is the view from above.' : 'No free photo found yet.'), g.status && g.status + '.', g.note].filter(Boolean).join(' ');
-  // A Test ground shows its photo only; a warm-up ground also lists its games.
-  $('cardGames').replaceChildren(...(g.type === 'warmup' ? groundGames(g) : []));
+  describe(g);
+  // A Test ground shows its photo only; the others also list their games.
+  $('cardGames').replaceChildren(...(g.type === 'test' ? [] : groundGames(g)));
   $('cardBack').hidden = !state.tour;
   if (state.tour) $('cardBack').textContent = 'Back to the tour';
   show();
@@ -234,6 +235,13 @@ function open(map, g) {
   $('cardAerial').replaceChildren(...(aerial ? aerialTiles(+g.lat, +g.lon, 17, $('card').clientWidth, $('cardAerial').clientHeight) : []));
   mark();
   if (placed && !touring()) move(map, { center: [+g.lon, +g.lat], zoom: Math.max(3.2, Math.min(map.getZoom(), 5)), padding: clear(0.8) });
+}
+
+// The setting of a ground, in a few sentences. They load after the map, so a card opened early gets its text a moment later.
+let settings = {};
+function describe(g) {
+  $('cardText').textContent = settings[g.id]?.text ?? '';
+  $('cardText').hidden = !settings[g.id];
 }
 
 function show() {
@@ -264,7 +272,7 @@ function listGames(t) {
   $('cardName').textContent = 'Every match';
   $('cardWhere').textContent = tourSummary(t);
   $('cardNote').textContent = '';
-  for (const id of ['cardPhoto', 'cardAerial', 'cardCredit', 'cardBack', 'fly']) $(id).hidden = true;
+  for (const id of ['cardPhoto', 'cardAerial', 'cardCredit', 'cardText', 'cardBack', 'fly']) $(id).hidden = true;
   $('cardGames').replaceChildren(...tourGames(t));
   show();
   $('card').classList.add('tour');
@@ -363,6 +371,9 @@ async function main() {
     state.tours = tours;
     link(tours, matches, state.grounds, tests, internationals);
   } catch (e) { console.error(e); $('count').textContent = 'The list of grounds did not load. Reload the page to try again.'; return; }
+
+  $('keyInternational').hidden = !state.grounds.some(g => g.type === 'international');
+  fetch(new URL('../data/descriptions.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(all => { settings = all; if (state.current) describe(state.current); }).catch(console.error);
 
   const refresh = () => {
     if (state.view === 'tours') {

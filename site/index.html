@@ -41,7 +41,7 @@
   </div>
 </aside>
 
-<div id="key" aria-label="Key"><span class="dots"><i class="dot test"></i>Test ground</span><span class="dots"><i class="dot warmup"></i>Warm-up ground</span><span id="base" role="group" aria-label="Map" hidden><button data-base="satellite">Satellite</button><button data-base="drawn">Drawn map</button></span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
+<div id="key" aria-label="Key"><span class="dots"><i class="dot test"></i>Test ground</span><span class="dots"><i class="dot warmup"></i>Warm-up ground</span><span class="dots" id="keyInternational" hidden><i class="dot international"></i>International ground</span><span id="base" role="group" aria-label="Map" hidden><button data-base="drawn">Drawn map</button><button data-base="satellite">Satellite</button></span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
 
 <section id="card" hidden aria-live="polite">
   <button id="cardClose" aria-label="Close">×</button>
@@ -52,6 +52,7 @@
   <p id="cardCredit" hidden></p>
   <h2 id="cardName"></h2>
   <p id="cardWhere"></p>
+  <p id="cardText" hidden></p>
   <p id="cardNote"></p>
   <button id="fly">Fly down to the ground</button>
   <div id="cardGames"></div>

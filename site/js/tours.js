@@ -31,13 +31,17 @@ export function link(tours, matches, grounds, tests, internationals) {
     t.full = t.later === 'true';
     t.search = plain([`${t.visitor} in ${t.host} ${t.season}`, t.name, t.opponent, t.year].join(' '));
   }
-  for (const g of grounds) g.games = [];
+  for (const g of grounds) { g.games = []; g.internationals = []; }
   for (const m of matches) {
     m.tour = byId.get(m.tour_id); m.ground = ground.get(m.ground_id);
     m.tour.games.push(m); m.ground.games.push(m);
   }
   for (const x of [...tours, ...grounds]) x.games.sort(byDate);
-  for (const x of internationals) byId.get(x.tour_id).internationals.push({ ...x, ground: ground.get(x.ground_id) });
+  for (const g of grounds) g.internationals.sort(byDate);
+  for (const x of internationals) {
+    const m = { ...x, tour: byId.get(x.tour_id), ground: ground.get(x.ground_id) };
+    m.tour.internationals.push(m); m.ground.internationals.push(m);
+  }
   for (const x of tests) byId.get(x.tour_id).tests.push({ ...x, ground: ground.get(x.ground_id) });
 }
 
@@ -80,14 +84,14 @@ function game(m, where, stop, when = '') {
   return li;
 }
 
-// Every warm-up game at one warm-up ground.
+// Every warm-up game at one warm-up ground, or every international at a ground that held nothing else.
 export function groundGames(g) {
   const ul = el('ul'), seen = new Set();
   // Two touring sides that met each other share one game: it is listed once, under the first tour.
   const key = m => m.scorecard_url.replace('/link_to_database/', '/db/') + m.start_date; // Cricinfo has two addresses for one card
-  const games = g.games.filter(m => !m.scorecard_url || !seen.has(key(m)) && seen.add(key(m)));
-  for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), null, WHEN[m.when]));
-  return [el('h3', plural(games.length, 'warm-up game')), ul];
+  const other = g.type === 'international', games = (other ? g.internationals : g.games).filter(m => !m.scorecard_url || !seen.has(key(m)) && seen.add(key(m)));
+  for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), null, WHEN[m.when] ?? ''));
+  return [el('h3', plural(games.length, other ? 'international' : 'warm-up game')), ul];
 }
 
 // "3 warm-up games: 2 before the first Test on 8 July 1999 and 1 between the Tests."

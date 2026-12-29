@@ -13,11 +13,11 @@ const COLOURS = { test: '#e0404c', international: '#58a6ee', 'first-class': '#f0
 const TALL = { test: 1, international: 0.8, 'first-class': 0.62, other: 0.42 };
 
 const film = { trip: null, whole: true, at: 0, head: 0, rest: 1, leg: 0, playing: false, speed: 1, follow: true, step: null, restMs: REST, legMs: [] };
-let map, told, frame = 0, last = 0, base = 'satellite';
+let map, told, frame = 0, last = 0, base = 'drawn';
 
 export function addFilm(theMap, events) {
   map = theMap; told = events;
-  try { base = localStorage.getItem('atlas-base') === 'drawn' ? 'drawn' : 'satellite'; } catch { /* private browsing */ }
+  try { if (localStorage.getItem('atlas-base') === 'satellite') base = 'satellite'; } catch { /* private browsing */ }
   $('play').addEventListener('click', () => film.playing ? pause() : play());
   $('prev').addEventListener('click', () => step(-1));
   $('next').addEventListener('click', () => step(1));
@@ -54,7 +54,7 @@ export function openFilm(t, stop = 0) {
   $('trip').hidden = $('dock').hidden = $('base').hidden = $('straight').hidden = false;
   $('tripName').textContent = t.name;
   $('dock').classList.toggle('single', trip.stops.length < 2);
-  drawTotals(); sayspeed(); chooseBase(base, false);
+  drawTotals(); totals(); sayspeed(); chooseBase(base, false);
   makeRoom();
   drawStrip();
   folded();
@@ -369,7 +369,7 @@ function card() {
   result.append(el('span', x.result || (s.test ? '' : 'The result is not on record')));
   if (result.textContent) words.append(result);
   const g = s.ground, where = el('p', '', 'stopGround');
-  where.append(pressable(g.name_current, 'ground', g.id), g.name_current.includes(g.town) ? '' : `, ${g.town}`);
+  where.append(pressable(g.name_current, 'ground', g.id), g.name_current.includes(g.town.split(',')[0]) ? '' : `, ${g.town}`);
   words.append(where);
   out.replaceChildren(words);
   if (g.photo_file) {
