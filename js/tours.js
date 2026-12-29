@@ -69,10 +69,10 @@ function game(m, where, badge, when = '') {
   if (badge) li.append(el('span', badge, 'stop'));
   li.append(el('strong', m.team_b ? `${m.team_a} v ${m.team_b}` : m.team_a), el('p', dates(m.start_date, m.end_date)), where_);
   if (when) li.append(el('p', `Played ${when}.`));
-  li.append(el('p', m.result ? m.result + '.' : 'Result not found.'));
+  li.append(el('p', m.result ? m.result + '.' : 'The result is not on record.'));
   where_.append(where);
   const last = el('p'); last.append(...outside(m)); li.append(last);
-  if (m.verified !== 'true') li.append(el('p', `Unverified: ${m.doubt}`, 'flag'));
+  if (m.note) li.append(el('p', m.note, 'note'));
   return li;
 }
 
