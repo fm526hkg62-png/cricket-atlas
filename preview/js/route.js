@@ -162,7 +162,10 @@ function layOut(o, settle) {
   sizePins();
   const at = pins.map(p => [o.x + p.at[0] * o.s, o.y + p.at[1] * o.s]), n = pins.length, off = pins.map(() => [0, 0]), now = view.head === null ? -1 : pins.findIndex(p => p.list.includes(view.at));
   const f = freeRect(true), inside = at.map(([x, y]) => x > f.left && x < f.right && y > f.top && y < f.bottom);
-  for (let turn = 0; turn < 220; turn++) {
+  // Where pins stay jammed, they are pushed towards the sides of the map with more empty room.
+  const across = at.map(p => p[0]), down = at.map(p => p[1]), spare = (a, room) => room - Math.max(...a) + Math.min(...a);
+  const lean = spare(across, f.right - f.left) > spare(down, f.bottom - f.top) ? 0.3 : 3;
+  for (let turn = 0; turn < 400; turn++) {
     // Pins stay clear of the cards and controls.
     for (const [i, p] of pins.entries()) if (inside[i]) {
       off[i][0] = Math.max(f.left + p.w / 2 - at[i][0], Math.min(f.right - p.w / 2 - at[i][0], off[i][0]));
@@ -175,7 +178,7 @@ function layOut(o, settle) {
       if (ox <= 0 || oy <= 0) continue;
       moved = true;
       // The stop being shown holds its place and the others give way.
-      const a = i === now ? 0 : j === now ? 1 : 0.5, side = ox < oy ? 0 : 1, d = side ? oy * (y < 0 ? -1 : 1) : ox * (x < 0 ? -1 : 1);
+      const a = i === now ? 0 : j === now ? 1 : 0.5, side = ox * (turn < 150 ? 1 : lean) < oy ? 0 : 1, d = side ? oy * (y < 0 ? -1 : 1) : ox * (x < 0 ? -1 : 1);
       off[i][side] -= d * a; off[j][side] += d * (1 - a);
     }
     if (!moved) break;

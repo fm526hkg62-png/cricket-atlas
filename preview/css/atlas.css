@@ -9,7 +9,7 @@ button{cursor:pointer}
 [hidden]{display:none!important}
 #map{position:fixed;inset:0 0 0 360px;background:radial-gradient(circle at 50% 45%,#1b3a2d 0,#0d1b16 62%)}
 .dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--chalk);margin-right:8px;vertical-align:-1px}
-.dot.test{background:var(--ball)}.dot.warmup{background:var(--willow);border-color:#3a2c06}
+.dot.test{background:var(--ball)}.dot.international{background:#58a6ee;border-color:#07120e}.dot.warmup{background:var(--willow);border-color:#3a2c06}
 
 #panel{position:fixed;inset:0 auto 0 0;width:360px;background:var(--board);display:flex;flex-direction:column;z-index:3}
 #panelToggle{all:unset;box-sizing:border-box;padding:24px 20px 12px;display:block}
@@ -56,6 +56,7 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 #cardAerial img{position:absolute;width:256px;height:256px;max-width:none}
 #cardPhoto:focus-visible,#cardAerial:focus-visible{outline-offset:-4px}
 #card:has(#cardPhoto:not([hidden]),#cardAerial:not([hidden])) #cardClose{background:#f4efe2;border-radius:50%;right:8px;top:8px}
+#card p#cardText{margin:10px 0 14px;font-size:17px;line-height:1.5;text-wrap:pretty}
 #cardNote{font-size:14px;color:#47584e}#cardNote:empty{display:none}
 #card .textlink{all:unset;box-sizing:border-box;cursor:pointer;color:#8c1420;text-decoration:underline;text-underline-offset:2px;padding:4px 0}
 #card .textlink:focus-visible{outline:3px solid #14221b;outline-offset:1px}
@@ -70,7 +71,7 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 #cardGames .chip{position:absolute;left:0;top:12px}
 #fly{width:100%;min-height:46px;border:0;border-radius:6px;background:#a81c28;color:#fff;font-weight:650}
 #fly:focus-visible,#cardClose:focus-visible{outline-color:#14221b}
-#card.low :is(#cardPhoto,#cardAerial,#cardCredit,#cardNote,#cardGames,#cardBack){display:none}
+#card.low :is(#cardPhoto,#cardAerial,#cardCredit,#cardText,#cardNote,#cardGames,#cardBack){display:none}
 #cardClose{position:absolute;z-index:1;right:6px;top:6px;width:44px;height:44px;border:0;background:none;color:#14221b;font-size:26px;line-height:1}
 #viewer{border:0;margin:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#07100c;color:var(--chalk);overflow:hidden}
 #viewer::backdrop{background:#07100c}
