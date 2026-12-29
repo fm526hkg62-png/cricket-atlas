@@ -1,4 +1,37 @@
 id,visitor,host,opponent,season,first_test_date,first_test_ground_id,tests,source_url,verified,doubt,later
+england-in-australia-1920-21,England,Australia,Australia,1920-21,1920-12-17,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1920%E2%80%9321,true,,true
+australia-in-england-1921,Australia,England,England,1921,1921-05-28,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1921,true,,true
+australia-in-south-africa-1921-22,Australia,South Africa,South Africa,1921-22,1921-11-05,lords-no-1-ground-durban,3,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1921%E2%80%9322,true,,true
+england-in-south-africa-1922-23,England,South Africa,South Africa,1922-23,1922-12-23,old-wanderers-johannesburg,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1922%E2%80%9323,true,,true
+south-africa-in-england-1924,South Africa,England,England,1924,1924-06-14,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1924,true,,true
+england-in-australia-1924-25,England,Australia,Australia,1924-25,1924-12-19,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1924%E2%80%9325,true,,true
+australia-in-england-1926,Australia,England,England,1926,1926-06-12,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1926,true,,true
+england-in-south-africa-1927-28,England,South Africa,South Africa,1927-28,1927-12-24,old-wanderers-johannesburg,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1927%E2%80%9328,true,,true
+west-indies-in-england-1928,West Indies,England,England,1928,1928-06-23,lords-london,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1928,true,,true
+england-in-australia-1928-29,England,Australia,Australia,1928-29,1928-11-30,brisbane-exhibition-ground-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1928%E2%80%9329,true,,true
+south-africa-in-england-1929,South Africa,England,England,1929,1929-06-15,edgbaston-cricket-ground-birmingham,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1929,true,,true
+england-in-new-zealand-1929-30,England,New Zealand,New Zealand,1929-30,1930-01-10,lancaster-park-christchurch,4,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1929%E2%80%9330,true,,true
+england-in-west-indies-1929-30,England,West Indies,West Indies,1929-30,1930-01-11,kensington-oval-bridgetown,4,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1929%E2%80%9330,true,,true
+australia-in-england-1930,Australia,England,England,1930,1930-06-13,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1930,true,,true
+west-indies-in-australia-1930-31,West Indies,Australia,Australia,1930-31,1930-12-12,adelaide-oval-adelaide,5,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_Australia_and_New_Zealand_in_1930%E2%80%9331,true,,true
+england-in-south-africa-1930-31,England,South Africa,South Africa,1930-31,1930-12-24,old-wanderers-johannesburg,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1930%E2%80%9331,true,,true
+new-zealand-in-england-1931,New Zealand,England,England,1931,1931-06-27,lords-london,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1931,true,,true
+south-africa-in-australia-1931-32,South Africa,Australia,Australia,1931-32,1931-11-27,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_Australia_in_1931%E2%80%9332,true,,true
+south-africa-in-new-zealand-1931-32,South Africa,New Zealand,New Zealand,1931-32,1932-02-27,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/South_African_cricket_team_in_New_Zealand_in_1931%E2%80%9332,true,,true
+india-in-england-1932,India,England,England,1932,1932-06-25,lords-london,1,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1932,true,,true
+england-in-australia-1932-33,England,Australia,Australia,1932-33,1932-12-02,sydney-cricket-ground-sydney,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1932%E2%80%9333,true,,true
+england-in-new-zealand-1932-33,England,New Zealand,New Zealand,1932-33,1933-03-24,lancaster-park-christchurch,2,https://en.wikipedia.org/wiki/English_cricket_team_in_New_Zealand_in_1932%E2%80%9333,true,,true
+west-indies-in-england-1933,West Indies,England,England,1933,1933-06-24,lords-london,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1933,true,,true
+australia-in-england-1934,Australia,England,England,1934,1934-06-08,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1934,true,,true
+england-in-west-indies-1934-35,England,West Indies,West Indies,1934-35,1935-01-08,kensington-oval-bridgetown,4,https://en.wikipedia.org/wiki/English_cricket_team_in_the_West_Indies_in_1934%E2%80%9335,true,,true
+south-africa-in-england-1935,South Africa,England,England,1935,1935-06-15,trent-bridge-nottingham,5,https://en.wikipedia.org/wiki/South_African_cricket_team_in_England_in_1935,true,,true
+australia-in-south-africa-1935-36,Australia,South Africa,South Africa,1935-36,1935-12-14,kingsmead-cricket-ground-durban,5,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_1935%E2%80%9336,true,,true
+india-in-england-1936,India,England,England,1936,1936-06-27,lords-london,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1936,true,,true
+england-in-australia-1936-37,England,Australia,Australia,1936-37,1936-12-04,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1936%E2%80%9337,true,,true
+new-zealand-in-england-1937,New Zealand,England,England,1937,1937-06-26,lords-london,3,https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_England_in_1937,true,,true
+australia-in-england-1938,Australia,England,England,1938,1938-06-10,trent-bridge-nottingham,4,https://en.wikipedia.org/wiki/Australian_cricket_team_in_England_in_1938,true,,true
+england-in-south-africa-1938-39,England,South Africa,South Africa,1938-39,1938-12-24,old-wanderers-johannesburg,5,https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1938%E2%80%9339,true,,true
+west-indies-in-england-1939,West Indies,England,England,1939,1939-06-24,lords-london,3,https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_England_in_1939,true,,true
 australia-in-new-zealand-1945-46,Australia,New Zealand,New Zealand,1945-46,1946-03-29,basin-reserve-wellington,1,https://en.wikipedia.org/wiki/Australian_cricket_team_in_New_Zealand_in_1945%E2%80%9346,true,,true
 india-in-england-1946,India,England,England,1946,1946-06-22,lords-london,3,https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_1946,true,,true
 england-in-australia-1946-47,England,Australia,Australia,1946-47,1946-11-29,the-gabba-brisbane,5,https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_1946%E2%80%9347,true,,true

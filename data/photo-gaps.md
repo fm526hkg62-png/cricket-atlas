@@ -279,7 +279,7 @@ Grounds added with the 1946 to 1969 tours:
 - Turney Road, Dulwich, London: nothing found
 - Sir Julien Cahn's Ground, Loughborough Road, West Bridgford: nothing found
 - Fraser Park, Timaru; Queen Elizabeth Park, Masterton; Centennial Park, Marton: nothing found
-- Goble Park, Bethlehem: the free pictures show today's running track, not a cricket ground
+- Field View, Wandsworth; Paradise Oval, Newcastle (KwaZulu-Natal); North Ipswich Reserve: nothing found
 ## 1877 to 1914 (nothing free found)
 - Albion Ground, Maitland; Alexandra Athletic Ground, Crewe; Antelope Ground, Southampton; Bath Road, Newcastle upon Tyne; Butcher Meadow, Rochdale; Chester Road, Sunderland; Columbus Oval, Middelburg; East Road, Longsight; Hard Ings Road, Keighley; Higher Hillgate, Stockport; JW Hobbs' Ground, Norbury; Linthorpe Road West, Middlesbrough; Magdalen Ground, Oxford; Officers' Club Ground, Pretoria; Standard Cricket Club Ground, Cradock; The Coppice, Oldham; Tipton Road, Dudley; Victoria Ground, King William's Town; Woodhouse Hill, Leeds: nothing found
 - St John's Ground (Fartown), Huddersfield: one free picture of the gate tower only, not of the ground
