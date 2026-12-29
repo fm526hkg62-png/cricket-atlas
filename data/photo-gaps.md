@@ -137,7 +137,6 @@ Searched on Commons by ground name, town and category on 28 December 2026.
 - Jan Smuts Stadium, Pietermaritzburg: nothing found
 - Langa Cricket Ground, Langa, Cape Town: nothing found
 - Lichfield Road, Stone, Staffordshire: nothing found
-- Lincoln Green, Lincoln, Canterbury: nothing found
 - McDonald Park, Mount Gambier: nothing found
 - McKittrick Park, South Grafton: nothing found
 - Molyneux Park, Alexandra: nothing found

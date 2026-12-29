@@ -80,7 +80,8 @@ function game(m, where, badge, when = '') {
 export function groundGames(g) {
   const ul = el('ul'), seen = new Set();
   // Two touring sides that met each other share one game: it is listed once, under the first tour.
-  const games = g.games.filter(m => !m.scorecard_url || !seen.has(m.scorecard_url + m.start_date) && seen.add(m.scorecard_url + m.start_date));
+  const key = m => m.scorecard_url.replace('/link_to_database/', '/db/') + m.start_date; // Cricinfo has two addresses for one card
+  const games = g.games.filter(m => !m.scorecard_url || !seen.has(key(m)) && seen.add(key(m)));
   for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), '', WHEN[m.when]));
   return [el('h3', plural(games.length, 'warm-up game')), ul];
 }
