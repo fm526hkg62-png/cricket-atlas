@@ -5,5 +5,10 @@
 3. **Left out**: games on the way out, send-off games at home, games by other sides, one-day and Twenty20 internationals, and tournament games (World Cup, Champions Trophy) with their practice games. A tour ends when the side leaves the country: games played during a one-day series that followed the Tests in the same stay count (West Indies in Australia, January 1985); games on a later return for one-day cricket only do not (New Zealand at Canberra, January 1986; Pakistan in Australia, January 2000).
 4. **Two Test series in one country on one trip** (for example Pakistan in England 2010, New Zealand and India in England 2021, Australia in England 2023): each series is its own entry. Games before the first series count for the first only. Games between the two series count for the second, as games before its first Test. No game is listed twice.
 5. **Test grounds** show a photo only. Warm-up games played at a Test ground are recorded here and used for the tour route, but the ground's own card never lists them.
-6. **Verified**: two independent sources agree, or one full scorecard exists. Anything else carries `verified=false` and a note saying what is in doubt.
-7. **Town named but no ground**: look for the ground in the scorecard, CricketArchive's ground lists and local histories. If one ground is clearly the likeliest, use it with `verified=false` and the reason. If nothing settles it, pin the town as "Ground not known, <town>" with `verified=false`, say on the card that the pin shows the town, and use no photo. All such cases go on the open-questions list.
+6. **Verified**: two independent sources agree, or one full scorecard exists. Anything else keeps `verified=false`, a `settled` value and one short plain note that the card shows.
+7. **No open questions** (Barrie, 29 December 2026): every record that was once in doubt is settled, and the `settled` column says how.
+   - `source`: a second source was found; its address is in the row.
+   - `one source`: one source gives the game and nothing contradicts it.
+   - `judgement`: the most probable ground was chosen, or the better of two sources that differ; the note says why.
+   - `not on record`: no source found gives the result, the last day or the side. The note says so. A missing result, date or side is never filled in by judgement.
+   - If a town is named but no ground, use the most probable ground there; if none is likely, pin the town or village and say so on the card, without a photo.
