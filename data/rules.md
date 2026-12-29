@@ -10,5 +10,5 @@
    - `source`: a second source was found; its address is in the row.
    - `one source`: one source gives the game and nothing contradicts it.
    - `judgement`: the most probable ground was chosen, or the better of two sources that differ; the note says why.
-   - `not on record`: no source found gives the result, the last day or the side. The note says so. A missing result, date or side is never filled in by judgement.
+   - `not on record`: no source found gives the result, the last day or the side. The note says so. A missing result, date or side is never filled in by judgement. A result may be worked out only when the sources leave one possible, for example from a side's scores or from the tour's totals; the note then says how.
    - If a town is named but no ground, use the most probable ground there; if none is likely, pin the town or village and say so on the card, without a photo.
