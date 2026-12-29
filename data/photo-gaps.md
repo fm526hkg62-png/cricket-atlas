@@ -256,3 +256,30 @@ Grounds added with the 1946 to 1969 tours:
 - City Lords, Grahamstown: nothing found
 - Recreation Ground, Oudtshoorn: nothing found
 - St Ann's Bay Sports Club, Jamaica: nothing found
+- Cooma Showground: nothing found
+- Gardens Oval, Benalla: one free picture of Benalla cricketers at practice, but it does not say at which ground
+- Main Oval, Lawes (Gatton): nothing found
+- Nelson Park, Napier: nothing found (a 1908 picture shows the Recreation Ground, another place)
+- North Ipswich Reserve, Ipswich: nothing found
+
+## 1919 to 1939 (nothing free found)
+- Eclectic Cricket Ground, Kimberley: nothing found
+- Brumby Hall, Scunthorpe: nothing found
+- Clare Oval, Clare, South Australia: nothing found
+- Elders and Fyffes Sports Ground, New Malden, London: nothing found
+- Main Oval, Queensland Agricultural College (Tom Graham Playing Field), Lawes, Queensland: nothing found
+- Sir George Kekewich's Ground, Holyport, Maidenhead: nothing found
+- Kitchener's Field, Berkhamsted: nothing found
+- Merton College Ground, Oxford: nothing found
+- Old County Ground, Brentwood: nothing found
+- Rose Brothers Ground, Gainsborough: nothing found
+- The Strand, Strand, Western Cape: nothing found
+- Town Ground, Kettering: nothing found
+- Town Ground, Peterborough: nothing found
+- Turney Road, Dulwich, London: nothing found
+- Sir Julien Cahn's Ground, Loughborough Road, West Bridgford: nothing found
+
+## 1877 to 1914 (nothing free found)
+- Albion Ground, Maitland; Alexandra Athletic Ground, Crewe; Antelope Ground, Southampton; Bath Road, Newcastle upon Tyne; Butcher Meadow, Rochdale; Chester Road, Sunderland; Columbus Oval, Middelburg; East Road, Longsight; Hard Ings Road, Keighley; Higher Hillgate, Stockport; JW Hobbs' Ground, Norbury; Linthorpe Road West, Middlesbrough; Magdalen Ground, Oxford; Officers' Club Ground, Pretoria; Standard Cricket Club Ground, Cradock; The Coppice, Oldham; Tipton Road, Dudley; Victoria Ground, King William's Town; Woodhouse Hill, Leeds: nothing found
+- St John's Ground (Fartown), Huddersfield: one free picture of the gate tower only, not of the ground
+- White Swan Ground, Yeadon: the free pictures show today's ground, which is another place
