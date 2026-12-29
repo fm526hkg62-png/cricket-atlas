@@ -1,0 +1,316 @@
+{
+ "melbourne-cricket-ground-melbourne": {
+  "text": "Parkland and old trees surround the great grey ring of the MCG, a short walk from the middle of Melbourne. The railway runs along its southern edge, and the Yarra River is just beyond that. The walk through Yarra Park, with the floodlights rising ahead over the trees, is part of the day.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "sydney-cricket-ground-sydney": {
+  "text": "Old green-roofed pavilions still stand along one side of the SCG, among much larger modern stands. Moore Park and Centennial Park spread green around it, with Moreton Bay fig trees planted in the nineteenth century. Those who can choose a seat on the old side get the shade, and a little of 1900 as well.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "lords-london": {
+  "text": "Lord's is a sloping field among the mansion blocks and leafy streets of St John's Wood, with the red-brick Pavilion at one end. Regent's Park is just to the east. On big match days people picnic in the Coronation Garden, in the shade of a weeping ash.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lord's",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "adelaide-oval-adelaide": {
+  "text": "Moreton Bay figs shade the grass bank at the northern end, and the spires of St Peter's Cathedral stand close behind them. Parkland surrounds the ground, with the Torrens and the city just south. A place on the grass below the old hand-worked scoreboard is worth arriving early for.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adelaide_Oval",
+   "map",
+   "https://en.wikipedia.org/wiki/St_Peter's_Cathedral,_Adelaide",
+   "aerial",
+   "photo"
+  ]
+ },
+ "newlands-cricket-ground-cape-town": {
+  "text": "Table Mountain and Devil's Peak fill the western side of the view, bare grey rock above dark green slopes. A brewery and a railway line separate the ground from the mountain, in a suburb known for wet winters. On a slow afternoon there is always the mountain.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Newlands,_Cape_Town",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "bramall-lane-sheffield": {
+  "text": "This was a treeless city ground, close to the River Sheaf and its light steel works, where smoky air sometimes held up the cricket. In a photograph of 1902 the terraces are packed with caps and straw hats. The last match was in 1973, and a football stadium fills the site now.",
+  "sources": [
+   "https://www.espncricinfo.com/story/a-farewell-to-a-cricket-ground-140272",
+   "https://en.wikipedia.org/wiki/Bramall_Lane",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "brisbane-exhibition-ground-brisbane": {
+  "text": "This is the main ring of Brisbane's showgrounds, with a small domed clock on the roof of its old grandstand and a railway curving past one side. Hospital towers stand over the trees nearby. Cricket has long since moved across the river, and every August the ring fills up for the annual show.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "queens-park-oval-port-of-spain": {
+  "text": "The hills of the Northern Range rise beyond the northern stands, green and brown, with houses along their lower slopes. Port of Spain's streets run right up to the ground, and the open Queen's Park Savannah is close by. From the southern seats, cricket and hills share one view.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northern_Range",
+   "https://en.wikipedia.org/wiki/Queen's_Park_Savannah",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "the-gabba-brisbane": {
+  "text": "The Gabba is a closed circle of stands in the inner suburb of Woolloongabba, with ordinary streets on every side. The Brisbane River bends round Kangaroo Point less than a mile away. From inside, little of the city shows except the sky and a few tall flats, so the cricket has the place to itself.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Gabba",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "waca-ground-perth": {
+  "text": "The WACA stands on former swamp land at the eastern end of Perth, with the Swan River bending round it a few hundred yards away. Queens Gardens is across the road to the west, green and full of trees. On hot afternoons the sea breeze known as the Fremantle Doctor comes in, to the relief of everyone but the batsmen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/WACA_Ground",
+   "https://en.wikipedia.org/wiki/Perth",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "antigua-recreation-ground-st-johns": {
+  "text": "The ground is on the edge of old St John's, with the cathedral a short walk to the west and the harbour beyond it. White roofs and broad trees show above the low walls, and there are hills in the distance. The streets of the town begin just across the road, handy for anyone in need of lunch.",
+  "sources": [
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "bellerive-oval-hobart": {
+  "text": "A sandy beach on the Derwent estuary runs just behind the southern stand, and quiet streets of houses come up to the other sides. Mount Wellington, more than 4,000 feet high, stands across the water behind Hobart. There cannot be many Test grounds where a paddle at lunch is a practical idea.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bellerive_Oval",
+   "https://en.wikipedia.org/wiki/Hobart",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "galle-international-stadium-galle": {
+  "text": "The ramparts of the old Dutch fort stand over the southern end, weathered grey and tufted with grass, and the sea comes close on two sides. The town and its railway station are just to the north. The fort wall gives as good a view as many a seat.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Galle_International_Stadium",
+   "https://en.wikipedia.org/wiki/Galle_Fort",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "marrara-stadium-darwin": {
+  "text": "Red earth shows between the playing fields around this oval on the flat northern side of Darwin. The airport is just to the south and the sea is a few miles off to the west. Tests here are played in the southern winter, which in this tropical city still means a hat and a seat in the shade.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darwin,_Northern_Territory",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "cazalys-stadium-cairns": {
+  "text": "Dark mountains close the view inland from this ground, and the tropical port of Cairns spreads over the flat land in front of them. A creek runs down the western side, with houses and wide streets around the rest. The grass bank is a good place to watch both the cricket and the clouds.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cazalys_Stadium",
+   "https://en.wikipedia.org/wiki/Cairns",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "shaheed-chandu-stadium-bogra": {
+  "text": "Houses half hidden among dense green trees surround this round stadium on the southern side of Bogra. The land is flat for miles, in the north-west of Bangladesh, and small green plots begin right outside the northern wall. After the noise of a Test match, the quiet of the fields would not be far to seek.",
+  "sources": [
+   "map",
+   "aerial"
+  ]
+ },
+ "sir-vivian-richards-stadium-st-johns": {
+  "text": "Green scrub surrounds this large blue-seated stadium, in open country a few miles east of St John's. The sea is about a mile off to the north-east. The outfield was once so sandy that it was nicknamed Antigua's 366th beach, and a towel would hardly have looked out of place.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sir_Vivian_Richards_Stadium",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "perth-stadium-perth": {
+  "text": "The Swan River curves round this huge bowl on three sides, with a park and a small lake between the stands and the water. A footbridge crosses to East Perth, and the old WACA ground is in plain reach on the other bank. Walking over the river with the crowd makes a good start to a day's cricket.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Perth_Stadium",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "manuka-oval-canberra": {
+  "text": "Cypresses and tall old trees stand above the low stands of Manuka Oval, in one of Canberra's leafy inner suburbs. Parliament House is less than a mile to the north-west, and the Manuka shops are just across the road. A broad-brimmed hat is the usual answer to the summer sun.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manuka_Oval",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "great-barrier-reef-arena-mackay": {
+  "text": "Mackay is flat, warm and green, and this oval sits among streets of low houses about a mile from the Coral Sea. The airport is close by to the south-west, and smaller cricket fields fill the rest of the park. With only one large stand, most of the boundary is open to the breeze and the sky.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harrup_Park",
+   "https://en.wikipedia.org/wiki/Mackay,_Queensland",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "allan-border-field-brisbane": {
+  "text": "Big dark trees shade one side of this small ground in Albion, and a cream and brick stand with a clock and a little tower looks across it. Breakfast Creek bends past to the west, and a harness-racing track is next door to the south. It suits a folding chair and a long afternoon.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Allan_Border_Field",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "bearsted-green": {
+  "text": "White-cowled oast houses, brick cottages and tall dark trees edge the village green, and the church tower shows above the leaves. The North Downs begin a mile north, beyond open fields. The South Africans played here in 1929, and anyone watching today finds a bench but no grandstand.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bearsted",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "bodes-ground-wollongong": {
+  "text": "Wollongong lies on a narrow strip of coast, between surf beaches and the forested cliffs of the Illawarra Escarpment. The site of Bode's Ground is not known. Wherever it was, the English sides of 1885 and 1892 cannot have been far from either the sea or the hills.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wollongong",
+   "map"
+  ]
+ },
+ "boland-park-paarl": {
+  "text": "The Drakenstein mountains stand along one side of the ground, grey-blue above the trees, and the vineyards of the Cape Winelands spread through the valley around it. Summers here are long, dry and hot. On the grass banks the cricket is watched with one eye on the peaks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paarl",
+   "map",
+   "photo"
+  ]
+ },
+ "central-park-stawell": {
+  "text": "A timber grandstand of 1899, with a deep red roof, looks across the oval among tall gums and old gardens. Stawell grew up on gold, with the Grampians some fifteen miles south-west. The Stawell Gift is run here every Easter, so fielders stand on a sprinters' track.",
+  "sources": [
+   "https://vhd.heritagecouncil.vic.gov.au/places/112358",
+   "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
+   "https://en.wikipedia.org/wiki/Stawell,_Victoria",
+   "https://en.wikipedia.org/wiki/Stawell_Gift",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "eastern-oval-ballarat": {
+  "text": "Steep grass banks and very large old trees surround this oval, with a timber grandstand in red and gold on one side. The middle of Ballarat, a city that grew out of the gold rush, is a few streets away beyond the railway. The banks are made for lying back between overs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eastern_Oval",
+   "https://en.wikipedia.org/wiki/Ballarat",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "lilac-hill-park-perth": {
+  "text": "The Swan River bends round two sides of Lilac Hill, behind a belt of gum trees, with the old streets of Guildford on the far bank. There are no big stands, only grass, shade and a low fence. People bring umbrellas, small tents and folding chairs, and choose their tree early.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lilac_Hill_Park",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "mutare-sports-club-mutare": {
+  "text": "A high ridge closes off Mutare to the north, and many Zimbabweans call it the place of many mountains. Dark woodland edges the ground to the west, with houses across the road. A big hit to the east is at least heading for Mozambique, less than three miles away.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mutare_Sports_Club",
+   "https://en.wikipedia.org/wiki/Mutare",
+   "map",
+   "aerial"
+  ]
+ },
+ "new-road-worcester": {
+  "text": "Worcester Cathedral stands across the Severn, its fourteenth-century tower honey-brown above the riverside trees. The ground lies low on the west bank, and in winter the river often covers it. It is a hard place to watch a whole over without looking up at the tower.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Road,_Worcester",
+   "map",
+   "https://en.wikipedia.org/wiki/Worcester_Cathedral",
+   "aerial",
+   "photo"
+  ]
+ },
+ "no-1-sports-ground-newcastle": {
+  "text": "Dark trees line the edge of this oval in National Park, with rows of small red-roofed houses across the road. Newcastle is a working port at the mouth of the Hunter River, and the harbour is little more than half a mile to the north. The surf beaches are close enough for a swim after stumps.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newcastle_Number_1_Sports_Ground",
+   "map",
+   "aerial"
+  ]
+ },
+ "ntca-ground-launceston": {
+  "text": "Large old trees stand round this ground on the low, flat side of Launceston, near the North Esk River, with hills beyond the rooftops. It was a racecourse before 1841 and then the home of the town's cricket club. A grassy bank and plenty of leaves make it an easy place to spend a day.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/NTCA_Ground",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "pukekura-park-new-plymouth": {
+  "text": "Steep terraces are cut into the banks on three sides of this small field, with dark trees thick above them. Errol Holmes, who brought an MCC side here in January 1936, wrote of hydrangeas in the park almost as big as houses. Away to the south he saw Mount Egmont, now called Taranaki, \"snow-capped, serene and splendidly aloof\".",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pukekura_Park",
+   "https://en.wikipedia.org/wiki/Mount_Taranaki",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "queen-elizabeth-oval-bendigo": {
+  "text": "A long red-roofed grandstand of brick and cream-painted timber faces this oval on the edge of Rosalind Park. Bendigo was built on gold, and bushland still comes close to the city on almost every side. In the dry heat of summer, a seat under that long roof is worth having.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bendigo",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "tca-ground-hobart": {
+  "text": "The ground sits high on the Queens Domain, a wooded hill above Hobart, with red-roofed stands and a white picket fence. The Derwent is on one side below, and the city runs up to the foot of Mount Wellington on the other. Winds off the estuary can be strong, so a coat is wise even in summer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/TCA_Ground",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ }
+}

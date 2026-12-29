@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Cricket Atlas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A 3D Earth of the grounds that have hosted men's Test cricket.">
+<meta name="theme-color" content="#0d1b16">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/atlas.css">
+<script type="module" src="js/atlas.js"></script>
+</head>
+<body>
+<div id="map" role="region" aria-label="3D Earth with cricket grounds"></div>
+
+<aside id="panel" aria-label="Grounds">
+  <button id="panelToggle" aria-expanded="false" aria-controls="panelBody">
+    <span class="grab" aria-hidden="true"></span>
+    <h1>Cricket Atlas</h1>
+    <span id="count" aria-live="polite">Loading grounds</span>
+  </button>
+  <div id="time">
+    <label for="year"><span id="yearLabel">Grounds used by</span> <output id="yearOut">2026</output></label>
+    <input id="year" type="range" min="1877" max="2026" value="2026" step="1">
+  </div>
+  <div id="panelBody">
+    <div class="views" role="group" aria-label="Browse by">
+      <button data-view="grounds" aria-pressed="true">Grounds</button>
+      <button data-view="tours" aria-pressed="false">Tours</button>
+    </div>
+    <label class="search"><span id="qLabel">Find a ground, town or country</span>
+      <input id="q" type="search" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="filter" role="group" aria-label="Show">
+      <button data-type="all" aria-pressed="true">All</button>
+      <button data-type="test" aria-pressed="false"><i class="dot test"></i>Test</button>
+      <button data-type="warmup" aria-pressed="false"><i class="dot warmup"></i>Warm-up</button>
+    </div>
+    <div id="list"></div>
+  </div>
+</aside>
+
+<div id="key" aria-label="Key"><span class="dots"><i class="dot test"></i>Test ground</span><span class="dots"><i class="dot warmup"></i>Warm-up ground</span><span id="base" role="group" aria-label="Map" hidden><button data-base="satellite">Satellite</button><button data-base="drawn">Drawn map</button></span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
+
+<section id="card" hidden aria-live="polite">
+  <button id="cardClose" aria-label="Close">×</button>
+  <div id="cardBody">
+  <button id="cardBack" class="textlink" hidden></button>
+  <button id="cardPhoto" hidden><img alt=""></button>
+  <button id="cardAerial" hidden aria-label="Fly down to the ground"></button>
+  <p id="cardCredit" hidden></p>
+  <h2 id="cardName"></h2>
+  <p id="cardWhere"></p>
+  <p id="cardNote"></p>
+  <button id="fly">Fly down to the ground</button>
+  <div id="cardGames"></div>
+  </div>
+</section>
+
+<section id="trip" aria-label="Tour" hidden>
+  <div class="tripTop"><h2 id="tripName"></h2><button id="share">Share</button><button id="tripClose" aria-label="Close the tour">×</button></div>
+  <dl id="totals"></dl>
+  <ul id="types"></ul>
+  <button id="gamesOpen"></button>
+</section>
+
+<section id="stopCard" aria-label="This stop" hidden><div id="stopBody"></div></section>
+
+<p id="straight" hidden><span>Legs and miles are straight lines, not the journeys taken.</span> <a id="esri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a></p>
+
+<section id="dock" aria-label="Film of the tour" hidden>
+  <div id="strip" role="slider" tabindex="0" aria-label="Day of the tour"><canvas></canvas><i id="stripHead" hidden></i><output id="stripDate" hidden></output></div>
+  <div class="controls">
+    <button id="whole">Whole tour</button>
+    <button id="prev" aria-label="Back one stop"><svg viewBox="0 0 24 24"><path d="M6 5h2.6v14H6zM19 5v14L9.5 12z"/></svg></button>
+    <button id="play"><svg viewBox="0 0 24 24"><path d=""/></svg></button>
+    <button id="next" aria-label="Forward one stop"><svg viewBox="0 0 24 24"><path d="M15.4 5H18v14h-2.6zM5 5v14l9.500-7z"/></svg></button>
+    <button id="speed"></button>
+  </div>
+</section>
+
+<p id="said" role="status" hidden></p>
+
+<dialog id="viewer" aria-label="Photo">
+  <div id="stage"><img alt="" draggable="false"></div>
+  <div id="viewerTools"><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">+</button><button id="viewerClose" aria-label="Close photo">×</button></div>
+  <p id="viewerCredit"></p>
+</dialog>
+
+<p id="fail" hidden></p>
+<noscript>The atlas needs JavaScript to draw the Earth.</noscript>
+</body>
+</html>
