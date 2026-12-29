@@ -47,7 +47,6 @@ Warm-up grounds with no photo yet. The atlas shows the view from the air for the
 | BKSP No 4 Ground, Savar, Bangladesh | Nothing free found that shows the ground. |
 | Sylhet International Cricket Stadium Academy Ground, Sylhet, Bangladesh | Nothing free found that shows the ground. |
 | Desmond Haynes Oval, Black Rock, Bridgetown, Barbados | Nothing free found that shows the ground. |
-| County Ground (Northlands Road), Southampton, England | Nothing free found that shows the ground. |
 | Progress Park, Grenville, Grenada | Nothing free found that shows the ground. |
 | Everest Cricket Club Ground, Georgetown, Guyana | Nothing free found that shows the ground. |
 | Uitvlugt Community Centre Ground, Uitvlugt, Guyana | Nothing free found that shows the ground. |
@@ -84,7 +83,7 @@ Warm-up grounds with no photo yet. The atlas shows the view from the air for the
 | Diamond Oval, Kimberley, South Africa | Nothing free found that shows the ground. |
 | Adcock Stadium, Korsten, Gqeberha, South Africa | Nothing free found that shows the ground. |
 | Lenasia Stadium, Lenasia, Johannesburg, South Africa | Nothing free found that shows the ground. |
-| City Oval, Pietermaritzburg, South Africa | Nothing free found that shows the ground. |
+| City Oval, Pietermaritzburg, South Africa | One picture of the whole ground is marked public domain on Commons, but it was taken from Reddit and nothing shows that its author released it. |
 | Tuks Oval, Pretoria, South Africa | Nothing free found that shows the ground. |
 | NF Oppenheimer Ground, Randjesfontein, South Africa | Nothing free found that shows the ground. |
 | Soweto Cricket Oval, Soweto, South Africa | Nothing free found that shows the ground. |
@@ -147,7 +146,6 @@ Searched on Commons by ground name, town and category on 28 December 2026.
 - Oakes Oval, Lismore: nothing found
 - Owen Delany Park, Taupo: the file named on Wikipedia is not on Commons
 - PAM Brink Stadium, Springs: nothing found
-- Pukekura Park, New Plymouth: only pictures of the lake and gardens, not the cricket ground
 - Ramblers Cricket Club Ground, Bloemfontein: nothing found
 - Reid Oval, Warrnambool: nothing found
 - R. M. Hooper Oval, Hastings: nothing found
@@ -174,7 +172,6 @@ Searched on Commons by ground name, town and category on 28 December 2026.
 - Centennial Oval, Albany: nothing found
 - Cleveland Showgrounds, Cleveland, Queensland: nothing found
 - Corrigin Oval, Corrigin: nothing found
-- Danescourt, Wolverhampton: nothing found
 - Feethams, Darlington: nothing found
 - George Jackman Oval, Southport, Queensland: nothing found
 - Geraldton Recreation Ground, Geraldton: nothing found
@@ -187,7 +184,6 @@ Searched on Commons by ground name, town and category on 28 December 2026.
 - Jan Smuts Ground, East London: nothing found
 - Leongatha Recreation Reserve, Leongatha, Victoria: nothing found
 - London Road, Sleaford: nothing found
-- Loxton Oval, Loxton: nothing found
 - Lucas Lane, Hitchin: one free picture, but it shows long grass and a goal frame, not the cricket field
 - Memorial Oval, Port Pirie: nothing found
 - Mildura City Oval, Mildura: nothing found
@@ -222,7 +218,6 @@ Grounds added with the 1946 to 1969 tours:
 - Alexandra Memorial Ground, Umzinto: nothing found
 - Army Ground, Catterick Garrison: nothing found
 - Athletic Oval, Toowoomba: nothing found
-- BBC Sports Ground, Motspur Park, London: nothing found
 - Bathurst Sports Ground: nothing found
 - Berri Oval: nothing found
 - Callie de Wet Sports Ground, Robertson: nothing found
@@ -264,7 +259,6 @@ Grounds added with the 1946 to 1969 tours:
 
 ## 1919 to 1939 (nothing free found)
 - Athletic Club Ground, Kimberley: nothing found
-- Brumby Hall, Scunthorpe: nothing found
 - Clare Oval, Clare, South Australia: nothing found
 - Elders and Fyffes Sports Ground, New Malden, London: nothing found
 - Main Oval, Queensland Agricultural College (Tom Graham Playing Field), Lawes, Queensland: nothing found
@@ -293,3 +287,7 @@ Grounds added with the 1946 to 1969 tours:
 - Bourke (New South Wales); Wattle Flat, Castlemaine: nothing found
 - Tremorvah Cricket Ground, Truro: nothing found
 - Matjiesfontein: only pictures of the village, none of the cricket field; Back Creek Ground, Bendigo; Manor Ground, Bexhill (today's Manor Gardens only); McQuade's Paddock, Windsor; St Ann's Ground, Barnes; Town Cricket Club Ground, Hull; Wembley Park; Woodhouse Hill Ground, Leeds: nothing found
+
+
+## Last sweep, 29 December 2026
+Commons was searched for every picture taken within 300 metres of each of the 323 grounds that had no photo and a known town. Six new photos were taken from it, and one was refused for want of a proven licence. The rest showed streets, houses, stations or other sports.
