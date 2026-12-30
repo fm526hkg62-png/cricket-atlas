@@ -112,7 +112,7 @@ export function stopView(i) {
   if (closer < 0.25) return whole;
   const box = boxOf(trip.stops.slice(Math.max(0, i - 1), i + 1).map(s => mercator(s.ground)));
   const f = freeRect(), most = whole.zoom + closer, near = fit(box, most, whole.zoom, f);
-  return f.lid && trip.stops.slice(Math.max(0, i - 1), i + 1).some(s => { const [x, y] = seat(near, mercator(s.ground)); return across([x - 38, y - 16, x + 38, y + 16], f.lid); }) ? fit(box, most, whole.zoom) : near;
+  return f.lid && trip.stops.slice(Math.max(0, i - 1), i + 1).some(s => { const [x, y] = seat(near, mercator(s.ground)); return across([x - 90, y - 30, x + 90, y + 30], f.lid); }) ? fit(box, most, whole.zoom) : near;
 }
 
 export function look(camera, duration) {
