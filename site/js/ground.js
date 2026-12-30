@@ -10,12 +10,11 @@ import { addSurvey, at, closeSurvey, fall, frame, ghost, isLanding, jump as jump
 import { fingerprint, shapes } from './marks.js';
 import { creditFor, openViewer } from './photo.js';
 import { dates, testId, testName } from './tours.js';
+import { away, button, el, sources } from './dom.js';
+import { loadAir } from './climate.js';
 
 const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)');
 const file = path => new URL(`../data/${path}`, import.meta.url);
-const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.append(text); if (cls) e.className = cls; return e; };
-const away = (text, url) => { const a = el('a', text); a.href = url; a.target = '_blank'; a.rel = 'noopener'; return a; };
-const button = (text, cls, press) => { const b = el('button', text, cls); b.addEventListener('click', press); return b; };
 
 export const VIEWS = { light: 'Light and breeze', shape: 'Shape', rope: 'Beyond the rope', matches: 'Matches' };
 const FAMOUS = ['melbourne-cricket-ground-melbourne', 'lords-london', 'eden-gardens-kolkata', 'the-oval-london', 'adelaide-oval-adelaide', 'newlands-cape-town'];
@@ -44,8 +43,7 @@ export function addGround(theMap, list, events) {
 
 const kept = new Map();
 const json = path => { if (!kept.has(path)) kept.set(path, fetch(file(path)).then(r => { if (!r.ok) throw new Error(`${path} ${r.status}`); return r.json(); }).catch(e => { kept.delete(path); throw e; })); return kept.get(path); };
-let zones;
-const zone = async id => (await (zones ??= loadCSV(file('air.csv')).then(rows => new Map(rows.map(r => [r.ground_id, r]))).catch(e => { console.error(e); zones = null; return new Map(); }))).get(id);
+const zone = id => loadAir().then(air => air.get(id), console.error);
 
 const windOn = new Map();
 async function daysOf(id) {
@@ -77,7 +75,7 @@ export async function enter(g, want = {}, jump = false) {
   if (s !== mine) return;
   const [survey, spots, air, key, days] = found;
   Object.assign(s, { survey, pitch: survey.pitch?.within <= UNSURE ? survey.pitch : null, spots: spots?.spots ?? [], notes: spots?.notes ?? [], tz: air?.tz || 'UTC', key: key.entries ?? [], wind: days, cache: new Map() });
-  s.geo = openSurvey(survey, !jump && !calm.matches); s.here = true;
+  s.geo = openSurvey(survey, !jump && !calm.matches, Math.min(19, Math.max(17, +g.imagery_max_zoom || 19))); s.here = true;
   s.days = dayList(); choose(want);
   hush(true);
   const arrive = () => { flying = false; if (s !== mine) return; marksNow(); land(() => { if (s === mine) { hush(false); refresh(); if (s.view === 'shape' && s.other) refit(); } }); };
@@ -158,14 +156,14 @@ function marksNow() {
   if (view === 'light' || view === 'rope') for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60)));
   if (view === 'light') {
     const d = daySun();
-    if (d.rise !== null) for (const [t, w, by] of [[d.rise, 'Sunrise', -20], [d.set, 'Sunset', 20]]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(nightward(d, t, by), r * 0.82)));
+    if (d.rise !== null) for (const [t, w, by] of [[d.rise, 'Sunrise', -20], [d.set, 'Sunset', 20]]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(nightward(d, t, by), r * 0.82), { dodge: true }));
     s.sunMark = name('', 'sun', at(0, r)); s.sunMark.el.setAttribute('aria-hidden', 'true'); out.push(s.sunMark);
   }
   if (view === 'shape' && survey.pitch && geo.ring) {
     const [a, b] = survey.measures.straight, [c, d] = survey.measures.square, p = survey.pitch.bearing;
     for (const [deg, m] of [[p, a], [p + 180, b], [p + 90, c], [p + 270, d]]) out.push(name(`${yards(m)} yd`, 'length near', at(deg, m * 0.66)));
   }
-  if (view === 'shape' && s.other && geo.ghost) { const top = geo.ghost.reduce((m, q) => q[1] > m[1] ? q : m); out.push(name(short(ground(s.other)), 'ghostname', geo.flat.from(top))); }
+  if (view === 'shape' && s.other && geo.ghost) { const top = geo.ghost.reduce((m, q) => q[1] > m[1] ? q : m); out.push(name(short(ground(s.other)), 'ghostname', geo.flat.from(top), { dodge: true })); }
   if (view !== 'matches') for (const x of s.spots) {
     const b = button(String(x.n), 'spot', () => openSpot(x.n)), far = Math.hypot(...metresOf(x.at));
     b.setAttribute('aria-label', `${x.n}: ${x.name}`); b.setAttribute('aria-pressed', String(view === 'rope' && s.spot === x.n)); b.append(el('small', off(far)));
@@ -364,7 +362,6 @@ function playSign() { if (!s?.ui) return; s.ui.play.setAttribute('aria-label', r
 
 /* ---------- Notes, key and credits ---------- */
 
-const sources = list => { const out = []; list.filter(u => /^http/.test(u)).forEach((u, i, all) => out.push(i ? ', ' : '', away(all.length > 1 ? `source ${i + 1}` : 'source', u))); return out; };
 
 function notes(...about) {
   return s.notes.filter(n => about.includes(n.about)).map(n => { const p = el('p', n.text + ' ', 'said'), small = el('small', 'On record, '); small.append(...sources(n.sources)); p.append(small); return p; });
@@ -525,7 +522,7 @@ function spotCard(x) {
     const b = button('', 'spotphoto', () => openViewer(photoOf(x), 'img/spots/')), img = new Image();
     img.src = `img/spots/${x.photo.file.replace(/\.jpg$/, '-small.jpg')}`; img.alt = x.photo.caption || x.name; b.setAttribute('aria-label', `Enlarge the photo of ${x.name}`); b.append(img); box.append(b);
   }
-  const rest = el('small', RESTS[x.basis] ?? ''), links = sources(x.sources ?? []);
+  const rest = el('small', RESTS[x.basis] ?? ''), links = sources(x.sources);
   if (links.length) rest.append(', ', ...links);
   box.append(h, el('p', x.text), el('p', lies(x), 'lies'), rest);
   if (x.photo) { const p = el('small', '', 'by'); p.append(creditFor(photoOf(x))); box.append(p); }

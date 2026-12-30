@@ -75,7 +75,7 @@ export function outside(m) {
 }
 
 function game(m, where, stop, when = '') {
-  const li = el('li'), where_ = el('p');
+  const li = el('li'), where_ = el('p'); li.dataset.match = m.id;
   if (stop) li.append(el('span', stop.tag, `chip ${stop.kind}`));
   li.append(el('strong', m.team_b ? `${m.team_a} v ${m.team_b}` : m.team_a), el('p', dates(m.start_date, m.end_date)), where_);
   if (stop?.type) li.append(el('p', [TYPES[stop.type].one, m.series].filter(Boolean).join(', ') + '.'));

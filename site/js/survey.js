@@ -1,6 +1,6 @@
 // Draws the survey of one ground over the aerial picture: pitch, compass ring, edge of the field, shadows, sun, another ground's outline, relief, and the marks that stand on it.
 // The lines are layers of the map itself, so they hold their place while it pans, zooms, turns and tilts.
-import { LEVELS, hasAerial } from './imagery.js';
+import { aerialSource } from './imagery.js';
 import { bearing, plane, reach, step } from './geo.js';
 import { drawShade, throwers } from './shade.js';
 import { TERRAIN, TERRAIN_CREDIT, DEEPEST, contours } from './relief.js';
@@ -53,7 +53,8 @@ export function addSurvey(theMap) {
 /* ---------- Opening and closing ---------- */
 
 // bare: with nothing drawn yet, for the flight down.
-export function openSurvey(survey, bare) {
+// level: the deepest aerial level this ground has.
+export function openSurvey(survey, bare, level) {
   closeSurvey();
   const mid = survey.pitch?.centre ?? survey.centre, flat = plane(mid), ring = survey.boundary?.ring.map(flat.to) ?? null;
   const far = ring ? Math.max(...ring.map(p => Math.hypot(...p))) : 0, radius = ring ? far + Math.max(6, far * 0.07) : WIDE_VIEW * 0.93;
@@ -65,14 +66,32 @@ export function openSurvey(survey, bare) {
   seen(layers.filter(id => !['sv-contour', 'sv-hill'].includes(id)), true);
   pins = map.getLayer('pins') && map.getLayoutProperty('pins', 'visibility') !== 'none'; if (pins) seen(['pins', 'pins-touch'], false);
   holder.hidden = false;
+  sharpen(level);
   if (bare) draw(0);
   return now;
+}
+
+// The levels of the aerial view can be different photographs, a few metres apart, and the survey was drawn on the deepest.
+// Smaller tiles make every screen show that one, from a little further out than the landing.
+let sharp = 0;
+function sharpen(level) {
+  const under = 'aerial' + level, zoom = frame().zoom, more = Math.max(1, Math.ceil(level - zoom - 0.1)), from = zoom - 0.6;
+  if (more < 2 || !map.getLayer(under)) return;
+  sharp = level;
+  map.addSource('sv-aerial', { ...aerialSource(level), tileSize: 512 / 2 ** more });
+  map.addLayer({ id: 'sv-aerial', type: 'raster', source: 'sv-aerial', minzoom: from }, 'borders');
+  map.setLayerZoomRange(under, 6, from);
+}
+function blunt() {
+  if (!sharp) return;
+  map.removeLayer('sv-aerial'); map.removeSource('sv-aerial'); map.setLayerZoomRange('aerial' + sharp, 6, 24); sharp = 0;
 }
 
 export function closeSurvey() {
   if (!now) return;
   cancelAnimationFrame(landing); landing = 0; finish = null;
   if (map.getTerrain()) map.setTerrain(null);
+  blunt();
   now = null; marks = []; holder.replaceChildren(); holder.hidden = true;
   seen(layers, false); if (pins) seen(['pins', 'pins-touch'], true);
   for (const id of ['parts', 'contour', 'sun', 'ghost', 'ring', 'edge']) map.getSource('sv-' + id).setData(EMPTY);
@@ -263,6 +282,14 @@ function place() {
     const push = (need - d) / 2 + 0.1, ux = d ? dx / d : 1, uy = d ? dy / d : 0;
     a.x -= ux * push; a.y -= uy * push; b.x += ux * push; b.y += uy * push;
     for (const m of [a, b]) if (m.out) { m.x = Math.max(edge.l, Math.min(edge.r, m.x)); m.y = Math.max(edge.t, Math.min(edge.b, m.y)); }
+  }
+  // The times of sunrise and sunset and the name of the other ground step aside for the names of the ends, the lengths and the letters of the compass.
+  const solid = marks.filter(m => !m.rim && !m.dodge && m.w && m.el.offsetParent !== null).map(m => [m.x - m.w / 2, m.y - m.h / 2, m.x + m.w / 2, m.y + m.h / 2]);
+  for (const m of marks) if (m.dodge && m.w) {
+    const at = (dx, dy) => [m.x + dx - m.w / 2, m.y + dy - m.h / 2, m.x + dx + m.w / 2, m.y + dy + m.h / 2], hit = b => solid.some(s => s[0] < b[2] + 2 && s[2] > b[0] - 2 && s[1] < b[3] + 1 && s[3] > b[1] - 1);
+    let put = [0, 0];
+    search: for (let far = 0; far <= 60; far += 6) for (const [ux, uy] of far ? [[0, -1], [0, 1], [-1, 0], [1, 0]] : [[0, 0]]) { const b = at(ux * far, uy * far); if (b[0] < 2 || b[2] > W - 2 || b[1] < 2 || b[3] > H - 2 || hit(b)) continue; put = [ux * far, uy * far]; break search; }
+    m.x += put[0]; m.y += put[1]; solid.push(at(0, 0));
   }
   for (const m of rim) m.el.style.setProperty('--nudge', `${Math.max(38, Math.min(W - 38, m.x)) - m.x}px`);
   for (const m of marks) m.el.style.transform = `translate(${m.x.toFixed(1)}px,${m.y.toFixed(1)}px) translate(-50%,-50%)${m.grown < 1 ? ` scale(${m.grown.toFixed(2)})` : ''}`;

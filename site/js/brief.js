@@ -7,11 +7,15 @@ const file = name => new URL(`../data/${name}`, import.meta.url);
 
 let scores = {}, weather = new Map(), waiting = new Map(), unfolded = false;
 
+let rows_ = null;
+// The weather of every game, asked for once.
+export const loadWeather = () => rows_ ??= loadCSV(file('weather.csv')).then(rows => { for (const d of rows) { if (!weather.has(d.match_id)) weather.set(d.match_id, []); weather.get(d.match_id).push(d); } }, e => { rows_ = null; throw e; });
+export const weatherOf = id => weather.get(id);
+
 export async function loadBriefs() {
   const ready = () => { for (const [box, id] of waiting) if (box.isConnected) fill(box, id); waiting = new Map(); };
-  const [a, b] = await Promise.allSettled([fetch(file('scores.json')).then(r => r.ok ? r.json() : {}), loadCSV(file('weather.csv'))]);
+  const [a] = await Promise.allSettled([fetch(file('scores.json')).then(r => r.ok ? r.json() : {}), loadWeather()]);
   if (a.status === 'fulfilled') scores = a.value;
-  if (b.status === 'fulfilled') for (const d of b.value) { if (!weather.has(d.match_id)) weather.set(d.match_id, []); weather.get(d.match_id).push(d); }
   loaded = true; ready();
 }
 let loaded = false;
