@@ -50,19 +50,10 @@ async function gridOf(centre) {
   return { z, w, step, flat };
 }
 
-// Outside the laser surveys the open heights come from space, on a grid of 30 metres, and count roofs and trees as ground, with wild errors over water.
-// The middle value of each 200 metres round about drops those and keeps the hills.
-function broad(z, w) {
-  const mid = z => z.map((_, k) => { const i = k % w, j = Math.floor(k / w), near = []; for (let b = j - 10; b <= j + 10; b += 2) for (let a = i - 10; a <= i + 10; a += 2) if (a >= 0 && b >= 0 && a < w && b < w) near.push(z[b * w + a]); near.sort((p, q) => p - q); return near[near.length >> 1]; });
-  z = mid(mid(z));
-  for (let turn = 0; turn < 6; turn++) z = z.map((_, k) => { const i = k % w, j = Math.floor(k / w); let sum = 0, count = 0; for (let b = Math.max(0, j - 2); b <= Math.min(w - 1, j + 2); b++) for (let a = Math.max(0, i - 2); a <= Math.min(w - 1, i + 2); a++) { sum += z[b * w + a]; count++; } return sum / count; });
-  return z;
-}
-
-// Contour lines round a ground. coarse: heights from space, of which only the broad lie of the land is kept. ring: the edge of a field whose own slope cannot be trusted, where no line is drawn.
-export async function contours(centre, ring, coarse) {
-  const grid = await gridOf(centre), { w, step, flat } = grid, z = coarse ? broad(grid.z, w) : grid.z, low = Math.min(...z), high = Math.max(...z), range = high - low;
-  const every = (coarse ? [5, 10, 20, 50] : [1, 2, 5, 10, 20, 50]).find(s => range / s <= 22) ?? 100, levels = new Map();
+// Contour lines round a ground. ring: the edge of a field whose own slope cannot be trusted, where no line is drawn.
+export async function contours(centre, ring) {
+  const { z, w, step, flat } = await gridOf(centre), low = Math.min(...z), high = Math.max(...z), range = high - low;
+  const every = [1, 2, 5, 10, 20, 50].find(s => range / s <= 22) ?? 100, levels = new Map();
   for (let j = 0; j < CELLS; j++) for (let i = 0; i < CELLS; i++) {
     const c = [z[j * w + i], z[j * w + i + 1], z[(j + 1) * w + i + 1], z[(j + 1) * w + i]], x = -HALF + i * step, y = -HALF + j * step;
     if (ring && inside(ring, [x + step / 2, y + step / 2])) continue;

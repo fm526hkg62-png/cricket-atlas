@@ -65,6 +65,22 @@ export function lastGames(t) {
 
 export const FLAG = '<svg class="flag" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h1.800v18H5zM8 4h12l-3.500 4.300L20 12.600H8z"/></svg>';
 
+// Where the heights of these countries come from, with the notice that the Copernicus licence asks for in its own words.
+const COPERNICUS = 'Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.';
+export const spaceborne = country => !['England', 'New Zealand'].includes(country);
+export function heightCredit(...countries) {
+  const box = el('div', '', 'heightCredit');
+  if (countries.includes('England')) { const p = el('small', 'Heights in England from laser surveys, by way of '); p.append(away('Mapzen’s terrain tiles', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md'), '.'); box.append(p); }
+  if (countries.includes('New Zealand')) box.append(el('small', 'Heights in New Zealand: contains data from Toitū Te Whenua Land Information New Zealand, CC BY 4.0.'));
+  if (countries.some(spaceborne)) { const d = el('details'); d.append(el('summary', 'Heights from Copernicus'), el('small', COPERNICUS)); box.append(d); }
+  return box;
+}
+// The same notice among the credits of the map, for as long as heights are on show there.
+export function creditHeights(map, on) {
+  if (on && !map.getSource('heights')) { map.addSource('heights', { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, attribution: COPERNICUS }); map.addLayer({ id: 'heights', type: 'circle', source: 'heights' }); }
+  if (map.getLayer('heights')) map.setLayoutProperty('heights', 'visibility', on ? 'visible' : 'none');
+}
+
 // The flag and its comparison, for the film's card and for the ground's own list of games.
 export function flagged(t, m, x) {
   const box = el('div', '', 'before'), head = el('p', '', 'beforeHead'), a = { g: m.ground, date: m.start_date, heat: heat(m.id, m.ground, m.start_date) }, b = { g: x.ground, date: x.start_date, heat: heat(testId(t, x), x.ground, x.start_date) };
@@ -78,9 +94,9 @@ export function flagged(t, m, x) {
   if (p !== null && q !== null) row('Dew point', degrees(p), degrees(q), `usual at 3 pm in ${months}`);
   const { rise, warmer, air: feel } = changes(a, b), apart = Math.round(miles(a.g, b.g)).toLocaleString('en-GB');
   const says = [rise && `${there} lies ${climb(rise)}.`, warmer && (a.heat.usual ? `It is usually ${turn(warmer)}.` : `It was ${turn(warmer)} on the first day.`), feel && `The air there is usually ${feel}.`, `The two grounds are ${apart} miles apart in a straight line.`].filter(Boolean).join(' ');
-  const basis = el('small', 'Heights measured from the terrain survey. ');
+  const basis = el('small');
   if (a.heat || b.heat) basis.append(away('Weather data by Open-Meteo.com', 'https://open-meteo.com/'));
-  box.append(head, el('p', says), table, basis);
+  box.append(head, el('p', says), table, basis, heightCredit(a.g.country, b.g.country));
   return box;
 }
 

@@ -74,3 +74,6 @@
   #profile{flex:none;width:120px;height:44px;margin:0}
 }
 @media (prefers-reduced-motion:reduce){#chapter{animation:none}}
+.heightCredit small{display:block;margin-top:4px;font-size:13px;line-height:1.35;color:#47584e}
+.heightCredit summary{display:flex;align-items:center;min-height:44px;font-size:14px;color:#8c1420;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.heightCredit summary::-webkit-details-marker{display:none}

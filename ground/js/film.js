@@ -4,7 +4,7 @@ import { closeRoute, ease, look, openRoute, repaint, setBase, setTrip, show, sto
 import { dates, outside, pressable, testId, testName } from './tours.js';
 import { brief } from './brief.js';
 import { button, el as make, sources } from './dom.js';
-import { climateReady, flagged, jumps, lastGames, FLAG } from './climate.js';
+import { climateReady, creditHeights, flagged, jumps, lastGames, spaceborne, FLAG } from './climate.js';
 import { MODES, legWords, signOf, travelled, travels, voyage } from './travel.js';
 import { addProfile, closeProfile, openProfile, profileHead } from './profile.js';
 
@@ -66,7 +66,7 @@ export function openFilm(t, stop = 0) {
   $('dock').classList.toggle('single', trip.stops.length < 2);
   drawTotals(); totals(); sayspeed(); chooseBase(base, false); legend();
   makeRoom();
-  drawStrip(); openProfile(trip);
+  drawStrip(); openProfile(trip); creditHeights(map, trip.stops.some(x => spaceborne(x.ground.country)));
   folded();
   enter = () => {
     clearTimeout(fade); enter = null;
@@ -110,7 +110,7 @@ function legend() {
 
 export function closeFilm() {
   if (!film.trip) return;
-  halt(); clearTimeout(fade); enter = null; down = false; endSail(); closeProfile(); titled(null);
+  halt(); clearTimeout(fade); enter = null; down = false; endSail(); closeProfile(); creditHeights(map, false); titled(null);
   const { ground } = film.trip.stops[0];
   film.trip = null;
   document.body.classList.remove('touring');
