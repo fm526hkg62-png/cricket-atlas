@@ -440,8 +440,9 @@ function card() {
 function journeyed(at) {
   const { trip } = film, box = make('div', '', 'journeyed'), here = trip.stops[at];
   const fill = () => {
-    const out = [], c = trip.chapters?.find(x => x.at === at);
-    if (c?.text) { const p = make('p', '', 'chapterText'), links = sources(c.sources); p.append(make('b', c.name), ` ${c.text} `); if (links.length) { const small = make('small', 'On record, '); small.append(...links, '.'); p.append(small); } out.push(p); }
+    const out = [];
+    const tell = c => { const p = make('p', '', 'chapterText'), links = sources(c.sources); p.append(make('b', c.name), ` ${c.text} `); if (links.length) { const small = make('small', 'On record, '); small.append(...links, '.'); p.append(small); } out.push(p); };
+    for (const c of [!at && trip.cameBy, trip.chapters?.find(x => x.at === at)]) if (c && c.text) tell(c);
     if (at) {
       const words = legWords(trip, at - 1), jump = jumps(trip.tour, trip.stops[at - 1], here), line = words ?? (jump.length ? make('p', '', 'legWords') : null);
       if (jump.length) line.append(make('span', `${words ? '' : 'Since the last stop: '}${words ? jump[0][0].toUpperCase() + jump[0].slice(1) : jump[0]}${jump.slice(1).map(j => `, ${j}`).join('')}.`, 'jump'));
@@ -449,6 +450,7 @@ function journeyed(at) {
     }
     const x = !here.test && lastGames(trip.tour).get(here.item.id);
     if (x) out.push(flagged(trip.tour, here.item, x));
+    if (at === trip.stops.length - 1 && trip.wentBy) tell(trip.wentBy);
     box.replaceChildren(...out); box.hidden = !out.length;
     if (x && box.isConnected) flagKind(); else if (x) requestAnimationFrame(flagKind);
   };
@@ -531,7 +533,9 @@ function voyageCard() {
   if (when.length) words.append(make('p', when.length > 1 ? dates(v.depart, v.arrive) : `${v.depart ? 'Left on' : 'Arrived on'} ${day(when[0])}`));
   if (v.calls?.length) out.push(make('p', `By ${v.calls.map(c => c.port + (c.date ? ` (${dates(c.date).replace(/ \d{4}$/, '')})` : '')).join(', ').replace(/, ([^,]*)$/, ' and $1')}.`, 'calls'));
   for (const text of [v.text, v.chapter?.text]) if (text) out.push(make('p', text, 'calls'));
-  const rest = make('p', '', 'calls'), small = make('small', 'On record, '); small.append(...sources([...new Set([...(v.sources ?? []), ...(v.chapter?.sources ?? [])])]), '. The line between ports is drawn along the usual sea lane.'); rest.append(small); out.push(rest);
+  // The stretches between ships that no record describes.
+  const usual = (v.parts ?? []).map((p, i) => p.basis === 'usual' ? ` From ${v.parts[i - 1]?.to ?? v.from} to ${p.to} ${MODES[p.mode].by.toLowerCase()}, as was usual at the time.` : '').join('');
+  const rest = make('p', '', 'calls'), small = make('small', 'On record, '); small.append(...sources([...new Set([...(v.sources ?? []), ...(v.chapter?.sources ?? [])])]), `. The line between ports is drawn along the usual sea lane.${usual}`); rest.append(small); out.push(rest);
   out.push(way === 'out' ? button('On to the first match', 'textlink', () => go(0)) : button('Back to the last match', 'textlink', () => go(film.trip.stops.length - 1)));
   $('stopBody').replaceChildren(...out); $('card').hidden = true; $('stopCard').hidden = false; $('stopBody').scrollTop = 0; sheet();
 }

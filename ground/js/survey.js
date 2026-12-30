@@ -288,19 +288,29 @@ function place() {
   const discs = marks.filter(m => m.rim);
   for (let turn = 0; turn < 12; turn++) for (let i = 0; i < discs.length; i++) for (let j = i + 1; j < discs.length; j++) {
     const a = discs[i], b = discs[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy), need = a.out || b.out ? 40 : 27;
+    // Two at the rim carry their distances with them, and need room for the words.
+    if (a.out && b.out) {
+      const flat = [a, b].every(m => m.y <= edge.t + 1 || m.y >= edge.b - 1), room = flat ? 66 : 70, gap = flat ? dx : dy;
+      if (Math.abs(flat ? dy : dx) < (flat ? 40 : 66) && Math.abs(gap) < room) { const by = (room - Math.abs(gap)) / 2 + 0.1, way = gap < 0 ? -1 : 1; if (flat) { a.x -= way * by; b.x += way * by; } else { a.y -= way * by; b.y += way * by; } for (const m of [a, b]) { m.x = Math.max(edge.l, Math.min(edge.r, m.x)); m.y = Math.max(edge.t, Math.min(edge.b, m.y)); } }
+      if (Math.hypot(b.x - a.x, b.y - a.y) >= need) continue;
+    }
     if (d >= need) continue;
     const push = (need - d) / 2 + 0.1, ux = d ? dx / d : 1, uy = d ? dy / d : 0;
     a.x -= ux * push; a.y -= uy * push; b.x += ux * push; b.y += uy * push;
     for (const m of [a, b]) if (m.out) { m.x = Math.max(edge.l, Math.min(edge.r, m.x)); m.y = Math.max(edge.t, Math.min(edge.b, m.y)); }
   }
+  // A distance standing over a disc at the foot of the map needs its place clear.
+  for (const a of rim) if (a.y > H - 66) for (const b of discs) if (!b.out && Math.abs(a.x - b.x) < 42 && a.y - b.y < 52) b.y = a.y - 52;
   // The times of sunrise and sunset and the name of the other ground step aside for the names of the ends, the lengths and the letters of the compass.
   const solid = marks.filter(m => !m.rim && !m.dodge && m.w && m.el.offsetParent !== null).map(m => [m.x - m.w / 2, m.y - m.h / 2, m.x + m.w / 2, m.y + m.h / 2]);
+  for (const m of discs) solid.push([m.x - 14, m.y - 14, m.x + 14, m.y + 14], ...m.out ? [m.y > H - 66 ? [m.x - 30, m.y - 36, m.x + 30, m.y - 14] : [m.x - 30, m.y + 14, m.x + 30, m.y + 36]] : []);
   for (const m of marks) if (m.dodge && m.w) {
     const at = (dx, dy) => [m.x + dx - m.w / 2, m.y + dy - m.h / 2, m.x + dx + m.w / 2, m.y + dy + m.h / 2], hit = b => solid.some(s => s[0] < b[2] + 2 && s[2] > b[0] - 2 && s[1] < b[3] + 1 && s[3] > b[1] - 1);
     let put = [0, 0];
     search: for (let far = 0; far <= 60; far += 6) for (const [ux, uy] of far ? [[0, -1], [0, 1], [-1, 0], [1, 0]] : [[0, 0]]) { const b = at(ux * far, uy * far); if (b[0] < 2 || b[2] > W - 2 || b[1] < 2 || b[3] > H - 2 || hit(b)) continue; put = [ux * far, uy * far]; break search; }
     m.x += put[0]; m.y += put[1]; solid.push(at(0, 0));
   }
+  for (const m of rim) m.el.classList.toggle('up', m.y > H - 66);
   for (const m of rim) m.el.style.setProperty('--nudge', `${Math.max(38, Math.min(W - 38, m.x)) - m.x}px`);
   for (const m of marks) m.el.style.transform = `translate(${m.x.toFixed(1)}px,${m.y.toFixed(1)}px) translate(-50%,-50%)${m.grown < 1 ? ` scale(${m.grown.toFixed(2)})` : ''}`;
 }
