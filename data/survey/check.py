@@ -1,0 +1,46 @@
+"""Check the survey files against the contract. usage: check.py [part]   (part: weather not all fetched yet)"""
+import csv, json, math, os, sys
+from shapely.geometry import Point, Polygon
+from geo import ROOT, SURVEYS, load, to_m
+from measure import measures
+D = os.path.join(ROOT, 'site/data'); part = 'part' in sys.argv; bad = []
+KINDS = set('trees hedge pavilion stand building scoreboard sightscreen marquee floodlight wall bank railway road water church other'.split())
+TOP = ['id', 'centre', 'field', 'field_note', 'pitch', 'pitch_note', 'boundary', 'measures', 'features', 'height', 'slope', 'slope_note', 'wind']
+def no(ok, *what):
+    if not ok: bad.append(' '.join(map(str, what)))
+def points(g): return [g['coordinates']] if g['type'] == 'Point' else g['coordinates'][0] if g['type'] == 'Polygon' else g['coordinates']
+G = {r['id']: r for r in csv.DictReader(open(D + '/grounds.csv', encoding='utf-8'))}; rows = []; shapes = json.load(open(D + '/shapes.json'))
+for x in sorted(os.listdir(SURVEYS)):
+    i = x[:-5]; s = load(i); p, b = s['pitch'], s['boundary']; pin = [float(G[i]['lon']), float(G[i]['lat'])]
+    no(sorted(s) == sorted(TOP), i, 'fields', set(s) ^ set(TOP)); no(s['id'] == i, i, 'id'); no(s['field'] in ('present', 'altered', 'lost'), i, 'field')
+    no(bool(s['field_note']) == (s['field'] != 'present'), i, 'field_note'); no(bool(s['pitch_note']) == (p is None), i, 'pitch_note')
+    no(math.hypot(*to_m(s['centre'], pin)) < 40, i, 'centre far from pin')
+    if p:
+        no(0 <= p['bearing'] <= 180, i, 'bearing'); no(0 < p['within'] <= 45, i, 'within'); no(p['basis'] in ('aerial', 'photo', 'plan', 'ends', 'source'), i, 'basis')
+        no(p['basis'] == 'aerial' or (p['source'].startswith('http') and p['note']), i, 'source of pitch'); no(not p['ends'] or p['ends_source'].startswith('http'), i, 'source of ends')
+        for e in p['ends']: no(min(abs(e['towards'] - p['bearing']) % 180, 180 - abs(e['towards'] - p['bearing']) % 180) < .01 and 0 <= e['towards'] < 360, i, 'end', e)
+        no(len({e['towards'] for e in p['ends']}) in (0, 2), i, 'two ends')
+    no(not (b and s['field'] == 'lost'), i, 'boundary of a lost field'); no((i in shapes) == bool(b), i, 'shape')
+    if b:
+        r = b['ring']; poly = Polygon([to_m(q, pin) for q in r]); no(r[0] == r[-1] and 24 <= len(r) - 1 <= 60, i, 'ring', len(r)); no(poly.is_valid, i, 'ring crosses itself'); no(8000 < poly.area < 26000, i, 'area')
+        if p: no(poly.contains(Point(to_m(p['centre'], pin))), i, 'pitch outside')
+        sh = Polygon(shapes[i]['ring']); no(abs(sh.area / poly.area - 1) < .01 and shapes[i]['pitch'] == bool(p), i, 'shape differs')
+    no(s['measures'] == json.loads(json.dumps(measures(s))), i, 'measures')
+    for f in s['features']:
+        no(f['kind'] in KINDS, i, f['kind']); no(f['basis'] == 'aerial', i, f['id']); no(all(math.hypot(*to_m(q, pin)) < 480 for q in points(f['shape'])), i, f['id'], 'far')
+        no(bool(f['height']) == bool(f['height_basis']), i, f['id'], 'height'); no(f['height'] is None or f['height'] in (2, 4, 5, 6, 8, 9, 18, 20, 25, 30) or f['height_basis'] == 'source', i, f['id'], f['height'])
+        g = f['shape']; no(g['type'] != 'Polygon' or g['coordinates'][0][0] == g['coordinates'][0][-1], i, f['id'], 'open')
+    no(bool(s['slope']) != bool(s['slope_note']), i, 'slope_note'); no(-5 < s['height'] < 2500, i, 'height')
+    if s['slope']: no(s['slope']['roughness'] <= .25 or s['slope']['basis'] == 'source', i, 'roughness')
+    w = s['wind']
+    if w: no(all(len(w['months'][str(m)]['hours'][str(h)]) == 3 and 0 <= w['months'][str(m)]['hours'][str(h)][0] < 360 and 0 <= w['months'][str(m)]['hours'][str(h)][2] <= 1 for m in range(1, 13) for h in range(9, 20)), i, 'wind')
+    else: no(part, i, 'no wind')
+    q = os.path.join(D, 'days', i + '.csv'); n = 0
+    if os.path.exists(q):
+        for r in csv.reader(open(q)): n += 1; no(len(r) == 24, i, 'days', r[:2])
+    rows.append([i, s['field'], f"{p['basis']} {p['bearing']} ±{p['within']}" if p else '-', b['basis'] if b else '-', len(s['features']), f"{s['slope']['fall_per_100m']} m to {s['slope']['towards']:.0f}" if s['slope'] else '-', 'wind' if w else '-', max(0, n - 1)])
+A = list(csv.DictReader(open(D + '/air.csv'))); no({a['ground_id'] for a in A} == set(G), 'air.csv grounds'); no(all(a['tz'] and a['height'] for a in A), 'air.csv blanks')
+for a in A:
+    if a['years']: no(all(float(a[f'tmin_{m}']) < float(a[f'tmax_{m}']) and float(a[f'dew_{m}']) < float(a[f'tmax_{m}']) for m in range(1, 13)), a['ground_id'], 'climate')
+for r in rows: print(' | '.join(map(str, r)))
+print(sum(bool(a['years']) for a in A), 'grounds with climate;', len(bad), 'faults'); print('\n'.join(bad)); sys.exit(bool(bad))
