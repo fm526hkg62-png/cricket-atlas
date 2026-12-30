@@ -1,5 +1,6 @@
 // Tours and their games before, between and after the Tests: wording and lists.
 import { TYPES, stopsOf } from './trip.js';
+import { brief } from './brief.js';
 
 export const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -53,6 +54,9 @@ export function findTours(tours, query, year) {
   return whole.length ? whole : pool.filter(t => q.split(' ').every(w => t.search.includes(w)));
 }
 
+// Tests have no id of their own in the records.
+export const testId = (t, x) => `${t.id}-T${x.no}`;
+
 export const testName = (t, x) => t.full && t.tests.length === 1 ? 'The only Test' : `${NTH[x.no - 1]} Test`;
 
 const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
@@ -79,6 +83,7 @@ function game(m, where, stop, when = '') {
   if (when) li.append(el('p', `Played ${when}.`));
   li.append(el('p', m.result ? m.result + '.' : 'The result is not on record.'));
   where_.append(where);
+  li.append(brief(m.id));
   const last = el('p'); last.append(...outside(m)); li.append(last);
   if (m.note) li.append(el('p', m.note, 'note'));
   return li;
@@ -116,6 +121,7 @@ export function tourGames(t) {
       const li = el('li', '', 'test'), p = el('p'); p.append(place);
       li.append(el('span', x.tag, 'chip test'), el('strong', testName(t, x.item)), el('p', dates(x.item.start_date, x.item.end_date)), p);
       if (x.item.result) li.append(el('p', x.item.result + '.'));
+      li.append(brief(testId(t, x.item)));
       ol.append(li);
       if (!out.includes(ol)) out.push(ol);
       continue;

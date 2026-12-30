@@ -1,7 +1,8 @@
 // The film of a tour: totals, controls, calendar strip and stop card, and the clock that runs them.
 import { TYPES, dateOf, stopOn, tripOf } from './trip.js';
 import { closeRoute, ease, look, openRoute, repaint, setBase, show, stopView, wholeView } from './route.js';
-import { dates, outside, pressable, testName } from './tours.js';
+import { dates, outside, pressable, testId, testName } from './tours.js';
+import { brief } from './brief.js';
 
 const $ = id => document.getElementById(id);
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
@@ -25,6 +26,10 @@ export function addFilm(theMap, events) {
   $('speed').addEventListener('click', () => { film.speed = SPEEDS[(SPEEDS.indexOf(film.speed) + 1) % SPEEDS.length]; sayspeed(); });
   $('base').addEventListener('click', e => { const b = e.target.closest('button'); if (b) chooseBase(b.dataset.base); });
   $('stopBody').addEventListener('click', e => { const b = e.target.closest('[data-ground]'); if (b) told.ground(b.dataset.ground); });
+  $('stopBody').addEventListener('toggle', e => requestAnimationFrame(() => {
+    sheet(); aim(300);
+    if (e.target.open && stacked.matches) $('stopBody').scrollTop = e.target.offsetTop - $('stopBody').offsetTop;
+  }), true);
   scrub($('strip'));
   addEventListener('keydown', keys);
   map.on('resize', () => film.trip && aim(0));
@@ -385,9 +390,15 @@ function card() {
     more.append(a); out.append(more);
   }
   if (x.note) out.append(el('p', x.note, 'note'));
+  out.append(brief(s.test ? testId(t, x) : x.id, true));
   $('card').hidden = true;
   $('stopCard').hidden = false;
   $('stopBody').scrollTop = 0;
+  sheet();
+}
+
+// How much of the map's foot the card takes on a small screen.
+function sheet() {
   if (stacked.matches) document.documentElement.style.setProperty('--sheet', `${beside($('stopCard').getBoundingClientRect()) ? 0 : $('stopCard').offsetHeight}px`);
 }
 
