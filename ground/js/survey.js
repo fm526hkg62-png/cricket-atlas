@@ -216,7 +216,7 @@ export function ghost(other) {
 
 /* ---------- Relief ---------- */
 
-const broadly = file => ({ every: file?.interval ?? 0, lines: { type: 'FeatureCollection', features: (file?.lines ?? []).map(l => ({ type: 'Feature', properties: { height: l.h, strong: Math.round(l.h / file.interval) % 5 === 0 }, geometry: { type: 'LineString', coordinates: l.coordinates } })) } });
+const broadly = file => ({ every: file?.interval ?? 0, level: file?.lines.length === 0, lines: { type: 'FeatureCollection', features: (file?.lines ?? []).map(l => ({ type: 'Feature', properties: { height: l.h, strong: Math.round(l.h / file.interval) % 5 === 0 }, geometry: { type: 'LineString', coordinates: l.coordinates } })) } });
 const hills = () => import('./relief.js'); // comes with the first press
 
 // trust: 'fine' where the heights are a laser survey; 'soft' for shading only, where they are filled in between the lines of a map;
