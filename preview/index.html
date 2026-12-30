@@ -28,6 +28,7 @@
     <div class="views" role="group" aria-label="Browse by">
       <button data-view="grounds" aria-pressed="true">Grounds</button>
       <button data-view="tours" aria-pressed="false">Tours</button>
+      <button data-view="stats" aria-pressed="false">Stats</button>
     </div>
     <label class="search"><span id="qLabel">Find a ground, town or country</span>
       <input id="q" type="search" autocomplete="off" spellcheck="false">
@@ -37,9 +38,26 @@
       <button data-type="test" aria-pressed="false"><i class="dot test"></i>Test</button>
       <button data-type="warmup" aria-pressed="false"><i class="dot warmup"></i>Warm-up</button>
     </div>
+    <div id="statFilters">
+      <select id="statHost" aria-label="Host country"></select>
+      <select id="statVisitor" aria-label="Touring side"></select>
+      <select id="statSort" aria-label="Sort by"></select>
+    </div>
     <div id="list"></div>
   </div>
 </aside>
+
+<main id="stats" aria-label="Stats" tabindex="-1">
+  <header id="statTop">
+    <p id="statTotals" aria-live="polite"></p>
+    <div id="statLayout" role="group" aria-label="Layout"><button data-layout="tours">Tour by tour</button><button data-layout="hosts">Years and hosts</button></div>
+    <button id="statSave">Download</button>
+    <section id="statChart"><h2>Matches on an average tour</h2><p id="decadeSays" aria-live="polite"></p><div id="decades"></div></section>
+    <ul id="statKey"><li><i class="mark test"></i>Tests</li><li><i class="mark international"></i>One-day and Twenty20 internationals</li><li><i class="mark first-class"></i>Other first-class</li><li><i class="mark other"></i>Other matches</li></ul>
+  </header>
+  <table id="grid"></table>
+  <p id="statNotes">Days run from the first day of the first match to the last day of the last. Miles are straight lines between grounds. A match between two touring sides counts on both tours. The year is that of the first Test.</p>
+</main>
 
 <div id="key" aria-label="Key"><span class="dots"><i class="dot test"></i>Test ground</span><span class="dots"><i class="dot warmup"></i>Warm-up ground</span><span class="dots" id="keyInternational" hidden><i class="dot international"></i>International ground</span><span id="base" role="group" aria-label="Map" hidden><button data-base="drawn">Drawn map</button><button data-base="satellite">Satellite</button></span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
 

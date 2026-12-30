@@ -7,7 +7,7 @@ export const TYPES = {
   'first-class': { one: 'First-class', many: 'first-class', kind: 'first-class' },
   'one-day': { one: 'One-day', many: 'one-day', kind: 'other' },
   twenty20: { one: 'Twenty20', many: 'Twenty20', kind: 'other' },
-  'multi-day': { one: 'Multi-day, not first-class', many: 'multi-day, not first-class', kind: 'other' },
+  'multi-day': { one: 'Multi-day, not first-class', many: 'multi-day', kind: 'other' },
   odds: { one: 'Against odds', many: 'against odds', kind: 'other' },
   '': { one: 'Warm-up', single: 'warm-up', many: 'warm-ups', kind: 'other' }, // no type on record yet
 };

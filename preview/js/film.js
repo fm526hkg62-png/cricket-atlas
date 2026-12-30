@@ -231,7 +231,7 @@ function drawTotals() {
   const cell = (name, key) => { const box = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = name; dd.append(figures[key] = document.createElement('span')); box.append(dd, dt); return box; };
   dl.replaceChildren(cell('days', 'days'), cell('matches', 'matches'), cell('grounds', 'grounds'), cell('miles', 'miles'));
   if (hasRecord) for (const r of ['won', 'lost', 'drawn', 'tied', 'no result']) if (total.record[r] || !['tied', 'no result'].includes(r)) dl.append(cell(r, r));
-  dl.classList.toggle('many', dl.children.length > 8);
+  dl.classList.toggle('many', dl.children.length > 8 || Boolean(total.record['no result']));
   ul.replaceChildren(...Object.keys(TYPES).filter(k => total.types[k]).map(k => {
     const li = document.createElement('li'), mark = document.createElement('i'), n = figures['type ' + k] = document.createElement('b');
     mark.className = `mark ${TYPES[k].kind}`;
