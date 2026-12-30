@@ -699,7 +699,7 @@
   ]
  },
  "centurion-park-centurion": {
-  "text": "A wide grass bank curves round half of this ground, with rows of young trees behind it. A small river runs through the reeds and grassland just to the west, and Pretoria is seven miles to the north. It is a ground for a rug, a hat and no other plans.",
+  "text": "A wide grass bank curves round half of this ground, with rows of young trees behind it. A small river runs through the reeds and grassland just to the west, and Pretoria is eight miles to the north. It is a ground for a rug, a hat and no other plans.",
   "sources": [
    "https://en.wikipedia.org/wiki/Centurion_Park",
    "map",
@@ -994,7 +994,7 @@
   ]
  },
  "sheikh-abu-naser-stadium-khulna": {
-  "text": "Trees, ponds and small houses surround this ground in Khulna, a river port on the edge of the Ganges delta. The Bhairab River passes about two miles to the east, and the railway is closer than that. The stands are low, and the sky takes up most of the view.",
+  "text": "Trees, ponds and small houses surround this ground in Khulna, a river port on the edge of the Ganges delta. The Bhairab River passes about a mile to the east. The stands are low, and the sky takes up most of the view.",
   "sources": [
    "https://en.wikipedia.org/wiki/Khulna_Divisional_Stadium",
    "https://en.wikipedia.org/wiki/Khulna",
@@ -1044,7 +1044,7 @@
   ]
  },
  "maharashtra-cricket-association-stadium-pune": {
-  "text": "A dark, flat-topped hill rises beyond the open side of this ground, which is out in the country near the village of Gahunje. The road from Mumbai to Pune passes half a mile away, after its long climb over the mountains. The evening light on that hill is worth the journey.",
+  "text": "A dark, flat-topped hill rises beyond the open side of this ground, which is out in the country near the village of Gahunje. The road from Mumbai to Pune passes a quarter of a mile away, after its long climb over the mountains. The evening light on that hill is worth the journey.",
   "sources": [
    "https://en.wikipedia.org/wiki/Maharashtra_Cricket_Association_Stadium",
    "map",
@@ -1220,6 +1220,16 @@
    "photo"
   ]
  },
+ "ajitsinhji-ground-jamnagar": {
+  "text": "Pale houses and flats stand all round this small ground in the middle of Jamnagar. A wide lake with a little fort on an island is less than half a mile to the south. The ground opened in 1933, when Douglas Jardine brought an English team to the town, and lost no time in finding a visitor.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ajitsinhji_Ground",
+   "https://en.wikipedia.org/wiki/Jamnagar",
+   "https://en.wikipedia.org/wiki/Lakhota_Lake",
+   "map",
+   "aerial"
+  ]
+ },
  "albert-cricket-ground-melbourne": {
   "text": "Tall flats and offices look down on this green field from two sides, a couple of miles south of the middle of Melbourne. Across the road are a golf course and the long lake of Albert Park, where the little yachts go round on sunny days. The Grand Prix cars go round it too, rather faster.",
   "sources": [
@@ -1287,11 +1297,28 @@
    "photo"
   ]
  },
+ "amar-singh-club-ground-srinagar": {
+  "text": "Tall trees and coloured tin roofs stand round this green field at Srinagar, with the Jhelum River a short walk to the south. The Shankaracharya Hill rises steeply less than a mile away, with a temple on top. Two fields lie side by side, and the pin is on the western one, the more likely for the club.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Srinagar",
+   "map",
+   "aerial"
+  ]
+ },
  "antelope-ground-southampton": {
   "text": "Hampshire's first home was this field on the edge of old Southampton, named after the Antelope Hotel over the road. The docks and the two rivers that meet there were a mile or so to the south. The footballers of St Mary's took it on later, and there are terraces and a hospital on it now.",
   "sources": [
    "https://en.wikipedia.org/wiki/Antelope_Ground",
    "https://en.wikipedia.org/wiki/Southampton",
+   "map",
+   "aerial"
+  ]
+ },
+ "aorangi-oval-timaru": {
+  "text": "This pale round field has a blue running track on one side and a blue hockey pitch on the other, in a big sports park at Timaru. Rows of houses begin just over the road. Low farming hills lie to the west, and Caroline Bay, where the town goes to swim, is about two miles to the east.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aorangi_Oval",
+   "https://en.wikipedia.org/wiki/Timaru",
    "map",
    "aerial"
   ]
@@ -1311,6 +1338,14 @@
   "text": "Catterick is an army town on the edge of the Yorkshire Dales, put up in a hurry in 1914 as a camp for forty thousand men. No source says just where its cricket ground was in 1954, so the pin shows the middle of the garrison. Moors rise to the west, and Richmond Castle is two miles off.",
   "sources": [
    "https://en.wikipedia.org/wiki/Catterick_Garrison",
+   "map",
+   "aerial"
+  ]
+ },
+ "army-sports-ground-rawalpindi": {
+  "text": "Tall trees and a large public garden lie beside this field, in the old army quarter of Rawalpindi. The Grand Trunk Road runs past on the northern side, on its way from Lahore to the Khyber Pass. The pin is on the most likely field, which has a blue running track round it now.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rawalpindi",
    "map",
    "aerial"
   ]
@@ -1369,6 +1404,14 @@
    "photo"
   ]
  },
+ "ayub-national-stadium-quetta": {
+  "text": "Bare brown mountains stand on every side of Quetta, and this green circle lies on the valley floor, in a ring of pale concrete. The railway from the plains comes in half a mile to the east. The city is about 5,500 feet above the sea, and a ball hit in the air here goes a little further than it should.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Quetta",
+   "map",
+   "aerial"
+  ]
+ },
  "back-creek-ground-bendigo": {
   "text": "English and Australian teams played on the Back Creek ground in the 1870s and 1880s, when Bendigo was rich with gold. No source found says exactly where it was. The pin is on Ewing Park, a green oval beside the little creek of that name, among bungalows and dusty gum trees.",
   "sources": [
@@ -1385,11 +1428,39 @@
    "aerial"
   ]
  },
+ "bandodkar-ground-panaji": {
+  "text": "The Mandovi River comes right to the edge of this ground at Panaji, close to the point where it meets the sea. Trees line the road on the other side, with the town behind. Across the water is the old fort of Reis Magos, about half a mile away, where the gunners had a very good view.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Panaji",
+   "map",
+   "aerial"
+  ]
+ },
+ "bandra-kurla-complex-mumbai": {
+  "text": "Glass office blocks stand round this neat green field in Mumbai, on land that was once a marsh. A long pond lies to the north, and the Mithi River bends round the district on its way to the sea. The clubhouse has a red roof, which makes it easy to find among all the glass.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bandra_Kurla_Complex_Ground",
+   "https://en.wikipedia.org/wiki/Bandra_Kurla_Complex",
+   "map",
+   "aerial"
+  ]
+ },
  "bankstown-oval-sydney": {
   "text": "Shade from tall trees falls across the grass outside the picket fence here, and a pair of green-roofed pavilions look back from the far side. This is the south-west of Sydney, a few minutes' walk from the shops and trains of Bankstown. The pavilion is named after Steve and Mark Waugh, which is encouraging for brothers.",
   "sources": [
    "https://en.wikipedia.org/wiki/Bankstown_Oval",
    "https://en.wikipedia.org/wiki/Bankstown",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "barkatullah-khan-stadium-jodhpur": {
+  "text": "In the photo the sun goes down orange behind the flat roofs of Jodhpur, with a line of dark trees round the field. The Mehrangarh Fort stands on its high rock about two miles to the north-east. The Thar Desert begins outside the city, and green grass is not to be taken for granted.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barkatullah_Khan_Stadium",
+   "https://en.wikipedia.org/wiki/Jodhpur",
+   "https://en.wikipedia.org/wiki/Mehrangarh",
    "map",
    "aerial",
    "photo"
@@ -1448,6 +1519,15 @@
    "aerial"
   ]
  },
+ "bay-oval-no-2-mount-maunganui": {
+  "text": "This is one of the plain green fields next to the big ground at Mount Maunganui, with the white curve of its stand at the western edge. The surf beach is about half a mile away. The Mount itself, 760 feet high, rises at the end of the peninsula, two miles off, and is hard to leave out of any view.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bay_Oval",
+   "https://en.wikipedia.org/wiki/Mount_Maunganui",
+   "map",
+   "aerial"
+  ]
+ },
  "bbc-ground-motspur-park": {
   "text": "Three great gasholders stand up over the railway beside this field at Motspur Park, in the south-western suburbs of London. It was the BBC's own sports ground, with a long white clubhouse, and the pin is on the likeliest part. Learie Constantine brought a team here in 1950, and the field has gone to long grass now.",
   "sources": [
@@ -1464,6 +1544,15 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "benares-palace-ground-varanasi": {
+  "text": "Gardens, trees and low buildings fill this quarter of Varanasi today, close to the railway and its main station. The Maharaja of Benares had his palace ground here, and the pin is on the most likely spot. An English team played on it in 1934, about two miles from the Ganges and its long flights of steps.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maharaja_of_Benares_Palace_Ground",
+   "https://en.wikipedia.org/wiki/Varanasi",
+   "map",
+   "aerial"
   ]
  },
  "benjamins-park-portsmouth-dominica": {
@@ -1550,6 +1639,15 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Wollongong",
    "map"
+  ]
+ },
+ "bohranwala-ground-faisalabad": {
+  "text": "Eight long bazaars meet at a clock tower in the middle of Faisalabad, laid out like the lines on a Union Jack. The town was still called Lyallpur when the Indian team played here in February 1955. No source shows where the Bohranwala ground was, so the pin is in the city centre, among the shops.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Faisalabad",
+   "https://en.wikipedia.org/wiki/Clock_Tower,_Faisalabad",
+   "map",
+   "aerial"
   ]
  },
  "boland-park-paarl": {
@@ -1730,11 +1828,36 @@
    "aerial"
   ]
  },
+ "centennial-park-marton": {
+  "text": "Trees and back gardens surround this small field near the middle of Marton, a farming town on the green plains of the Rangitikei. The people named it after Captain Cook's birthplace. The pin is on the likeliest field for the English visit of January 1930, a few steps from the main street.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marton,_New_Zealand",
+   "map",
+   "aerial"
+  ]
+ },
  "central-college-ground-bengaluru": {
   "text": "Red-roofed college buildings and old trees surround the open field that is most likely the one the tourists knew. It is in the heart of Bengaluru, with the Turf Club to the north and the green shade of Cubbon Park to the east. Students still have the use of it, for any game they like.",
   "sources": [
    "https://en.wikipedia.org/wiki/Central_College_Ground,_Bengaluru",
    "https://en.wikipedia.org/wiki/Bengaluru",
+   "map",
+   "aerial"
+  ]
+ },
+ "central-gymkhana-ground-indore": {
+  "text": "Busy streets, small shops and old trees surround this spot in the middle of Indore. No source shows where the Gymkhana's ground was, so the pin marks the city and not the field. The railway station is close by, and the old palace of the Holkars is about half a mile to the west.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Central_Gymkhana_Ground",
+   "https://en.wikipedia.org/wiki/Indore",
+   "map",
+   "aerial"
+  ]
+ },
+ "central-hindu-college-ground-varanasi": {
+  "text": "Closely built houses stand round this dry, sandy field, beside the school that Annie Besant founded at Varanasi in 1898. The Ganges is about a mile to the east, with the great temples along the bank. The pin is on the most likely field for the match of 1955, and it is a school field still.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Central_Hindu_Boys_School",
    "map",
    "aerial"
   ]
@@ -1751,11 +1874,29 @@
    "photo"
   ]
  },
+ "central-provinces-gymkhana-ground-nagpur": {
+  "text": "Civil Lines is the old official quarter of Nagpur, with wide roads, big trees and red-roofed bungalows set back in their gardens. The Gymkhana's ground was somewhere here, but no source shows the exact field, so the pin marks the area. The West Indians played one match on it in 1948.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nagpur",
+   "map",
+   "aerial"
+  ]
+ },
  "central-recreation-ground-hastings": {
-  "text": "Houses climbed the hillsides on nearly every side of this ground in the middle of Hastings, one row of windows above another. The castle ruins were on the hill to the east and the sea a few streets to the south. Cricket ended in 1989, and shoppers at Priory Meadow now walk on the wicket.",
+  "text": "Houses climbed the hillsides on nearly every side of this ground in the middle of Hastings, one row of windows above another. The castle ruins were on the hill to the east and the sea a few streets to the south. County cricket ended in 1989, and shoppers at Priory Meadow now walk on the wicket.",
   "sources": [
    "https://en.wikipedia.org/wiki/Central_Recreation_Ground",
    "map",
+   "photo"
+  ]
+ },
+ "chalkwell-park-westcliff": {
+  "text": "Flower gardens and tall trees go round the cricket field at Chalkwell Park, with a low white pavilion on the far side. The Thames Estuary is half a mile away, at the bottom of the long streets. Essex used to bring touring teams here, and the park has never been short of wooden benches.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chalkwell_Park",
+   "https://en.wikipedia.org/wiki/Westcliff-on-Sea",
+   "map",
+   "aerial",
    "photo"
   ]
  },
@@ -1767,6 +1908,15 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "chedwin-park-spanish-town": {
+  "text": "Green scrub lies across the road from this ground, on the western side of Spanish Town, and rows of small new houses have come up behind it. There is a second field next door. By 1970 people said that Chedwin Park had the finest pitch in Jamaica, and that has been enough to live on.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chedwin_Park",
+   "https://en.wikipedia.org/wiki/Spanish_Town",
+   "map",
+   "aerial"
   ]
  },
  "cheriton-road-folkestone": {
@@ -1855,6 +2005,16 @@
    "aerial"
   ]
  },
+ "clarence-park-weston-super-mare": {
+  "text": "Dark evergreens stand close round this ground at Weston-super-Mare, with a green wooden pavilion of 1882 underneath them. The beach is only a few hundred yards to the west. Rebecca Davies gave the park to the town in memory of her husband, and it is a kind way to be remembered.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clarence_Park,_Weston-super-Mare",
+   "https://en.wikipedia.org/wiki/Weston-super-Mare",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "cleethorpes-cricket-ground": {
   "text": "The sea front at Cleethorpes is only a few streets from this ground, with its pier, its wide sands and a little steam railway. Beyond that is the mouth of the Humber, brown and broad, with ships going in and out. Houses with neat back gardens stand all round the field, and sand gets into the pads.",
   "sources": [
@@ -1890,6 +2050,14 @@
    "aerial"
   ]
  },
+ "colin-maiden-park-auckland": {
+  "text": "Lines of dark trees divide the fields of this wide green park, in the eastern suburbs of Auckland. Maungarei, an old volcano 443 feet high, stands less than a mile to the south. The park has three cricket grounds, and the pin is on the main one, next to the pavilion, where the choice of game is wide.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Colin_Maiden_Park",
+   "map",
+   "aerial"
+  ]
+ },
  "college-ground-cheltenham": {
   "text": "A long building with a pair of pointed towers stands along one side of this field, and the other buildings of Cheltenham College gather at the same end. The edge of the Cotswolds is only a few miles off. County cricket comes in the school holidays, as it has since the 1870s.",
   "sources": [
@@ -1906,6 +2074,24 @@
    "https://en.wikipedia.org/wiki/Havelock_Park",
    "map",
    "aerial"
+  ]
+ },
+ "commerce-college-ground-ahmedabad": {
+  "text": "White houses and dark trees crowd round this dusty oval, among the college buildings on the western side of Ahmedabad. The Sabarmati River passes a little over a mile to the east, with the old city beyond it. The pin is on the most likely field, and five touring teams played here in the 1950s.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Commerce_College_Ground",
+   "map",
+   "aerial"
+  ]
+ },
+ "cooks-gardens-whanganui": {
+  "text": "A red running track goes round this green field in the photo, below a grass bank and a sky full of grey cloud. A clock tower strikes every quarter of an hour, and the Whanganui River is a third of a mile away. Peter Snell broke the world record for the mile here in January 1962.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cooks_Gardens",
+   "https://en.wikipedia.org/wiki/Whanganui",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "coolidge-cricket-ground-antigua": {
@@ -2086,6 +2272,25 @@
    "photo"
   ]
  },
+ "daly-college-ground-indore": {
+  "text": "Broad green fields lie side by side here behind thick trees, at a school founded for the sons of princes. A Maharaja of Indore gave Daly College its land, 118 acres of it, on the eastern side of the city. An English team played here in 1934, and nobody had to economise on the boundaries.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daly_College_Ground",
+   "https://en.wikipedia.org/wiki/Daly_College",
+   "map",
+   "aerial"
+  ]
+ },
+ "danescourt-wolverhampton": {
+  "text": "A white scoreboard with a pointed roof, like a small house, stands at the edge of this field under trees that turn bright orange in autumn. A golf course is just to the north. This is Tettenhall, on the ridge west of Wolverhampton, one of the few places in England with two village greens.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wolverhampton",
+   "https://en.wikipedia.org/wiki/Tettenhall",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "de-beers-stadium-kimberley": {
   "text": "This was the old cricket ground of Kimberley, the town that grew up around the diamond mines. Dry scrub begins just to the east, and most of the low hills on the skyline are heaps of earth from the mines. Griqualand West played here until 1973, and a brick-red running track circles the field now.",
   "sources": [
@@ -2140,6 +2345,15 @@
    "photo"
   ]
  },
+ "dhruve-pandove-stadium-patiala": {
+  "text": "Thick old trees surround this ground, which lies in the Baradari Garden at Patiala. A railway line passes just to the north, and the domes and walls of the old fort are a little over a mile away in the town. Cricket has been played here since 1926, and the shade has had plenty of time to grow.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dhruve_Pandove_Stadium",
+   "https://en.wikipedia.org/wiki/Patiala",
+   "map",
+   "aerial"
+  ]
+ },
  "diamond-oval-kimberley": {
   "text": "Red earth and low thorny scrub come up to the edge of the road beside this round green field. It is on the eastern side of Kimberley, with a quiet suburb on its other side and an old diamond mine about a mile away. On a hot afternoon every tree on the boundary has company.",
   "sources": [
@@ -2163,6 +2377,16 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Drummoyne_Oval",
    "https://en.wikipedia.org/wiki/Drummoyne",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "dy-patil-stadium-navi-mumbai": {
+  "text": "White roofs curve up like wings over the blue seats here, with no pillars to spoil the view. A highway passes the gate, and a green wooded ridge rises about a mile to the east. This is Navi Mumbai, the new city on the far side of the creek from the old one.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/DY_Patil_Stadium",
+   "https://en.wikipedia.org/wiki/DY_Patil_Stadium",
    "map",
    "aerial",
    "photo"
@@ -2213,6 +2437,14 @@
    "photo"
   ]
  },
+ "eden-park-outer-oval-auckland": {
+  "text": "The great white stands of Eden Park rise straight up from one side of this field, like a liner tied up next to a rowing boat. Neat streets of small houses lie on the other sides, with the railway just to the north. This whole piece of Auckland was a swamp once, fed by springs from under the lava.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eden_Park",
+   "map",
+   "aerial"
+  ]
+ },
  "edenside-carlisle": {
   "text": "The River Eden bends right round this ground at Carlisle, across the water from the castle. A half-timbered pavilion looks out over wide mown stripes, with thick green trees at its back. The Eden has come over the boundary many times, once several feet deep, and it always has the last word on the pitch.",
   "sources": [
@@ -2232,10 +2464,27 @@
    "aerial"
   ]
  },
+ "ems-stadium-kozhikode": {
+  "text": "Shops and offices press close round this big open stadium in the middle of Kozhikode, with coconut palms showing between the roofs. The Arabian Sea and its long beach are a mile away to the west. The West Indian cricketers called in once, in 1994, but the city is devoted to football.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kozhikode_Corporation_EMS_Stadium",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "endeavour-park-townsville": {
   "text": "Three round cricket fields are laid out side by side here, on flat ground a few miles inland from the sea at Townsville. Bare brown hills stand up to the south, and the Ross River winds past to the north. The pin is on the likeliest of the three, in more than eight hours of sunshine a day.",
   "sources": [
    "https://en.wikipedia.org/wiki/Townsville",
+   "map",
+   "aerial"
+  ]
+ },
+ "everest-cricket-club-ground-georgetown": {
+  "text": "Only a road and the sea wall divide this ground from the brown water of the Atlantic, at the top of Georgetown. It was a swamp until the Everest club took it on in 1928. Other sports fields lie on both sides, the National Park is just to the east, and there is room for everybody.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Everest_Cricket_Club_Ground",
    "map",
    "aerial"
   ]
@@ -2266,6 +2515,24 @@
    "photo"
   ]
  },
+ "field-view-wandsworth": {
+  "text": "Long red roofs make one side of this small ground at Wandsworth, beside a street that is still called Fieldview. The railway and the River Wandle are down the hill to the west, and Wandsworth Common begins to the east. The South Africans had one day here, in the middle of September 1924.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wandsworth",
+   "map",
+   "aerial"
+  ]
+ },
+ "fitzherbert-park-palmerston-north": {
+  "text": "Two big trees stand on the bank here in the photo, with a white fence and the turning autumn woods behind them. The Manawatu River is about a quarter of a mile to the south, beyond a long park full of gardens. The field has its pitches laid out in rows, enough to keep a whole town busy.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fitzherbert_Park",
+   "https://en.wikipedia.org/wiki/Palmerston_North",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "fitzroy-cricket-ground": {
   "text": "A long brick and timber grandstand of 1888 still looks out over this ground, from under the big old trees of Edinburgh Gardens. The narrow streets and terraced houses of Fitzroy begin just over the road, not two miles from the middle of Melbourne. The grass belongs to dogs, picnics and Saturday afternoons now.",
   "sources": [
@@ -2276,6 +2543,34 @@
    "photo"
   ]
  },
+ "fort-hare-alice": {
+  "text": "The little Tyhume River bends round this green oval on the campus of Fort Hare, where Nelson Mandela was once a student. Red-roofed houses and tall trees stand on the southern side, and Sandile's Kop is a mile and a half away. The pin is on the only oval to be seen from the air.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alice,_South_Africa",
+   "https://en.wikipedia.org/wiki/University_of_Fort_Hare",
+   "map",
+   "aerial"
+  ]
+ },
+ "frank-worrell-ground-kingston": {
+  "text": "A steep wooded slope and a face of pale rock rise beside this field, on the campus of the university at Mona. Beyond the slope are the foothills of the Blue Mountains, and Kingston lies the other way. The ground carries the name of Frank Worrell, which is a good start for any student.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sir_Frank_Worrell_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Kingston,_Jamaica",
+   "map",
+   "aerial"
+  ]
+ },
+ "fraser-park-timaru": {
+  "text": "Houses and gardens surround this old sports ground in the western part of Timaru, just over a mile from the sea. Athletics, rugby, trotting and cricket all shared it at one time, and the English team came in December 1929. It is a rugby stadium now, with a long white stand and grass banks round the rest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fraser_Park_(Timaru)",
+   "https://en.wikipedia.org/wiki/Timaru",
+   "https://en.wikipedia.org/wiki/Fraser_Park_(Timaru)",
+   "map",
+   "aerial"
+  ]
+ },
  "fremantle-oval": {
   "text": "The long limestone buildings of Fremantle's old convict prison are right behind this oval. Its guards were the first to use the field, as a parade ground. The harbour and the Indian Ocean are about half a mile the other way, down streets of old shops and pubs.",
   "sources": [
@@ -2283,6 +2578,15 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "gandhi-sports-complex-ground-amritsar": {
+  "text": "Packed houses come close to this round old ground at Amritsar, with a running track beside it. A few streets to the east are the trees of the Ram Bagh garden, with a maharaja's summer palace in the middle. The Golden Temple is about a mile and a quarter to the south.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gandhi_Sports_Complex_Ground",
+   "https://en.wikipedia.org/wiki/Amritsar",
+   "map",
+   "aerial"
   ]
  },
  "gardens-oval-benalla": {
@@ -2310,6 +2614,16 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "garrison-ground-jabalpur": {
+  "text": "Army roads and big trees surround this dry brown field at Jabalpur, with the tight streets of the bazaar just to the south. The Narmada River is about four miles away, and further down it cuts through a gorge of white marble. The West Indians played here in December 1958.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garrison_Ground",
+   "https://en.wikipedia.org/wiki/Jabalpur",
+   "https://en.wikipedia.org/wiki/Marble_Rocks",
+   "map",
+   "aerial"
   ]
  },
  "gateshead-international-stadium": {
@@ -2407,11 +2721,46 @@
    "aerial"
   ]
  },
+ "guru-nanak-college-ground-chennai": {
+  "text": "Thick green forest begins right behind this college ground, although it is well inside the city of Chennai. It is Guindy National Park, one of the smallest in India, with some two thousand spotted deer in it. A ball that goes over the northern fence is probably theirs to keep.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guru_Nanak_College_Ground",
+   "https://en.wikipedia.org/wiki/Chennai",
+   "https://en.wikipedia.org/wiki/Guindy_National_Park",
+   "map",
+   "aerial"
+  ]
+ },
+ "gymkhana-ground-secunderabad": {
+  "text": "Bare red earth lies all round this green oval, with a wide old parade ground on the other side of the road. Secunderabad began in 1806 as a town for soldiers, and still has plenty of room to march in. The lake called Hussain Sagar is more than a mile to the south-west.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gymkhana_Ground,_Secunderabad",
+   "https://en.wikipedia.org/wiki/Secunderabad",
+   "map",
+   "aerial"
+  ]
+ },
+ "hampshire-hogs-ground-warnford": {
+  "text": "Chalk downs rise on both sides of this field, in the upper valley of the River Meon. Hedges and single trees divide it from the farms, and Beacon Hill is not quite a mile to the west. Strong springs keep the river running through Warnford all summer, which suits the trout.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Warnford",
+   "map",
+   "aerial"
+  ]
+ },
  "hard-ings-road-keighley": {
   "text": "High moors stand on both sides of the valley at Keighley, where the River Worth comes down to join the Aire. This round field is in the flat bottom of it, among works and warehouses, with the town's rugby league ground against one side. Steam trains still go up the line to Haworth and the Brontë parsonage.",
   "sources": [
    "https://en.wikipedia.org/wiki/Keighley",
    "https://en.wikipedia.org/wiki/Cougar_Park",
+   "map",
+   "aerial"
+  ]
+ },
+ "harry-barker-reserve-gisborne": {
+  "text": "Houses stand all round this wide field at Gisborne, with their back gardens running down to the boundary. It was laid out where there had been a golf course, and there is room for six games of cricket at once. The Taruheru River passes a few hundred yards to the north, on its way to the harbour.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harry_Barker_Reserve",
    "map",
    "aerial"
   ]
@@ -2495,6 +2844,16 @@
    "photo"
   ]
  },
+ "hutt-recreation-ground-lower-hutt": {
+  "text": "Low sunlight lies across the grass in the photo, with a long old grandstand and tall trees on the far side. Steep hills shut in the Hutt Valley on both sides, and the river passes about a third of a mile to the west. During the First World War the council dug the ground up and grew potatoes on it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hutt_Recreation_Ground",
+   "https://en.wikipedia.org/wiki/Lower_Hutt",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "ian-healy-oval-brisbane": {
   "text": "A line of big dark trees stands along the eastern side of this field, which is the smaller neighbour of the Allan Border Field. There is a trotting track to the south, and the Brisbane River is not far beyond it. Queensland's cricketers have their nets here, and hard work is always pleasant to watch.",
   "sources": [
@@ -2516,6 +2875,65 @@
   "text": "A belt of trees shuts out most of west London from this wide field, where the Indian Gymkhana club has welcomed touring sides since the 1930s. The Great West Road runs just to the north, with Osterley House and its park beyond it. In a dry August the grass turns the colour of straw.",
   "sources": [
    "https://en.wikipedia.org/wiki/Osterley",
+   "map",
+   "aerial"
+  ]
+ },
+ "indira-gandhi-stadium-solapur": {
+  "text": "The dark walls of an old fort and a wide green lake lie right beside this ground, in the middle of Solapur. The Siddheshwar Temple stands on an island in the water, a few hundred yards from the boundary. Solapur is a cotton town, famous for its blankets, and nobody needs one at the cricket.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Indira_Gandhi_Stadium_(Solapur)",
+   "https://en.wikipedia.org/wiki/Solapur",
+   "map",
+   "aerial"
+  ]
+ },
+ "indira-gandhi-stadium-vijayawada": {
+  "text": "The earth inside this round stadium is a deep orange, and the crowded roofs of Vijayawada go on behind it into the distance. The Krishna River is less than a mile to the south-west, and there are ancient cave temples in the rocky hill to the north-east. In January 2025 it was full of books, for the city's book festival.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vijayawada",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "indira-priyadarshini-stadium-visakhapatnam": {
+  "text": "Railway sidings and the yards of a big port lie just to the west of this square stadium at Visakhapatnam. On the other side are packed old streets, with the Bay of Bengal about a mile beyond them. The internationals have gone to a newer ground, and from the air this one is all bare brown earth.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Indira_Priyadarshini_Stadium",
+   "https://en.wikipedia.org/wiki/Visakhapatnam",
+   "map",
+   "aerial"
+  ]
+ },
+ "islamabad-club-cricket-oval-islamabad": {
+  "text": "Woods, a stream and a golf course surround this green oval, in the broad parkland in the middle of Islamabad. The Margalla Hills rise in a long line about five miles to the north-west, and Rawal Lake is less than two miles to the east. The city was planned on paper in the 1960s, with plenty of green in it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Islamabad",
+   "map",
+   "aerial"
+  ]
+ },
+ "ivydene-worcester-park": {
+  "text": "Suburban streets surround this green field at Worcester Park, a few steps from the railway station. No source says exactly where the Ivydene ground was, so the pin is on the likeliest one, in Green Lane. New Zealand teams came here five times between 1931 and 1986, usually to play their own countrymen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Worcester_Park",
+   "map",
+   "aerial"
+  ]
+ },
+ "jadavpur-university-ground-kolkata": {
+  "text": "Green trees and college buildings surround this field, on the Salt Lake side of Kolkata. A railway on stilts passes the eastern edge, with a station under a long purple roof. Beyond that are wide flat wetlands, and the middle of the old city is about four miles the other way.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jadavpur_University_Ground",
+   "map",
+   "aerial"
+  ]
+ },
+ "jahanzeb-polo-ground-multan": {
+  "text": "Rows of trees and low army buildings surround this wide, dusty field on the western side of Multan. The city is very old and one of the hottest in Pakistan, with its fort and domed shrines about two miles to the east. The pin is on the most likely field, large enough for polo and generous for cricket.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Multan",
    "map",
    "aerial"
   ]
@@ -2544,6 +2962,25 @@
    "https://en.wikipedia.org/wiki/Montego_Bay",
    "map",
    "aerial"
+  ]
+ },
+ "jawaharlal-nehru-stadium-kochi": {
+  "text": "Red, yellow, green and blue seats rise in a huge ring here, like the inside of a paint box. Outside are the red roofs and coconut palms of Kochi, with the backwaters less than two miles to the west. Touring cricketers came in the 1990s, and these days the place belongs mostly to football.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium_(Kochi)",
+   "https://en.wikipedia.org/wiki/Kochi",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "jawaharlal-nehru-stadium-new-delhi": {
+  "text": "A white roof goes round this stadium in folds, like the petals of a paper flower, over blue seats and a red running track. It was built for the Asian Games of 1982, among the wide green streets south of the middle of New Delhi. Cricket borrowed it once or twice in the 1980s, and gave it back.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium,_Delhi",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "jubilee-oval-northam": {
@@ -2580,10 +3017,29 @@
    "aerial"
   ]
  },
+ "karachi-gymkhana-ground-karachi": {
+  "text": "This neat green circle lies in the old centre of Karachi, between big trees, hotels and dusty public gardens. The Gymkhana began in 1886, and its long red-roofed buildings stand at one side of the field. The harbour is about a mile and a half away, and a sea breeze is always worth something in this city.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karachi_Gymkhana",
+   "https://en.wikipedia.org/wiki/Karachi_Gymkhana",
+   "map",
+   "aerial"
+  ]
+ },
  "karen-rolton-oval-adelaide": {
   "text": "The belt of parkland that goes right round the middle of Adelaide has this ground in its western corner. Gum trees stand about the edges, and in the late afternoon the light comes in low and gold across a very wide green field. Offices are only over the road, a short step from the last hour's play.",
   "sources": [
    "https://en.wikipedia.org/wiki/Karen_Rolton_Oval",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "keenan-stadium-jamshedpur": {
+  "text": "White rails and a long white pavilion go round this green field at Jamshedpur, the town that Tata built for its steelworks. The works are less than a mile to the south, and the lake and lawns of Jubilee Park are nearer still. The ground belongs to the company, like a good deal else in the town.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Keenan_Stadium",
+   "https://en.wikipedia.org/wiki/Jamshedpur",
    "map",
    "aerial",
    "photo"
@@ -2603,6 +3059,16 @@
    "https://en.wikipedia.org/wiki/Berkhamsted",
    "map",
    "aerial"
+  ]
+ },
+ "krl-stadium-rawalpindi": {
+  "text": "A white pavilion with three open balconies and a blue wall in front looks over this green field, on the eastern side of Rawalpindi. The old airport is just beyond the trees, and close-packed houses begin on the other side. The balconies are plain and airy, and there is no better seat on a warm day.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shoaib_Akhtar_Cricket_Stadium",
+   "https://en.wikipedia.org/wiki/Rawalpindi",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "latrobe-recreation-ground": {
@@ -2653,6 +3119,15 @@
   "text": "The Swan River bends round two sides of Lilac Hill, behind a belt of gum trees, with the old streets of Guildford on the far bank. There are no big stands, only grass, shade and a low fence. People bring umbrellas, small tents and folding chairs, and choose their tree early.",
   "sources": [
    "https://en.wikipedia.org/wiki/Lilac_Hill_Park",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "lincoln-green-canterbury": {
+  "text": "A long belt of dark trees stands at the edge of this wide green field, on the flat Canterbury farmland outside Christchurch. It belongs to Lincoln University, where people have come to study farming since the 1870s. In the photo a pair of rugby posts waits at one end, and the cricket has the grass for the present.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lincoln,_New_Zealand",
    "map",
    "aerial",
    "photo"
@@ -2731,10 +3206,53 @@
    "photo"
   ]
  },
+ "madan-mohan-malaviya-stadium-prayagraj": {
+  "text": "Coloured flags fly over a mown green field here, in the middle of a large park with rows of young trees in red earth. It was called Alfred Park when the West Indians came in 1949. The Ganges and the Yamuna meet about three miles to the south-east, and most travellers to Prayagraj have come for that.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Madan_Mohan_Malaviya_Stadium",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "madhavrao-scindia-ground-rajkot": {
+  "text": "Rajkot's old racecourse is now a big public park, and this round field lies in the middle of it. Gardens and a small funfair are on one side, and a running track and a swimming pool on the others. Closely packed streets begin at the ring road, and there is no horse to be seen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Madhavrao_Scindia_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Rajkot",
+   "map",
+   "aerial"
+  ]
+ },
  "magdalen-ground-oxford": {
   "text": "Undergraduates walked a mile and a half from their colleges to play here, over Magdalen Bridge and out to the edge of Cowley Marsh. They did it from 1829, and not without complaint. Long terraces have taken the place of the field, but Cricket Road is still on the map a few streets away.",
   "sources": [
    "https://en.wikipedia.org/wiki/Oxford",
+   "map",
+   "aerial"
+  ]
+ },
+ "maharaja-college-ground-jaipur": {
+  "text": "This brown field lies beside the Ram Niwas Garden, a little way outside the walls of old Jaipur. The Albert Hall, a museum with rows of little domes, is only a few hundred yards to the east. The pin is on the most likely field for the match of 1961, much the plainest thing in the neighbourhood.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaipur",
+   "https://en.wikipedia.org/wiki/Albert_Hall_Museum",
+   "map",
+   "aerial"
+  ]
+ },
+ "maharaja-pratapsingh-gymkhana-ground-vadodara": {
+  "text": "This is the old polo ground of Baroda, a long dusty field with tightly packed white houses down one side. The huge palace of the Gaekwads stands in its own park less than half a mile to the west. The West Indians played here in 1948, and the horses have a better claim to it than anyone.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lakshmi_Vilas_Palace,_Vadodara",
+   "map",
+   "aerial"
+  ]
+ },
+ "maharajas-college-ground-mysore": {
+  "text": "Rows of trees divide these wide playing fields at Mysore, where the earth is a deep burnt orange. The Maharaja's palace is a mile to the east, and Kukkarahalli Lake, with its path and stone benches, is a little nearer on the other side. The pin is on the likeliest field for the English game of 1934.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kukkarahalli_Lake",
    "map",
    "aerial"
   ]
@@ -2773,6 +3291,25 @@
    "https://en.wikipedia.org/wiki/Bexhill-on-Sea",
    "map",
    "aerial"
+  ]
+ },
+ "maulana-azad-stadium-jammu": {
+  "text": "The broad, sandy Tawi River passes a few hundred yards south of this ground, on its way out of the hills. Red, blue and green seats go round a dry field, with trees and colleges behind. Jammu is where the Himalayas begin, and in 1988 the rain washed out a one-day international here without a ball bowled.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maulana_Azad_Stadium",
+   "https://en.wikipedia.org/wiki/Jammu",
+   "map",
+   "aerial"
+  ]
+ },
+ "mayo-college-ground-ajmer": {
+  "text": "White turrets, little domes and a clock tower rise over Mayo College, the school built at Ajmer for the sons of princes. The Aravalli Hills stand round the town, and one steep bare slope is close by. The pin is on the likeliest of the school's fields, a green square among trees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ajmer",
+   "https://en.wikipedia.org/wiki/Mayo_College",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "mcdonald-park-mount-gambier": {
@@ -2878,11 +3415,28 @@
    "aerial"
   ]
  },
+ "mill-cricket-ground-bedford": {
+  "text": "Dark bush covers the hill behind this small brown field, on the very edge of the town of Bedford. There is a small hut beside it, and the Winterberg mountains go up to the north. Bedford is known for its sweet grass and its gardens, and Bangladesh came to play here in October 2002.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bedford,_South_Africa",
+   "map",
+   "aerial"
+  ]
+ },
  "mindoo-phillip-park-castries": {
   "text": "Small houses climb the green hills on every side of this field, so that it seems to sit at the bottom of a bowl. The harbour of Castries is under twenty minutes' walk to the north-west. The ground is named after one of St Lucia's best cricketers, and the verandas above make a very fair grandstand.",
   "sources": [
    "https://en.wikipedia.org/wiki/Mindoo_Phillip_Park",
    "https://en.wikipedia.org/wiki/Castries",
+   "map",
+   "aerial"
+  ]
+ },
+ "molyneux-park-alexandra": {
+  "text": "A ring of trees shelters this oval at Alexandra, and the watered grass is very green against the dry brown country round it. Bare rocky hills lie beyond the town, and the Clutha River is about a mile to the south-west. Summers are hot here, good for apricots and not bad for cricket.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Molyneux_Park",
+   "https://en.wikipedia.org/wiki/Alexandra",
    "map",
    "aerial"
   ]
@@ -2905,6 +3459,31 @@
    "photo"
   ]
  },
+ "motera-b-ground-ahmedabad": {
+  "text": "This small round field lies right beside the high white wall of the largest cricket stadium in the world. The Sabarmati River is about half a mile away across sandy ground. England played a practice match here in 2012, when the stadium next door was an older and smaller one.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Narendra_Modi_Stadium",
+   "map",
+   "aerial"
+  ]
+ },
+ "moti-bagh-stadium-vadodara": {
+  "text": "Woods surround this ground on every side, although it is in the middle of Vadodara. It lies in the park of the Lakshmi Vilas Palace, which is a third of a mile to the north, with a golf course between. The Gaekwads who ruled here were fond of cricket, and had only to stroll down the garden.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moti_Bagh_Stadium",
+   "https://en.wikipedia.org/wiki/Lakshmi_Vilas_Palace,_Vadodara",
+   "map",
+   "aerial"
+  ]
+ },
+ "municipal-gardens-ground-hyderabad": {
+  "text": "Old trees and wide lawns fill Rani Bagh, the city garden of Hyderabad in Sindh, laid out in 1861. It has more than three thousand trees, a boating lake and a zoo. It is the most likely place for the Indian match of 1955, though no scorecard says what the animals made of it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rani_Bagh,_Hyderabad",
+   "map",
+   "aerial"
+  ]
+ },
  "murgon-showground": {
   "text": "A wooden pavilion with a deep upstairs verandah stood at this ground in the 1930s, built like a country hotel. Murgon is a small Queensland town with peanuts, dairy cows and vines in the fields about it, and low wooded hills to the south. The oval is a green patch in a dry brown showground.",
   "sources": [
@@ -2919,6 +3498,15 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Mutare_Sports_Club",
    "https://en.wikipedia.org/wiki/Mutare",
+   "map",
+   "aerial"
+  ]
+ },
+ "nahar-singh-stadium-faridabad": {
+  "text": "A ring of pale concrete steps stands among trees here, with a golf course on one side and a rose garden on the other. Faridabad is a factory city just south of Delhi, and this is its green middle. Repairs began in 2019, and from the air there is still a good deal of weeding to do.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nahar_Singh_Stadium",
+   "https://en.wikipedia.org/wiki/Faridabad",
    "map",
    "aerial"
   ]
@@ -2947,6 +3535,49 @@
    "aerial"
   ]
  },
+ "national-bank-sports-complex-karachi": {
+  "text": "A long strip of gardens divides this spot from the wide green water of the harbour at Clifton, in the south of Karachi. The field on the pin is bare orange earth, with blocks of flats on two sides and a canal on a third. It is the likeliest place for the bank's ground, about a mile from the open sea.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Bank_of_Pakistan_Sports_Complex",
+   "map",
+   "aerial"
+  ]
+ },
+ "nda-ground-dehra-dun": {
+  "text": "Trees and parade grounds surround this field, inside the military academy on the western side of Dehra Dun. Dark forest lies to the south and the first green hills to the north, with Mussoorie on the ridge above. This is the academy's ground today, and the game of 1951 may have been on another.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dehradun",
+   "map",
+   "aerial"
+  ]
+ },
+ "nda-ground-khadakvasla": {
+  "text": "Dry hills covered in scrub rise round the playing fields of the National Defence Academy, south-west of Pune. Khadakwasla Lake is a mile or more to the south, and an old fort sits on a high hill beyond it. The pin is on the likeliest field, and the West Indians came out here to play in 1958.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Defence_Academy_(India)",
+   "map",
+   "aerial"
+  ]
+ },
+ "nehru-stadium-guwahati": {
+  "text": "Green hills show over the rooftops beyond the long curved stand here, in the middle of Guwahati. The railway runs just to the north, and the Brahmaputra is more than a mile away on the same side. Football and cricket have shared the field since 1962, and the worn grass in the photo shows it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nehru_Stadium,_Guwahati",
+   "https://en.wikipedia.org/wiki/Guwahati",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "nehru-stadium-indore": {
+  "text": "A curved white stand goes most of the way round this dry, sandy field, beside a main road in Indore. Trees and quiet old bungalows begin on the other side. A statue of C. K. Nayudu, the city's own great cricketer, stands outside the main entrance and sees everybody in.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nehru_Stadium,_Indore",
+   "https://en.wikipedia.org/wiki/Nehru_Stadium,_Indore",
+   "map",
+   "aerial"
+  ]
+ },
  "nehru-stadium-pune": {
   "text": "The gardens of Sarasbaug, with their small temple among the trees, are across the road from this old city ground in Pune. Parvati Hill, which has temples of its own on the top, is well under a mile to the south-west. The two together make a good reason to arrive early.",
   "sources": [
@@ -2957,6 +3588,15 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "nelson-park-napier": {
+  "text": "Rows of small houses stand round this great oval of grass at Napier, half a mile from the shore of Hawke's Bay. The land was lagoon and swamp until 1908. After the earthquake of 1931 there were 500 tents on it, for people who had lost their homes, and it has had only cricketers to look after since.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nelson_Park,_Napier",
+   "https://en.wikipedia.org/wiki/Napier,_New_Zealand",
+   "map",
+   "aerial"
   ]
  },
  "new-college-ground-oxford": {
@@ -3052,6 +3692,15 @@
    "photo"
   ]
  },
+ "nsca-ground-jorhat": {
+  "text": "Sujit Mukherjee, who came with the Bihar team in 1954, called this ground in Assam \"a winsomely green oval surrounded by grass banks and large leafy trees\". It lies in the middle of Jorhat, a town among tea gardens. Mist lay on the field until nearly nine in the morning, and the day's cricket began at half past.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/National_Sports_Council_of_Assam_Ground",
+   "https://en.wikipedia.org/wiki/Jorhat",
+   "map",
+   "aerial"
+  ]
+ },
  "ntca-ground-launceston": {
   "text": "Large old trees stand round this ground on the low, flat side of Launceston, near the North Esk River, with hills beyond the rooftops. It was a racecourse before 1841 and then the home of the town's cricket club. A grassy bank makes it an easy place to spend a day.",
   "sources": [
@@ -3125,11 +3774,49 @@
    "aerial"
   ]
  },
+ "orleton-park-wellington": {
+  "text": "Big old oaks stand about this bright green field at the edge of Wellington, as they do in a country park. The long back of the Wrekin, 1,335 feet high, rises two miles to the south. Cricket has been played here since 1891, and the low brick pavilion has not tried to compete with the hill.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Orleton_Park",
+   "https://en.wikipedia.org/wiki/Wellington,_Shropshire",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "osborne-avenue-jesmond": {
   "text": "Great broad trees fill the skyline here, growing in the old cemetery that borders the ground on two sides. Long Victorian terraces line the third, in a leafy suburb a mile or so from the middle of Newcastle. The deep wooded valley of Jesmond Dene is a short walk away, for anyone out early.",
   "sources": [
    "https://en.wikipedia.org/wiki/Osborne_Avenue",
    "https://en.wikipedia.org/wiki/Jesmond",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "owen-delany-park-taupo": {
+  "text": "Grass banks go round this oval on the edge of Taupo, with open fields and a golf course outside. The great lake is a little over two miles to the south-west, and Mount Tauhara, an old volcano of 3,570 feet, rises on the other side. Owen Delany, who worked for years to get it built, came to its first international.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Owen_Delany_Park",
+   "https://en.wikipedia.org/wiki/Taupō",
+   "map",
+   "aerial"
+  ]
+ },
+ "palam-a-stadium-delhi": {
+  "text": "Thick trees and open fields surround this spot, inside the Air Force station at Palam in the west of Delhi. A railway line runs past, with packed streets just beyond it. No source gives the ground's exact place, and the runways of the main airport are only a mile or two to the south.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palam_A_Stadium",
+   "https://en.wikipedia.org/wiki/Delhi",
+   "map",
+   "aerial"
+  ]
+ },
+ "palmerston-north-showgrounds": {
+  "text": "The photo of 1951 shows an oval track with one long white stand, and low sheds round it for the animals at the show. Neat streets of small houses begin at the fence. The source says only Sportsground, so the pin is on the old showgrounds of Palmerston North, where the speedway now goes round and round.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arena_Manawatu",
+   "https://en.wikipedia.org/wiki/Palmerston_North",
    "map",
    "aerial",
    "photo"
@@ -3199,10 +3886,45 @@
    "photo"
   ]
  },
+ "pithwala-stadium-surat": {
+  "text": "This bright green circle lies in the middle of dry scrub, ten miles outside Surat, near the mouth of the Tapti River. The water is less than half a mile to the south, and the beach at Dumas is a little further off. The West Indians came out here for one match in 1988.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pithwala_Stadium",
+   "https://en.wikipedia.org/wiki/Surat",
+   "map",
+   "aerial"
+  ]
+ },
+ "playground-whitehaven": {
+  "text": "An old postcard shows this field from the hill above, down in the valley with the railway, the terraces and bare slopes all about it. Whitehaven sent its coal to sea from a harbour half a mile to the north. The Australians came in September 1921, and big shops and car parks fill the valley floor today.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Whitehaven",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "police-recreation-ground-st-johns": {
   "text": "A calm blue-green bay with a few boats in it is only a few hundred yards from this field. The pin is on the one sports field in this western part of St John's, which is the most likely place. Small houses with bright tin roofs are packed round it, well within range of a big hit.",
   "sources": [
    "https://en.wikipedia.org/wiki/St._John's,_Antigua_and_Barbuda",
+   "map",
+   "aerial"
+  ]
+ },
+ "police-sports-ground-kirkee": {
+  "text": "Khadki is an old army town on the edge of Pune, with barracks and big trees, and the Mula River bends round three sides of it. The English still called it Kirkee in 1961, when they played a match on the police ground. No source shows the exact field, so the pin marks the area.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khadki",
+   "map",
+   "aerial"
+  ]
+ },
+ "poona-club-ground-pune": {
+  "text": "Big trees and old bungalows with red roofs surround this smooth green field, in the quieter part of Pune. The railway station is only half a mile away, though nothing here suggests it. In December 1948 B. B. Nimbalkar was 443 not out here at lunch, and the other side gave the match up and went home.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pune_Club_Ground",
+   "https://en.wikipedia.org/wiki/B._B._Nimbalkar",
    "map",
    "aerial"
   ]
@@ -3280,6 +4002,16 @@
    "photo"
   ]
  },
+ "progress-park-st-andrews-grenada": {
+  "text": "Thick green trees close round this oval, in the hills just inland from Grenville on the eastern side of Grenada. Small houses with red roofs show among the leaves, and the sea is about a mile away. Saturday is market day in the town, so cricket on that day has some competition.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Progress_Park",
+   "https://en.wikipedia.org/wiki/Grenville,_Grenada",
+   "https://en.wikipedia.org/wiki/Grenville,_Grenada",
+   "map",
+   "aerial"
+  ]
+ },
  "pukekura-park-new-plymouth": {
   "text": "Steep terraces are cut into the banks on three sides of this small field, with dark trees thick above them. Errol Holmes, who brought an MCC side here in January 1936, wrote of hydrangeas in the park almost as big as houses. Away to the south he saw Mount Egmont, now called Taranaki, \"snow-capped, serene and splendidly aloof\".",
   "sources": [
@@ -3288,6 +4020,14 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "punjab-university-ground-lahore": {
+  "text": "Busy roads and a raised railway pass close to this long green field, in the old university quarter of Lahore. The Mughal gateway called Chauburji is half a mile to the south, and the great mosque and fort are about two miles to the north. The pin is on the most likely field for the Indian match of 1955.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lahore",
+   "map",
+   "aerial"
   ]
  },
  "punt-road-oval": {
@@ -3299,6 +4039,24 @@
    "photo"
   ]
  },
+ "pvg-raju-complex-vizianagaram": {
+  "text": "Red earth, small fields and dark trees surround this smart green circle, a few miles south of Vizianagaram. An engineering college is just down the road. The ground opened in 2013 as part of a cricket academy, with lodgings for the players, and the countryside gives them few excuses to be out late.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dr_PVG_Raju_ACA_Sports_Complex",
+   "https://en.wikipedia.org/wiki/Vizianagaram",
+   "map",
+   "aerial"
+  ]
+ },
+ "quaid-e-azam-stadium-sahiwal": {
+  "text": "This round field lies in a large oval of gardens and sports grounds in the middle of Sahiwal, on the flat farmland of the Punjab. A wide canal and the railway pass less than half a mile to the south. The pin is on the likeliest field, next door to an older stadium with proper terraces.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Quaid-e-Azam_Stadium",
+   "https://en.wikipedia.org/wiki/Sahiwal",
+   "map",
+   "aerial"
+  ]
+ },
  "queen-elizabeth-oval-bendigo": {
   "text": "A long red-roofed grandstand of brick and cream-painted timber faces this oval on the edge of Rosalind Park. Bendigo was built on gold, and bushland still comes close to the city on almost every side. In the dry heat of summer, a seat under that long roof is worth having.",
   "sources": [
@@ -3306,6 +4064,15 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "queen-elizabeth-park-masterton": {
+  "text": "Thick old trees go right round this small oval in the park at Masterton, with a lake just behind them. The Waipoua River is a quarter of a mile to the east, and the first shops are across the road. The park also has a miniature railway, so not every visitor has come for the cricket.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queen_Elizabeth_Park,_Masterton",
+   "https://en.wikipedia.org/wiki/Masterton",
+   "map",
+   "aerial"
   ]
  },
  "queens-college-ground-cambridge": {
@@ -3326,6 +4093,25 @@
    "photo"
   ]
  },
+ "queens-park-invercargill": {
+  "text": "Tall dark trees shelter this deep green field on every side, in the great park in the middle of Invercargill. The park was in the plans when the town was founded in 1856, and has avenues, gardens and a golf course. The rain is generous down here, and in 2021 the drains finally admitted defeat.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queens_Park,_Invercargill",
+   "https://en.wikipedia.org/wiki/Invercargill",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "queenstown-events-centre-queenstown": {
+  "text": "The Remarkables rise like a wall to the south-east of this ground, more than 7,000 feet high, and Lake Wakatipu is only half a mile the other way. The airport is right beside it, so aeroplanes come in low between the mountains. A batsman here has a good many excuses for looking up.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queenstown_Events_Centre",
+   "https://en.wikipedia.org/wiki/Queenstown,_New_Zealand",
+   "map",
+   "aerial"
+  ]
+ },
  "racecourse-durham": {
   "text": "The River Wear curls round this long green meadow on its way to the foot of Durham Cathedral, less than half a mile off. Thick woods climb the far bank, and a red-roofed pavilion stands by the boundary. People have come here for sport since 1733, and lectures have been missed for it ever since there were lectures.",
   "sources": [
@@ -3341,6 +4127,14 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Northampton",
    "https://en.wikipedia.org/wiki/The_Racecourse,_Northampton",
+   "map",
+   "aerial"
+  ]
+ },
+ "rajkumar-college-ground-rajkot": {
+  "text": "The princes of Kathiawar founded Rajkumar College in 1868 for the education of their sons. Its long buildings stand round courtyards and gardens, with this green field to the south and the crowded streets of Rajkot outside the wall. The pin is on the most likely field for the English visit of 1933.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rajkumar_College,_Rajkot",
    "map",
    "aerial"
   ]
@@ -3416,6 +4210,14 @@
    "aerial"
   ]
  },
+ "reliance-stadium-vadodara": {
+  "text": "Dense dark trees come close to this striped green field, in the private township of a petrochemicals company outside Vadodara. A running track lies beside it, and a busy road is just beyond the wall. The company planted well, and from the air the ground looks like a clearing in a forest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reliance_Stadium",
+   "map",
+   "aerial"
+  ]
+ },
  "renmark-oval": {
   "text": "Roses, vineyards and orange groves grow round Renmark, on dry land made green by the Murray River. The river winds about below the town in huge loops, with lagoons and islands between them. This oval is at the back of the town, where the red earth starts again, and the wine is never far away.",
   "sources": [
@@ -3469,6 +4271,16 @@
    "aerial"
   ]
  },
+ "roop-singh-stadium-gwalior": {
+  "text": "A white stand with bright red and orange seats faces this field, among the trees and bungalows of Gwalior. The great fort stands on its long hill, a mile and a half to the north-west. The ground was made for hockey and is named after a hockey player, although one pavilion belongs to Sachin Tendulkar.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gwalior",
+   "https://en.wikipedia.org/wiki/Captain_Roop_Singh_Stadium",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "ropery-lane-chester-le-street": {
   "text": "Lumley Castle looks down from its hill over the roofs beside this ground, square and grey, as it has since 1389. A tall net runs along one side to save the parked cars. Durham's big modern ground is only half a mile away by the River Wear, but this one is nearer the shops.",
   "sources": [
@@ -3482,6 +4294,14 @@
   "text": "Fields and a wooded hill lie at the top end of Gainsborough, under a mile up from the River Trent. The ground belonged to Rose Brothers, a firm in the town, and it is not known exactly where it was, so the pin is on the most likely place. New houses are going up there now.",
   "sources": [
    "https://en.wikipedia.org/wiki/Gainsborough,_Lincolnshire",
+   "map",
+   "aerial"
+  ]
+ },
+ "rose-hall-canje": {
+  "text": "White cloud lies over half this ground in the picture from the air, and red-roofed houses show round the edges of it. Rose Hall is on the flat green coast of Guyana, with the Canje River half a mile to the west. The old port of New Amsterdam, on the wide Berbice River, is about two miles away.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Amsterdam,_Guyana",
    "map",
    "aerial"
   ]
@@ -3524,11 +4344,28 @@
    "photo"
   ]
  },
+ "sakariya-ground-modasa": {
+  "text": "The match list gives only the name Sakariya for this game of 1994, most likely a village in the dry farmland outside Modasa. The exact field is not known, so the pin shows the town, where bare orange earth and shady trees lie between the streets. The Mazum River passes to the north, and its reservoir lies a few miles upstream.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Modasa",
+   "map",
+   "aerial"
+  ]
+ },
  "sale-oval-sale": {
   "text": "An avenue of trees shades one side of this oval, on the plains of eastern Victoria. Sale once hoped to be a port, and dug a canal to the rivers and lakes that lead to the sea. The ships never came in any number, but a lake with a path round it is a few streets away.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sale,_Victoria",
    "https://en.wikipedia.org/wiki/Sale,_Victoria",
+   "map",
+   "aerial"
+  ]
+ },
+ "salem-oval-montserrat": {
+  "text": "Wooded hills rise behind this small field at Salem, on the green western side of Montserrat. It was made to replace the ground that the volcano had destroyed, and finished in 2000. When the South Africans came in April 2001, about half the people on the island were said to have come to watch.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salem_Oval",
+   "https://en.wikipedia.org/wiki/Salem,_Montserrat",
    "map",
    "aerial"
   ]
@@ -3551,6 +4388,33 @@
    "aerial"
   ]
  },
+ "sandwell-park-west-bromwich": {
+  "text": "A half-timbered pavilion with a red roof looks across this ground at West Bromwich, over a white rail and past a row of dark cypresses. A golf course and the wide green Sandwell Valley begin on the northern side. The motorway is just to the west, and is best left behind the batsman.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_Bromwich",
+   "https://en.wikipedia.org/wiki/Sandwell_Valley",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "sardar-vallabhbhai-patel-stadium-ahmedabad": {
+  "text": "Great folded shapes of bare concrete lean outwards all round this ground, sharp against a blue sky. The railway runs along the eastern side, and the Sabarmati River is about half a mile away. The money ran out before the roof went right round, so most people have always sat in the sun.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel_Stadium,_Navrangpura",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "sargodha-cricket-stadium": {
+  "text": "A park full of trees, with a pond and winding paths, surrounds this plain field near the middle of Sargodha. Straight streets of flat-roofed houses begin outside the gates, and the rocky Kirana Hills rise from the plain some nine miles to the south. The pin is on the most likely field for the match of 1990.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sargodha",
+   "map",
+   "aerial"
+  ]
+ },
  "savile-ground-dewsbury": {
   "text": "A row of dark stone mill sheds and one tall chimney make the skyline here, over a wide stretch of bright grass in a loop of the River Calder. Dewsbury was a wool town, and the field is not far from its old minster. It is a park now, but the big oval still shows.",
   "sources": [
@@ -3564,6 +4428,16 @@
   "text": "A brick pavilion with a little dome at each corner stands beside this ground at Castleford, like a bandstand that has done well. A white rail runs right round the field, and beyond it are rows of terraced houses. The rivers Aire and Calder meet a mile or so away, and a touring side came in 2000.",
   "sources": [
    "https://en.wikipedia.org/wiki/Castleford",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "saxton-oval-nelson": {
+  "text": "A white fence goes right round this oval, with grass banks outside it and far blue hills under a very wide sky. The mudflats and islands of the Waimea Inlet are less than half a mile to the north-west, and higher hills rise behind. Nelson is a sunny town, and has built its ground to suit.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saxton_Oval",
+   "https://en.wikipedia.org/wiki/Nelson,_New_Zealand",
    "map",
    "aerial",
    "photo"
@@ -3603,6 +4477,15 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "shivaji-stadium-kolhapur": {
+  "text": "Bare orange earth shows through the grass here, in the middle of Kolhapur, with packed houses on every side. There is a football ground next door, and Rankala Lake is about a mile to the west. The city is better known for wrestling, and has the largest wrestling arena in India to prove it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shri_Chhatrapati_Shivaji_Stadium",
+   "https://en.wikipedia.org/wiki/Kolhapur",
+   "map",
+   "aerial"
   ]
  },
  "showground-moss-vale": {
@@ -3655,6 +4538,15 @@
    "aerial"
   ]
  },
+ "smallbone-park-rotorua": {
+  "text": "Tall trees and a golf course surround this neat round field, on the southern side of Rotorua. Lake Rotorua fills an old volcano about two miles to the north. The country round the town is full of hot springs and steam, and people here are quite used to the ground doing something unexpected.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Smallbone_Park",
+   "https://en.wikipedia.org/wiki/Rotorua",
+   "map",
+   "aerial"
+  ]
+ },
  "sonning-lane-reading": {
   "text": "Sonning is a mile or so up the lane from here, which Jerome K. Jerome called the most fairy-like little nook on the whole river. The ground itself is a wide dry field with lines of trees along the lane and the Bath Road. The West Indies had a day here in July 1995.",
   "sources": [
@@ -3680,6 +4572,14 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "st-anns-bay-sports-club": {
+  "text": "St Ann's Bay is a small town of coloured roofs and leafy yards, between green hills and the Caribbean. The sports club's field cannot be picked out any longer, so the pin shows the town. The Australians played here in February 1965, in the place where Marcus Garvey was born.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Ann's_Bay,_Jamaica",
+   "map",
+   "aerial"
   ]
  },
  "st-anns-ground-barnes": {
@@ -3772,6 +4672,23 @@
    "photo"
   ]
  },
+ "sturge-park-plymouth-montserrat": {
+  "text": "Nothing is left to see of this ground, which the Soufrière Hills volcano destroyed in 1997. Low green scrub has grown over it, among the empty shells of houses, with a dark beach a few hundred yards away. Joseph Sturge's family gave the field, and being Quakers would have no drink sold on it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sturge_Park",
+   "https://en.wikipedia.org/wiki/Plymouth,_Montserrat",
+   "map",
+   "aerial"
+  ]
+ },
+ "sukkur-stadium-sukkur": {
+  "text": "Thousands of flat brown roofs crowd round this open patch of bare earth, on a low hill at Sukkur. The Indus passes a little over a mile to the south, where a great barrage feeds the canals of Sindh. The pin is on the most likely field, and there is hardly another open space to choose from.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sukkur",
+   "map",
+   "aerial"
+  ]
+ },
  "sylhet-academy-ground-sylhet": {
   "text": "The big stadium at Sylhet, with its green hillside for a stand, is only a few steps away from this smaller round field. Thick woods cover the rising ground to the east, and the houses of the town begin on the other side. Anyone who finds the main gates locked has most of the same view from here.",
   "sources": [
@@ -3796,6 +4713,14 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "temuka-oval-temuka": {
+  "text": "Big dark trees and flower beds stand about this round field at Temuka, with a white fence round the boundary. A golf course begins next door, and beyond it is the Temuka River. This is sheep and dairy country, flat and green, and the English team of 1978 stopped for a day between the cities.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Temuka",
+   "map",
+   "aerial"
   ]
  },
  "the-circle-hull": {
@@ -3868,6 +4793,14 @@
   "text": "Low wooded hills close in to the north and west of Ararat, a town founded by Chinese gold miners in 1857. The records give just the town, so the pin is on its most likely ground, Alexandra Oval, beside the public gardens and a little lake. An English side was here only twenty years after the gold.",
   "sources": [
    "https://en.wikipedia.org/wiki/Ararat,_Victoria",
+   "map",
+   "aerial"
+  ]
+ },
+ "town-bethlehem": {
+  "text": "Trees turning gold in autumn line this green field at Bethlehem, with a golf course on the other side of the road. The town is high on the plains of the Free State, about 5,600 feet up, and the nights are cold. The records name only the town for the match of 1923, so the pin is on its sports park.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bethlehem,_South_Africa",
    "map",
    "aerial"
   ]
@@ -4098,6 +5031,17 @@
    "aerial"
   ]
  },
+ "trelawny-stadium-trelawny": {
+  "text": "Yellow and black seats curve round this green field in the photo, under a blue sky with a few small clouds. Thick low forest grows on one side, and less than a mile to the north is a lagoon that glows when it is stirred at night. The stadium was built for the World Cup of 2007, and has been quiet since.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trelawny_Stadium",
+   "https://en.wikipedia.org/wiki/Trelawny_Parish",
+   "https://en.wikipedia.org/wiki/Falmouth,_Jamaica",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "tremorvah-truro": {
   "text": "The gardens of Alverton Manor climb a leafy hill above Truro, and the lost ground of Tremorvah was probably in them. The Australians played here in July 1899, which is as far west as first-class cricket has ever been in England. Truro Cathedral was still being built a third of a mile below, without its three great spires.",
   "sources": [
@@ -4134,6 +5078,22 @@
    "aerial"
   ]
  },
+ "ubl-sports-complex-karachi": {
+  "text": "Tightly packed flat roofs begin at the southern edge of this green oval, in the north of Karachi. Another field and two hockey pitches lie next to it, and the Lyari River is a quarter of a mile away, beyond the main road. A bank laid all this out in 1992, and the grass has been money well spent.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/United_Bank_Limited_Sports_Complex",
+   "map",
+   "aerial"
+  ]
+ },
+ "uitvlugt-community-centre-ground-uitvlugt": {
+  "text": "The brown Atlantic comes right up to the bank along the northern side of this bright green field. Uitvlugt is a village of small tin-roofed houses west of the Demerara River, and for years it lived by sugar. The pin is on the likeliest field, where a big hit in the wrong direction is gone for good.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uitvlugt",
+   "map",
+   "aerial"
+  ]
+ },
  "union-castle-ground-lee-green": {
   "text": "The little River Quaggy runs along the top of these fields at Lee Green, behind a line of thick dark trees. They are in south-east London, a mile and a half from Greenwich Park, and the pin is on the likeliest one. The Union-Castle line sailed to the Cape, and in 1951 its club played the South Africans.",
   "sources": [
@@ -4156,6 +5116,15 @@
   "text": "A low picket fence and a ring of big shady trees go round this oval, in the grounds of the University of Sydney. The middle of the city is little more than a mile away. The first recorded match was against Stoddart's Englishmen in 1898, and the shade has been bad for studying ever since.",
   "sources": [
    "https://en.wikipedia.org/wiki/University_Oval,_Sydney",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "university-stadium-thiruvananthapuram": {
+  "text": "Palms and red-tiled roofs crowd round this stadium at Thiruvananthapuram, where the field is bare orange earth inside a red running track. Football and athletics have the use of it now. The sea is between three and four miles to the west, and the green in between hides most of the city.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/University_Stadium_(Thiruvananthapuram)",
    "map",
    "aerial",
    "photo"
@@ -4217,12 +5186,39 @@
    "photo"
   ]
  },
+ "victoria-park-whanganui": {
+  "text": "Thick belts of trees shut in both sides of this long field at Whanganui, which lies along a shelf above the road. Houses and gardens climb the hill to the north-west. Cricket has been played here since 1890, there is room for four games at once, and a big hit goes straight into the woods.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victoria_Park,_Whanganui",
+   "https://en.wikipedia.org/wiki/Whanganui",
+   "map",
+   "aerial"
+  ]
+ },
  "victoria-park-yass": {
   "text": "Avenues of dark trees lead up to this round oval from every side, in a park beside the Yass River. It is fine wool country, high and dry, with bare rolling hills all about the town. The bush poet Banjo Paterson grew up in the district in the 1870s.",
   "sources": [
    "https://en.wikipedia.org/wiki/Yass,_New_South_Wales",
    "map",
    "aerial"
+  ]
+ },
+ "village-green-christchurch": {
+  "text": "Flat grass, hockey courts and new school buildings share this old sports park in the east of Christchurch today, about a mile from the sea. The Village Green was a pretty ground with a grandstand moved here from the trotting club. The earthquake of February 2011 damaged it so badly that it was never used again.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Village_Green,_Christchurch",
+   "https://en.wikipedia.org/wiki/Christchurch",
+   "map",
+   "aerial"
+  ]
+ },
+ "w-h-lavertons-ground-westbury": {
+  "text": "Chalk downs rise to the east of this ground at Westbury, where Salisbury Plain begins. A great white horse is cut into the slope, a little over a mile and a half away. The Lavertons owned the town's cloth mills and had the Australians to play here in May 1890, and the grass now is full of daisies.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Westbury,_Wiltshire",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "wade-park-orange": {
@@ -4242,6 +5238,15 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "waitaki-boys-high-school-oamaru": {
+  "text": "An avenue of trees leads past this school field at Oamaru, and the railway to Dunedin runs along the far side. Beyond the line are the red roofs of Waitaki Boys' High School and then the Pacific, only a third of a mile away. The West Indians came to play North Otago here in February 1956.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oamaru",
+   "https://en.wikipedia.org/wiki/Waitaki_Boys'_High_School",
+   "map",
+   "aerial"
   ]
  },
  "walker-ground-southgate": {
@@ -4283,6 +5288,24 @@
    "aerial"
   ]
  },
+ "wembley-park-cricket-ground": {
+  "text": "The Australians came here in June 1896, to a new pleasure park where Edward Watkin was putting up a tower to beat Eiffel's. He was a railway man, and hoped the crowds would come out by train. The tower was never finished, and tall flats and a very large football stadium have the place now.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wembley_Park_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Wembley",
+   "map",
+   "aerial"
+  ]
+ },
+ "west-bridgford-nottingham": {
+  "text": "Rows of terraced houses hide this small green park at West Bridgford, a short walk from Trent Bridge and the river. Sir Julien Cahn, who sold furniture, had his own cricket ground here and his own team to play on it. They lost only 19 matches out of 621, with Sir Julien as captain.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_Bridgford",
+   "https://en.wikipedia.org/wiki/Julien_Cahn",
+   "map",
+   "aerial"
+  ]
+ },
  "west-cliff-preston": {
   "text": "A great red-brick railway hotel looks down on this ground from its hill, over the trees and the main line to Scotland. The River Ribble curves round the other side, a couple of streets away. Trains slow down for the station just as they pass, so a traveller may see one ball and wonder about the rest.",
   "sources": [
@@ -4306,6 +5329,22 @@
   "text": "Bare red earth begins right behind this oval, on the western side of the mining town of Broken Hill. There is desert in every direction, and the streets nearby are named after minerals, Cobalt and Wolfram and Talc. Touring teams came here three times between 1895 and 1911, and a mining town is never short of a drink.",
   "sources": [
    "https://en.wikipedia.org/wiki/Broken_Hill",
+   "map",
+   "aerial"
+  ]
+ },
+ "whangarei-high-school-ground": {
+  "text": "A tree-lined stream runs down one side of this small green field at Whangarei, with houses on the slopes above it. Wooded hills stand all round the town, and the harbour is about two miles to the south-east. The pin is on the most likely field for the West Indians' visit of March 1956.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Whangārei",
+   "map",
+   "aerial"
+  ]
+ },
+ "white-swan-ground-yeadon": {
+  "text": "Yeadon was a woollen town on a hill above the Aire valley when the Australians came in August 1880, to a field behind the White Swan inn. Its exact edges are not recorded, but the inn is a useful landmark. Terraces, yards and small flats fill the place now, half a mile from the lake called Yeadon Tarn.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yeadon,_West_Yorkshire",
    "map",
    "aerial"
   ]
@@ -4398,6 +5437,15 @@
    "aerial"
   ]
  },
+ "wormsley-park-stokenchurch": {
+  "text": "A steep wooded hill rises behind the thatched pavilion here, deep in a fold of the Chilterns. Sir Paul Getty made the ground on his own estate in 1992, after Mick Jagger had introduced him to cricket. White tents go up along the boundary for the big days, and there is nothing beyond them but trees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wormsley_Park",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "wudinna-oval": {
   "text": "Wudinna is a town of about five hundred people, on the long road across the wheat country of the Eyre Peninsula. The oval has red earth and dry scrub on one side and the whole of the town on the other. A huge bare hump of granite rises from the fields a few miles off.",
   "sources": [
@@ -4410,6 +5458,23 @@
   "text": "A ring of thick round trees stands right along the boundary of this oval, so close that a deep fielder can be in the shade. The Yea River winds through the flats behind it, and steep wooded hills close in on the little town. It is cattle and sheep country, a comfortable drive north-east of Melbourne.",
   "sources": [
    "https://en.wikipedia.org/wiki/Yea,_Victoria",
+   "map",
+   "aerial"
+  ]
+ },
+ "yeshwant-club-ground-indore": {
+  "text": "Trees close in all round this small oval, with tennis courts and swimming pools on the far side of them. The Maharaja of Indore set up the Yeshwant Club in 1934 and named it after his son, for whom he had a great affection. A much larger cricket stadium has since been built just over the wall.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yeshwant_Club_Ground",
+   "https://en.wikipedia.org/wiki/Yeshwant_Club",
+   "map",
+   "aerial"
+  ]
+ },
+ "zafar-ali-stadium-sahiwal": {
+  "text": "Curved terraces go round this deep green field at Sahiwal, in a park full of trees and other games. A wide canal runs a few hundred yards to the south, with the railway just behind it. Touring teams stopped here from 1955 to 1987, mostly in the cool months, which was wise.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sahiwal",
    "map",
    "aerial"
   ]
