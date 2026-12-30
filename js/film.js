@@ -391,7 +391,7 @@ function card() {
     more.append(a); out.append(more);
   }
   if (x.note) out.append(el('p', x.note, 'note'));
-  out.append(brief(s.test ? testId(t, x) : x.id, true));
+  out.append(brief(s.test ? testId(t, x) : x.id, x.scorecard_url, true));
   $('card').hidden = true;
   $('stopCard').hidden = false;
   $('stopBody').scrollTop = 0;
