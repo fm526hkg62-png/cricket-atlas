@@ -6,6 +6,7 @@ import { findTours, groundGames, link, plain, plural, tourGames, tourSummary } f
 import { addRoute } from './route.js';
 import { addFilm, aerialOnly, backToStop, cardGrew, closeFilm, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
 import { loadBriefs } from './brief.js';
+import { READY } from './ready.js';
 import { addStats, drawStats, layout } from './stats.js';
 import { amend, opened, record, share } from './address.js';
 
@@ -399,7 +400,7 @@ async function main() {
   } catch (e) { console.error(e); $('count').textContent = 'The list of grounds did not load. Reload the page to try again.'; return; }
 
   $('keyInternational').hidden = !state.grounds.some(g => g.type === 'international');
-  fetch(new URL('../data/descriptions.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(all => { settings = all; if (state.current) describe(state.current); }).catch(console.error);
+  if (READY.descriptions) fetch(new URL('../data/descriptions.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(all => { settings = all; if (state.current) describe(state.current); }).catch(console.error);
 
   refresh = () => {
     if (state.view === 'stats') drawStats(state.year);
