@@ -38,8 +38,8 @@ function zoom(factor, px = stage().clientWidth / 2, py = stage().clientHeight / 
 
 export function openViewer(g) {
   image().src = `img/photos/${g.photo_file}`;
-  image().alt = g.photo_caption || g.name_current;
-  $('viewerCredit').replaceChildren(`${g.name_current}. `, creditFor(g));
+  image().alt = g.photo_caption || g.name;
+  $('viewerCredit').replaceChildren(`${g.name}. `, creditFor(g));
   Object.assign(view, { scale: 1, x: 0, y: 0 });
   touches.clear(); pinch = null;
   $('viewer').showModal();

@@ -44,7 +44,7 @@ function score({ innings, toss, umpires, order, source }, card) {
   const ol = el('ol', '', 'innings');
   for (const x of innings) {
     const li = el('li'), top = el('p');
-    top.append(el('strong', x.how === 'forfeited' ? x.side : `${x.side} ${x.total}`), x.how ? ` ${x.how}` : '');
+    top.append(el('strong', x.how === 'forfeited' ? x.side : `${x.side} ${x.total}`), x.how ? `${/^\d/.test(x.how) ? ',' : ''} ${x.how}` : '');
     li.append(top);
     const bat = listed(x.bat), bowl = listed(x.bowl);
     if (bat.length || bowl.length) { const p = el('p', '', 'best'); p.append(...bat, bat.length && bowl.length ? '; ' : '', ...bowl); li.append(p); }

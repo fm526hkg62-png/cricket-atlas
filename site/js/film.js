@@ -377,13 +377,13 @@ function card() {
   result.append(el('span', x.result || (s.test ? '' : 'The result is not on record')));
   if (result.textContent) words.append(result);
   const g = s.ground, where = el('p', '', 'stopGround');
-  where.append(pressable(g.name_current, 'ground', g.id), g.name_current.includes(g.town.split(',')[0]) ? '' : `, ${g.town}`);
+  where.append(pressable(g.name, 'ground', g.id), g.name.includes(g.town.split(',')[0]) ? '' : `, ${g.town}`);
   words.append(where);
   out.replaceChildren(words);
   if (g.photo_file) {
     const b = pressable('', 'ground', g.id), img = new Image();
     img.src = `img/photos/${g.photo_file.replace('.jpg', '-small.jpg')}`; img.alt = '';
-    b.className = 'stopPhoto'; b.setAttribute('aria-label', `${g.name_current}, ${g.town}`); b.append(img); out.append(b);
+    b.className = 'stopPhoto'; b.setAttribute('aria-label', `${g.name}, ${g.town}`); b.append(img); out.append(b);
   }
   if (x.scorecard_url || x.source_url) {
     const more = el('p', '', 'stopMore'), [a] = outside(x);

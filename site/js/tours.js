@@ -125,7 +125,7 @@ export function tourGames(t) {
   // An international has no "when" of its own: it goes by its date among the Tests.
   const last = t.tests.at(-1)?.start_date, when = m => m.when ?? (m.start_date < t.first_test_date ? 'before' : m.start_date > last ? 'after' : 'between');
   for (const x of stopsOf(t)) {
-    const place = pressable(`${x.ground.name_current}, ${x.ground.town}`, 'ground', x.ground.id);
+    const place = pressable(`${x.ground.name}, ${x.ground.town}`, 'ground', x.ground.id);
     if (x.test) {
       const li = el('li', '', 'test'), p = el('p'); p.append(place);
       li.append(el('span', x.tag, 'chip test'), el('strong', testName(t, x.item)), el('p', dates(x.item.start_date, x.item.end_date)), p);
