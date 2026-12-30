@@ -1,0 +1,39 @@
+{
+"arundel-castle-arundel": {
+"bearing": 169,
+"km": 6.4
+},
+"melbourne-cricket-ground-melbourne": {
+"bearing": 217,
+"km": 4.3
+},
+"waca-ground-perth": {
+"bearing": 270,
+"km": 11.9
+},
+"north-marine-road-ground-scarborough": {
+"bearing": 45,
+"km": 0.3
+},
+"st-lawrence-ground-canterbury": {
+"bearing": 327,
+"km": 10.9
+},
+"pukekura-park-new-plymouth": {
+"bearing": 336,
+"km": 1.0
+},
+"jarrett-park-montego-bay": {
+"bearing": 268,
+"km": 0.9
+},
+"lords-london": null,
+"eastern-oval-ballarat": null,
+"eden-gardens-kolkata": null,
+"boland-park-paarl": null,
+"city-oval-pietermaritzburg": null,
+"palam-a-stadium-delhi": null,
+"back-creek-ground-bendigo": null,
+"old-wanderers-johannesburg": null,
+"bramall-lane-sheffield": null
+}

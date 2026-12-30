@@ -1,10 +1,11 @@
-"""Turn drawings.py into site/data/surveys/<id>.json. Height, slope, measures and wind already in a file are kept."""
-import json, os, sys
+"""Turn drawings.py into site/data/surveys/<id>.json. Height, slope, measures, wind and air already in a file are kept."""
+import json, math, os, sys
 import numpy as np
-from drawings import G
+from drawings import G, LEVEL
 from aerial import where
-from geo import SURVEYS, to_ll, to_m
-from shapely.geometry import Polygon
+from geo import HERE, SURVEYS, bearing, to_ll, to_m
+from shapely.geometry import LineString, Polygon
+SEA = json.load(open(os.path.join(HERE, 'sea.json')))   # made by sea.py
 os.makedirs(SURVEYS, exist_ok=True)
 
 def points(s, half, pin):
@@ -35,6 +36,16 @@ def outside(p, ring, pin):
     assert b.area > .85 * a.area, (p, a.area, b.area)
     return [to_ll(e, n, pin) for e, n in b.simplify(.3).exterior.coords[:-1]]
 
+def enclosed(s):
+    """do stands or buildings of 15 m or more stand behind more than half of the boundary? one look every degree, from the middle outwards, 60 m past the edge"""
+    if not s['boundary']: return False
+    c = s['centre']; ring = Polygon([to_m(q, c) for q in s['boundary']['ring']]); n = 0
+    high = [Polygon([to_m(q, c) for q in f['shape']['coordinates'][0]]).buffer(0) for f in s['features'] if f['kind'] in ('stand', 'pavilion', 'building') and (f['height'] or 0) >= 15 and f['shape']['type'] == 'Polygon']
+    for a in range(360):
+        u, v = math.sin(math.radians(a)), math.cos(math.radians(a)); ray = LineString([(0, 0), (400 * u, 400 * v)]); r = ray.intersection(ring).length
+        n += any(p.intersects(LineString([(r * u, r * v), ((r + 60) * u, (r + 60) * v)])) for p in high)
+    return n > 180
+
 def build(i):
     g = G[i]; pin = where(i); half = g['half']; path = os.path.join(SURVEYS, i + '.json')
     old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
@@ -54,8 +65,9 @@ def build(i):
         p = points(x['shape'], half, pin)
         if len(p) > 2 and not x['line'] and s['boundary']: p = outside(p, s['boundary']['ring'], pin)
         geo = {'type': 'Point', 'coordinates': p[0]} if len(p) == 1 else {'type': 'LineString', 'coordinates': p} if x['line'] else {'type': 'Polygon', 'coordinates': [p + [p[0]]]}
-        s['features'].append({'id': f'f{k}', 'kind': x['kind'], 'shape': geo, 'height': x['height'], 'height_basis': x['hb'] if x['height'] else '', 'basis': 'aerial', 'name': x['name']})
-    for k in ('height', 'slope', 'slope_note', 'wind'): s[k] = old.get(k)
+        s['features'].append({'id': f'f{k}', 'kind': x['kind'], 'shape': geo, 'height': x['height'], 'height_basis': x['hb'] if x['height'] else '', 'basis': 'aerial', 'name': x['name'], 'name_source': x['src']})
+    s['drawn_level'] = LEVEL.get(i, 19); s['sea'] = SEA[i]; s['enclosed'] = enclosed(s)
+    for k in ('height', 'slope', 'slope_note', 'wind', 'air'): s[k] = old.get(k)
     json.dump(s, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 if __name__ == '__main__':

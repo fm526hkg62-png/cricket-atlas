@@ -3,6 +3,7 @@ The wind of the surveyed grounds goes into their survey files, and the wind of m
 Raw answers: ATLAS_WEATHER, one file a request, named <ground>_<from>_<to>.json. usage: air.py [years, default 2020-2024]
 
 Open-Meteo gives a whole answer at one fixed offset from Greenwich, so a summer hour in England is an hour out as it comes.
+GRID says how fine the records are: found by wind_grid.py, which asks for the same hours model by model and sees which one the plain answer equals.
 Every hour is put here to the clock at the ground, by the summer-time rules of 2026 for all years: the same clock as the site's sun."""
 import collections, csv, datetime as dt, glob, json, math, os, sys
 from zoneinfo import ZoneInfo
@@ -10,7 +11,7 @@ import numpy as np
 from timezonefinder import TimezoneFinder
 from geo import ROOT, SURVEYS, load
 from terrain import height
-RAW = os.environ.get('ATLAS_WEATHER', '/home/user/w/wx'); DATA = os.path.join(ROOT, 'site/data'); HOURS = range(9, 20)
+RAW = os.environ.get('ATLAS_WEATHER', '/home/user/w/wx'); DATA = os.path.join(ROOT, 'site/data'); HOURS = range(9, 20); GRID = 9
 # where today's land is not the land of the game: no height, and the reason
 NO_HEIGHT = {'town-yallourn': 'The town and its oval were dug away for an open coal mine, so the height of the ground is not known.',
              'sturge-park-plymouth-montserrat': 'The volcano buried the ground in 1997, so its height in the days of play is not known.'}
@@ -23,9 +24,9 @@ def offset(day, zone, memo={}):
     return memo[k]
 
 def hours(raw, zone):
-    """{(local day, local hour): (speed, direction, temperature, dew point)}"""
+    """{(local day, local hour): (speed, direction, temperature, dew point, relative humidity, cloud cover)}"""
     h = raw['hourly']; o = {}; gone = dt.timedelta(seconds=raw['utc_offset_seconds'])
-    for t, *v in zip(h['time'], h['wind_speed_10m'], h['wind_direction_10m'], h['temperature_2m'], h['dew_point_2m']):
+    for t, *v in zip(h['time'], h['wind_speed_10m'], h['wind_direction_10m'], h['temperature_2m'], h['dew_point_2m'], h['relative_humidity_2m'], h['cloud_cover']):
         u = dt.datetime.fromisoformat(t) - gone; a = u + offset(u.date(), zone); a = u + offset(a.date(), zone)
         o[a.date(), a.hour] = v
     return o
@@ -41,6 +42,14 @@ def usual_wind(H):
             a = np.array(acc[m, h]); s = a[:, 0]; t = np.radians(a[:, 1]); e, n = (s * np.sin(t)).mean(), (s * np.cos(t)).mean()
             out[str(m)]['hours'][str(h)] = [round(math.degrees(math.atan2(e, n))) % 360, round(float(s.mean()), 1), round(float(math.hypot(e, n) / s.mean()), 2)]
     return out
+
+def usual_air(H):
+    """mean temperature, relative humidity and cloud cover for each month and local hour"""
+    acc = collections.defaultdict(list)
+    for (d, h), v in H.items():
+        if h in HOURS and None not in v[2:3] + v[4:6]: acc[d.month, h].append((v[2], v[4], v[5]))
+    f = lambda q: [round(float(q[0]), 1), round(float(q[1])), round(float(q[2]))]
+    return {str(m): {'hours': {str(h): f(np.mean(acc[m, h], axis=0)) for h in HOURS}} for m in range(1, 13)}
 
 def climate(H):
     days = collections.defaultdict(list); dew = collections.defaultdict(list)
@@ -62,14 +71,15 @@ if __name__ == '__main__':
     for g in rd('grounds.csv'):
         lon, lat = float(g['lon']), float(g['lat']); z = zones[g['id']] = T.timezone_at(lng=lon, lat=lat); n = NO_HEIGHT.get(g['id'], '')
         f = os.path.join(RAW, f"{g['id']}_{a}-01-01_{b}-12-31.json"); y = ''
-        if os.path.exists(f): H = hours(json.load(open(f)), z); W[g['id']] = usual_wind(H); y = years; c = climate(H)
+        if os.path.exists(f): H = hours(json.load(open(f)), z); W[g['id']] = usual_wind(H), usual_air(H); y = years; c = climate(H)
         else: c = [''] * 36
-        rows.append([g['id'], '' if n else round(float(height(lon, lat))), z, y] + c + [n])
+        p = os.path.join(SURVEYS, g['id'] + '.json'); tall = load(g['id'])['height'] if os.path.exists(p) else height(lon, lat)   # a surveyed ground: the height in its survey
+        rows.append([g['id'], '' if n else round(float(tall)), z, y] + c + [n])
     w = csv.writer(open(os.path.join(DATA, 'air.csv'), 'w', newline='', encoding='utf-8'), lineterminator='\n')
     w.writerow(['ground_id', 'height', 'tz', 'years'] + [f'{k}_{m}' for k in ('tmax', 'tmin', 'dew') for m in range(1, 13)] + ['height_note']); w.writerows(rows)
     os.makedirs(os.path.join(DATA, 'days'), exist_ok=True); G = games(); n = miss = 0
     for x in sorted(os.listdir(SURVEYS)):
-        i = x[:-5]; s = load(i); s['wind'] = {'years': years, 'months': W[i]} if i in W else None
+        i = x[:-5]; s = load(i); s['wind'], s['air'] = ({'years': years, 'grid_km': GRID, 'months': k} for k in W[i]) if i in W else (None, None)
         json.dump(s, open(os.path.join(SURVEYS, x), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         H = {}
         for f in glob.glob(os.path.join(RAW, i + '_*.json')):
@@ -81,10 +91,10 @@ if __name__ == '__main__':
             while d <= dt.date.fromisoformat(q):
                 if d.year >= 1940:
                     v = [H.get((d, h)) for h in HOURS]
-                    if all(k and k[0] is not None and k[1] is not None for k in v): out.append([m, d] + [r for k in v for r in (round(k[1]) % 360, k[0])]); n += 1
+                    if all(k and None not in k for k in v): out.append([m, d] + [r for k in v for r in (round(k[1]) % 360, k[0])] + [r for k in v for r in (k[2], round(k[4]), round(k[5]))]); n += 1
                     else: miss += 1
                 d += dt.timedelta(1)
         if out:
             w = csv.writer(open(os.path.join(DATA, 'days', i + '.csv'), 'w', newline='', encoding='utf-8'), lineterminator='\n')
-            w.writerow(['match_id', 'date'] + [f'{k}{h:02d}' for h in HOURS for k in 'ds']); w.writerows(out)
+            w.writerow(['match_id', 'date'] + [f'{k}{h:02d}' for h in HOURS for k in 'ds'] + [f'{k}{h:02d}' for h in HOURS for k in 'thc']); w.writerows(out)
     print(len(rows), 'grounds;', len(W), 'with climate;', n, 'match days written,', miss, 'still to fetch')

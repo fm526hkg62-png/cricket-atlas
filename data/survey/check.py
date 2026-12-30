@@ -5,7 +5,7 @@ from geo import ROOT, SURVEYS, load, to_m
 from measure import measures
 D = os.path.join(ROOT, 'site/data'); part = 'part' in sys.argv; bad = []
 KINDS = set('trees hedge pavilion stand building scoreboard sightscreen marquee floodlight wall bank railway road water church other'.split())
-TOP = ['id', 'centre', 'field', 'field_note', 'pitch', 'pitch_note', 'boundary', 'measures', 'features', 'height', 'slope', 'slope_note', 'wind']
+TOP = ['id', 'centre', 'field', 'field_note', 'pitch', 'pitch_note', 'boundary', 'measures', 'features', 'height', 'slope', 'slope_note', 'wind', 'air', 'sea', 'enclosed', 'drawn_level']
 def no(ok, *what):
     if not ok: bad.append(' '.join(map(str, what)))
 def points(g): return [g['coordinates']] if g['type'] == 'Point' else g['coordinates'][0] if g['type'] == 'Polygon' else g['coordinates']
@@ -28,16 +28,23 @@ for x in sorted(os.listdir(SURVEYS)):
     no(s['measures'] == json.loads(json.dumps(measures(s))), i, 'measures')
     for f in s['features']:
         no(f['kind'] in KINDS, i, f['kind']); no(f['basis'] == 'aerial', i, f['id']); no(all(math.hypot(*to_m(q, pin)) < 480 for q in points(f['shape'])), i, f['id'], 'far')
-        no(bool(f['height']) == bool(f['height_basis']), i, f['id'], 'height'); no(f['height'] is None or f['height'] in (2, 4, 5, 6, 8, 9, 18, 20, 25, 30) or f['height_basis'] == 'source', i, f['id'], f['height'])
+        no(bool(f['height']) == bool(f['height_basis']), i, f['id'], 'height'); no(f['height'] is None or f['height'] in (2, 4, 5, 6, 8, 9, 18, 20, 25, 30, 55) or f['height_basis'] in ('source', 'measured', 'counted'), i, f['id'], f['height'])
+        no(bool(f['name']) == bool(f['name_source']), i, f['id'], 'name without a source, or a source without a name'); no(f['kind'] not in ('pavilion', 'stand', 'scoreboard', 'church') or f['name'], i, f['id'], f['kind'], 'without a name')
+        no(not f['name'] or f['name_source'].startswith(('https://', 'Esri World Topo Map: ', 'OpenStreetMap: ', 'Ordnance Survey ')), i, f['id'], 'name_source', f['name_source'])
         g = f['shape']; no(g['type'] != 'Polygon' or g['coordinates'][0][0] == g['coordinates'][0][-1], i, f['id'], 'open')
     no(bool(s['slope']) != bool(s['slope_note']), i, 'slope_note'); no(-5 < s['height'] < 2500, i, 'height')
     if s['slope']: no(s['slope']['roughness'] <= .25 or s['slope']['basis'] == 'source', i, 'roughness')
     w = s['wind']
-    if w: no(all(len(w['months'][str(m)]['hours'][str(h)]) == 3 and 0 <= w['months'][str(m)]['hours'][str(h)][0] < 360 and 0 <= w['months'][str(m)]['hours'][str(h)][2] <= 1 for m in range(1, 13) for h in range(9, 20)), i, 'wind')
-    else: no(part, i, 'no wind')
+    if w:
+        no(all(len(w['months'][str(m)]['hours'][str(h)]) == 3 and 0 <= w['months'][str(m)]['hours'][str(h)][0] < 360 and 0 <= w['months'][str(m)]['hours'][str(h)][2] <= 1 for m in range(1, 13) for h in range(9, 20)), i, 'wind')
+        o = s['air']; no(o['years'] == w['years'] and o['grid_km'] == w['grid_km'] in (9, 25), i, 'air')
+        for m in range(1, 13):
+            for h in range(9, 20): c = o['months'][str(m)]['hours'][str(h)]; no(len(c) == 3 and -20 < c[0] < 45 and 0 < c[1] <= 100 and 0 <= c[2] <= 100, i, 'air', m, h)
+    else: no(part and s['air'] is None, i, 'no wind')
+    no(s['sea'] is None or 0 <= s['sea']['bearing'] < 360 and 0 < s['sea']['km'] <= 40, i, 'sea'); no(s['enclosed'] in (True, False) and s['drawn_level'] in (18, 19), i, 'enclosed or level')
     q = os.path.join(D, 'days', i + '.csv'); n = 0
     if os.path.exists(q):
-        for r in csv.reader(open(q)): n += 1; no(len(r) == 24, i, 'days', r[:2])
+        for r in csv.reader(open(q)): n += 1; no(len(r) == 57, i, 'days', r[:2])
     rows.append([i, s['field'], f"{p['basis']} {p['bearing']} ±{p['within']}" if p else '-', b['basis'] if b else '-', len(s['features']), f"{s['slope']['fall_per_100m']} m to {s['slope']['towards']:.0f}" if s['slope'] else '-', 'wind' if w else '-', max(0, n - 1)])
 A = list(csv.DictReader(open(D + '/air.csv'))); no({a['ground_id'] for a in A} == set(G), 'air.csv grounds'); no(all(a['tz'] and bool(a['height']) != bool(a['height_note']) for a in A), 'air.csv blanks')
 for a in A:

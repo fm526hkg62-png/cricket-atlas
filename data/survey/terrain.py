@@ -9,7 +9,7 @@ from shapely.geometry import Point, Polygon
 from geo import CACHE, ROOT, SURVEYS, load, tile, to_ll, to_m, bearing
 Z = 15; D = os.path.join(CACHE, 'terrain'); os.makedirs(D, exist_ok=True); MEM = {}
 # Slope is written as measured only in these countries, where the source is a fine survey
-MEASURED = {'England': .1}
+MEASURED = {'England': .1}   # and a New Zealand ground with laser heights (laser.py), looked at in its shaded picture: the terraces at Pukekura Park stand out one by one
 # ... and only where the shaded picture (terrain.py shade) shows things finer than 30 m that the aerial picture shows too:
 # the path and the castle mound at Arundel, the canal at Lord's, the streets at Scarborough, the roads at Canterbury.
 FINE = {'arundel-castle-arundel', 'lords-london', 'north-marine-road-ground-scarborough', 'st-lawrence-ground-canterbury', 'bramall-lane-sheffield'}
@@ -36,7 +36,13 @@ def reach(ring, c, b):
             f = r[k] / (r[k] - r[k + 1]); o.append(s[k] + f * (s[k + 1] - s[k]))
     return max(o)
 
-def fit(s):
+def ground(i):
+    """the heights to use at a ground: New Zealand's laser survey where laser.py knows it, else the open tiles"""
+    import laser
+    if i not in laser.SURVEY: return height
+    a = laser.cut(i, laser.HALF); return lambda lon, lat: laser.at(a, i, lon, lat)
+
+def fit(s, height=height):
     c = s['centre']; ring = s['boundary'] and s['boundary']['ring']
     area = Polygon([to_m(q, c) for q in ring]).buffer(-5) if ring else Point(0, 0).buffer(50)
     p = [(e, n, height(*to_ll(e, n, c))) for e in range(-150, 151, 5) for n in range(-150, 151, 5) if area.contains(Point(e, n))]
@@ -54,19 +60,20 @@ def country():
     return {r['id']: r['country'] for r in csv.DictReader(open(os.path.join(ROOT, 'site/data/grounds.csv'), encoding='utf-8'))}
 
 def survey(i, land):
-    s = load(i); c = s['centre']; k, rough = fit(s); fall = math.hypot(k[0], k[1]); to = bearing(-k[0], -k[1])
-    s['height'] = round(float(height(*c)), 1); s['slope'] = None
+    from laser import SURVEY as LASER
+    s = load(i); c = s['centre']; high = ground(i); laser = high is not height; k, rough = fit(s, high); fall = math.hypot(k[0], k[1]); to = bearing(-k[0], -k[1])
+    s['height'] = round(float(high(*c)), 1); s['slope'] = None
     if s['field'] == 'lost': s['slope_note'] = 'The field is built over, so its slope can no longer be measured.'
-    elif land == 'New Zealand': s['slope_note'] = 'The open height survey here is drawn from map contours and cannot show a slope within the field.'
-    elif land not in MEASURED or rough > .25 or i not in FINE: s['slope_note'] = 'The terrain survey here is too coarse to show a slope within the field.'
+    elif land == 'New Zealand' and not laser: s['slope_note'] = 'The open height survey here is drawn from map contours and cannot show a slope within the field.'
+    elif not laser and (land not in MEASURED or i not in FINE) or rough > .25: s['slope_note'] = 'The terrain survey here is too coarse to show a slope within the field.'
     else:
-        q = MEASURED[land]; rnd = lambda v: round(round(abs(v) / q) * q, 1); ring = s['boundary']['ring']
+        q = MEASURED.get(land, .1); rnd = lambda v: round(round(abs(v) / q) * q, 1); ring = s['boundary']['ring']
         o = {'fall_per_100m': round(fall * 100, 2), 'towards': round(to, 0), 'drop_across_field': rnd(fall * (reach(ring, c, to) + reach(ring, c, (to + 180) % 360))), 'drop_end_to_end': None, 'drop_side_to_side': None}
         if s['pitch']:
             pc = s['pitch']['centre']; b = s['pitch']['bearing']
             for name, x in (('drop_end_to_end', b), ('drop_side_to_side', b + 90)):
                 g = k[0] * math.sin(math.radians(x)) + k[1] * math.cos(math.radians(x)); o[name] = rnd(g * (reach(ring, pc, x) + reach(ring, pc, (x + 180) % 360)))
-        s['slope'] = {**o, 'basis': 'measured', 'source': 'terrain', 'roughness': round(rough, 2)}; s['slope_note'] = ''
+        s['slope'] = {**o, 'basis': 'measured', 'source': LASER[i][1] if laser else 'terrain', 'roughness': round(rough, 2)}; s['slope_note'] = ''
     return s, (i, land, detail(c), round(fall * 100, 2), round(to), round(rough, 2), s['height'])
 
 if __name__ == '__main__':

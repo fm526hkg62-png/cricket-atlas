@@ -1,7 +1,7 @@
-"""Hourly wind, temperature and dew point from Open-Meteo's archive. Answers kept raw, nothing fetched twice.
+"""Hourly wind, temperature, dew point, humidity and cloud from Open-Meteo's archive. Answers kept raw, nothing fetched twice.
 usage: wind_fetch.py plan | fetch <cap>   (cap = weighted calls allowed today)"""
 import csv,json,os,sys,time,math,datetime as dt,urllib.request,urllib.error,collections
-import os as _o; R=_o.path.join(_o.path.dirname(_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__)))),'site/data/'); C=os.environ.get('ATLAS_WEATHER','/home/user/w/wx')+'/'
+import os as _o; R=_o.path.join(_o.path.dirname(_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__)))),'site/data/'); C=os.environ.get('ATLAS_WEATHER','/home/user/w/wx')+'/'; os.makedirs(C,exist_ok=True)
 PILOT="waca-ground-perth arundel-castle-arundel lords-london boland-park-paarl city-oval-pietermaritzburg melbourne-cricket-ground-melbourne eden-gardens-kolkata north-marine-road-ground-scarborough st-lawrence-ground-canterbury back-creek-ground-bendigo eastern-oval-ballarat pukekura-park-new-plymouth jarrett-park-montego-bay palam-a-stadium-delhi old-wanderers-johannesburg bramall-lane-sheffield".split()
 TOURS=['england-in-south-africa-1995-96','england-in-west-indies-1929-30','england-in-australia-1932-33']
 rd=lambda f:list(csv.DictReader(open(R+f,encoding='utf-8')))
@@ -47,7 +47,7 @@ if __name__=='__main__':
         if used+q>cap: print('cap reached',round(used)); break
         while sum(x for t,x in hour if t>time.time()-3600)+q>3900: time.sleep(20)          # 4,000 an hour at most
         la,lo=G[p[0]]
-        u=f'https://archive-api.open-meteo.com/v1/archive?latitude={la}&longitude={lo}&start_date={p[1]}&end_date={p[2]}&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,dew_point_2m&timezone=auto'
+        u=f'https://archive-api.open-meteo.com/v1/archive?latitude={la}&longitude={lo}&start_date={p[1]}&end_date={p[2]}&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,dew_point_2m,relative_humidity_2m,cloud_cover&timezone=auto'
         while True:
             try:
                 r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ResearchFetcher/1.0'}),timeout=120))
