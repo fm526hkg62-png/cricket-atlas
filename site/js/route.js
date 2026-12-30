@@ -112,7 +112,7 @@ export function stopView(i) {
   if (closer < 0.25) return whole;
   const box = boxOf(trip.stops.slice(Math.max(0, i - 1), i + 1).map(s => mercator(s.ground)));
   const f = freeRect(), most = whole.zoom + closer, near = fit(box, most, whole.zoom, f);
-  return f.lid && trip.stops.slice(Math.max(0, i - 1), i + 1).some(s => { const [x, y] = seat(near, mercator(s.ground)); return across([x - 22, y - 16, x + 22, y + 16], f.lid); }) ? fit(box, most, whole.zoom) : near;
+  return f.lid && trip.stops.slice(Math.max(0, i - 1), i + 1).some(s => { const [x, y] = seat(near, mercator(s.ground)); return across([x - 38, y - 16, x + 38, y + 16], f.lid); }) ? fit(box, most, whole.zoom) : near;
 }
 
 export function look(camera, duration) {
@@ -233,11 +233,11 @@ function attempt(o, at, f, now, kept, posts, from) {
   const [L, T, R, B] = [0, 1, 2, 3].map(k => hold.map((h, i) => at[i][k % 2] + h[k]));
   const push = (i, x, y) => { L[i] += x; R[i] += x; T[i] += y; B[i] += y; };
   from?.forEach(([x, y], i) => push(i, x, y));
-  // Out of a box by the shortest way.
+  // Out of a box by the shortest way that stays on the map.
   const leave = (i, b, gap) => {
     if (L[i] >= b[2] || R[i] <= b[0] || T[i] >= b[3] || B[i] <= b[1]) return;
     const x = L[i] + R[i] < b[0] + b[2] ? b[0] - R[i] - gap : b[2] - L[i] + gap, y = T[i] + B[i] < b[1] + b[3] ? b[1] - B[i] - gap : b[3] - T[i] + gap;
-    if (Math.abs(x) < Math.abs(y)) push(i, x, 0); else push(i, 0, y);
+    if (Math.abs(x) < Math.abs(y) && L[i] + x >= f.left && R[i] + x <= f.right) push(i, x, 0); else push(i, 0, y);
   };
   // Where pins stay jammed, they are pushed towards the sides of the map with more empty room.
   const spare = (k, size) => size - Math.max(...at.map(p => p[k])) + Math.min(...at.map(p => p[k]));

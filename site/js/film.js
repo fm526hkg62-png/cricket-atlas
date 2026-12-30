@@ -402,6 +402,9 @@ function sheet() {
   if (stacked.matches) document.documentElement.style.setProperty('--sheet', `${beside($('stopCard').getBoundingClientRect()) ? 0 : $('stopCard').offsetHeight}px`);
 }
 
+// Scores that load while a card is open make it taller.
+export function cardGrew() { if (film.trip && !$('stopCard').hidden) { sheet(); if (!film.playing) aim(300); } }
+
 // The ground card takes the stop card's place, and gives it back.
 export const hideStop = () => { $('stopCard').hidden = true; };
 export function backToStop() { if (film.whole) { wholeState(); resume(); } else { card(); controls(); show({ head: film.head, at: film.at }); resume(); repaint(); told.stop(film.at + 1); } }

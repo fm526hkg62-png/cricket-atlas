@@ -4,7 +4,7 @@ import { hasAerial, hasPlaces, LEVELS, PLACES_FADE, PLACES_FROM, aerialSource, a
 import { creditFor, openViewer } from './photo.js';
 import { findTours, groundGames, link, plain, plural, tourGames, tourSummary } from './tours.js';
 import { addRoute } from './route.js';
-import { addFilm, aerialOnly, backToStop, closeFilm, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
+import { addFilm, aerialOnly, backToStop, cardGrew, closeFilm, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
 import { loadBriefs } from './brief.js';
 import { addStats, drawStats, layout } from './stats.js';
 import { amend, opened, record, share } from './address.js';
@@ -485,7 +485,7 @@ async function main() {
   if (!map) { loadBriefs(); follow(stub); return; }
   addEventListener('popstate', () => follow(map));
   const ready = () => {
-    setTimeout(loadBriefs, 1500);
+    setTimeout(() => loadBriefs().then(cardGrew), 1500);
     addLayers(map);
     addRoute(map, i => go(i)); addFilm(map, events);
     refresh(); idleSpin(map); roomForCredit();
