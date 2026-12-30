@@ -168,3 +168,4 @@
 #surveyBody label span{flex:none}
 #compareFind{flex:1;min-width:0;height:44px;box-sizing:border-box;padding:0 10px;font:inherit;font-size:16px;color:#14221b;background:#fffdf6;border:1px solid #b9b29c;border-radius:6px;-webkit-appearance:none;appearance:none}
 .hits button{display:block;width:100%;min-height:44px;padding:0 10px;border:0;border-bottom:1px solid #d8d2bf;background:none;color:#14221b;font-size:16px;text-align:left}
+.marks .spot.out.up:not(.quiet) small{top:auto;bottom:36px}

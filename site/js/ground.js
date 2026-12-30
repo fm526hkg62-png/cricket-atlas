@@ -156,7 +156,7 @@ const name = (text, cls, at, more) => ({ el: el('span', text, cls), at, ...more 
 function marksNow() {
   const { survey, geo, view } = s, out = [], r = geo.radius;
   for (const [d, t] of [[0, 'N'], [90, 'E'], [180, 'S'], [270, 'W']]) out.push(name(t, d ? 'compass' : 'compass north', at(d, r * (d ? 1 : 1) + r * 0.115)));
-  if (view === 'light' || view === 'rope') for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60)));
+  if (view === 'light' || view === 'rope') for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60), { dodge: view === 'rope' }));
   if (view === 'light') {
     const d = daySun();
     if (d.rise !== null) for (const [t, w, by] of [[d.rise, 'Sunrise', -20], [d.set, 'Sunset', 20]]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(nightward(d, t, by), r * 0.82), { dodge: true }));
