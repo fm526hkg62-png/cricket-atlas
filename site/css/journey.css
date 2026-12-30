@@ -77,3 +77,5 @@
 .heightCredit small{display:block;margin-top:4px;font-size:13px;line-height:1.35;color:#47584e}
 .heightCredit summary{display:flex;align-items:center;min-height:44px;font-size:14px;color:#8c1420;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .heightCredit summary::-webkit-details-marker{display:none}
+/* Links inside a sentence: a finger has 44 pixels, the lines stay where they are. */
+@media (pointer:coarse),(max-width:899px){#stopBody :is(p,small) a,#surveyBody :is(p,small,span,dd) a:not(.archive){padding-block:15px}}
