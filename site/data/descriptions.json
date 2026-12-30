@@ -1202,6 +1202,15 @@
    "photo"
   ]
  },
+ "acklam-park-middlesbrough": {
+  "text": "Red-brick streets make a square round this ground on the southern side of Middlesbrough, with rugby posts at the far end. The rugby club bought the field in 1928 and grew oats and wheat on it to pay off the loan. Yorkshire came here from 1956, and the West Indies in 1963, in the middle of May, when the wind off the North Sea is no friend to a fast bowler's back.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acklam_Park",
+   "https://en.wikipedia.org/wiki/Middlesbrough",
+   "map",
+   "aerial"
+  ]
+ },
  "aigburth-liverpool": {
   "text": "A tall gabled pavilion with green balconies looks over this old club ground, among the trees and villas of south Liverpool. The railway passes just behind the far side, and the broad Mersey is half a mile beyond it. On a bright cold day in spring, the balcony is the place to be.",
   "sources": [
@@ -1273,6 +1282,26 @@
   "text": "Big dark trees shade one side of this small ground in Albion, and a cream and brick stand with a clock and a little tower looks across it. Breakfast Creek bends past to the west, and a harness-racing track is next door to the south. It suits a folding chair and a long afternoon.",
   "sources": [
    "https://en.wikipedia.org/wiki/Allan_Border_Field",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "antelope-ground-southampton": {
+  "text": "Hampshire's first home was this field on the edge of old Southampton, named after the Antelope Hotel over the road. The docks and the two rivers that meet there were a mile or so to the south. The footballers of St Mary's took it on after the cricketers left, and later became the Saints, and there are terraces and a hospital on it now, with nobody appealing for anything.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antelope_Ground",
+   "https://en.wikipedia.org/wiki/Southampton",
+   "map",
+   "aerial"
+  ]
+ },
+ "archdeacon-meadow-gloucester": {
+  "text": "The pale tower of Gloucester Cathedral rises between the poplars at this ground, a third of a mile away across the road. The field belongs to the King's School, which stands in the cathedral's shade. It is low meadow land by the Severn, with the railway along one side, and an umpire who loses count of the overs can at least always be sure of the time.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Archdeacon_Meadow",
+   "https://en.wikipedia.org/wiki/Gloucester",
+   "https://en.wikipedia.org/wiki/The_King's_School,_Gloucester",
    "map",
    "aerial",
    "photo"
@@ -1392,12 +1421,40 @@
    "aerial"
   ]
  },
+ "bat-and-ball-ground-gravesend": {
+  "text": "Seen from above, this is a bright green sheet spread out among the slate and tile roofs of Gravesend. The Thames is under a mile to the north, where the pilots take ships up to London and down to the sea. Kent played here from 1849, and since the inn at one end is named after the ground, there has never been much doubt where the players went afterwards.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Bat_and_Ball_Ground",
+   "https://en.wikipedia.org/wiki/Gravesend",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "bath-road-newcastle-upon-tyne": {
+  "text": "The wide grass of the Town Moor, where cattle are still put out to graze, begins a few hundred yards from this spot in Newcastle. The ground lay beside the old public baths, a mile up the hill from the Tyne, and eighteen men of the city played the Australians on it in 1880. The Royal Grammar School stands here now, and part of the grass is still used for games.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne",
+   "https://en.wikipedia.org/wiki/Town_Moor,_Newcastle_upon_Tyne",
+   "map",
+   "aerial"
+  ]
+ },
  "bathurst-sports-ground": {
   "text": "The Macquarie River goes by a few hundred yards from this round green field, in the oldest inland town in Australia. Scattered trees and other playing fields are on most sides, with the railway crossing the water just to the south-east. The first English visitors came in 1879 over the Blue Mountains, and the sight of a flat piece of grass must have been welcome.",
   "sources": [
    "https://en.wikipedia.org/wiki/Bathurst,_New_South_Wales",
    "map",
    "aerial"
+  ]
+ },
+ "bbc-ground-motspur-park": {
+  "text": "Three great gasholders stand up over the railway beside this field at Motspur Park, in the south-western suburbs of London. It was the BBC's own sports ground, with a long white clubhouse, and the pin is on the likeliest part. The field has gone to long grass now, but Learie Constantine brought a team here in 1950, and there can have been no shortage of people to describe it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Motspur_Park",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "bearsted-green": {
@@ -1415,6 +1472,17 @@
    "https://en.wikipedia.org/wiki/Benjamin's_Park",
    "map",
    "aerial"
+  ]
+ },
+ "bent-gate-haslingden": {
+  "text": "Green moorland shows over the clubhouse roof at Haslingden, in the hill country of east Lancashire. Stone and brick houses stand along the slopes, with a mill chimney among them. The Lancashire League club has been here since 1853, and has hired George Headley, Clive Lloyd and Dennis Lillee in its time, so the people in those houses have seen the best without leaving the kitchen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haslingden",
+   "https://en.wikipedia.org/wiki/Haslingden_Cricket_Club",
+   "https://en.wikipedia.org/wiki/Bent_Gate",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "berea-park-pretoria": {
@@ -1545,10 +1613,57 @@
    "aerial"
   ]
  },
+ "broughton-cricket-club-ground-salford": {
+  "text": "A wooded bank rises beside this field in Salford, and through its bare winter branches there is a view of pale grass and a black-and-white clubhouse. The River Irwell bends round the other side. It was a rival to Old Trafford in the 1850s, and the Australians came in 1880, though the pin shows the district of Lower Broughton, where a batsman might fairly ask which way was town.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salford",
+   "https://en.wikipedia.org/wiki/Broughton_Cricket_Club_Ground",
+   "https://en.wikipedia.org/wiki/Broughton,_Salford",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "brumby-hall-scunthorpe": {
+  "text": "A small red-brick scoreboard with a clock on its roof looks across this field in Scunthorpe, and in one winter photograph it is keeping the score for nothing but snow. The old hall is on one side, with a sundial from 1637, and there is a park behind. The sky to the east used to glow at night above the steelworks, which must have confused a good many bad-light appeals.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scunthorpe",
+   "https://en.wikipedia.org/wiki/Brumby_Hall",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "brunton-memorial-ground-radlett": {
+  "text": "Willows, tall firs and pink and white blossom stand along one side of this ground, in the green country south of Radlett. Watling Street, the old Roman road, goes by on one side and the main line to Sheffield on the other. The club bought its peace here in the 1930s, and on a county day in May the trees are quite as good a reason for coming as the cricket.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brunton_Memorial_Ground",
+   "https://en.wikipedia.org/wiki/Radlett",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "burwood-park-northam": {
   "text": "The Avon and Mortlock rivers meet near this ground, in the farming valley at Northam, and in summer one of them can be little more than white sand under the gum trees. The pin is on the park that carries the name today, which is now a track for trotting horses. Three touring sides played here, and all of them must have gone home with some of it in their boots.",
   "sources": [
    "https://en.wikipedia.org/wiki/Northam,_Western_Australia",
+   "map",
+   "aerial"
+  ]
+ },
+ "busbridge-hall-godalming": {
+  "text": "Single oak trees stand about in this wide park, on the sandy hills south of Godalming in Surrey. Below it is a chain of small lakes in a wooded valley. Reginald Earle asked the touring sides here in the last week of April, before their proper matches began, and anyone who has been in the Surrey hills at that time of year will know why they needed two sweaters.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Godalming",
+   "map",
+   "aerial"
+  ]
+ },
+ "butcher-meadow-rochdale": {
+  "text": "No one now can say just where Butcher Meadow was, so the pin shows the middle of Rochdale. The River Roch runs through it, partly under the streets, and the moors of the South Pennines rise all round the north and east. In May 1880 it was a town of cotton and wool, and its eighteen spent three days against the Australians, on a field whose name cannot have cheered the batsmen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rochdale",
    "map",
    "aerial"
   ]
@@ -1644,6 +1759,16 @@
    "photo"
   ]
  },
+ "chalvey-road-slough": {
+  "text": "A brown old photograph of 1892 shows the Slough club in front of its tents, in blazers and straw hats, with a wall of trees behind. Windsor Castle is a mile and a half to the south and Eton even closer. County cricket and two touring teams came to the ground before it closed, and it is all brick flats and small lawns now, with one or two of the old trees left to tell the story.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chalvey_Road",
+   "https://en.wikipedia.org/wiki/Slough",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "cheriton-road-folkestone": {
   "text": "The steep green line of the North Downs fills the northern view from this old festival ground. The Times, in September 1925, called the outlook across to Caesar's Camp and the Downs \"a glorious one\". A long curved terrace, now empty for most of the year, still faces the same way.",
   "sources": [
@@ -1652,6 +1777,14 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "chester-road-sunderland": {
+  "text": "In 1880 Sunderland was building ships faster than almost any town on earth, and this field was out on the Chester road, a mile from the noise of the River Wear. Eighteen of the town played the Australians here in August. Its exact edges are not known, and the pin is on the big hospital that stands there now, among long rows of terraces, with the North Sea two miles off.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sunderland",
+   "map",
+   "aerial"
   ]
  },
  "chiswick-park-chiswick": {
@@ -1848,6 +1981,16 @@
    "photo"
   ]
  },
+ "county-ground-exeter": {
+  "text": "A steep little valley full of trees drops away beside this ground, on the hill above the centre of Exeter. The university has grown up all round it, and red blocks of student rooms look over the sightscreen. Devon have played here since the days of long skirts and straw hats, and the cathedral is a pleasant walk down the hill for anyone who is out early.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/County_Ground,_Exeter",
+   "https://en.wikipedia.org/wiki/Exeter",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "county-ground-hove": {
   "text": "This was a field of barley until Sussex bought it in 1871. Flats and tall brick houses overlook it now, and the sea is half a mile down the hill, close enough to matter to the bowlers when a mist comes in. Spectators sit in blue and white deckchairs, as people should at the seaside.",
   "sources": [
@@ -1903,11 +2046,31 @@
    "aerial"
   ]
  },
+ "county-ground-swindon": {
+  "text": "Chestnut-brown leaves lie along the edge of this ground in the autumn photograph, under a big maple, with a long low pavilion far away on the other side. Swindon Town's football stadium backs on to the southern end. Cricketers from the railway works joined the club that moved here in 1895, and the trains to London still run past a few hundred yards to the north.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Swindon",
+   "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Swindon",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "county-ground-taunton": {
   "text": "The River Tone slips past one end of this friendly ground, and the churchyard of St James is at the other. Somerset's market town is close all round, with the Quantock and Blackdown hills a few miles off on either side. The water is near enough for a really big hit to go looking for it.",
   "sources": [
    "https://en.wikipedia.org/wiki/County_Ground,_Taunton",
    "https://en.wikipedia.org/wiki/Taunton",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "county-ground-trowbridge": {
+  "text": "A red-tiled pavilion with white posts stands beside this green field in Trowbridge, with a flagpole and a bench or two in front. Trim brick houses go all round. The town grew rich on woollen cloth, and has had cricket here since 1856, and in 1990 an Indian side with a seventeen-year-old Sachin Tendulkar came, whom several people still say they spotted at once.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trowbridge",
+   "https://en.wikipedia.org/wiki/Trowbridge_Cricket_Club_Ground",
    "map",
    "aerial",
    "photo"
@@ -1948,6 +2111,15 @@
    "https://en.wikipedia.org/wiki/Shepparton",
    "map",
    "aerial"
+  ]
+ },
+ "denis-compton-oval-shenley": {
+  "text": "A perfect circle of trees goes round this ground, set down among ploughed fields and old parkland in Hertfordshire. Denis Compton opened it, and the Victorian pavilion was designed by W. G. Grace and moved here. London is only about fifteen miles away, but the lane, the brook and the walled garden next door all belong to the country, and so does the pace of the afternoon.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denis_Compton_Oval",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "desmond-haynes-oval-bridgetown": {
@@ -2023,6 +2195,14 @@
    "photo"
   ]
  },
+ "east-road-longsight": {
+  "text": "Longsight is a crowded part of Manchester, two miles south-east of the middle of the city, with brick terraces and a big street market. Its cricket ground was on East Road and has long been built over, so the pin is on the district and not the pitch. Eighteen of Longsight played the Australians here in May 1880, and must have had a job finding places for them all to stand.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Longsight",
+   "map",
+   "aerial"
+  ]
+ },
  "eastern-oval-ballarat": {
   "text": "Steep grass banks and very large old trees surround this oval, with a timber grandstand in red and gold on one side. The middle of Ballarat, a city that grew out of the gold rush, is a few streets away beyond the railway. The banks are made for lying back between overs.",
   "sources": [
@@ -2041,6 +2221,15 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "elders-and-fyffes-new-malden": {
+  "text": "Elders and Fyffes brought bananas to England from the West Indies, and in September 1928 they had the West Indian cricketers to their sports ground at New Malden. No source says where in the town it was, so the pin shows the high street. This is the suburban edge of Surrey, all neat villas and gardens, with the train to Waterloo close by and Richmond Park three miles off.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Malden",
+   "https://en.wikipedia.org/wiki/Fyffes",
+   "map",
+   "aerial"
   ]
  },
  "endeavour-park-townsville": {
@@ -2113,6 +2302,26 @@
    "aerial"
   ]
  },
+ "garrison-ground-gillingham": {
+  "text": "Groups of great dark trees stand about on this broad field at Gillingham, throwing wide pools of shade. It is on the edge of the Lines, the open slopes where the Army once guarded Chatham dockyard from the landward side. The Royal Engineers played here from 1864, and presumably knew how to drain a pitch, and it is now a park where anybody may bowl.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Garrison_Ground_2",
+   "https://en.wikipedia.org/wiki/Gillingham,_Kent",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "gateshead-international-stadium": {
+  "text": "A brick-red running track and rows of red seats go round this green oval, on the south bank of the Tyne. Chemical works stood here first, and then came the athletes. In 1992 the county put a cricket pitch in the middle for the Pakistanis, and long leg must have been tempted to try one lap at speed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gateshead_International_Stadium",
+   "https://en.wikipedia.org/wiki/Gateshead",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "gatton-main-oval-lawes": {
   "text": "Little wooden houses look out on this oval from under the gum trees, in the grounds of a farming college west of Brisbane. It has its own fields and two small lakes. The pin is on the western of its two ovals, and in 1986 the students had the luxury of a touring side at the bottom of the garden and a reason to leave the cows alone.",
   "sources": [
@@ -2180,11 +2389,29 @@
    "photo"
   ]
  },
+ "great-western-railway-ground-swindon": {
+  "text": "A thick ring of trees goes round this park in Swindon, across from the church and the stone cottages that the Great Western Railway built for its men. Brunel's locomotive works were just over the line. Local histories say the railway's own cricketers played here, so the pin is on the park, and a batsman of 1939 could hardly have blamed a train for moving behind the arm.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Swindon",
+   "https://en.wikipedia.org/wiki/Swindon_Works",
+   "map",
+   "aerial"
+  ]
+ },
  "guaracara-park-pointe-a-pierre": {
   "text": "A gas flame burned within sight of this ground, which belongs to the great oil refinery at Pointe-à-Pierre. White storage tanks stand just to the north, and the little Guaracara River runs beside the field on its way to the Gulf of Paria, a mile or so off. Grass and creeper have grown up over the boundary lately, but 75 first-class matches were played here.",
   "sources": [
    "https://en.wikipedia.org/wiki/Guaracara_Park",
    "https://en.wikipedia.org/wiki/Pointe-à-Pierre",
+   "map",
+   "aerial"
+  ]
+ },
+ "hard-ings-road-keighley": {
+  "text": "High moors stand on both sides of the valley at Keighley, where the River Worth comes down to join the Aire. This round field is in the flat bottom of it, tucked in between works and warehouses, with the town's rugby league ground against one side. Steam trains still go up the line to Haworth and the Brontë parsonage, and a day here need not end at the last wicket.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Keighley",
+   "https://en.wikipedia.org/wiki/Cougar_Park",
    "map",
    "aerial"
   ]
@@ -2205,12 +2432,67 @@
    "aerial"
   ]
  },
+ "highclere-castle-ground": {
+  "text": "The many towers of Highclere Castle look down over their lawns to this field, set among old cedars in the Hampshire hills. Capability Brown laid out the park, and Sidown Hill rises thickly wooded behind it. Everybody knows the house now as Downton Abbey, but in 1994 it was still only Lord Carnarvon's, when he had the South Africans to play, and no doubt to tea.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Highclere_Castle",
+   "map",
+   "aerial"
+  ]
+ },
+ "higher-common-ground-tunbridge-wells": {
+  "text": "Thick woods close round this field on the high common above Tunbridge Wells, with a small white pavilion at the far side and a line of wooden benches. The Wellington Rocks, great lumps of bare sandstone, are only a few steps away. Cricket has been played up here since 1782 at least, and there cannot have been a summer since when children were not calling from the top of them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Higher_Common_Ground",
+   "https://en.wikipedia.org/wiki/Royal_Tunbridge_Wells",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "higher-hillgate-stockport": {
+  "text": "Hillgate climbs out of the middle of Stockport, an old street of small shops and workshops. The cricket field was off it at Charles Street, though its exact edges are not known. The town made hats, millions of them a year, and small works and flats stand on the slope today. Eighteen of Stockport met the Australians here in August 1880, bareheaded for once.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stockport",
+   "map",
+   "aerial"
+  ]
+ },
+ "holyport-maidenhead": {
+  "text": "Holyport is a Berkshire village with a wide green, old houses and four pubs, about five miles from Windsor Castle. Hubert Martineau had his own cricket ground at the end of the street, and several touring sides began their English summer there between the wars. The pin shows the village rather than the exact field, though a thirsty fast bowler would call that near enough.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Holyport",
+   "https://en.wikipedia.org/wiki/Hubert_Martineau",
+   "map",
+   "aerial"
+  ]
+ },
+ "horntye-park-hastings": {
+  "text": "A big pavilion with a pale green roof stands beside this field, on the high ground above Hastings and St Leonards. Terraces of tall seaside houses climb up to it, and the Channel is a little over half a mile below. The town's cricketers moved up the hill in 1996, when their old ground in the centre became a shopping centre, and at least there was a better breeze.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex",
+   "https://en.wikipedia.org/wiki/Hastings",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "howe-park-singleton": {
   "text": "Vineyards, coal mines and stud farms share the valley round Singleton, where the Hunter River makes slow, wide loops. The pin is on the showground, the most likely oval in the town, with old sheds and trees round it. English teams came in 1885 and 1887, a century before a coal mine gave the town one of the world's biggest sundials, so tea was up to the umpire's watch.",
   "sources": [
    "https://en.wikipedia.org/wiki/Singleton,_New_South_Wales",
    "map",
    "aerial"
+  ]
+ },
+ "hurst-park-east-molesey": {
+  "text": "Houseboats lie along the Thames just behind the trees here, and Hampton Court Palace is three-quarters of a mile downstream. A board at the gate says there has been cricket on this meadow since the 1730s, with a Prince of Wales choosing one of the sides. Horses raced round it until 1962, and the pin is on today's ground, where a really big hit might go home by boat.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hurst_Park_Club_Ground",
+   "https://en.wikipedia.org/wiki/Hurst_Park_Racecourse",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "ian-healy-oval-brisbane": {
@@ -2281,6 +2563,15 @@
    "photo"
   ]
  },
+ "jw-hobbs-ground-norbury": {
+  "text": "J. W. Hobbs was a rich builder, and he laid out this cricket field in his own park at Norbury when it was still the edge of the country. Wooded hills rise to the north-east. The Australians came here in the first days of May 1888, and it is now a school field, with a park next door and long rows of houses where the country used to be.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norbury",
+   "https://en.wikipedia.org/wiki/J._W._Hobbs'_Ground",
+   "map",
+   "aerial"
+  ]
+ },
  "kalgoorlie-oval": {
   "text": "The earth is a deep orange red all round this bright green oval, beside the railway in the gold town of Kalgoorlie. Paddy Hannan found his gold on a hill north of the town in 1893, and the digging has never stopped. Hundreds of miles of dry bush lie between here and the coast, and early tourists must have stepped off the train and asked for water.",
   "sources": [
@@ -2339,6 +2630,25 @@
    "aerial"
   ]
  },
+ "leyland-motors-ground-kingston": {
+  "text": "The Thames goes by along one edge of this field at Kingston, with boats tied up on the far bank and a path under the trees. It was the sports ground of the factory next door, which built the Hawker fighters and, for some years, belonged to Leyland Motors. The factory has given way to houses, and the field is now the best place for miles to be beaten through the air.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kingston_upon_Thames",
+   "https://en.wikipedia.org/wiki/Hawker_Centre,_Kingston-upon-Thames",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "lichfield-road-stone": {
+  "text": "Stone is an old coaching town on the River Trent, where thirty-eight stagecoaches a day once stopped to change horses. The ground is a little way down the Lichfield road, with houses and gardens on every side and the canal just beyond the last of them. The Australians, Pakistanis and South Africans all called in here during the 1990s, which is rather in the local tradition.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stone,_Staffordshire",
+   "https://en.wikipedia.org/wiki/Lichfield_Road,_Stone",
+   "map",
+   "aerial"
+  ]
+ },
  "lilac-hill-park-perth": {
   "text": "The Swan River bends round two sides of Lilac Hill, behind a belt of gum trees, with the old streets of Guildford on the far bank. There are no big stands, only grass, shade and a low fence. People bring umbrellas, small tents and folding chairs, and choose their tree early.",
   "sources": [
@@ -2348,10 +2658,38 @@
    "photo"
   ]
  },
+ "lindum-sports-club-lincoln": {
+  "text": "Pretty suburban houses and dark pines look over the fence at this wide lawn, up on the hill at Lincoln. The great cathedral is only a third of a mile away, on the edge where the ground drops steeply to the river. The Romans had their town up here as well, and cricket has been played since 1861, which in this part of Lincoln makes it very much the new arrival.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lindum_Sports_Club_Ground",
+   "https://en.wikipedia.org/wiki/Lincoln,_England",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "linthorpe-road-west-middlesbrough": {
+  "text": "Middlesbrough had grown in fifty years from a farm to the greatest iron town in the country when the Australians first came to this field, in 1880. It was the cricket club's ground on the way out towards Linthorpe, and Yorkshire played the tourists here two years later. Long rows of slate-roofed terraces were built over it afterwards, with no gap to show where the pitch had been.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Middlesbrough",
+   "https://en.wikipedia.org/wiki/Linthorpe_Road",
+   "map",
+   "aerial"
+  ]
+ },
  "lithgow-cricket-ground": {
   "text": "A steep wooded mountain rises straight up behind this ground, in a narrow valley on the western side of the Blue Mountains. Lithgow is a coal town, and the railway from Sydney comes down to it through the hills. The pin is on the main sports ground, the most likely place, and the visitors of 1886 would have lost the sun rather early in the afternoon.",
   "sources": [
    "https://en.wikipedia.org/wiki/Lithgow,_New_South_Wales",
+   "map",
+   "aerial"
+  ]
+ },
+ "london-road-sleaford": {
+  "text": "The stone spire of St Denys' is a short walk from this ground, over the railway and into the old market place at Sleaford. Houses and gardens go round the field, with a bowling green in one corner. The town took on an All England eleven here in 1851, and it lies in wide flat farming country, where a tall man on a roller can probably see most of Lincolnshire.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sleaford",
+   "https://en.wikipedia.org/wiki/London_Road,_Sleaford",
    "map",
    "aerial"
   ]
@@ -2372,6 +2710,33 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "lucas-lane-hitchin": {
+  "text": "Open country begins at the edge of this ground, where the last houses of Hitchin meet the plough. A tall hedge is all there is between long leg and a wheat field, and the Chiltern Hills start to rise a few miles to the south-west. Lavender used to be grown for sale in the fields round the town, which must have made fetching the ball more of a pleasure than usual.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hitchin_Town_Cricket_Club_Ground",
+   "https://en.wikipedia.org/wiki/Hitchin",
+   "map",
+   "aerial"
+  ]
+ },
+ "lymington-road-hampstead": {
+  "text": "Tall red-brick houses look down on this green field between Hampstead and the Finchley Road, with tennis courts at both ends. The club has been here since 1877, and has a white pavilion with a balcony along the front. In 1886 Andrew Stoddart, who later led England, made 485 here in a day, and it is hoped that the bowlers were stood a drink.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hampstead",
+   "https://en.wikipedia.org/wiki/Hampstead_Cricket_Club",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "magdalen-ground-oxford": {
+  "text": "Undergraduates walked a mile and a half from their colleges to play here, over Magdalen Bridge and out to the edge of Cowley Marsh. They did it from 1829, and not without complaint. Long terraces have taken the place of the field on this eastern side of Oxford, but Cricket Road is still on the map a few streets away, and it is a much easier journey by bicycle.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oxford",
+   "map",
+   "aerial"
   ]
  },
  "malvern-cricket-ground": {
@@ -2470,10 +2835,37 @@
    "aerial"
   ]
  },
+ "merchant-taylors-school-northwood": {
+  "text": "Wisteria grows along the front of the white pavilion here, under a steep red roof and some very tall trees. The school came out from the City of London in 1933 and has some 285 acres of park and playing fields, with a long lake on the northern side. Middlesex borrow the place now and again, and on such days there must be a great many boys looking out of the window.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merchant_Taylors'_School,_Northwood",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "merrylands-oval-sydney": {
   "text": "Merrylands took its cheerful name from the English home of a man who bought land here in 1855. It is a suburb in the west of Sydney now, and tiled roofs go on for miles in every direction. The pin is on the oval in the local park, the most likely place, where there is a swimming pool just over the fence for anyone who is out first ball in January.",
   "sources": [
    "https://en.wikipedia.org/wiki/Merrylands,_New_South_Wales",
+   "map",
+   "aerial"
+  ]
+ },
+ "merton-college-ground-oxford": {
+  "text": "Thick trees and slow streams close in two sides of this lawn, down among the meadows of the River Cherwell at Oxford. Merton's own towers are half a mile off, and Magdalen's deer park is nearer. The pin shows the college's ground today, which may not be the one the Indians used in 1932, though either way there would have been someone going past in a punt.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merton_College,_Oxford",
+   "https://en.wikipedia.org/wiki/River_Cherwell",
+   "map",
+   "aerial"
+  ]
+ },
+ "michelin-ground-stoke-on-trent": {
+  "text": "The Lyme Brook winds along one side of these playing fields, on its way to join the Trent just south of the Potteries. The tyre company Michelin made the ground for its workers in the 1920s, a little apart from where the pin is now, and the Australians of 1953 played on it. A fast road runs along the other side, so there is always a faint sound of the firm's customers going by.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stoke-on-Trent",
+   "https://en.wikipedia.org/wiki/Michelin_Ground",
    "map",
    "aerial"
   ]
@@ -2501,6 +2893,16 @@
    "https://en.wikipedia.org/wiki/Armidale",
    "map",
    "aerial"
+  ]
+ },
+ "mote-park-maidstone": {
+  "text": "In a photograph of 1973 the grass is baked gold, the marquees are up and the front row is all red deckchairs, with an oak branch hanging over them. This is the edge of the old park of Mote House at Maidstone, with a lake just down the slope. Kent brought their week here nearly every summer, and it was the sort of place where a wicket might wake people up.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mote_Park_(cricket_ground)",
+   "https://en.wikipedia.org/wiki/Maidstone",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "murgon-showground": {
@@ -2552,6 +2954,15 @@
    "https://en.wikipedia.org/wiki/Pune",
    "https://en.wikipedia.org/wiki/Sarasbaug",
    "https://en.wikipedia.org/wiki/Parvati_Hill",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "new-college-ground-oxford": {
+  "text": "A pavilion with steep gables and a little clock turret looks over this lawn in Oxford, close to the River Cherwell and the University Parks. A fellow of New College laid it out in the 1880s, when it was still a meadow at the end of the town. Laboratories and student rooms have come up to the fence since, but the grass along the boundary is left long enough to lose a ball in.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_College_Ground",
    "map",
    "aerial",
    "photo"
@@ -2667,11 +3078,49 @@
    "aerial"
   ]
  },
+ "old-buckenham-hall-attleborough": {
+  "text": "This ground is a clearing in a Norfolk wood, with dark trees close up on all four sides. Lionel Robinson, a rich Australian, had it made beside his new mansion, with a thatched pavilion, and brought his countrymen here in May 1921. The village green and its windmill are over half a mile away, and apart from the bat there can have been nothing louder than the rooks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_Buckenham",
+   "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "old-county-ground-brentwood": {
   "text": "Thick trees shut in this green field on three sides, close to the middle of Brentwood in Essex. Beyond them open fields and woods begin at once, although London is only twenty miles away. Essex first played here in 1876, and the Indians came in 1936, by which time there was shade enough for everybody who had finished batting.",
   "sources": [
    "https://en.wikipedia.org/wiki/Old_County_Ground,_Brentwood",
    "https://en.wikipedia.org/wiki/Brentwood,_Essex",
+   "map",
+   "aerial"
+  ]
+ },
+ "old-malton-road-malton": {
+  "text": "Ploughed fields come up to the hedge on one side of this ground at Malton, and a dark wood shuts in the other. The River Derwent slides past beyond the trees, below where the Romans had a cavalry fort. It is a market town between the Yorkshire Wolds and the moors, and the eighteen local men who played the Australians in June 1880 had presumably finished the milking.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malton,_North_Yorkshire",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "oldfields-uttoxeter": {
+  "text": "An old postcard shows this ground with a wooden pavilion like a small pier, two pointed turrets, a balcony and flags flying over the tents. J. Bamford brought the South Africans here in 1907 and the Australians two years later. The pin is on the most likely field, beside a stream and the railway at Uttoxeter, where a visitor today will find grass and trees but no turrets.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uttoxeter",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "orleans-club-ground-twickenham": {
+  "text": "Woods and riverside lawns lie between this lane and the Thames at Twickenham, where a king of France once lived in exile at Orleans House. The Orleans Club had its cricket ground close by, and played the Australians there in 1878 and 1882. The exact field is not known, but Marble Hill Park is next door, and it is hard to choose a bad place for a picnic between them.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Twickenham",
+   "https://en.wikipedia.org/wiki/Orleans_Club_Ground",
+   "https://en.wikipedia.org/wiki/Orleans_House",
    "map",
    "aerial"
   ]
@@ -2695,6 +3144,15 @@
    "photo"
   ]
  },
+ "park-drive-hartlepool": {
+  "text": "A thick line of tall trees closes off one side of this ground, on the quiet western edge of Hartlepool. There is a park with a pond across the road, and the docks and the North Sea are a mile and a half away. A snapshot of 1955 shows white figures small under a big pale sky, and it is just as easy to feel out of reach of the town here now.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hartlepool",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "parramatta-park-cairns": {
   "text": "A thick block of tropical forest grows right up to the edge of these playing fields, only a mile from the middle of Cairns. Mountains covered in more forest fill the western sky. The pin is on the likeliest field in this part of the city, once advertised as a paradise of health, and a ball hit into the trees here would need a brave finder.",
   "sources": [
@@ -2702,6 +3160,15 @@
    "https://en.wikipedia.org/wiki/Cairns",
    "map",
    "aerial"
+  ]
+ },
+ "pelsham-peasmarsh": {
+  "text": "Daffodils come up along the edge of the pasture here in spring, below a line of oaks and a red-tiled house. This round field is in the garden of a Sussex country house, among steep little farms and woods a few miles from Rye and the sea. The West Indians of 1928 came in the last week of April, and it must have looked very pretty from inside two blankets.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peasmarsh",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "peter-burge-oval-brisbane": {
@@ -2723,10 +3190,27 @@
    "photo"
   ]
  },
+ "piggott-park-farnworth": {
+  "text": "One tall mill chimney stands up behind the houses at Farnworth, on the southern side of Bolton. Rows of brick semis go round the ground, and there are green benches along the edge with room for a flask and a sandwich. The West Indians came here in September 1928, to play the Bolton League's best, and it is a long way from Bridgetown to an autumn day in Lancashire.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Farnworth",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "police-recreation-ground-st-johns": {
   "text": "A calm blue-green bay with a few boats in it is only a couple of hundred yards from this field. The pin is on the one sports field in this western part of St John's, which is the most likely place. Small houses with tin and red roofs are packed round it on every side, and a big hit would have half the street looking for the ball.",
   "sources": [
    "https://en.wikipedia.org/wiki/St._John's,_Antigua_and_Barbuda",
+   "map",
+   "aerial"
+  ]
+ },
+ "pound-lane-marlow": {
+  "text": "Marlow's white suspension bridge and tall church spire are a few minutes' walk from this ground, along the Thames. Thick trees shut in the field, and beyond the river the woods climb up towards Cookham and Bisham. In 1992 the touring Pakistanis played here in regatta country, on a July day when half the town would ordinarily have been in a boat.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marlow,_Buckinghamshire",
    "map",
    "aerial"
   ]
@@ -2762,6 +3246,16 @@
   "text": "From the air this ground is a bowl of old stands set down in the middle of a wood, with the trees turning gold in the evening sun. It is in the inner north of Melbourne, with a big Victorian cemetery on one side and the zoo not far off on the other. Football is what it is known for, and the noise used to carry a very long way over the headstones.",
   "sources": [
    "https://en.wikipedia.org/wiki/Princes_Park_(stadium)",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "priory-ground-reigate": {
+  "text": "The long wooded slope of the North Downs fills the sky behind this ground, over the old red roofs of Reigate. A mellow brick wall runs along that side, just behind the sightscreen. The priory it is named after became a country house, with its park across the lane, and touring sides liked to come here in April before the Tests, when the beech leaves were hardly out on the hill.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reigate_Priory_Cricket_Club_Ground",
+   "https://en.wikipedia.org/wiki/Reigate",
    "map",
    "aerial",
    "photo"
@@ -2842,6 +3336,15 @@
    "photo"
   ]
  },
+ "racecourse-ground-northampton": {
+  "text": "Single round trees stand about on this great open green in the middle of Northampton, with an avenue along the northern edge. It was the town racecourse until 1904, when the bends and the crossing footpaths were judged too dangerous. The county played the Australians here in July 1882, and the pin only shows the park, so a visitor may choose whichever piece of grass looks truest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northampton",
+   "https://en.wikipedia.org/wiki/The_Racecourse,_Northampton",
+   "map",
+   "aerial"
+  ]
+ },
  "ramblers-ground-bloemfontein": {
   "text": "Two flat-topped hills, Signal Hill and Naval Hill, rise just to the north of the Ramblers' old field in central Bloemfontein. The Orange Free State played its home matches here for most of the twentieth century. Shops and offices have closed in on all sides, but a long strip of dry, pale grass is still there between them.",
   "sources": [
@@ -2867,6 +3370,26 @@
    "https://en.wikipedia.org/wiki/Dunolly",
    "map",
    "aerial"
+  ]
+ },
+ "recreation-ground-holbeck": {
+  "text": "Holbeck was all mills and railway yards in the 1880s, and this was where it came out to breathe. The place is known only roughly, so the pin is among the red roofs near Elland Road, and may be some streets away. Yorkshire once bowled Lancashire out here for 30 and 34, and anyone walking home over the hill to Leeds that evening must have found it a very short mile.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Holbeck",
+   "https://en.wikipedia.org/wiki/Recreation_Ground_(Holbeck)",
+   "map",
+   "aerial"
+  ]
+ },
+ "recreation-ground-torquay": {
+  "text": "The sea is only a couple of hundred yards from this ground, across the road and the gardens at the edge of Tor Bay. The old stone walls of Torre Abbey show through the trees on one side, with white villas climbing the hill beyond. Rugby posts stand at one end and the railway station at the other side, so a family could arrive, bathe and still see the last session.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Recreation_Ground,_Torquay",
+   "https://en.wikipedia.org/wiki/Torre_Abbey",
+   "https://en.wikipedia.org/wiki/Torquay",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "recreation-reserve-bunbury": {
@@ -2910,6 +3433,16 @@
    "photo"
   ]
  },
+ "richmond-drive-skegness": {
+  "text": "Trains bring people to Skegness by the thousand, and this green field is the first thing on the other side of the road from the station. The pier, the donkeys and the long flat sands are less than half a mile on. In September 1886 a team called Skegness and Visitors played the Australians here, which must be the only time a holiday has turned into a tour match.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Richmond_Drive",
+   "https://en.wikipedia.org/wiki/Skegness",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "rm-hooper-oval-hastings": {
   "text": "Only a path and a few trees divide this oval from the quiet grey water of Western Port. Hastings is a fishing and sailing town, south-east of Melbourne, with mudflats and some of the most southerly mangroves in the world along its shore. The pin is on the foreshore oval, the most likely one, and a slip fielder has to choose between the bat and the boats.",
   "sources": [
@@ -2945,6 +3478,23 @@
    "photo"
   ]
  },
+ "rose-brothers-ground-gainsborough": {
+  "text": "Fields and a wooded hill lie at the top end of Gainsborough, half a mile up from the River Trent. The ground belonged to Rose Brothers, a firm in the town, and it is not known exactly where it was, so the pin is on the most likely place, where new houses are now going up. King Cnut is said to have told the tide to stop here, with no more luck than some captains.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gainsborough,_Lincolnshire",
+   "map",
+   "aerial"
+  ]
+ },
+ "roseworth-terrace-gosforth": {
+  "text": "Large brick houses with leafy gardens stand round this ground at Gosforth, two miles north of the middle of Newcastle. The pin is on the South Northumberland club's present home, which may not be the field of 1882. There were collieries hereabouts in those days, and the open moor still begins just to the south, so the Australians had air enough of one kind or another.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gosforth",
+   "https://en.wikipedia.org/wiki/South_Northumberland_Cricket_Club",
+   "map",
+   "aerial"
+  ]
+ },
  "rupertswood-cricket-ground": {
   "text": "Rupertswood is a great mansion on a wooded estate north of Melbourne, once with a railway station all of its own. The little urn that is called the Ashes began here, as a joke at the expense of Ivo Bligh, the England captain of 1882. The pin is on the more likely of the two cricket fields, and there can be no better place to lose a match and be cheerful about it.",
   "sources": [
@@ -2959,6 +3509,16 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Rushton_Park",
    "https://en.wikipedia.org/wiki/Mandurah",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "rutland-recreation-ground-ilkeston": {
+  "text": "A white pavilion with a red roof stands at the far side of this broad field at Ilkeston, under a great deal of sky. The town is on a ridge between Derby and Nottingham, and used to live by coal and lace. Derbyshire came every summer from 1925, and must have been careful about the date, since Ilkeston has had its own fair in the streets every year from 1252.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ilkeston",
+   "https://en.wikipedia.org/wiki/Rutland_Recreation_Ground,_Ilkeston",
    "map",
    "aerial",
    "photo"
@@ -3025,6 +3585,16 @@
    "aerial"
   ]
  },
+ "sheffield-park-uckfield": {
+  "text": "Tall woods stand round this field on every side, and there is a long dark lake just through the trees. Lord Sheffield laid it out in his own park in Sussex, and for some years every Australian tour began here, free to anyone who cared to come. After he died trees were planted on the pitch, but the great storm of 1987 blew most of them down, and the cricket came back.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sheffield_Park_cricket_ground",
+   "https://en.wikipedia.org/wiki/Sheffield_Park_and_Garden",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "shepley-oval-dandenong": {
   "text": "Dandenong Creek curls round the southern side of this oval, under a line of gum trees at the end of the town's old park. A brick pavilion with a long balcony looks out over the grass. Dandenong was a market town when tourists came in 1895, and it is now well inside Melbourne, but there is still room here for a big sky and a slow Saturday.",
   "sources": [
@@ -3085,6 +3655,15 @@
    "aerial"
   ]
  },
+ "sonning-lane-reading": {
+  "text": "Sonning is a mile or so up the lane from here, the village on the Thames that Jerome K. Jerome thought the most fairy-like little nook on the whole river. The ground itself is a wide dry field with lines of trees along the lane and the Bath Road. Reading's cricketers have it, and in 1995 the West Indies had a day here, in July, with the grass no doubt as hard as Kingston.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sonning_Lane",
+   "https://en.wikipedia.org/wiki/Sonning",
+   "map",
+   "aerial"
+  ]
+ },
  "southchurch-park-southend": {
   "text": "This is a wide, flat seaside park, drained from marshland by the council, with a long boating lake along its southern edge. The shore of the Thames Estuary is about a quarter of a mile away. Essex played here on and off for almost a century, and there was sand on a good many shoes.",
   "sources": [
@@ -3112,6 +3691,16 @@
    "aerial"
   ]
  },
+ "st-cyprians-school-ground-eastbourne": {
+  "text": "The green slope of the South Downs shows above the trees beside this school field in Eastbourne, on the way up to Beachy Head. It belonged to St Cyprian's, where George Orwell was a small boy and hated nearly all of it. Another school has the field now, with a neat red-brick pavilion, and the visitors of 1978 only had the wind off the Channel to complain about.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eastbourne",
+   "https://en.wikipedia.org/wiki/St_Cyprian's_School",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "st-georges-road-harrogate": {
   "text": "Neat gardens and solid houses surround this ground in the southern half of Harrogate, the old Yorkshire spa town. Open country starts only a mile or so to the west. Yorkshire came here each summer until 1996, and it remains a place for a folding chair, a flask and a long quiet afternoon.",
   "sources": [
@@ -3131,6 +3720,23 @@
    "photo"
   ]
  },
+ "st-james-end-northampton": {
+  "text": "St James End is the part of Northampton across the River Nene from the castle, and in 1880 it was where the streets ran out into water meadows. Eighteen of the town played the Australians somewhere here that June, but the field itself is not known. The pin falls on a pond among trees, behind rows of terraced houses, which would at least have solved the question of drainage.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Northampton",
+   "map",
+   "aerial"
+  ]
+ },
+ "st-johns-ground-huddersfield": {
+  "text": "Rows of dark stone houses climb the slopes round this green circle at Fartown, on the northern side of Huddersfield. The town's rugby league team grew famous on the pitch next door, and the grassy banks where people stood are still there among the trees. It was a town of woollen mills, so the players of the 1880s can have had no excuse for a thin sweater.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Huddersfield",
+   "https://en.wikipedia.org/wiki/Fartown_Ground",
+   "map",
+   "aerial"
+  ]
+ },
  "st-lawrence-ground-canterbury": {
   "text": "A white-painted pavilion with a tiled roof and a little clock turret looks across this ground, on the Old Dover Road out of Canterbury. The cathedral is under a mile away. For many years a lime tree grew inside the boundary, and fielders simply had to run round it.",
   "sources": [
@@ -3147,6 +3753,14 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "stamford-bridge-london": {
+  "text": "Chelsea's football stadium is packed in between a railway line, a leafy old cemetery and the shops of the Fulham Road. One evening in August 1980 a cricket pitch was put down in the middle, and the West Indies played Essex under the floodlights, which hardly anyone in England had seen before. The boundaries were not far off, and a fielder in the deep could have read the nearest programme.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+   "map",
+   "aerial"
   ]
  },
  "stanley-park-blackpool": {
@@ -3182,6 +3796,25 @@
    "map",
    "aerial",
    "photo"
+  ]
+ },
+ "the-circle-hull": {
+  "text": "An old drawing shows the pavilion here with half-timbered gables, a little spire and a long white veranda, and big trees behind. Railway lines curved round the ground on the western side of Hull, about a mile from the docks and the wide brown Humber. Yorkshire came until 1974, and a football stadium has the site now, large enough to hold several Circles and everyone who misses it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kingston_upon_Hull",
+   "https://en.wikipedia.org/wiki/The_Circle_(Kingston_upon_Hull)",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "the-coppice-oldham": {
+  "text": "Oldham sits high up against the Pennines, and in 1880 it spun more cotton than any other town in the world. The Coppice is on its southern slopes, a district of terraces and solid villas with trees between them, and the pin shows the area and not the pitch. The Werneth club still plays hereabouts, and eighteen of its men met the Australians for two days that July.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oldham",
+   "https://en.wikipedia.org/wiki/Coppice,_Greater_Manchester",
+   "map",
+   "aerial"
   ]
  },
  "the-parks-oxford": {
@@ -3271,6 +3904,14 @@
    "aerial"
   ]
  },
+ "town-cricket-club-ground-hull": {
+  "text": "Railway lines run past on two sides of this spot in Hull, a little over half a mile from the big station. The town's cricketers had their field here until the railway company wanted the ground and took it in 1897. Hull was full of whalers and merchant ships then, and eighteen of its men took on the Australians in 1880. Low warehouses fill the place now, with not a daisy to be seen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kingston_upon_Hull",
+   "map",
+   "aerial"
+  ]
+ },
  "town-cunderdin": {
   "text": "Flat wheat country stretches away on every side of Cunderdin, a small town on the long road and railway from Perth to the goldfields. Pale sand and reddish earth show all round the green of its oval, which is the likeliest place for the match of 1963. The horizon is so wide here that a storm can be watched for an hour before anybody needs to run.",
   "sources": [
@@ -3300,6 +3941,23 @@
   "text": "Glen Innes is high up on the New England tableland, in some of the coldest country in Australia. A long strip of parks and trees runs through the middle of the town, and its last green field is the likeliest place for the two English matches. They came in 1897 and 1901, at the start of summer, which here still means a jersey after tea.",
   "sources": [
    "https://en.wikipedia.org/wiki/Glen_Innes,_New_South_Wales",
+   "map",
+   "aerial"
+  ]
+ },
+ "town-ground-kettering": {
+  "text": "A long narrow field with trees down both sides, this is right beside Kettering station, near enough to hear the announcements. A small brook runs along the other edge. Kettering made boots and shoes for half of England, and Northamptonshire played here for almost fifty years, though not always happily, since in 1933 Yorkshire had them all out for 27, in good time for an early train.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kettering",
+   "https://en.wikipedia.org/wiki/Town_Ground,_Kettering",
+   "map",
+   "aerial"
+  ]
+ },
+ "town-ground-peterborough": {
+  "text": "The pin here is on a small tree-shaded park in Peterborough, close to the middle of the city. The west front of the cathedral, with its three enormous arches, is a third of a mile to the south. Northamptonshire brought county cricket over here every year from 1906 to 1966, and visitors with an interest in architecture could hope for a decent interval.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peterborough",
    "map",
    "aerial"
   ]
@@ -3393,6 +4051,16 @@
    "aerial"
   ]
  },
+ "townfield-lane-oxton": {
+  "text": "Oxton is an old village of sandstone houses on a ridge above Birkenhead, and its cricket club has been here since 1875. The low white clubhouse looks out over a wide field with gardens all round. Liverpool and the Mersey are a couple of miles one way and the Irish Sea a few miles the other, so the forecast is generally visible from square leg.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oxton,_Merseyside",
+   "https://en.wikipedia.org/wiki/Oxton_Cricket_Club",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "traeger-park-alice-springs": {
   "text": "Pale gum trees surround this wide green oval, almost in the centre of Australia. The Todd River is just to the east, although its bed is dry sand for nearly the whole year. South of the town the long red wall of the MacDonnell Ranges has a gap in it for the road and the railway, and the nearest Test grounds, at Darwin and Adelaide, are both some 800 miles off.",
   "sources": [
@@ -3430,6 +4098,24 @@
    "aerial"
   ]
  },
+ "tremorvah-truro": {
+  "text": "The gardens of Alverton Manor climb a leafy hill above Truro, and the lost ground of Tremorvah was probably in them. The Australians played here in July 1899, which is as far west as first-class cricket has ever been in England. Truro Cathedral was still being built a third of a mile below, without its three great spires, so there was something to watch even between overs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Truro",
+   "https://en.wikipedia.org/wiki/Tremorvah_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Truro_Cathedral",
+   "map",
+   "aerial"
+  ]
+ },
+ "trentham-road-longton": {
+  "text": "The last houses of the Potteries stop beside this round green ground, and farmland begins on the other side of the road. Longton made china for the tea tables of the world, and a few of the old bottle-shaped kilns still stand in the town a mile or so away. South Africa came here twice, India once, and the least a visitor could expect was a good cup and saucer.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Longton,_Staffordshire",
+   "map",
+   "aerial"
+  ]
+ },
  "turf-moor-cricket-ground-burnley": {
   "text": "Burnley's famous football ground stands so close to this cricket field that one of its stands fills the whole of one side. The cricket was here first, and the footballers were asked over in 1883. The moors show above the rooftops of the old cotton town, and in June 1880, before any of the stands went up, the Australians would have had them in full view.",
   "sources": [
@@ -3448,6 +4134,15 @@
    "aerial"
   ]
  },
+ "union-castle-ground-lee-green": {
+  "text": "The little River Quaggy runs along the top of these fields at Lee Green, behind a line of thick dark trees. They belong to the south-east of London, a mile and a half from Greenwich Park, and the pin is on the likeliest one. The Union-Castle line carried people by sea between England and the Cape, and in 1951 its club had the South Africans to play before the voyage was forgotten.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lee,_London",
+   "https://en.wikipedia.org/wiki/Union-Castle_Line",
+   "map",
+   "aerial"
+  ]
+ },
  "united-services-ground-portsmouth": {
   "text": "Trains for the harbour rattle along the northern edge of this ground, on a raised line behind a row of trees. It belongs to the armed forces, and HMS Victory and the naval dockyard are well under a mile away. Hampshire came here every summer until 2000, and batsmen learned to wait until the train had gone.",
   "sources": [
@@ -3461,6 +4156,26 @@
   "text": "A low picket fence and a ring of big shady trees go round this oval, in the grounds of the University of Sydney. The rest of the university is close by on every side, and the middle of the city is little more than a mile away. The first recorded match was against Stoddart's Englishmen in 1898, and the shade is so good that very little studying can ever have been done in it.",
   "sources": [
    "https://en.wikipedia.org/wiki/University_Oval,_Sydney",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "uxbridge-cricket-club-ground-uxbridge": {
+  "text": "A long low pavilion faces this striped field at Uxbridge, on the western edge of London, with the old common just across the road. An open-air swimming pool from the 1930s is a couple of minutes away. Middlesex came here for county matches from 1980, and the touring sides for a gentle start, though the pool must have been a hard thing to walk past in pads.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uxbridge",
+   "https://en.wikipedia.org/wiki/Uxbridge_Cricket_Club_Ground",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "valentines-park-ilford": {
+  "text": "Daisies grow thickly round the edge of this field in Valentines Park, under old cedars, limes and tulip trees. There are lakes and an old mansion just beyond, and streets of brick houses on every side as far as the eastern edge of London. Essex brought the touring teams here in the 1950s and 1960s, and in the lunch interval it was no distance to the boats.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Valentines_Park",
+   "https://en.wikipedia.org/wiki/Ilford",
    "map",
    "aerial",
    "photo"
@@ -3519,11 +4234,42 @@
    "aerial"
   ]
  },
+ "wagon-works-ground-gloucester": {
+  "text": "This was the sports ground of the works where Gloucester built railway carriages and wagons, and brick streets still go round it. There is a wide view of the sky, and Robinswood Hill stands up green and steep a mile to the south-east. Walter Hammond made 317 here in 1936, and the residents of Tuffley Avenue would have had no trouble hearing about it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wagon_Works_Ground",
+   "https://en.wikipedia.org/wiki/Gloucester",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "walker-ground-southgate": {
+  "text": "The stone spire of Christ Church stands over the trees beside this ground, high and grey and just behind the slips. George Gilbert Scott designed the church, and Burne-Jones and Rossetti made windows for it. The Walker brothers of Southgate played here in the 1850s, when it was a village north of London, and a fielder with a stiff neck has never had to look far for the time.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walker_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Southgate,_London",
+   "https://en.wikipedia.org/wiki/Christ_Church,_Southgate",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
  "wangaratta-showgrounds": {
   "text": "The Ovens River curls round the back of this showground, under a thick belt of gum trees. From above, a low blue line of ranges shows along the edge of the plain, for the rivers here come down from the Victorian Alps. There has been a farmers' show on the site since 1860, and a spectator could be certain of a decent scone.",
   "sources": [
    "https://en.wikipedia.org/wiki/The_Showgrounds,_Wangaratta",
    "https://en.wikipedia.org/wiki/Wangaratta",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "wardown-park-luton": {
+  "text": "A black-and-white timbered pavilion stands under tall trees on the far side of this field in Luton, and old stone-grey steps make a stand down one edge. The young River Lea fills a long lake in the same park. There is an old country house among the lawns, now the town museum, and nobody who brought the family here for a day's cricket need have watched very much of it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luton",
+   "https://en.wikipedia.org/wiki/Wardown_Park",
    "map",
    "aerial",
    "photo"
@@ -3535,6 +4281,17 @@
    "https://en.wikipedia.org/wiki/Castlemaine,_Victoria",
    "map",
    "aerial"
+  ]
+ },
+ "west-cliff-preston": {
+  "text": "A great red-brick railway hotel looks down on this ground from its hill, over the trees and the main line to Scotland. The River Ribble curves round the other side, a couple of streets away. Preston have played here since 1870, and trains slow down for the station just as they pass, so many a traveller has been able to see one ball and wonder about the rest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Preston,_Lancashire",
+   "https://en.wikipedia.org/wiki/West_Cliff,_Preston",
+   "https://en.wikipedia.org/wiki/Park_Hotel,_Preston",
+   "map",
+   "aerial",
+   "photo"
   ]
  },
  "west-oval-geelong": {
@@ -3590,6 +4347,14 @@
    "aerial"
   ]
  },
+ "winget-ground-gloucester": {
+  "text": "Back gardens and hedges go round these playing fields on the south side of Gloucester, next door to the old Wagon Works ground. Robinswood Hill is under a mile away, a green dome of nearly 650 feet with the city spread at its foot. The pin is on the most likely of the fields, and in 1974 the Indians can only have been a throw or two from where the county usually played.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gloucester",
+   "map",
+   "aerial"
+  ]
+ },
  "wolseley-park-gunnedah": {
   "text": "This round green ground fills a block near the main street of Gunnedah, with trees at its corners and red-roofed sheds along the sides. The Namoi River goes slowly by a few streets to the north. Koalas live in and around the town in large numbers, asleep for most of the day, and a few of the members on a hot afternoon must know just how they feel.",
   "sources": [
@@ -3602,6 +4367,25 @@
   "text": "Red earth and dry scrub begin just across the road from this oval, on the inland side of Geraldton. A row of trees divides it from the fairways of the golf course. The Indian Ocean is about a mile and a half to the west, and out beyond it are the reefs where the lobster boats go, so the cricket tea here had every chance of being a good one.",
   "sources": [
    "https://en.wikipedia.org/wiki/Geraldton",
+   "map",
+   "aerial"
+  ]
+ },
+ "woodbridge-road-guildford": {
+  "text": "The River Wey slips past behind the trees on one side of this ground, and trains cross a bank at the northern end. White marquees go up here every summer when Surrey come out from London, and beyond them are the woods and chalk hills round Guildford. The town was given the field in 1911, and a good many people must have been given the afternoon off since then to go with it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guildford",
+   "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford",
+   "map",
+   "aerial",
+   "photo"
+  ]
+ },
+ "woodhouse-hill-ground-leeds": {
+  "text": "Cricket was played here beside the Cemetery Tavern, among the engine works of Hunslet, by a club that had begun life as Evening Star. The neighbours were a team called the Peep of Day, so between them they had the light covered. The M621 goes over the field now, on the south side of Leeds, but steam engines still run on the little Middleton railway just across the road.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Woodhouse_Hill_Ground,_Leeds",
+   "https://en.wikipedia.org/wiki/Hunslet",
    "map",
    "aerial"
   ]
