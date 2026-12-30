@@ -127,7 +127,7 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 #tripClose{margin-right:-10px;font-size:26px;line-height:1}
 #totals{display:flex;justify-content:space-between;gap:10px;margin:10px 0 8px}
 #totals dd{margin:0;font-size:22px;line-height:1.1;font-weight:750;font-stretch:82%;font-variant-numeric:tabular-nums}
-#totals dt{font-size:13px;color:var(--soft)}
+#totals dt{white-space:nowrap;font-size:13px;color:var(--soft)}
 #types{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0;padding:0;list-style:none;font-size:14px;color:var(--soft)}
 #types b{color:var(--chalk);font-variant-numeric:tabular-nums}
 #gamesOpen{display:none}

@@ -173,7 +173,7 @@ const NAME = 20;        // height of a name
 const ARROW = 0.56;     // where an arrow sits on its leg, as a share of the way
 const SMALL = 4.5;      // half the size of the smallest arrow, in pixels
 const FAR = 90;          // pins should not be pushed further than this from their grounds
-const TRIES = [40, 2];    // layouts tried for the names and arrows that found no room: at rest, and while the map moves
+const TRIES = [50, 2];    // layouts tried for the names and arrows that found no room: at rest, and while the map moves
 
 // Pushes crowded pins apart, puts an arrow on every leg and gives a name to every pin that has room for one.
 function layOut(o, settle) {
@@ -184,18 +184,22 @@ function layOut(o, settle) {
   const missed = l => wanted.filter(i => l.inside[i] && !l.sides[i]);
   const score = l => l.jammed * 1000 + missed(l).length * 10 + l.bare.length + (l.far > FAR ? 5 : 0);
   let kept = new Map(), posts = [], best = attempt(o, at, f, now, kept, posts), tries = 0;
-  const better = (names, holds) => {
-    const next = tries++ < TRIES[+map.isMoving()] && attempt(o, at, f, now, names, holds);
+  const better = (names, holds, warm) => {
+    const next = tries++ < TRIES[+map.isMoving()] && attempt(o, at, f, now, names, holds, warm ? best.off : null);
     if (!next || score(next) >= score(best)) return false;
     best = next; kept = names; posts = holds;
     return true;
   };
+  // Pins still jammed carry on from where they stopped.
+  for (let k = 0; k < 3 && best.jammed; k++) better(kept, posts, true);
   // A Test ground left without a name gets the room for one, and its neighbours move over.
-  for (const i of missed(best)) if (!best.sides[i]) (at[i][0] > (f.left + f.right) / 2 ? ['right', 'left', 'under', 'over'] : ['left', 'right', 'under', 'over']).some(side => better(new Map([...kept, [i, side]]), posts));
+  const names = warm => { for (const i of missed(best)) if (!best.sides[i]) (at[i][0] > (f.left + f.right) / 2 ? ['right', 'left', 'under', 'over'] : ['left', 'right', 'under', 'over']).some(side => better(new Map([...kept, [i, side]]), posts, warm)); };
+  names();
   // Pins also move off a leg whose arrow they hide: all such legs together, then one at a time.
   const bare = best.bare;
   if (bare.length) better(kept, bare.map(i => post(i, o)));
-  for (const i of best.bare) SPOTS.some(t => better(kept, [...posts.filter(p => p.leg !== i), post(i, o, t)]));
+  for (const warm of [true, false]) for (const t of SPOTS) for (const i of best.bare) if (best.bare.includes(i)) better(kept, [...posts.filter(p => p.leg !== i), post(i, o, t)], warm);
+  names(true);
   for (const [i, p] of pins.entries()) {
     p.name.className = 'town ' + (best.sides[i] ?? 'none');
     [p.x, p.y] = best.off[i];
@@ -216,8 +220,8 @@ const across = (a, b, gap = 0) => a[0] < b[2] + gap && a[2] > b[0] - gap && a[1]
 // Where a name stands beside its pin: the middle of the name, measured from the middle of the pin.
 const beside = (p, side) => ({ right: [(p.w + p.wide) / 2 + 2, 0], left: [-(p.w + p.wide) / 2 - 2, 0], under: [0, (p.h + NAME) / 2 + 1], over: [0, -(p.h + NAME) / 2 - 1] })[side];
 
-// One layout. kept: the pins that hold room for their name, and on which side. posts: spots no pin or name may cover.
-function attempt(o, at, f, now, kept, posts) {
+// One layout. kept: the pins that hold room for their name, and on which side. posts: spots no pin or name may cover. from: places to start from.
+function attempt(o, at, f, now, kept, posts, from) {
   const n = pins.length, inside = at.map(([x, y]) => x > f.left && x < f.right && y > f.top && y < f.bottom);
   // The room each pin holds, left, top, right and bottom of its middle.
   const hold = pins.map((p, i) => {
@@ -228,6 +232,7 @@ function attempt(o, at, f, now, kept, posts) {
   });
   const [L, T, R, B] = [0, 1, 2, 3].map(k => hold.map((h, i) => at[i][k % 2] + h[k]));
   const push = (i, x, y) => { L[i] += x; R[i] += x; T[i] += y; B[i] += y; };
+  from?.forEach(([x, y], i) => push(i, x, y));
   // Out of a box by the shortest way.
   const leave = (i, b, gap) => {
     if (L[i] >= b[2] || R[i] <= b[0] || T[i] >= b[3] || B[i] <= b[1]) return;
@@ -255,7 +260,7 @@ function attempt(o, at, f, now, kept, posts) {
       if (ox * (turn < 150 ? 1 : lean) < oy) { const d = L[j] + R[j] < L[i] + R[i] ? -ox : ox; push(i, -d * give, 0); push(j, d * (1 - give), 0); }
       else { const d = T[j] + B[j] < T[i] + B[i] ? -oy : oy; push(i, 0, -d * give); push(j, 0, d * (1 - give)); }
     }
-    if (turn < 120) for (let i = 0; i < n; i++) push(i, (at[i][0] + hold[i][0] - L[i]) * 0.03, (at[i][1] + hold[i][1] - T[i]) * 0.03);
+    if (!from && turn < 120) for (let i = 0; i < n; i++) push(i, (at[i][0] + hold[i][0] - L[i]) * 0.03, (at[i][1] + hold[i][1] - T[i]) * 0.03);
   }
   const off = hold.map((h, i) => [L[i] - at[i][0] - h[0], T[i] - at[i][1] - h[1]]);
 
