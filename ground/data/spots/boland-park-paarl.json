@@ -3,17 +3,19 @@
   {
    "n": 1,
    "kind": "hills",
-   "name": "The Du Toitskloof mountains",
+   "name": "The Drakenstein mountains",
    "at": [
     19.055,
     -33.745
    ],
    "feature": null,
-   "text": "The range that shuts off the Cape from the rest of Africa rises on this side. Du Toits Peak, the highest point, is 6,545 feet above the sea.",
+   "text": "The range that stands beside Paarl. The mountains and the valley at their foot were called after Hendrik van Rheede tot Drakenstein, who came out to the Cape for the Dutch East India Company in 1685.",
    "basis": "map",
    "sources": [
+    "aerial",
     "https://commons.wikimedia.org/wiki/File:Boland_Park_Cricket_Ground.jpg",
-    "https://en.wikipedia.org/wiki/Du_Toits_Peak"
+    "https://en.wikipedia.org/wiki/Drakenstein",
+    "https://en.wikipedia.org/wiki/Paarl"
    ],
    "gone": false,
    "photo": {
