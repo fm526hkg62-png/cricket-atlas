@@ -57,7 +57,7 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 #cardPhoto:focus-visible,#cardAerial:focus-visible{outline-offset:-4px}
 #card:has(#cardPhoto:not([hidden]),#cardAerial:not([hidden])) #cardClose{background:#f4efe2;border-radius:50%;right:8px;top:8px}
 #cardNote{font-size:14px;color:#47584e}#cardNote:empty{display:none}
-#cardPictures{display:block;width:max-content;font-size:15px;padding:8px 0;margin:-6px 0 10px}#cardPictures[hidden],#card.low #cardPictures{display:none}
+#cardPictures{display:block;width:max-content;font-size:15px;padding:8px 0;margin:0 0 8px}#cardPictures[hidden],#card.low #cardPictures{display:none}
 #card .textlink{all:unset;box-sizing:border-box;cursor:pointer;color:#8c1420;text-decoration:underline;text-underline-offset:2px;padding:4px 0}
 #card .textlink:focus-visible{outline:3px solid #14221b;outline-offset:1px}
 #card #cardBack{display:block;margin:0 40px 6px 0;font-size:15px}
