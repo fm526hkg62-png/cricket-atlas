@@ -2,7 +2,7 @@
 
 **[Open the atlas](https://fm526hkg62-png.github.io/cricket-atlas/)**
 
-A 3D Earth of the grounds that have hosted men's Test cricket and, stage by stage, the warm-up matches before each Test series.
+A 3D Earth of the grounds that have hosted men's Test cricket and the warm-up matches of every Test tour since 1877. Each tour plays as a film on the map, a stats page counts every tour's matches and days, and each game shows its score in brief and the weather.
 
 - `site/` is the website: plain files, no build step. Any static server run from that folder will serve it.
 - `site/config.js` holds the aerial imagery key.

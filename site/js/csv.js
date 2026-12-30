@@ -1,5 +1,5 @@
 // Reads a CSV file (quoted fields allowed) into an array of objects keyed by the header row.
-export function parseCSV(text) {
+function parseCSV(text) {
   const rows = [[]];
   let cell = '', quoted = false;
   for (let i = 0; i < text.length; i++) {
