@@ -1,8 +1,9 @@
 // The lie of the land: heights from the open terrain tiles, and contour lines drawn from them.
 import { inside, plane } from './geo.js';
 
-export const TERRAIN = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png', DEEPEST = 15;
-export const TERRAIN_CREDIT = 'Terrain: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen terrain tiles and their sources</a>';
+const TERRAIN = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png', DEEPEST = 15;
+const TERRAIN_CREDIT = 'Terrain: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen terrain tiles and their sources</a>';
+export const dem = () => ({ type: 'raster-dem', tiles: [TERRAIN], tileSize: 256, maxzoom: DEEPEST, encoding: 'terrarium', attribution: TERRAIN_CREDIT });
 const rad = Math.PI / 180, HALF = 700, CELLS = 140; // metres each way from the middle, and squares across
 
 // Reads a height tile byte by byte. A canvas would do it too, but Safari's private windows alter what a canvas gives back.
