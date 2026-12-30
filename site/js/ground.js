@@ -450,16 +450,26 @@ function lieSays(box, { every, low, high }) {
 function comparer() {
   const box = el('div', '', 'compare'), pick = el('select'), out = el('div', '', 'versus'), label = el('label', 'Compare boundary');
   pick.id = 'compareWith';
+  // The famous arenas are a press away; every other surveyed ground is found by its name.
   const first = FAMOUS.filter(id => SURVEYS.has(id) && id !== s.g.id && ground(id)), rest = grounds.filter(g => SURVEYS.has(g.id) && g.id !== s.g.id && !first.includes(g.id)).sort((a, b) => a.name.localeCompare(b.name));
-  const fill = have => {
-    const add = (title, list) => { const o = el('optgroup'); o.label = title; for (const g of list) if (have[g.id]) { const x = el('option', `${g.name}${g.name.includes(g.town) ? '' : `, ${g.town}`}`); x.value = g.id; o.append(x); } if (o.children.length) pick.append(o); };
+  const called = g => `${g.name}${g.name.includes(g.town) ? '' : `, ${g.town}`}`, plainly = x => x.normalize('NFD').replace(/[\u0300-\u036f’']/g, '').toLowerCase();
+  const find = el('input'), hits = el('div', '', 'hits'), seek = el('label', 'Or find a ground'); find.type = 'search'; find.id = 'compareFind'; find.autocomplete = 'off'; find.spellcheck = false;
+  let have = {};
+  const take = id => { s.other = id; find.value = ''; hits.replaceChildren(); fill(); told.changed(true); refit(); };
+  const fill = () => {
     const none = el('option', 'Choose a ground'); none.value = ''; pick.replaceChildren(none);
-    add('Famous arenas', first.map(ground)); add('Every surveyed ground', rest);
+    for (const g of [...first.map(ground), ...first.includes(s.other) || !s.other ? [] : [ground(s.other)]]) if (have[g.id]) { const x = el('option', called(g)); x.value = g.id; pick.append(x); }
     pick.value = s.other;
   };
-  shapes().then(fill);
-  pick.addEventListener('change', () => { s.other = pick.value; told.changed(true); refit(); });
-  label.append(pick); box.append(label, out);
+  const search = () => {
+    const words = plainly(find.value).split(/\s+/).filter(Boolean), found = words.length ? [...first.map(ground), ...rest].filter(g => have[g.id] && words.every(w => plainly(`${called(g)} ${g.name_original} ${g.name_today} ${g.country}`).includes(w))) : [];
+    hits.replaceChildren(...found.slice(0, 6).map(g => button(called(g), '', () => { take(g.id); pick.focus(); })), ...words.length && !found.length ? [el('p', 'No surveyed ground by that name.', 'fine')] : found.length > 6 ? [el('p', `And ${found.length - 6} more: add another letter or two.`, 'fine')] : []);
+  };
+  shapes().then(all => { have = all; fill(); });
+  pick.addEventListener('change', () => take(pick.value));
+  find.addEventListener('input', search); find.addEventListener('keydown', e => { if (e.key === 'Enter') hits.querySelector('button')?.click(); });
+  hits.setAttribute('aria-live', 'polite');
+  label.append(pick); seek.append(find); box.append(label, seek, hits, out);
   s.ui.versus = out;
   if (s.other) versus();
   return box;
@@ -489,7 +499,7 @@ async function versus() {
   row('Longest', one(a.longest), one(b.longest)); row('Shortest', one(a.shortest), one(b.shortest));
   const field = m2 => cell(`${(m2 / 4046.856).toFixed(1)} acres`, `${(m2 / 1e4).toFixed(2)} ha`); row('Area', field(a.area), field(b.area));
   const how = !s.survey.pitch || !o.pitch ? 'Laid middle on middle, north to north, true to scale.' : 'Laid pitch on pitch, true to scale.';
-  ui.versus.replaceChildren(table, el('p', how, 'fine'), button('Clear the outline', 'textlink', () => { s.other = ''; told.changed(true); $('compareWith').value = ''; refit(); }));
+  ui.versus.replaceChildren(table, el('p', how, 'fine'), button('Clear the outline', 'textlink', () => { $('compareWith').value = ''; $('compareWith').dispatchEvent(new Event('change')); }));
 }
 
 /* ---------- Beyond the rope ---------- */
