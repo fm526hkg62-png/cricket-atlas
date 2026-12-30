@@ -5,6 +5,7 @@ const GOLD = '#f0c869', DAYLIGHT = '#fff7de';
 let map, canvas, ctx, now = null;
 
 export function addVoyage(theMap) {
+  if (map) return;
   map = theMap;
   canvas = document.createElement('canvas'); canvas.className = 'route'; ctx = canvas.getContext('2d');
   map.getCanvasContainer().append(canvas);
