@@ -22,7 +22,9 @@ export function openVoyage(v, free) {
   // Each port of call stands on the path at the point nearest to it.
   const near = at => cum[pts.reduce((m, p, i) => miles(p, at) < miles(pts[m], at) ? i : m, 0)] / cum.at(-1);
   const calls = (v.calls ?? []).filter(c => c.at?.length === 2).map(c => ({ name: c.port, at: c.at, t: near(c.at) }));
-  now = { pts, cum, total: cum.at(-1), ports: [{ name: v.from, at: pts[0], t: 0 }, ...calls, { name: v.to, at: pts.at(-1), t: 1 }], t: 0, free };
+  // A passage can change ship, or cross a country by train: the way of travel from each point on.
+  let first = 0; const legs = (v.parts ?? []).map(p => { const from = first; first += p.path.length - 1; return { mode: p.mode, from: cum[from], to: cum[Math.min(first, pts.length - 1)] }; });
+  now = { pts, cum, legs, total: cum.at(-1), ports: [{ name: v.from, at: pts[0], t: 0 }, ...calls, { name: v.to, at: pts.at(-1), t: 1 }], t: 0, free };
   map.setProjection({ type: 'globe' });
   aim();
 }
@@ -53,21 +55,27 @@ function horizon() { const c = map.getCenter(), r = 512 * 2 ** map.getZoom() / (
 const hidden = at => miles(mid, at) > brow;
 const seat = at => { const p = map.project(at); return [p.x, p.y]; };
 
+const modeAt = far => now.legs.find(l => far >= l.from - 0.01 && far < l.to - 0.01)?.mode ?? now.legs.at(-1)?.mode ?? 'sea';
+
 function paint() {
   const W = map.getContainer().clientWidth, H = map.getContainer().clientHeight, sharp = Math.min(3, devicePixelRatio || 1);
   if (canvas.width !== Math.round(W * sharp) || canvas.height !== Math.round(H * sharp)) { canvas.width = Math.round(W * sharp); canvas.height = Math.round(H * sharp); canvas.style.width = `${W}px`; canvas.style.height = `${H}px`; }
   ctx.setTransform(sharp, 0, 0, sharp, 0, 0); ctx.clearRect(0, 0, W, H);
   horizon();
   // Long stretches between two points of the path bend with the Earth.
-  const runs = [[]], far = now.t * now.total, add = at => { if (hidden(at)) { if (runs.at(-1).length) runs.push([]); } else runs.at(-1).push(seat(at)); };
+  const runs = [{ mode: modeAt(0), line: [] }], far = now.t * now.total, add = (at, mode) => {
+    const r = runs.at(-1), here = hidden(at) ? null : seat(at);
+    if (here) r.line.push(here);
+    if (!here || mode !== r.mode) runs.push({ mode, line: here ? [here] : [] });
+  };
   for (let i = 0; i < now.pts.length && now.cum[i] <= far; i++) {
-    add(now.pts[i]);
+    add(now.pts[i], modeAt(now.cum[i]));
     if (i + 1 >= now.pts.length) break;
     const gap = Math.min(far, now.cum[i + 1]) - now.cum[i], steps = Math.max(1, Math.ceil(gap / 120));
-    for (let k = 1; k < steps; k++) add(spot((now.cum[i] + gap * k / steps) / now.total));
+    for (let k = 1; k < steps; k++) add(spot((now.cum[i] + gap * k / steps) / now.total), modeAt(now.cum[i]));
   }
-  const ship = spot(now.t); add(ship);
-  for (const r of runs) if (r.length > 1) stroke(ctx, r, 'sea', GOLD, 1);
+  const ship = spot(now.t), mode = modeAt(Math.max(0, far - 1)); add(ship, mode);
+  for (const r of runs) if (r.line.length > 1) stroke(ctx, r.line, r.mode, GOLD, 1);
   ctx.globalAlpha = 1; ctx.font = '650 14px Archivo, system-ui, sans-serif'; ctx.textBaseline = 'middle';
   const taken = [], s = seat(ship); taken.push([s[0] - 18, s[1] - 18, s[0] + 18, s[1] + 18]);
   for (const p of [...now.ports].reverse()) {
@@ -79,5 +87,5 @@ function paint() {
     taken.push(box); ctx.fillStyle = '#0a1712e0'; ctx.beginPath(); ctx.roundRect?.(box[0], box[1], w, 22, 4); ctx.fill(); ctx.fillStyle = '#f4efe2'; ctx.fillText(p.name, box[0] + 6, box[1] + 11.5);
   }
   const a = seat(spot(now.t - 0.01)), b = seat(spot(now.t + 0.01));
-  sign(ctx, s, 'sea', Math.atan2(b[1] - a[1], b[0] - a[0]), 15);
+  sign(ctx, s, mode, Math.atan2(b[1] - a[1], b[0] - a[0]), 15);
 }
