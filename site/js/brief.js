@@ -63,7 +63,7 @@ const word = mm => mm <= 5 ? 'Some rain' : 'Wet';
 
 function sky(days) {
   const table = el('table', '', 'sky'), head = el('tr'), body = el('tbody'), top = el('thead'), credit = el('p', 'Estimated weather for the whole day. ', 'best');
-  for (const h of ['Day', 'High °C', 'Low °C', 'Rain', 'Wind', 'Sun']) { const th = el('th', h); th.scope = 'col'; head.append(th); }
+  for (const h of ['Day', 'High °C', 'Low °C', 'Rain', 'Top wind', 'Sun']) { const th = el('th', h); th.scope = 'col'; head.append(th); }
   top.append(head);
   for (const d of days) {
     const tr = el('tr'), cell = (n, unit) => el('td', n === null ? '–' : n + unit), mm = d.rain === '' ? null : +d.rain;

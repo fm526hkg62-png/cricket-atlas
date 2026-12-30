@@ -58,7 +58,7 @@ export function openFilm(t, stop = 0) {
   film.restMs = Math.min(REST, (LIMIT - film.legMs.reduce((a, b) => a + b, 0)) / trip.stops.length);
   document.body.classList.add('touring');
   $('trip').hidden = $('dock').hidden = $('base').hidden = $('straight').hidden = false;
-  $('tripName').textContent = t.name;
+  $('tripName').textContent = t.name; $('tripName').classList.toggle('long', t.name.length > 40);
   $('dock').classList.toggle('single', trip.stops.length < 2);
   drawTotals(); totals(); sayspeed(); chooseBase(base, false);
   makeRoom();

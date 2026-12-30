@@ -155,8 +155,9 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 #stopBody .stopKind{display:flex;align-items:center;gap:8px;font-size:14px;color:#47584e}
 #stopBody .stopResult{display:flex;align-items:flex-start;margin-top:6px;font-weight:600}
 #stopBody .stopGround{margin-top:6px}
-#stopCard .stopGround .textlink,#stopBody .stopMore a{display:inline-block;padding:16px 0 10px;margin:-16px 0 -10px}
-#stopBody .stopMore{margin-top:8px;font-size:14px}
+#stopCard .stopGround .textlink{display:inline-block;padding:16px 0 10px;margin:-16px 0 -10px}
+#stopBody .stopMore a{display:inline-block;padding:7px 0 19px;margin:-7px 0 -19px}
+#stopBody .stopMore{margin-top:15px;font-size:14px}
 #stopBody .note{margin-top:6px;font-size:14px;color:#47584e}
 .badge{display:inline-grid;place-items:center;flex:none;width:24px;height:24px;margin:-1px 8px 0 0;border-radius:4px;background:#47584e;color:#fff;font-size:14px;line-height:1}
 .badge.won{background:#17633f}.badge.lost{background:#8c1420}
@@ -208,6 +209,7 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
   .touring :is(.tripTop,#totals){grid-column:1/-1}
   .touring #totals{margin:6px 0 4px}
   #tripName{font-size:21px}
+  #tripName.long{font-size:18px}
   #totals dd{font-size:20px}
   #types{gap:0 12px;font-size:13px}
   #gamesOpen{display:block;min-height:44px;margin:-10px -8px -6px 0;padding:0 8px;border:0;background:none;color:var(--willow);font-size:14px;font-weight:650;white-space:nowrap}
@@ -230,11 +232,12 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
   .touring:has(#stopCard:not([hidden])) #straight:has(#esri[hidden]){visibility:hidden}
   .touring:has(#card:not([hidden])) #straight{display:none}
   .touring #stopCard{left:0;right:0;bottom:var(--dock,124px);width:auto;border-radius:14px 14px 0 0}
-  #stopBody{grid-template-columns:1fr auto;column-gap:14px;grid-template-rows:auto auto;max-height:min(38dvh,330px);padding:10px 16px}
+  #stopBody{grid-template-columns:1fr auto;column-gap:14px;grid-template-rows:auto auto;--tall:max(140px,min(38dvh,330px,calc(100dvh - var(--trip,120px) - var(--dock,124px) - 145px)));max-height:var(--tall);padding:10px 16px}
   #stopBody h2{margin-top:6px;font-size:20px}
   .stopPhoto{order:0;align-self:start;width:104px;height:78px;margin:0;border-radius:6px}
   #stopBody .stopWords{grid-row:1/3}
   #stopBody .stopMore{grid-column:2;margin:0;align-self:end;text-align:right}
+  #stopBody .stopMore a{padding:16px 0 10px;margin:-16px 0 -10px}
   #stopBody .note{grid-column:1/-1;grid-row:3}
   .touring:has(#stopCard:not([hidden])) .maplibregl-ctrl-bottom-right{bottom:var(--sheet,180px)}
   .touring #card{left:0;right:0;width:auto;bottom:var(--dock,124px);border-radius:14px 14px 0 0}
@@ -254,13 +257,14 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 /* A phone held sideways: one row above the map, one below, the stop card at the side */
 @media (max-height:500px){
   .touring #panel{display:none}
-  .touring #trip{grid-template-columns:auto 1fr auto;align-items:center;gap:0 18px;padding:calc(4px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) 4px calc(16px + env(safe-area-inset-left))}
+  .touring #trip{grid-template-columns:auto 1fr auto auto;align-items:center;gap:0 18px;padding:calc(4px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) 4px calc(16px + env(safe-area-inset-left))}
   .touring .tripTop{display:contents}
   #tripName{grid-area:1/1;font-size:18px;max-width:200px}
   .touring #totals{grid-area:1/2;margin:0;justify-content:flex-start;gap:14px}
   #totals dd{font-size:17px}#totals dt{font-size:12px}
-  #types,#gamesOpen{display:none}
-  .touring #share{grid-area:1/3;margin:0}.touring #tripClose{grid-area:1/4;margin:0 -10px 0 -14px}
+  #types{display:none}
+  #gamesOpen{display:block;grid-area:1/3;min-height:44px;margin:0;padding:0;border:0;background:none;color:var(--willow);font-size:14px;font-weight:650;white-space:nowrap}
+  .touring #share{grid-area:1/4;margin:0}.touring #tripClose{grid-area:1/5;margin:0 -10px 0 -14px}
   .touring #dock{display:flex;align-items:center;gap:16px;padding:6px calc(16px + env(safe-area-inset-right)) calc(4px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left))}
   #strip{flex:1;height:48px}#stripHead{height:36px}
   .controls{margin:0}
@@ -269,11 +273,14 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
   .touring #stopCard{left:auto;right:0;top:var(--trip,56px);bottom:var(--dock,60px);width:300px;border-radius:0}
   #stopBody{max-height:100%;grid-template-columns:1fr}
   #stopBody .stopWords{grid-row:auto}
-  #stopBody .stopMore{grid-column:1;margin-top:6px;text-align:left}
+  #stopBody .stopMore{grid-column:1;margin-top:15px;text-align:left}
+  #stopBody .stopMore a{padding:7px 0 19px;margin:-7px 0 -19px}
   .stopPhoto{display:none!important}
   .touring #key{padding:0 4px}
   .touring:has(#stopCard:not([hidden])) .maplibregl-ctrl-bottom-right{right:300px}
 }
+
+@media (max-height:500px) and (max-width:759px){#gamesOpen{display:none}}
 
 /* Stats: the grid fills the page under one row of choices */
 #stats,#statFilters{display:none}
@@ -433,7 +440,7 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 .sky :is(th,td):last-child{padding-right:0}
 .sky td:nth-child(4){white-space:normal}
 @media (max-height:500px){.touring .sky thead th{white-space:normal;vertical-align:bottom}.touring .sky :is(th,td){padding-right:4px}}
-@media (max-width:900px) and (min-height:501px){.touring #stopBody:has(.brief [open]){max-height:max(38dvh,calc(100dvh - var(--trip,120px) - var(--dock,124px) - 190px))}}
+@media (max-width:900px) and (min-height:501px){.touring #stopBody:has(.brief [open]){max-height:max(var(--tall),calc(100dvh - var(--trip,120px) - var(--dock,124px) - 190px))}}
 @media (max-height:500px){#stopBody :is(.brief,.note){grid-row:auto}}
 #cardGames ol .brief details>:not(summary){margin-left:-42px}
 #cardGames ol .brief .sky{width:calc(100% + 42px)}
