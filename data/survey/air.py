@@ -3,7 +3,7 @@ The wind of the surveyed grounds goes into their survey files, and the wind of m
 Raw answers: ATLAS_WEATHER, one file a request, named <ground>_<from>_<to>.json. usage: air.py [years, default 2020-2024]
 
 Open-Meteo gives a whole answer at one fixed offset from Greenwich, so a summer hour in England is an hour out as it comes.
-Every hour is put here to the clock at the ground on the day itself, as the time zone database has it."""
+Every hour is put here to the clock at the ground, by the summer-time rules of 2026 for all years: the same clock as the site's sun."""
 import collections, csv, datetime as dt, glob, json, math, os, sys
 from zoneinfo import ZoneInfo
 import numpy as np
@@ -16,11 +16,17 @@ NO_HEIGHT = {'town-yallourn': 'The town and its oval were dug away for an open c
              'sturge-park-plymouth-montserrat': 'The volcano buried the ground in 1997, so its height in the days of play is not known.'}
 rd = lambda f: list(csv.DictReader(open(os.path.join(DATA, f), newline='', encoding='utf-8')))
 
+def offset(day, zone, memo={}):
+    """how far the clock is ahead of universal time on that day of the year, by the rules of 2026: at 12:00 universal time, 29 February as 1 March"""
+    k = (zone, day.month, day.day) if (day.month, day.day) != (2, 29) else (zone, 3, 1)
+    if k not in memo: memo[k] = dt.datetime(2026, k[1], k[2], 12, tzinfo=dt.timezone.utc).astimezone(ZoneInfo(zone)).utcoffset()
+    return memo[k]
+
 def hours(raw, zone):
-    """{(local day, local hour): (speed, direction, temperature, dew point)}, by the clock of the zone on the day itself"""
-    h = raw['hourly']; o = {}; z = ZoneInfo(zone); gone = dt.timedelta(seconds=raw['utc_offset_seconds'])
+    """{(local day, local hour): (speed, direction, temperature, dew point)}"""
+    h = raw['hourly']; o = {}; gone = dt.timedelta(seconds=raw['utc_offset_seconds'])
     for t, *v in zip(h['time'], h['wind_speed_10m'], h['wind_direction_10m'], h['temperature_2m'], h['dew_point_2m']):
-        a = (dt.datetime.fromisoformat(t) - gone).replace(tzinfo=dt.timezone.utc).astimezone(z) + dt.timedelta(minutes=15)   # Guyana kept quarter hours
+        u = dt.datetime.fromisoformat(t) - gone; a = u + offset(u.date(), zone); a = u + offset(a.date(), zone)
         o[a.date(), a.hour] = v
     return o
 
