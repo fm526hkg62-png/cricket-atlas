@@ -68,7 +68,8 @@
     "aerial",
     "https://commons.wikimedia.org/wiki/File:Scarborough,_cricket_fans_and_chimney_pots_-_geograph.org.uk_-_3498687.jpg",
     "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough",
-    "Esri World Topo Map: 'North Marine Road'"
+    "Esri World Topo Map: 'North Marine Road'",
+    "https://en.wikipedia.org/wiki/Scarborough_F.C."
    ],
    "gone": false,
    "photo": {
@@ -93,17 +94,17 @@
    "basis": "aerial",
    "sources": [
     "aerial",
-    "https://commons.wikimedia.org/wiki/File:Scarborough,_sunlit_cricket_crowd_-_geograph.org.uk_-_3500681.jpg",
+    "https://commons.wikimedia.org/wiki/File:North_Marine_Road2.jpg",
     "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough"
    ],
    "gone": false,
    "photo": {
     "file": "north-marine-road-ground-scarborough-4.jpg",
-    "caption": "The benches in the sun in June 2013",
-    "author": "John Sutton",
-    "licence": "CC BY-SA 2.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Scarborough,_sunlit_cricket_crowd_-_geograph.org.uk_-_3500681.jpg"
+    "caption": "The wooden benches, with the pavilion beyond",
+    "author": "Mdcollins1984",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:North_Marine_Road2.jpg"
    }
   },
   {
