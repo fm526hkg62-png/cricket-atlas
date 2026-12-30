@@ -28,18 +28,18 @@ export const thinner = height => 1 - (1 - 2.25577e-5 * height) ** 5.25588;
 /* ---------- The words ---------- */
 
 export function endWords(end, from, speed, left) {
-  if (speed < BREATH) return 'Hardly a breath.';
+  if (speed < BREATH) return 'Hardly a breath of wind.';
   if (speed < COUNTS) return `A light breeze from the ${eight(from)}, too light to count on.`;
   const { head, leg, at } = windFrom(end, from, speed, left), out = [], bat = left ? 'left' : 'right', most = Math.abs(leg) < COUNTS && (at < 15 || at > 345 || apart(at, 180) < 15);
   if (head >= COUNTS) out.push(most ? 'Into the wind, which blows straight down the pitch into the bowler’s face.' : 'Into the wind.');
-  if (head <= -COUNTS) out.push(most ? 'With the wind behind, from behind the bowler’s arm.' : 'With the wind behind.');
-  if (Math.abs(leg) >= COUNTS) out.push(`The cross-breeze from ${placeAt(at)} should help the ${leg > 0 ? 'outswinger' : 'inswinger'} to a ${bat}-hander and works against the ${leg > 0 ? 'inswinger' : 'outswinger'}.`);
-  return out.join(' ') || `A breeze of ${mph(speed)} mph from the ${eight(from)}, slanting across the pitch: too slanting to count on from either end.`;
+  if (head <= -COUNTS) out.push(most ? 'With the wind straight behind.' : 'With the wind behind.');
+  if (Math.abs(leg) >= COUNTS) out.push(`The cross-breeze from ${placeAt(at)} should help the ${leg > 0 ? 'outswinger' : 'inswinger'} to a ${bat}-hander and work against the ${leg > 0 ? 'inswinger' : 'outswinger'}.`);
+  return out.join(' ') || `A breeze of ${mph(speed)} mph from the ${eight(from)}, slanting across the pitch: not enough either way to count on.`;
 }
 
 export const airWords = height => height >= HIGH ? `At ${Math.round(height).toLocaleString('en-GB')} m the air is about ${Math.round(thinner(height) * 100)}% thinner than at the coast, and thin air gives the ball less to swing on.` : '';
 
-export const RINGED = 'Stands ring this field, so the breeze in the middle is weaker and less steady than the records say.';
+export const RINGED = 'Stands ring this field, so the breeze in the middle is likely to be weaker and less steady than the records say.';
 
 // day: { 9: { from, speed, temp, damp }, … }. sea: { bearing, km } or nothing.
 export function peakWords(day, bearing, sea) {
@@ -52,7 +52,7 @@ export function peakWords(day, bearing, sea) {
   const turn = on.find(h => day[h - 2] && apart(day[h].from, day[h - 2].from) >= 40 && day[h].speed >= day[h - 2].speed + 4 && day[h].speed >= COUNTS);
   if (turn) out.push(sea && sea.km <= 40 && apart(day[turn].from, sea.bearing) <= 45 ? `A sea breeze arrives by about ${oclock(turn)}, from the ${eight(day[turn].from)}.` : `The breeze turns to the ${eight(day[turn].from)} and freshens by about ${oclock(turn)}.`);
   const damp = on.filter(h => day[h].damp !== null);
-  if (damp.length > 1) { const h = top(damp, h => day[h].damp); out.push(`It is dampest at about ${oclock(h)}, at ${Math.round(day[h].damp)}% humidity. Bowlers have always fancied damp air, but tests have not found that it swings the ball.`); }
+  if (damp.length > 1) { const h = top(damp, h => day[h].damp); out.push(`The air is dampest at about ${oclock(h)}, at ${Math.round(day[h].damp)}% humidity. Bowlers have always fancied damp air, but experiments have not found that it makes the ball swing.`); }
   return out.join(' ');
 }
 
