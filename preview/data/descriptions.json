@@ -1140,7 +1140,7 @@
   ]
  },
  "tolerance-oval-abu-dhabi": {
-  "text": "This is one of a pair of green ovals next to the big stadium at Abu Dhabi, and the pin is on the likelier of the two. Bare sand begins beyond the fence, with the motorways into the city a little way off. A fielder at long leg can watch a second match over his shoulder.",
+  "text": "This is one of a pair of green ovals next to the big stadium at Abu Dhabi, and the pin is on the northern one. Bare sand begins beyond the fence, with the motorways into the city a little way off. A fielder at long leg can watch a second match over his shoulder.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sheikh_Zayed_Cricket_Stadium",
    "aerial"
@@ -1373,14 +1373,6 @@
    "aerial"
   ]
  },
- "army-sports-ground-rawalpindi": {
-  "text": "Tall trees and a large public garden lie beside this field, in the old army quarter of Rawalpindi. The Grand Trunk Road runs past on the northern side, on its way from Lahore to the Khyber Pass. The pin is on the most likely field, which has a blue running track round it now.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Rawalpindi",
-   "map",
-   "aerial"
-  ]
- },
  "arundel-castle-arundel": {
   "text": "Tall trees close in a ring round this field in the castle park, with the chalk of the South Downs rising behind. Arundel Castle and the cathedral are a few minutes' walk to the south, above the River Arun. White marquees go up beside the grass, and nobody hurries to leave.",
   "sources": [
@@ -1419,7 +1411,7 @@
   ]
  },
  "athletic-club-ground-kimberley": {
-  "text": "This was an old sports ground of the diamond town, close beside the De Beers mine, where a huge pit still opens a few hundred yards to the east. The English and the Australians played six matches here between 1889 and 1938. The circus put up its tents here later, and a diamond cutting factory took its place in 1989. The pin marks the most likely spot.",
+  "text": "This was an old sports ground of the diamond town, close beside the De Beers mine, where a huge pit still opens a few hundred yards to the east. The English and the Australians played four matches here between 1914 and 1938. The circus put up its tents here later, and a diamond cutting factory took its place in 1989. The pin marks the most likely spot.",
   "sources": [
    "https://en.wikipedia.org/wiki/Big_Hole",
    "https://www.kimberley.org.za/today-kimberleys-history-09-may/",
@@ -1560,10 +1552,11 @@
   ]
  },
  "bay-oval-no-2-mount-maunganui": {
-  "text": "This is one of the plain green fields next to the big ground at Mount Maunganui, with the white curve of its stand at the western edge. The surf beach is about half a mile away. The Mount itself, 760 feet high, rises at the end of the peninsula, two miles off, and shows in every view.",
+  "text": "This is the second cricket field of Blake Park, set up in 2012 next to the big ground at Mount Maunganui, with the white curve of its stand at the western edge. The surf beach is about half a mile away. The Mount itself, 760 feet high, rises at the end of the peninsula, two miles off, and shows in every view.",
   "sources": [
    "https://en.wikipedia.org/wiki/Bay_Oval",
    "https://en.wikipedia.org/wiki/Mount_Maunganui",
+   "https://bopcricket.co.nz/news/bay-oval",
    "map",
    "aerial"
   ]
@@ -1587,7 +1580,7 @@
   ]
  },
  "benares-palace-ground-varanasi": {
-  "text": "Gardens, trees and low buildings fill this quarter of Varanasi today, close to the railway and its main station. The Maharaja of Benares had his palace ground here, and the pin is on the most likely spot. An English team played on it in 1934, about two miles from the Ganges and its long flights of steps.",
+  "text": "The little Varuna River bends round the gardens and orchards of the Nadesar Palace, in the crowded city of Varanasi. The palace belonged to the Maharaja of Benares, and the pin is on the open field beside it, the most likely place for his cricket ground. An English team played there in 1934, about two miles from the Ganges and its long flights of steps.",
   "sources": [
    "https://en.wikipedia.org/wiki/Maharaja_of_Benares_Palace_Ground",
    "https://en.wikipedia.org/wiki/Varanasi",
@@ -1683,10 +1676,11 @@
   ]
  },
  "bohranwala-ground-faisalabad": {
-  "text": "Eight long bazaars meet at a clock tower in the middle of Faisalabad, laid out like the lines on a Union Jack. The town was still called Lyallpur when the Indian team played here in February 1955. No source shows where the Bohranwala ground was, so the pin is in the city centre, among the shops.",
+  "text": "Big trees and winding paths surround this round green field, in the old Company Garden of Faisalabad, which is Bagh-e-Jinnah now. The city was still called Lyallpur when the Indian team played here in February 1955. Its clock tower, with eight long bazaars laid out round it like the lines on a Union Jack, is less than a mile to the south.",
   "sources": [
    "https://en.wikipedia.org/wiki/Faisalabad",
    "https://en.wikipedia.org/wiki/Clock_Tower,_Faisalabad",
+   "https://www.espncricinfo.com/cricket-grounds/bagh-e-jinnah-faisalabad-58924",
    "map",
    "aerial"
   ]
@@ -1905,16 +1899,8 @@
    "aerial"
   ]
  },
- "centennial-park-marton": {
-  "text": "Trees and back gardens surround this small field near the middle of Marton, a farming town on the green plains of the Rangitikei. The people named it after Captain Cook's birthplace. The pin is on the likeliest field for the English visit of January 1930, a few steps from the main street.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Marton,_New_Zealand",
-   "map",
-   "aerial"
-  ]
- },
  "central-college-ground-bengaluru": {
-  "text": "Red-roofed college buildings and old trees surround the open field that is most likely the one the tourists knew. It is in the heart of Bengaluru, with the Turf Club to the north and the green shade of Cubbon Park to the east. Students still have the use of it, for any game they like.",
+  "text": "Red-roofed college buildings and old trees surround this open field, where touring teams played from 1952. It is in the heart of Bengaluru, with the Turf Club to the north and the green shade of Cubbon Park to the east. Students still have the use of it, for any game they like.",
   "sources": [
    "https://en.wikipedia.org/wiki/Central_College_Ground,_Bengaluru",
    "https://en.wikipedia.org/wiki/Bengaluru",
@@ -1923,10 +1909,10 @@
   ]
  },
  "central-gymkhana-ground-indore": {
-  "text": "Busy streets, small shops and old trees surround this spot in the middle of Indore. No source shows where the Gymkhana's ground was, so the pin marks the city and not the field. The railway station is close by, and the old palace of the Holkars is about half a mile to the west.",
+  "text": "Old trees shade the edges of this green field in the Residency Area of Indore, right beside the stands of the Nehru Stadium. A statue of C. K. Nayudu, the city's favourite cricketer, is outside the stadium's main gate. The pin is on the Gymkhana's ground of today, which may not be the field the Pakistanis used in January 1961.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Central_Gymkhana_Ground",
-   "https://en.wikipedia.org/wiki/Indore",
+   "https://en.wikipedia.org/wiki/Nehru_Stadium,_Indore",
+   "https://discover.lyfskills.com/listing/132306",
    "map",
    "aerial"
   ]
@@ -1949,14 +1935,6 @@
    "map",
    "aerial",
    "photo"
-  ]
- },
- "central-provinces-gymkhana-ground-nagpur": {
-  "text": "Civil Lines is the old official quarter of Nagpur, with wide roads, big trees and red-roofed bungalows set back in their gardens. The Gymkhana's ground was somewhere here, but no source shows the exact field, so the pin marks the area. The West Indians played one match on it in 1948.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Nagpur",
-   "map",
-   "aerial"
   ]
  },
  "central-recreation-ground-hastings": {
@@ -2182,7 +2160,7 @@
   ]
  },
  "commerce-college-ground-ahmedabad": {
-  "text": "White houses and dark trees crowd round this dusty oval, among the college buildings on the western side of Ahmedabad. The Sabarmati River passes a little over a mile to the east, with the old city beyond it. The pin is on the most likely field, and five touring teams played here in the 1950s.",
+  "text": "A ring of dark trees stands round this dusty oval, beside the Commerce College on the western side of Ahmedabad, with white blocks of flats behind them. The Sabarmati River passes a little over a mile to the east, and the old city is beyond it. This is the most likely field, and five touring teams played on it in the 1950s.",
   "sources": [
    "https://en.wikipedia.org/wiki/Commerce_College_Ground",
    "map",
@@ -2233,8 +2211,9 @@
   ]
  },
  "country-club-harare": {
-  "text": "Wooded hills and large houses in green gardens surround this quiet field, in the far north-eastern suburbs of Harare. There is a small dark pond beside it, and a single road winds past. The pin is on the only open sports field to be seen at the club, where touring teams played six times between 2000 and 2004.",
+  "text": "A golf course goes round two sides of this ground, with dark ponds among the trees, in the green eastern suburbs of Harare. The district is called Highlands, as it is on some of the highest land in the city. Touring teams played here six times between 2000 and 2004, and a long hit to the south might need a golf club to bring it back.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Highlands,_Harare",
    "map",
    "aerial"
   ]
@@ -3243,7 +3222,7 @@
   ]
  },
  "kadirana-cricket-ground-gampaha": {
-  "text": "Red roofs show between the trees all round this neat brown circle, just off the road that runs inland from Negombo. The beaches of the west coast are a little over two miles away. The pin is on the most likely field for the match of August 1994, when the Pakistanis were the visitors.",
+  "text": "Red roofs show between the trees all round this neat brown circle, just off the road that runs inland from Negombo. The beaches of the west coast are a little over two miles away. The Pakistanis came to play here in August 1994.",
   "sources": [
    "map",
    "aerial"
@@ -3546,7 +3525,7 @@
   ]
  },
  "maharaja-college-ground-jaipur": {
-  "text": "This brown field lies beside the Ram Niwas Garden, a little way outside the walls of old Jaipur. The Albert Hall, a museum with rows of little domes, is only a few hundred yards to the east. The pin is on the most likely field for the match of 1961, much the plainest thing in the neighbourhood.",
+  "text": "This brown field lies beside the Ram Niwas Garden, a little way outside the walls of old Jaipur. The Albert Hall, a museum with rows of little domes, is only a few hundred yards to the east. The English came to play here in November 1961, on much the plainest thing in the neighbourhood.",
   "sources": [
    "https://en.wikipedia.org/wiki/Jaipur",
    "https://en.wikipedia.org/wiki/Albert_Hall_Museum",
@@ -3801,9 +3780,10 @@
   ]
  },
  "municipal-gardens-ground-hyderabad": {
-  "text": "Old trees and wide lawns fill Rani Bagh, the city garden of Hyderabad in Sindh, laid out in 1861. It has more than three thousand trees, a boating lake and a zoo. It is the most likely place for the Indian match of 1955, though no scorecard says what the animals made of it.",
+  "text": "Old trees and wide lawns fill Rani Bagh, the city garden of Hyderabad in Sindh, laid out in 1861, with a boating lake and a zoo. The pin is on a round lawn where there was a cricket ground until 2007. It is the most likely place for the Indian match of 1955, though no scorecard says what the animals made of it.",
   "sources": [
    "https://en.wikipedia.org/wiki/Rani_Bagh,_Hyderabad",
+   "https://www.dawn.com/news/275789",
    "map",
    "aerial"
   ]
@@ -3860,7 +3840,7 @@
   ]
  },
  "national-bank-sports-complex-karachi": {
-  "text": "A long strip of gardens divides this spot from the wide green water of the harbour at Clifton, in the south of Karachi. The field is bare orange earth, with blocks of flats on two sides and a canal on a third. It is the likeliest place for the bank's ground, nearly a mile and a half from the open sea.",
+  "text": "A long strip of gardens divides this spot from the wide green water of the harbour at Clifton, in the south of Karachi. The field is bare orange earth, with blocks of flats on two sides and a canal on a third. The National Bank has its sports ground here, nearly a mile and a half from the open sea.",
   "sources": [
    "https://en.wikipedia.org/wiki/National_Bank_of_Pakistan_Sports_Complex",
    "map",
@@ -4156,10 +4136,9 @@
   ]
  },
  "palam-a-stadium-delhi": {
-  "text": "Thick trees and open fields surround this spot, inside the Air Force station at Palam in the west of Delhi. A railway line runs past, with packed streets just beyond it. No source gives the ground's exact place, and the runways of the main airport are only a mile or two to the south.",
+  "text": "Planes come in low just to the south of this ground, on their way down to the runway of Delhi's main airport, which begins across the road. Two green ovals lie side by side here among thick trees, inside the Air Force station at Palam, and the pin is on the western one. The South Africans played here in September 2015.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Palam_A_Stadium",
-   "https://en.wikipedia.org/wiki/Delhi",
+   "https://en.wikipedia.org/wiki/Palam_A_Ground",
    "map",
    "aerial"
   ]
@@ -4308,9 +4287,10 @@
   ]
  },
  "police-recreation-ground-st-johns": {
-  "text": "A calm blue-green bay with a few boats in it is only a few hundred yards from this field. The pin is on the one sports field in this western part of St John's, which is the most likely place. Small houses with bright tin roofs are packed round it, well within range of a big hit.",
+  "text": "Green bush grows up to the fence of this plain field, on the eastern side of St John's, with one small red roof at the northern end. The road along the southern edge is named after Sir Sydney Walling, an Antiguan batsman who made a hundred against British Guiana in 1948, and lived to be 102. The Indians played here in May 2006.",
   "sources": [
-   "https://en.wikipedia.org/wiki/St._John's,_Antigua_and_Barbuda",
+   "https://en.wikipedia.org/wiki/Police_Ground",
+   "https://en.wikipedia.org/wiki/Sydney_Walling",
    "map",
    "aerial"
   ]
@@ -4852,7 +4832,7 @@
   ]
  },
  "sargodha-cricket-stadium": {
-  "text": "A park full of trees, with a pond and winding paths, surrounds this plain field near the middle of Sargodha. Straight streets of flat-roofed houses begin outside the gates, and the rocky Kirana Hills rise from the plain some nine miles to the south. This is the likeliest place for the match of 1990.",
+  "text": "A low ring of stands goes all the way round this green field at Sargodha, beside the lawns and trees of the university. The British laid out the city in 1903 on land newly watered by canals, and the country round about is famous for its oranges. The West Indians came to play here in December 1990.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sargodha",
    "map",
@@ -5054,7 +5034,7 @@
   ]
  },
  "st-anns-bay-sports-club": {
-  "text": "St Ann's Bay is a small town of coloured roofs and leafy yards, between green hills and the Caribbean. The sports club's field cannot be picked out any longer, so the pin shows the town. The Australians played here in February 1965, in the place where Marcus Garvey was born.",
+  "text": "The clear green water of the Caribbean is only a hundred yards or so from this open field, just across the coast road at St Ann's Bay. The coloured roofs of the small town begin on the other side, with wooded hills behind. No source says where the sports club had its ground, but this is the most likely place for the Australian match of February 1965.",
   "sources": [
    "https://en.wikipedia.org/wiki/Saint_Ann's_Bay,_Jamaica",
    "map",
@@ -5194,7 +5174,7 @@
   ]
  },
  "sukkur-stadium-sukkur": {
-  "text": "Thousands of flat brown roofs crowd round this open patch of bare earth, on a low hill at Sukkur. The Indus passes a little over a mile to the south, where a great barrage feeds the canals of Sindh. The pin is on the most likely field, and there is hardly another open space to choose from.",
+  "text": "The pale flat roofs of Sukkur crowd close round this field, on a low ridge of limestone above the Indus. The river is very wide here, about a third of a mile to the south-east, and a great barrage a little way downstream feeds the canals of Sindh. The pin is on the Municipal Stadium, the most likely place for the West Indian visit of 1980.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sukkur",
    "map",
@@ -5937,7 +5917,7 @@
   ]
  },
  "whangarei-high-school-ground": {
-  "text": "A tree-lined stream runs down one side of this small green field at Whangarei, with houses on the slopes above it. Wooded hills stand all round the town, and the harbour is about two miles to the south-east. The West Indians of March 1956 most probably played on this field.",
+  "text": "Steep hills covered in dark green forest rise just across the road from the Boys' High School at Whangarei, and these long playing fields lie beside it. The town begins at the edge of the grass, and boats tie up on the river half a mile to the south-east. The West Indians of March 1956 most probably played here.",
   "sources": [
    "https://en.wikipedia.org/wiki/Whangārei",
    "map",
@@ -6233,6 +6213,24 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Maryborough,_Queensland",
    "https://archive.acscricket.com/cricket/1883/41/",
+   "map",
+   "aerial"
+  ]
+ },
+ "marton-park-marton": {
+  "text": "Big trees and gardens stand on a rise above this field near the middle of Marton, a farming town on the green plains of the Rangitikei. The people named it after Captain Cook's birthplace. This was the town's main sports ground when the English came in January 1930, so they most probably played here, a few steps from the main street.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marton,_New_Zealand",
+   "https://rangitikei.govt.nz/council/publications/files/draft-marton-park-management-plan-part-2-2016",
+   "map",
+   "aerial"
+  ]
+ },
+ "montgomery-cricket-club-ground-sahiwal": {
+  "text": "A biscuit factory made this ground at Sahiwal, and the pin is on the green field beside its sheds, the most likely place. Streets of flat brown roofs press close now, and the farmland of the Punjab begins a quarter of a mile to the east. The Zimbabweans came to play here in October 1996. English players were once lodged in the factory's dormitories, and did not enjoy it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Montgomery_Cricket_Club_Ground",
+   "https://en.wikipedia.org/wiki/Sahiwal",
    "map",
    "aerial"
   ]
