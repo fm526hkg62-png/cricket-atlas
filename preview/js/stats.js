@@ -60,7 +60,8 @@ export function drawStats(year, to = show.layout) {
   shown = pool.sort((a, b) => way * ORDER[show.sort](a, b) || ORDER.year(b, a));
   most = Math.max(1, ...pool.map(r => r.matches));
   for (const b of $('statLayout').children) b.setAttribute('aria-pressed', String(b.dataset.layout === show.layout));
-  $('statTotals').textContent = shown.length ? `${plural(shown.length, 'tour')}, ${figure(sum(shown, r => r.matches))} matches, ${figure(sum(shown, r => r.miles))} miles` : 'No tour fits that choice.';
+  const all = sum(shown, r => r.matches);
+  $('statTotals').textContent = shown.length ? `${plural(shown.length, 'tour')}, ${figure(all)} ${all === 1 ? 'match' : 'matches'}, ${figure(sum(shown, r => r.miles))} miles` : 'No tour fits that choice.';
   decades();
   $('grid').className = show.layout;
   $('grid').replaceChildren(...(shown.length ? show.layout === 'tours' ? byTour() : byHost() : []));

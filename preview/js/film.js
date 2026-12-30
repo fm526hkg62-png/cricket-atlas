@@ -233,7 +233,7 @@ let figures = {}, written = {};
 function drawTotals() {
   const { total, hasRecord } = film.trip, dl = $('totals'), ul = $('types');
   figures = {}; written = {};
-  const cell = (name, key) => { const box = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = name; dd.append(figures[key] = document.createElement('span')); box.append(dd, dt); return box; };
+  const cell = (name, key) => { const box = document.createElement('div'), dt = figures['name ' + key] = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = name; dd.append(figures[key] = document.createElement('span')); box.append(dd, dt); return box; };
   dl.replaceChildren(cell('days', 'days'), cell('matches', 'matches'), cell('grounds', 'grounds'), cell('miles', 'miles'));
   if (hasRecord) for (const r of ['won', 'lost', 'drawn', 'tied', 'no result']) if (total.record[r] || !['tied', 'no result'].includes(r)) dl.append(cell(r, r));
   dl.classList.toggle('many', dl.children.length > 8 || Boolean(total.record['no result']));
@@ -261,7 +261,7 @@ function totals() {
       miles += trip.legs[film.at].miles * part;
     }
   }
-  write('days', days); write('matches', now.matches); write('grounds', now.grounds); write('miles', Math.round(miles));
+  for (const [k, one, n] of [['days', 'day', days], ['matches', 'match', now.matches], ['grounds', 'ground', now.grounds], ['miles', 'mile', Math.round(miles)]]) { write(k, n); write('name ' + k, n === 1 ? one : k); }
   for (const [r, n] of Object.entries(now.record)) if (figures[r]) write(r, n);
   for (const k of Object.keys(trip.total.types)) { const n = now.types[k] ?? 0; write('type ' + k, n); write('name ' + k, n === 1 ? TYPES[k].single ?? TYPES[k].many : TYPES[k].many); }
   playhead(day);
