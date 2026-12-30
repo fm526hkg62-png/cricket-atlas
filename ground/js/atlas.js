@@ -279,6 +279,8 @@ let settings = {};
 function describe(g) {
   $('cardText').textContent = settings[g.id]?.text ?? '';
   $('cardText').hidden = !settings[g.id];
+  // Where there is a survey to see, the way down to it stands above the description.
+  if (hasSurvey(g.id)) $('cardText').before($('fly')); else $('cardNote').after($('fly'));
 }
 
 // Where the atlas has no photo it may use: a search for pictures of the ground. Names in brackets are left out.
