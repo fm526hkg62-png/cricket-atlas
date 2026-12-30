@@ -7,6 +7,7 @@ import { addRoute } from './route.js';
 import { addFilm, aerialOnly, backToStop, cardGrew, closeFilm, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
 import { loadBriefs } from './brief.js';
 import { addStats, drawStats, layout } from './stats.js';
+import { addMenus, clearPicks, fillGrounds, fillTours, pickGrounds, pickTours, picked } from './menus.js';
 import { amend, opened, record, share } from './address.js';
 
 const $ = id => document.getElementById(id);
@@ -167,6 +168,13 @@ function remark(text) {
   return p;
 }
 
+// Why a list is empty, with a way out where the menus had a part in it.
+function nothing(kind, early) {
+  if (!picked(state.view)) return [remark(state.query ? `No ${kind} matches that search.` : early)];
+  const b = document.createElement('button'); b.id = 'unpick'; b.textContent = 'Clear the menus';
+  return [remark(`No ${kind} matches all of these choices.`), b];
+}
+
 function drawTours(list) {
   const byYear = group(list, t => t.year), out = document.createDocumentFragment();
   for (const year of [...byYear.keys()].sort((a, b) => b - a)) {
@@ -174,7 +182,7 @@ function drawTours(list) {
     for (const t of byYear.get(year).sort((a, b) => b.first_test_date.localeCompare(a.first_test_date))) ul.append(entry(t.name, t.games.length ? plural(t.games.length, 'warm-up game') : 'No warm-up games found', t.id));
     out.append(heading(year, byYear.get(year).length), ul);
   }
-  if (!list.length) out.append(remark(state.query ? 'No tour matches that search.' : 'No tours that early yet.'));
+  if (!list.length) out.append(...nothing('tour', 'No tours that early yet.'));
   $('list').replaceChildren(out);
   mark();
 }
@@ -188,7 +196,7 @@ function drawList(list) {
     for (const g of items) ul.append(entry(g.name, place(g), g.id));
     out.append(heading(area, items.length), ul);
   }
-  if (!list.length) out.append(remark(state.query ? 'No ground matches that search.' : 'No ground on record that early yet.'));
+  if (!list.length) out.append(...nothing('ground', 'No ground on record that early yet.'));
   $('list').replaceChildren(out);
   mark();
 }
@@ -369,6 +377,12 @@ function move(map, to, duration = 1600) {
   if (calm.matches) map.jumpTo(to); else map.flyTo({ ...to, duration });
 }
 
+// Turns the globe to the middle of these grounds.
+function turnTo(map, list) {
+  const middle = key => list.reduce((sum, g) => sum + +g[key], 0) / list.length;
+  move(map, { center: [middle('lon'), middle('lat')], zoom: Math.min(map.getZoom(), 3.2), pitch: 0, bearing: 0, padding: clear(0) });
+}
+
 function panel(isOpen) {
   $('panel').classList.toggle('open', isOpen);
   $('panelToggle').setAttribute('aria-expanded', String(isOpen || !phone.matches));
@@ -405,29 +419,33 @@ async function main() {
   refresh = () => {
     if (state.view === 'stats') drawStats(state.year);
     if (state.view !== 'grounds') {
-      const list = findTours(state.tours, state.query, state.year);
+      fillTours(state.tours.filter(t => t.year <= state.year));
+      const list = pickTours(findTours(state.tours, state.query, state.year));
       $('count').textContent = plural(list.length, 'tour');
       drawTours(list);
       map?.getSource('grounds')?.setData(features(state.grounds.filter(g => +g.first_year <= state.year || state.tour)));
       return;
     }
-    const list = visible();
+    fillGrounds(state.grounds.filter(g => (state.type === 'all' || g.type === state.type) && +g.first_year <= state.year));
+    const list = pickGrounds(visible());
     $('count').textContent = plural(list.length, 'ground');
     drawList(list);
     map?.getSource('grounds')?.setData(features(list));
   };
   refresh();
 
+  const toTop = () => { $('list').scrollTop = $('panelBody').scrollTop = 0; };
   browse = (view, to) => {
     if (view === state.view) { if (to && to !== layout()) drawStats(state.year, to); return; }
     if (to) drawStats(state.year, to);
     state.view = view; state.query = $('q').value = '';
-    const words = { grounds: ['Find a ground, town or country', 'Grounds used by'], tours: ['Find a tour, such as India in England 2018', 'Tours up to'] }[view === 'grounds' ? view : 'tours'];
+    const words = { grounds: ['Find a ground or town', 'Grounds used by'], tours: ['Find a tour, such as India in England 2018', 'Tours up to'] }[view === 'grounds' ? view : 'tours'];
     for (const x of document.querySelector('.views').children) x.setAttribute('aria-pressed', String(x.dataset.view === view));
     document.querySelector('.filter').hidden = state.view !== 'grounds';
+    for (const x of document.querySelectorAll('.find [data-for],.find[data-for]')) x.hidden = x.dataset.for !== view;
     $('qLabel').textContent = words[0];
     $('yearLabel').textContent = words[1];
-    $('list').scrollTop = 0;
+    toTop();
     refresh();
   };
   document.querySelector('.views').addEventListener('click', e => {
@@ -436,6 +454,11 @@ async function main() {
     closeCard(map);
   });
   if (opened().tour) browse('tours');
+  addMenus((menu, value) => {
+    $('list').scrollTop = 0; refresh();
+    // The grounds of one country may be on the far side of the Earth.
+    if (menu === 'country' && value && map && !touring() && !state.current) turnTo(map, pickGrounds(state.grounds));
+  });
   $('q').addEventListener('input', e => { state.query = e.target.value; refresh(); });
   document.querySelector('.filter').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -455,6 +478,7 @@ async function main() {
   const find = id => state.grounds.find(g => g.id === id), tour = id => state.tours.find(t => t.id === id);
   $('list').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
+    if (b.id === 'unpick') { clearPicks(state.view); refresh(); return; }
     if (state.view !== 'grounds' || b.dataset.kind === 'tour') openTour(map ?? stub, tour(b.dataset.id)); else open(map ?? stub, find(b.dataset.id));
   });
   $('cardGames').addEventListener('click', e => {
