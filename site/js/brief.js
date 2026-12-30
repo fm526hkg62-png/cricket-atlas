@@ -59,16 +59,18 @@ function score({ innings, toss, umpires, order, source }) {
 
 const away = (text, url) => { const a = el('a', text); a.href = url; a.target = '_blank'; a.rel = 'noopener'; return a; };
 const number = (text, digits = 0) => text === '' ? null : (+text).toFixed(digits).replace(/^-0$/, '0');
-const word = mm => mm < 0.5 ? 'Dry' : mm <= 5 ? 'Some rain' : 'Wet';
+const word = mm => mm <= 5 ? 'Some rain' : 'Wet';
 
 function sky(days) {
-  const table = el('table', '', 'sky'), head = el('tr'), body = el('tbody'), top = el('thead'), credit = el('p', 'Estimated weather. ', 'best');
+  const table = el('table', '', 'sky'), head = el('tr'), body = el('tbody'), top = el('thead'), credit = el('p', 'Estimated weather for the whole day. ', 'best');
   for (const h of ['Day', 'High °C', 'Low °C', 'Rain', 'Wind', 'Sun']) { const th = el('th', h); th.scope = 'col'; head.append(th); }
   top.append(head);
   for (const d of days) {
     const tr = el('tr'), cell = (n, unit) => el('td', n === null ? '–' : n + unit), mm = d.rain === '' ? null : +d.rain;
+    const rain = el('td', mm === null ? '–' : mm < 0.5 ? 'Dry' : '');
+    if (mm >= 0.5) rain.append(el('span', `${word(mm)},`, 'whole'), ' ', el('span', `${number(d.rain, mm < 10 ? 1 : 0)} mm`, 'whole'));
     const day = el('th', dates(d.date).replace(/ \d{4}$/, '').replace(/^(\d+ \w{3})\w*$/, '$1')); day.scope = 'row';
-    tr.append(day, cell(number(d.tmax), '°'), cell(number(d.tmin), '°'), el('td', mm === null ? '–' : mm < 0.5 ? 'Dry' : `${word(mm)}, ${number(d.rain, mm < 10 ? 1 : 0)} mm`),
+    tr.append(day, cell(number(d.tmax), '°'), cell(number(d.tmin), '°'), rain,
       cell(d.wind === '' ? null : Math.round(d.wind * 0.621371), ' mph'), cell(d.sun === '' ? null : number(d.sun), ' h'));
     body.append(tr);
   }

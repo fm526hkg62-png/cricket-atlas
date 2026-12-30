@@ -422,6 +422,7 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 #stopBody .brief{grid-column:1/-1;grid-row:4}
 .brief .innings li,#cardGames .brief .innings li{padding:0 0 8px;border:0;font-size:15px;line-height:1.35}
 .brief .innings{margin:0;padding:0;list-style:none}
+.brief details{scroll-margin-bottom:14px}
 .brief p{margin:0}
 .whole{white-space:nowrap}
 #stopBody .brief .best,.brief .best{margin:1px 0 0;font-size:14px;line-height:1.4;color:#47584e}
@@ -431,6 +432,7 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 .sky thead th{border:0;font-size:13px;color:#47584e}
 .sky :is(th,td):last-child{padding-right:0}
 .sky td:nth-child(4){white-space:normal}
+@media (max-height:500px){.touring .sky thead th{white-space:normal;vertical-align:bottom}.touring .sky :is(th,td){padding-right:4px}}
 @media (max-width:900px) and (min-height:501px){.touring #stopBody:has(.brief [open]){max-height:max(38dvh,calc(100dvh - var(--trip,120px) - var(--dock,124px) - 190px))}}
 @media (max-height:500px){#stopBody :is(.brief,.note){grid-row:auto}}
 #cardGames ol .brief details>:not(summary){margin-left:-42px}
