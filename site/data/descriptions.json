@@ -2565,7 +2565,7 @@
   ]
  },
  "east-road-longsight": {
-  "text": "Brick terraces and new houses cover this old field at Longsight, a crowded part of Manchester. The cricket club was founded in 1848, and eighteen of its men played the Australians here in May 1880. Frank Worrell of the West Indies played here in 1948. Only the bowling green is left, smooth and bright among the roofs, and the pin is on it.",
+  "text": "Brick terraces and new houses cover this old field at Longsight, a crowded part of Manchester. The cricket club was founded in 1848, and eighteen of its men played the Australians here in May 1880. Frank Worrell of the West Indies played here in 1948. Only the bowling green is left, smooth and bright among the roofs close by.",
   "sources": [
    "https://en.wikipedia.org/wiki/Longsight",
    "https://manchesterhistory.net/LONGSIGHT/BUILDINGS/cricket.html",
@@ -2893,10 +2893,9 @@
   ]
  },
  "great-western-railway-ground-swindon": {
-  "text": "A thick ring of trees goes round this park in Swindon, across from the church and the stone cottages that the Great Western Railway built for its men. Brunel's locomotive works were just over the line. Local histories say the railway's own cricketers played here, so the pin is on the park.",
+  "text": "The men of the Great Western Railway played here when their day in the Swindon works was over. The company opened the ground in 1931, with cricket, football, tennis courts and a bowling green, and later gave it a pavilion with a tea room and a skittle alley. The West Indians came in August 1939, less than three weeks before the war. Curving streets of brick houses cover it now.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Swindon",
-   "https://en.wikipedia.org/wiki/Swindon_Works",
+   "https://www.swindonweb.com/guide-to-swindon/116-955-4415-swindon-s-sporting-heyday",
    "map",
    "aerial"
   ]
@@ -3716,10 +3715,9 @@
   ]
  },
  "merton-college-ground-oxford": {
-  "text": "Thick trees and slow streams close in two sides of this lawn, down among the meadows of the River Cherwell at Oxford. Merton's own towers are half a mile off, and Magdalen's deer park is nearer. The pin shows the college's ground today, which may not be the one the Indians used in 1932.",
+  "text": "Merton College had its sports ground here in Mansfield Road, half a mile north of its own old towers in Oxford. The Indians came to play on it in June 1932. The university needed the land in the 1960s, and large buildings with pale roofs cover it now, but another college's bright green field still lies next door.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Merton_College,_Oxford",
-   "https://en.wikipedia.org/wiki/River_Cherwell",
+   "https://historicengland.org.uk/listing/the-list/list-entry/1419922",
    "map",
    "aerial"
   ]
@@ -4118,11 +4116,12 @@
   ]
  },
  "orleans-club-ground-twickenham": {
-  "text": "Woods and riverside lawns lie between this lane and the Thames at Twickenham, where a king of France once lived in exile at Orleans House. The Orleans Club had its cricket ground close by, and played the Australians there in 1878 and 1882. The exact field is not known, but Marble Hill Park is next door.",
+  "text": "This was the park of Orleans House at Twickenham, where a future king of France once lived in exile. The Orleans Club played the Australians here in 1878 and 1882. The exact field is not known, so the pin is on the edge of a school playing field, beside a thick wood, with the Thames on the far side of the trees.",
   "sources": [
    "https://en.wikipedia.org/wiki/Twickenham",
    "https://en.wikipedia.org/wiki/Orleans_Club_Ground",
    "https://en.wikipedia.org/wiki/Orleans_House",
+   "https://twickenham-museum.org.uk/?p=3731",
    "map",
    "aerial"
   ]
@@ -4480,9 +4479,8 @@
   ]
  },
  "queens-college-ground-cambridge": {
-  "text": "Broad striped lawns and long lines of trees run out here to the edge of the ploughed fields, a mile or so west of the old colleges of Cambridge. Queens' has its sports ground on Barton Road now, and the pin is there, but nobody can say whether it was used when the Australians came in 1890.",
+  "text": "Brick houses with long gardens stand here now, at the corner where the Grantchester road leaves Barton Road, about three-quarters of a mile from the old courts of Queens' College. A map of about 1901 shows the college's cricket ground on this spot, though nobody can say for sure that it was here when the Australians came in May 1890. The playing fields of other colleges still begin just to the south.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Cambridge",
    "https://en.wikipedia.org/wiki/Queens'_College,_Cambridge",
    "map",
    "aerial"
@@ -4772,10 +4770,11 @@
   ]
  },
  "rydal-school-colwyn-bay": {
-  "text": "Dark trees and large old villas surround this lawn at Colwyn Bay, a little under half a mile up the hill from the sea. The pavilion is long and low and cream-coloured, with a clock on the front and benches along the wall. Wales played the South Africans here in July 1929.",
+  "text": "Dark trees and large old villas surround this lawn at Colwyn Bay, a little under half a mile up the hill from the sea. The pavilion is long and low and cream-coloured, with a clock on the front and benches along the wall. Wales played the South Africans at the school in July 1929, perhaps on an older field than this one.",
   "sources": [
    "https://en.wikipedia.org/wiki/Colwyn_Bay",
    "https://en.wikipedia.org/wiki/Rydal_Penrhos",
+   "https://rydalpenrhos.turtl.co/story/the-rydal-penrhos-society-newsletter-june-2021/page/18",
    "map",
    "aerial",
    "photo"
