@@ -96,7 +96,7 @@ export function groundGames(g) {
   const key = m => m.scorecard_url.replace('/link_to_database/', '/db/') + m.start_date; // Cricinfo has two addresses for one card
   const other = g.type === 'international', games = (other ? g.internationals : g.games).filter(m => !m.scorecard_url || !seen.has(key(m)) && seen.add(key(m)));
   for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), null, WHEN[m.when] ?? ''));
-  return [el('h3', plural(games.length, other ? 'international' : 'warm-up game')), ul];
+  return [el('h3', plural(games.length, other ? 'international' : 'warm-up game')), ul, ...(other && games.some(fromCricsheet) ? [cricsheet()] : [])];
 }
 
 // "3 warm-up games: 2 before the first Test on 8 July 1999 and 1 between the Tests."
@@ -107,6 +107,15 @@ export function tourSummary(t) {
   if (parts.length === 1) return `${plural(n, 'warm-up game')} ${parts[0][1]}.`;
   const said = parts.map(([c, words]) => `${c} ${words}`), tail = said.pop();
   return `${plural(n, 'warm-up game')}: ${said.join(', ')} and ${tail}.`;
+}
+
+const fromCricsheet = m => /cricsheet\.org/.test(m.source_url);
+
+// The credit that Cricsheet's licence asks for.
+function cricsheet() {
+  const p = el('p', 'Some of these internationals come from ', 'note'), link = (text, href) => { const a = el('a', text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+  p.append(link('Cricsheet', 'https://cricsheet.org/'), ', used under the ', link('Open Data Commons Attribution Licence', 'https://opendatacommons.org/licenses/by/1-0/'), '.');
+  return p;
 }
 
 // Every stop of one tour under its headings.
@@ -133,5 +142,6 @@ export function tourGames(t) {
     }
     ol.append(game(x.item, place, x));
   }
+  if (t.internationals.some(m => fromCricsheet(m))) out.push(cricsheet());
   return out;
 }

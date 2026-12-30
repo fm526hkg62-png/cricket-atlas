@@ -368,6 +368,7 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 #grid.hosts .inside :is(th:first-child,.count,.record,thead th:nth-child(2),thead th:last-child){text-align:left}
 #grid.hosts .inside :is(th,td):first-child{position:static;padding-left:0;background:none}
 #grid.hosts tbody>.under>td:first-child{padding:0;text-align:left;font-weight:400}
+#statNotes a{color:var(--willow)}
 #statNotes{position:sticky;left:0;box-sizing:border-box;width:min(100vw,900px);margin:0;padding:18px 20px calc(28px + env(safe-area-inset-bottom));font-size:14px;color:var(--soft)}
 @media (max-width:1100px){
   .stats #panel{--bar:112px;flex-wrap:wrap;gap:0 16px;padding-inline:16px;height:112px}
@@ -421,6 +422,7 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 .brief .innings li,#cardGames .brief .innings li{padding:0 0 8px;border:0;font-size:15px;line-height:1.35}
 .brief .innings{margin:0;padding:0;list-style:none}
 .brief p{margin:0}
+.whole{white-space:nowrap}
 #stopBody .brief .best,.brief .best{margin:1px 0 0;font-size:14px;line-height:1.4;color:#47584e}
 .sky{width:100%;margin:10px 0 6px;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 .sky :is(th,td){padding:4px 6px 4px 0;text-align:left;font-weight:400;white-space:nowrap;border-top:1px solid #cfc9b5}
