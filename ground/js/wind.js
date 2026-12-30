@@ -7,7 +7,8 @@ let map, canvas, ctx, on = null, frame = 0, last = 0, streaks = [], square = nul
 export function addWind(theMap) {
   map = theMap;
   canvas = document.createElement('canvas'); canvas.className = 'wind'; ctx = canvas.getContext('2d');
-  map.getCanvasContainer().append(canvas);
+  const names = map.getCanvasContainer().querySelector('.marks'); // the wind passes under the names
+  if (names) names.before(canvas); else map.getCanvasContainer().append(canvas);
   map.on('render', () => { if (on) { square = null; if (calm.matches) draw(0); } });
   document.addEventListener('visibilitychange', () => { if (on && !document.hidden) run(); });
 }

@@ -274,11 +274,16 @@ function print(g) {
   shapes().then(all => { if (state.current !== g || !all[g.id]) return; $('cardPrint').replaceChildren(fingerprint(all[g.id])); $('cardPrint').hidden = false; });
 }
 
-// The setting of a ground, in a few sentences. They load after the map, so a card opened early gets its text a moment later.
-let settings = {};
+// The setting of a ground, in a few sentences: one small file for each ground, fetched when its card opens. Pale lines hold the place until it comes.
+const settings = new Map();
 function describe(g) {
-  $('cardText').textContent = settings[g.id]?.text ?? '';
-  $('cardText').hidden = !settings[g.id];
+  const p = $('cardText'), put = text => { p.textContent = text; p.classList.remove('coming'); p.removeAttribute('aria-busy'); p.hidden = !text; };
+  if (typeof settings.get(g.id) === 'string') put(settings.get(g.id));
+  else {
+    p.textContent = ''; p.hidden = false; p.classList.add('coming'); p.setAttribute('aria-busy', 'true');
+    if (!settings.has(g.id)) settings.set(g.id, fetch(new URL(`../data/descriptions/${g.id}.txt`, import.meta.url)).then(r => { if (!r.ok) throw Error(`${r.status} for the text of ${g.id}`); return r.text(); }).then(text => (settings.set(g.id, text), text)));
+    settings.get(g.id).catch(e => { console.error(e); settings.delete(g.id); return ''; }).then(text => { if (state.current === g) put(text); });
+  }
   // Where there is a survey to see, the way down to it stands above the description.
   if (hasSurvey(g.id)) $('cardText').before($('fly')); else $('cardNote').after($('fly'));
 }
@@ -434,7 +439,6 @@ async function main() {
   } catch (e) { console.error(e); $('count').textContent = 'The list of grounds did not load. Reload the page to try again.'; return; }
 
   $('keyInternational').hidden = !state.grounds.some(g => g.type === 'international');
-  fetch(new URL('../data/descriptions.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(all => { settings = all; if (state.current) describe(state.current); }).catch(console.error);
 
   refresh = () => {
     if (state.view === 'stats') drawStats(state.year);
@@ -492,7 +496,7 @@ async function main() {
   });
   $('panelToggle').addEventListener('click', () => phone.matches && panel(!$('panel').classList.contains('open')));
   $('cardClose').addEventListener('click', () => {
-    if (!touring()) return closeCard(map);
+    if (!touring()) { const g = state.current; closeCard(map); const from = document.querySelector(`#list button[data-id="${g?.id}"]`); return (from && from.offsetParent && getComputedStyle(from).visibility === 'visible' ? from : $('panelToggle')).focus({ preventScroll: true }); }
     if (state.current) return backToTour();
     $('card').hidden = true;
   });
@@ -505,7 +509,7 @@ async function main() {
   $('list').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.id === 'unpick') { clearPicks(state.view); refresh(); return; }
-    if (state.view !== 'grounds' || b.dataset.kind === 'tour') openTour(map ?? stub, tour(b.dataset.id)); else open(map ?? stub, find(b.dataset.id));
+    if (state.view !== 'grounds' || b.dataset.kind === 'tour') openTour(map ?? stub, tour(b.dataset.id)); else { open(map ?? stub, find(b.dataset.id)); $('card').focus({ preventScroll: true }); }
   });
   $('journeys').addEventListener('click', e => { const b = e.target.closest('button'); if (b) openTour(map ?? stub, tour(b.dataset.id), +b.dataset.stop || 0); });
   $('cardGames').addEventListener('click', e => {
@@ -515,7 +519,7 @@ async function main() {
   });
   $('grid').addEventListener('click', e => {
     const { ground, tour: id } = e.target.closest('button')?.dataset ?? {};
-    if (ground) open(map ?? stub, find(ground));
+    if (ground) { open(map ?? stub, find(ground)); $('card').focus({ preventScroll: true }); }
     if (id) openTour(map ?? stub, tour(id));
   });
   $('cardBack').addEventListener('click', () => map ? backToTour() : openTour(stub, state.tour));
