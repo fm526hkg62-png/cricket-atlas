@@ -1673,10 +1673,11 @@
   ]
  },
  "bodes-ground-wollongong": {
-  "text": "Wollongong lies on a narrow strip of coast, between surf beaches and the forested cliffs of the Illawarra Escarpment. The site of Bode's Ground is not known. Wherever it was, the English sides of 1885 and 1892 cannot have been far from either the sea or the hills.",
+  "text": "Theodore Bode kept a hotel here on the bank of Fairy Creek, and in 1889 he laid out a sports ground beside it. There were boats for hire, to go up the creek under the trees, and the sea is about half a mile to the east. Houses cover the ground now, so the pin is approximate.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Wollongong",
-   "map"
+   "https://lookingbackwithmickroberts.wordpress.com/2015/03/22/the-north-gong-pub/",
+   "map",
+   "aerial"
   ]
  },
  "bohranwala-ground-faisalabad": {
@@ -3616,7 +3617,7 @@
   ]
  },
  "mcdonald-park-mount-gambier": {
-  "text": "An old volcano with lakes in its craters stands over the southern side of Mount Gambier. This ground is in the west of the town, and the pin is on the most likely oval, beside the high school and the railway. The largest of the lakes turns a startling blue each summer.",
+  "text": "An old volcano with lakes in its craters stands over the southern side of Mount Gambier. This is the larger of two green ovals that lie next to each other, among quiet streets on the eastern side of the town. The largest of the lakes turns a startling blue each summer.",
   "sources": [
    "https://en.wikipedia.org/wiki/Mount_Gambier",
    "map",
@@ -4858,7 +4859,7 @@
   ]
  },
  "selwyn-park-beaudesert": {
-  "text": "Green paddocks and a little creek lie just beyond this oval, on the southern side of the country town of Beaudesert. No source gives the exact field, so the pin is on the likeliest one. Hills run along the skyline to the south, up towards the border with New South Wales.",
+  "text": "Brown paddocks begin just past the last houses to the west of this oval, and the shops of Beaudesert are a few streets the other way. No source shows that it was the same park when the MCC came in 1965, but it is the likeliest. Hills run along the skyline to the south, up towards New South Wales.",
   "sources": [
    "https://en.wikipedia.org/wiki/Beaudesert,_Queensland",
    "map",
@@ -5315,9 +5316,10 @@
   ]
  },
  "town-bourke": {
-  "text": "Bourke is out on the edge of the Australian outback, on flat red plains where the summers are ferocious. An English side travelled all the way here in 1888, when paddle steamers still carried the wool away down the Darling River. No field is named in the records, so the pin is on the oval in the middle of the town.",
+  "text": "Bourke is out on the edge of the Australian outback, and in the week when the English team came in January 1888 it was 117 degrees in the shade. They played on the racecourse, on green matting, with an outfield like a ploughed field. The pin is on today's racecourse, which may not be the same one.",
   "sources": [
    "https://en.wikipedia.org/wiki/Bourke,_New_South_Wales",
+   "https://archive.acscricket.com/cricket/1888/55/",
    "map",
    "aerial"
   ]
@@ -5495,10 +5497,10 @@
   ]
  },
  "town-yallourn": {
-  "text": "Yallourn was a neat garden town, planned in the 1920s for the people who dug the coal and ran the power station. The coal went on under the houses, and by the 1980s the whole town had been cleared away. The exact field is not known, and a covered reservoir stands among grass and trees at the pin now.",
+  "text": "Yallourn was a neat garden town, planned in the 1920s for the people who dug the coal and ran the power station. The coal went on under the houses, and by the 1980s the whole town had been cleared away. The oval went with it. The pin marks the old railway station, where there are only dirt tracks and young trees.",
   "sources": [
    "https://en.wikipedia.org/wiki/Yallourn",
-   "https://en.wikipedia.org/wiki/Yallourn",
+   "https://virtualyallourn.com/node/32418",
    "map",
    "aerial"
   ]
@@ -6177,6 +6179,33 @@
   "text": "Ships tie up a couple of hundred yards from this round silver stadium, beside wharves stacked with golden logs. Railway yards run along the other side, and Wellington's steep green hills rise behind the houses. The ground was built on land the railway no longer needed, and everybody in the city calls it the Cake Tin.",
   "sources": [
    "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium",
+   "map",
+   "aerial"
+  ]
+ },
+ "racecourse-grafton": {
+  "text": "Grafton is on the flat, green land beside the Clarence River, which is wide here and under a mile from the pin. For the English game of 1884 the turf of the racecourse was shaved off with a spade, and coconut matting was stretched over the earth. This is today's racecourse, which may not be the same one.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grafton,_New_South_Wales",
+   "https://archive.acscricket.com/cricket/1885/18/",
+   "map",
+   "aerial"
+  ]
+ },
+ "racecourse-wollongong": {
+  "text": "Wollongong lies on a narrow strip of land between the surf and a long, high cliff covered in rainforest. The English played on the racecourse in January 1885, on a hot morning that ended in a thunderstorm. Nobody has found where that racecourse was, so the pin is among the shops in the middle of the town.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wollongong",
+   "https://archive.acscricket.com/cricket/1885/35/",
+   "map",
+   "aerial"
+  ]
+ },
+ "racecourse-maryborough": {
+  "text": "The Mary River bends round Maryborough, which was a busy port when thousands of people came to Queensland to start again. Rain stopped the English game on the racecourse in February 1883, and the local eighteen were keen to go on in the wet. The place is not known, so the pin shows the middle of the town.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maryborough,_Queensland",
+   "https://archive.acscricket.com/cricket/1883/41/",
    "map",
    "aerial"
   ]
