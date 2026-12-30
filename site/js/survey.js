@@ -1,6 +1,6 @@
 // Draws the survey of one ground over the aerial picture: pitch, compass ring, edge of the field, shadows, sun, another ground's outline, relief, and the marks that stand on it.
 // The lines are layers of the map itself, so they hold their place while it pans, zooms, turns and tilts.
-import { aerialSource } from './imagery.js';
+import { LEVELS, aerialSource } from './imagery.js';
 import { bearing, plane, reach, step } from './geo.js';
 import { drawShade, throwers } from './shade.js';
 import { TERRAIN, TERRAIN_CREDIT, DEEPEST, contours } from './relief.js';
@@ -18,7 +18,7 @@ const seen = (ids, on) => { for (const id of ids) if (map.getLayer(id)) map.setL
 export function addSurvey(theMap) {
   map = theMap;
   for (const id of ['parts', 'contour', 'sun', 'ghost']) map.addSource('sv-' + id, { type: 'geojson', data: EMPTY });
-  for (const id of ['ring', 'edge']) map.addSource('sv-' + id, { type: 'geojson', data: EMPTY, lineMetrics: true, tolerance: 0.1 });
+  for (const id of ['ring', 'edge']) map.addSource('sv-' + id, { type: 'geojson', data: EMPTY, lineMetrics: true, tolerance: 0.1, ...(id === 'edge' ? { attribution: 'Outlines traced from Esri World Imagery' } : {}) });
   shade = document.createElement('canvas'); shade.width = shade.height = 420; // coarse on purpose: the map smooths it, and shadows get a soft edge;
   map.addSource('sv-shade', { type: 'canvas', canvas: shade, animate: false, coordinates: [[-0.01, 0.01], [0.01, 0.01], [0.01, -0.01], [-0.01, -0.01]] });
   const still = { 'fill-opacity-transition': { duration: 0 } }, round = { 'line-cap': 'round', 'line-join': 'round' };
@@ -53,7 +53,7 @@ export function addSurvey(theMap) {
 /* ---------- Opening and closing ---------- */
 
 // bare: with nothing drawn yet, for the flight down.
-// level: the deepest aerial level this ground has.
+// level: the aerial level the survey was drawn on.
 export function openSurvey(survey, bare, level) {
   closeSurvey();
   const mid = survey.pitch?.centre ?? survey.centre, flat = plane(mid), ring = survey.boundary?.ring.map(flat.to) ?? null;
@@ -73,18 +73,18 @@ export function openSurvey(survey, bare, level) {
 
 // The levels of the aerial view can be different photographs, a few metres apart, and the survey was drawn on the deepest.
 // Smaller tiles make every screen show that one, from a little further out than the landing.
-let sharp = 0;
-function sharpen(level) {
-  const under = 'aerial' + level, zoom = frame().zoom, more = Math.max(1, Math.ceil(level - zoom - 0.1)), from = zoom - 0.6;
-  if (more < 2 || !map.getLayer(under)) return;
-  sharp = level;
+let sharp = '';
+function sharpen(level = 19) {
+  const under = LEVELS.map(l => 'aerial' + l).find(id => map.getLayer(id) && map.getLayoutProperty(id, 'visibility') !== 'none'), zoom = frame().zoom, more = Math.max(1, Math.ceil(level - zoom - 0.1)), from = zoom - 0.6;
+  if (!under || more < 2 && under === 'aerial' + level) return;
+  sharp = under;
   map.addSource('sv-aerial', { ...aerialSource(level), tileSize: 512 / 2 ** more });
   map.addLayer({ id: 'sv-aerial', type: 'raster', source: 'sv-aerial', minzoom: from }, 'borders');
   map.setLayerZoomRange(under, 6, from);
 }
 function blunt() {
   if (!sharp) return;
-  map.removeLayer('sv-aerial'); map.removeSource('sv-aerial'); map.setLayerZoomRange('aerial' + sharp, 6, 24); sharp = 0;
+  map.removeLayer('sv-aerial'); map.removeSource('sv-aerial'); map.setLayerZoomRange(sharp, 6, 24); sharp = '';
 }
 
 export function closeSurvey() {

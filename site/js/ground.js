@@ -3,7 +3,6 @@ import { hasAerial } from './imagery.js';
 import { SURVEYS, SPOTS, DAYS, KEY } from './have.js';
 import { loadCSV } from './csv.js';
 import { apart, bearing, both, eight, eightern, four, inside, line, off, slant, step, toRing, wrap, yards } from './geo.js';
-import { clock, dayAt } from './sun.js';
 import { shaded } from './shade.js';
 import { addWind, blow } from './wind.js';
 import { addSurvey, at, closeSurvey, fall, frame, ghost, isLanding, jump as jumpCamera, land, light, look, metresOf, openSurvey, parts, relief, setMarks, skip, span, tilt } from './survey.js';
@@ -52,10 +51,14 @@ async function daysOf(id) {
   return windOn.get(id);
 }
 
+// The sums of the sun and the swing come with the first ground, not with the site.
+let clock, dayAt, strength, swingPanel, sums = null;
+const loadSums = () => sums ??= Promise.all([import('./sun.js'), import('./swing.js')]).then(([a, b]) => { ({ clock, dayAt } = a); ({ mph: strength, swingPanel } = b); }).catch(e => { sums = null; throw e; });
+
 const surveyOf = id => json(`surveys/${id}.json`);
 // Fetched as soon as a card opens, so that they are here before the flight is over.
 export function prepare(id) {
-  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes()]);
+  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes(), loadSums()]);
 }
 
 /* ---------- Coming and going ---------- */
@@ -75,7 +78,7 @@ export async function enter(g, want = {}, jump = false) {
   if (s !== mine) return;
   const [survey, spots, air, key, days] = found;
   Object.assign(s, { survey, pitch: survey.pitch?.within <= UNSURE ? survey.pitch : null, spots: spots?.spots ?? [], notes: spots?.notes ?? [], tz: air?.tz || 'UTC', key: key.entries ?? [], wind: days, cache: new Map() });
-  s.geo = openSurvey(survey, !jump && !calm.matches, Math.min(19, Math.max(17, +g.imagery_max_zoom || 19))); s.here = true;
+  s.geo = openSurvey(survey, !jump && !calm.matches, survey.drawn_level ?? Math.min(19, Math.max(17, +g.imagery_max_zoom || 19))); s.here = true;
   s.days = dayList(); choose(want);
   hush(true);
   const arrive = () => { flying = false; if (s !== mine) return; marksNow(); land(() => { if (s === mine) { hush(false); refresh(); if (s.view === 'shape' && s.other) refit(); } }); };
@@ -224,12 +227,14 @@ function lightPanel() {
   s.ui.now = {};
   const { set } = daySun();
   slider.max = Math.floor((set ?? 1200) / 5) * 5; s.time = Math.min(+slider.max, Math.max(START, s.time));
-  reading(box, 'Wind', 'wind'); reading(box, 'Sun', 'sun');
+  reading(box, 'Wind', 'wind');
+  const wind = el('dl', '', 'readings'); wind.append(...box.children); s.ui.swing = swing();
+  reading(box, 'Sun', 'sun');
   const shadow = shadeWords(), low = lowSun(), p = s.survey.pitch;
   if (s.survey.field !== 'lost') reading(box, 'Shadow', null, shadow, s.geo.things.length ? 'A guide: heights are typical, not measured' : '');
   if (low) reading(box, 'Low sun', null, low, 'Worked out');
   reading(box, 'Pitch', null, ...pitchWords());
-  return [row, label, game, box, ...notes('wind', 'light'), keyBox(), credit()];
+  return [row, label, game, wind, s.ui.swing?.box ?? '', box, ...notes('wind', 'light'), keyBox(), credit()];
 }
 
 function reading(box, title, id, text = '', basis = '') {
@@ -256,10 +261,11 @@ function shadeWords() {
   const d = daySun(), what = s.pitch ? 'the square' : 'the middle of the field', runs = [];
   if (!s.geo.things.length) return 'Nothing that throws a shadow is marked round this field.';
   let from = null;
+  const side = t => `from the ${eightern(d.at(t).bearing)} side`;
   for (let t = START; t <= playEnd(d); t += 2) { const on = shaded(s.geo.things, d.at(t), 15); if (on && from === null) from = t; if (!on && from !== null) { runs.push([from, t]); from = null; } }
   if (from !== null) runs.push([from, null]);
   if (!runs.length) return `${what.replace('the', 'The')} stays in the sun through the day’s play.`;
-  return runs.map(([a, b]) => a === START ? b === null ? `Shadow lies across ${what} all day.` : `Shadow lies on ${what} at ${clock(START)} and clears at ${clock(b)}.` : `Shadow reaches ${what} at ${clock(a)}${b === null ? '' : ` and clears at ${clock(b)}`}.`).join(' ');
+  return runs.map(([a, b]) => a === START ? b === null ? `Shadow lies across ${what} all day.` : `Shadow ${side(a)} lies on ${what} at ${clock(START)} and clears at ${clock(b)}.` : `Shadow ${side(a)} reaches ${what} at ${clock(a)}${b === null ? '' : ` and clears at ${clock(b)}`}.`).join(' ');
 }
 
 // The end of the pitch that lies in a direction, by its name where that is on record.
@@ -280,6 +286,16 @@ function lowSun() {
   return out.join(' ') || 'The low sun does not line up with the pitch during play on this day.';
 }
 
+// The day's hours for the swing readout, from the records of the day or the usual figures of the month.
+function swing() {
+  const own = s.day.game && s.wind.get(s.day.date), month = +s.day.date.slice(5, 7), w = windNow(), usual = s.survey.air?.months?.[month]?.hours, day = {}, figure = x => x === undefined || x === '' ? null : +x;
+  if (!w) return null;
+  for (let h = 9; h <= 19; h++) { const x = w.at(h), a = own ? ['t', 'h'].map(k => figure(own[k + pad(h)])) : usual?.[h] ?? [null, null]; if (x) day[h] = { from: x[0], speed: x[1], temp: a[0], damp: a[1] }; }
+  if (!Object.keys(day).length) return null;
+  const p = s.pitch, ends = p ? [p.bearing, p.bearing + 180].map(b => ({ name: endAt(b), towards: wrap(p.ends?.find(e => apart(e.towards, b) < 45)?.towards ?? b) })) : [];
+  return swingPanel({ ends, day, height: s.survey.height, sea: s.survey.sea, bearing: p?.bearing ?? null, why: s.key.find(k => k.about === 'into-wind'), enclosed: s.survey.enclosed === true, go: m => { stopDay(); s.time = Math.max(START, Math.min(+s.ui.slider.max, m)); sunNow(); told.changed(false); } });
+}
+
 // The wind of the chosen day by the hour: that day's own where it is on file, the usual one for the month where it is not.
 function windNow() {
   const own = s.day.game && s.wind.get(s.day.date), month = +s.day.date.slice(5, 7), usual = s.survey.wind?.months?.[month]?.hours;
@@ -288,12 +304,11 @@ function windNow() {
 }
 
 const hourOf = t => Math.max(9, Math.min(19, t));
-const strength = kmh => Math.round(kmh * MPH);
 
 function windWords(h) {
   const w = windNow(), x = w?.at(h);
   if (!x) return ['No wind is on file for this day.', ''];
-  const [from, speed, steady] = x, p = s.pitch, to = from + 180, mph = strength(speed);
+  const [from, speed, steady] = x, mph = strength(speed);
   const basis = document.createDocumentFragment();
   if (w.own) basis.append('Worked out from the weather records of the day. ');
   else {
@@ -302,12 +317,7 @@ function windWords(h) {
   }
   basis.append(away('Weather data by Open-Meteo.com', 'https://open-meteo.com/'));
   if (mph < 1) return [`At ${pad(h)}:00 the air is almost still.`, basis];
-  let text = `At ${pad(h)}:00 it blows from the ${eight(from)} at ${mph} mph`;
-  if (!p) text += '.';
-  else {
-    const a = slant(from, p.bearing), runs = endAt(wrap(nearer(to))), side = wrap(to - p.bearing) < 180 ? p.bearing + 90 : p.bearing + 270;
-    text += a < 22.5 ? `, straight along the pitch. The bowler from ${runs} runs into it.` : a < 67.5 ? `, at a slant across the pitch. The bowler from ${runs} runs into it.` : `, across the pitch towards the ${eight(side)} side.`;
-  }
+  let text = `At ${pad(h)}:00 it blows from the ${eight(from)} at ${mph} mph.`;
   if (!w.own && steady < 0.35) text += ' It shifts a good deal from day to day.';
   return [text, basis];
 }
@@ -319,7 +329,8 @@ function sunWords() {
   const [sun, sunBasis] = ui.now.sun;
   sun.textContent = `${now.lift > 0.3 ? `In the ${eight(now.bearing)}, ${Math.round(now.lift)}° above the horizon` : `On the horizon in the ${eight(now.bearing)}`}. It ${d.rise === null ? 'does not set' : `rises at ${clock(d.rise)} and sets at ${clock(d.set)}`}.`;
   sunBasis.textContent = 'Worked out. Clock times follow today’s time zones.';
-  if (ui.hour !== h) { ui.hour = h; const [text, basis] = windWords(h); ui.now.wind[0].textContent = text; ui.now.wind[1].replaceChildren(basis); }
+  if (ui.hour !== h) { ui.hour = h; const [text, basis] = windWords(h); ui.now.wind[0].textContent = text; ui.now.wind[1].replaceChildren(basis); ui.swing?.at(h); }
+  ui.swing?.head(hourOf(s.time / 60) * 60);
 }
 
 // The same minute on the map.
@@ -368,14 +379,17 @@ function notes(...about) {
 }
 
 function keyBox(...about) {
-  const list = about.length ? s.key.filter(k => about.includes(k.about)) : s.key.filter(k => k.about !== 'slope');
+  const list = about.length ? s.key.filter(k => about.includes(k.about)) : s.key.filter(k => !['slope', 'into-wind'].includes(k.about));
   const box = el('details', '', 'howto'); if (!list.length) { box.hidden = true; return box; }
   box.append(el('summary', 'How to read this'));
   for (const k of list) { const p = el('p'); p.append(el('strong', k.title), ' ', k.text, ' ', ...sources(k.sources)); box.append(p); }
   return box;
 }
 
-function credit() { const p = el('p', 'Wind is the district’s, from records on a 25 km grid, and cannot show what one line of trees does.', 'fine'); return p; }
+function credit() {
+  const w = windNow(), grid = !w ? 0 : w.own ? s.day.date < '2017' ? 25 : 9 : s.survey.wind.grid_km; // the archive's finer grid begins with 2017
+  return el('p', w ? `Wind is the district’s, 10 m up over open country${grid ? `, from records on a grid of about ${grid} km` : ''}. It cannot show what one line of trees does.` : '', 'fine');
+}
 
 /* ---------- Shape ---------- */
 
@@ -393,7 +407,7 @@ function shapePanel() {
   const { survey: v } = s, out = [], box = el('dl', '', 'readings'), m = v.measures;
   s.ui = { now: {} };
   if (v.boundary) {
-    const from = linked(v.boundary.basis === 'osm' ? 'From OpenStreetMap, © OpenStreetMap contributors' : 'Seen from above', v.boundary.basis === 'osm' ? 'https://www.openstreetmap.org/copyright' : '');
+    const from = linked(v.boundary.basis === 'osm' ? 'From OpenStreetMap, © OpenStreetMap contributors' : 'Seen from above, traced from Esri World Imagery', v.boundary.basis === 'osm' ? 'https://www.openstreetmap.org/copyright' : '');
     if (m.straight) { const b = v.pitch.bearing, side = d => `the ${eight(d)} side`; reading(box, 'Straight', null, pair(m.straight, endAt(b), endAt(b + 180)), ''); reading(box, 'Square', null, pair(m.square, side(b + 90), side(b + 270)), ''); }
     reading(box, 'Hits', null, `The longest carry is ${both(m.longest)}, the shortest ${both(m.shortest)}.`, '');
     reading(box, 'Field', null, `${acres(m.area)}.`, '');
