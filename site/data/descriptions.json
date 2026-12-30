@@ -1212,7 +1212,7 @@
   ]
  },
  "adcock-stadium-gqeberha": {
-  "text": "Factory roofs and warehouses crowd up to these green playing fields in Gqeberha, which most cricketers still know as Port Elizabeth. The shore of Algoa Bay is about two miles to the east, and the city is famous for its wind. The Sri Lankans of 2000 most probably played here, where the pin is.",
+  "text": "Factory roofs and warehouses crowd up to these green playing fields in Gqeberha, which most cricketers still know as Port Elizabeth. The shore of Algoa Bay is about two miles to the east, and the city is famous for its wind. The Sri Lankans came to play here in December 2000.",
   "sources": [
    "https://en.wikipedia.org/wiki/Gqeberha",
    "map",
@@ -1840,7 +1840,7 @@
   ]
  },
  "callie-de-wet-robertson": {
-  "text": "Mountains rise a few miles to the north of Robertson, which is known as the valley of wine and roses. This green sports ground is in the lower part of the town, among trees and sheds. It is the most likely place for the English matches of 1913 and 1948, and there are worse towns to be sent to.",
+  "text": "Mountains rise a few miles to the north of Robertson, which is known as the valley of wine and roses. This field, half of it green and half bare sand, is at the edge of the town, where the streets give way to open scrub. It is the most likely place for the English matches of 1913 and 1948, and there are worse towns to be sent to.",
   "sources": [
    "https://en.wikipedia.org/wiki/Robertson,_South_Africa",
    "map",
@@ -2047,9 +2047,10 @@
   ]
  },
  "city-lords-grahamstown": {
-  "text": "This is the main field at Kingswood College, in a small and very old university town among the hills of the Eastern Cape. Rows of modest houses with red and silver roofs begin just over the road. Somebody with a sense of humour called it City Lords, and the name stuck.",
+  "text": "This smooth green field belongs to Kingswood College, in a small and very old university town among the hills of the Eastern Cape. Tall hedges stand round it, and there are leafy streets of houses on every side. The school calls it City Lords. That was the name of the town's cricket ground when the English first came in 1889, so the pin is here, though it may not be the same field.",
   "sources": [
    "https://en.wikipedia.org/wiki/Kingswood_College_(South_Africa)",
+   "https://www.cricketarchive.com/Archive/Grounds/23/1600_misc.html",
    "map",
    "aerial"
   ]
@@ -2369,7 +2370,7 @@
   ]
  },
  "crusaders-ground-durban": {
-  "text": "A patch of wild bush grows behind this green oval in Durban North, and red-roofed houses with big gardens stand on the slopes round it. The beach is less than half a mile to the east, on the far side of a golf course. The pin is on the ground that the Crusaders club gives as its address.",
+  "text": "A patch of wild bush grows behind this green oval in Durban North, and red-roofed houses with big gardens stand on the slopes round it. The beach is less than half a mile to the east, on the far side of a golf course. This is the home of the Crusaders club, and the Indians came to play here in December 2006.",
   "sources": [
    "map",
    "aerial"
@@ -2395,8 +2396,10 @@
   ]
  },
  "dan-qeqe-stadium-zwide": {
-  "text": "Rows of small houses press close to this stadium at Zwide, a township in the north of Gqeberha. A single white stand looks over a dark, bare field, where football pitches are marked today. Algoa Bay is a little over three miles to the east, and the Australians and the West Indians each came once in the 1990s.",
+  "text": "Dan Qeqe led the people here in building this stadium in the 1970s, after black rugby teams were refused the use of other grounds. The small houses of Zwide, a township in the north of Gqeberha, press close all round it, and a single white stand looks over fields of bare, reddish earth. The Australians came in 1997 and the West Indians the year after.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Dan_Qeqe",
+   "https://novanews.co.za/peexpress/?p=3833",
    "map",
    "aerial"
   ]
@@ -2484,7 +2487,7 @@
   ]
  },
  "dick-fourie-stadium-vereeniging": {
-  "text": "Dark trees line the straight streets round these dry playing fields at Vereeniging, among houses with red roofs. The town grew up on coal, near the place where the Klip River joins the Vaal, and took its name from the mining company. The pin is on the likeliest field for the English visit of 1964.",
+  "text": "A ring of dark trees stands round this dry, pale oval at Vereeniging. The Klip River winds through thick green bush just to the west, on its way to the Vaal. The town grew up on coal and took its name from the mining company, and the pin is on the likeliest field for the English visit of 1964.",
   "sources": [
    "https://en.wikipedia.org/wiki/Vereeniging",
    "map",
@@ -2575,8 +2578,10 @@
   ]
  },
  "eclectics-cricket-club-ground-kimberley": {
-  "text": "A big school with orange roofs looks over this dry, open field near the middle of Kimberley, where avenues of trees meet at a roundabout. No source places the Eclectics club's old ground, so the pin is on the most likely spot. The diamond town had an English team here four times between 1892 and 1909.",
+  "text": "The first Currie Cup match was played here in 1890, a few hundred yards from the great pit of the De Beers diamond mine. English teams played four matches on the ground between 1892 and 1909. An army parade ground covers it now, with a swimming pool named after Karen Muir, a Kimberley girl who broke a world record at the age of twelve.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Karen_Muir",
+   "https://www.kimberley.org.za/today-in-kimberleys-history-08-april/",
    "map",
    "aerial"
   ]
@@ -2689,7 +2694,7 @@
   ]
  },
  "fort-hare-alice": {
-  "text": "The little Tyhume River bends round this green oval on the campus of Fort Hare, where Nelson Mandela was once a student. Red-roofed houses and tall trees stand on the southern side, and Sandile's Kop is a mile and a half away. The pin is on the only oval to be seen from the air.",
+  "text": "The little Tyhume River bends round two green ovals, side by side, at the edge of the campus of Fort Hare, where Nelson Mandela was once a student. Red-roofed buildings and tall trees stand to the south, and Sandile's Kop is a mile and a half away. The pin is on the oval with the pavilion.",
   "sources": [
    "https://en.wikipedia.org/wiki/Alice,_South_Africa",
    "https://en.wikipedia.org/wiki/University_of_Fort_Hare",
@@ -2865,7 +2870,7 @@
   ]
  },
  "government-house-pretoria": {
-  "text": "Purple jacaranda trees stand between the red roofs and lawns of this private estate, below a rocky ridge in Pretoria. The English team came in 1948 to play the Governor-General's own side. The exact field is not known, so the pin shows the estate, where the president of South Africa has a house today.",
+  "text": "Purple jacaranda trees and wide lawns surround the old Government House, which stands with its orange-red roofs below a rocky ridge in Pretoria. The English team came in 1948 to play the Governor-General's own side, most likely on this open field in front of the house. The president of South Africa has a home on the same estate today.",
   "sources": [
    "https://en.wikipedia.org/wiki/Bryntirion_Estate",
    "map",
@@ -3160,10 +3165,9 @@
   ]
  },
  "jan-smuts-ground-east-london": {
-  "text": "A running track now circles the field that carries this ground's name, among the shops and small workshops of East London. The sea is a little more than a mile away, over the rooftops to the south-east. Border played their home cricket here for some eighty years, from 1906, before the runners took over.",
+  "text": "A long blue-roofed stand runs down one side of this green field in East London, and small factories and workshops crowd up to the other. The sea is about a mile away to the east. Border played their home cricket here for some eighty years, from 1906, when it was plainly called the Recreation Ground.",
   "sources": [
    "https://en.wikipedia.org/wiki/Jan_Smuts_Ground",
-   "https://en.wikipedia.org/wiki/East_London,_South_Africa",
    "map",
    "aerial"
   ]
@@ -3316,7 +3320,7 @@
   ]
  },
  "landau-recreation-club-witbank": {
-  "text": "Coal made Witbank, and railway yards and long red sheds fill the ground round the pin. No source says where the Landau colliery had its cricket field, so this marks only the town, where the Australians came to play in 1950. The nearest grass today is a golf course across the road, which belongs to another colliery.",
+  "text": "Coal made Witbank, and this bare, pale field is in an old mine village south of the town, with trees round it and wide opencast workings to the west and south. No source says where the Landau colliery had its cricket field. This is the most likely place for the match of 1950, when the Australians came to play among the mines.",
   "sources": [
    "https://en.wikipedia.org/wiki/Witbank",
    "map",
@@ -3324,9 +3328,11 @@
   ]
  },
  "langa-cricket-ground-cape-town": {
-  "text": "Small houses and narrow streets press close round this rough open field in Langa, a township of Cape Town that opened in 1927. Table Mountain stands in the west, nearly seven miles away. The name means the sun in Xhosa, and the West Indians of 1999 most probably played on this field.",
+  "text": "Rows of small houses come close to one side of this wide green field in Langa, a township of Cape Town that opened in 1927. There is a neat brick pavilion and a small stand, and Table Mountain is about six miles away in the west. When the West Indians came in 1999, the cooling towers of a power station stood less than half a mile off.",
   "sources": [
    "https://en.wikipedia.org/wiki/Langa,_South_Africa",
+   "https://en.wikipedia.org/wiki/Athlone_Power_Station",
+   "https://mg.co.za/article/2003-02-18-sports-oasis-in-deprived-township/",
    "map",
    "aerial"
   ]
@@ -3468,9 +3474,10 @@
   ]
  },
  "lowveld-country-club-nelspruit": {
-  "text": "Wooded hills and fruit farms lie all round Nelspruit, in the hot, green east of the country. The oval on the pin is between a main road and a row of depots. No source places the country club's own field, so this is the most likely spot for the Bangladesh match of 2002.",
+  "text": "Houses stand close round this old field on the south side of Nelspruit, with thick green bush behind them and bare rock showing on the hills. The country club sold some of its land to pay its debts. Rough grass and scrub have grown over the field where Bangladesh played in 2002.",
   "sources": [
    "https://en.wikipedia.org/wiki/Mbombela",
+   "https://www.citizen.co.za/lowvelder/news-headlines/2014/02/14/debt-ridden-lvcc-sells-land/",
    "map",
    "aerial"
   ]
@@ -3591,9 +3598,10 @@
   ]
  },
  "matjiesfontein-cricket-ground": {
-  "text": "Bare orange earth and red scrub run off to the hills from this square field, beside the railway in the empty Karoo. James Logan made a village here out of a refreshment stop for the trains. Being fond of cricket, he had Lord Hawke's English team to play in 1896 and again in 1899.",
+  "text": "Bare orange earth and red scrub run off to the hills from this square field, beside the railway and the Lord Milner Hotel in the empty Karoo. James Logan made a village here out of a refreshment stop for the trains. Being fond of cricket, he had Lord Hawke's English team to play in 1896 and again in 1899.",
   "sources": [
    "https://en.wikipedia.org/wiki/Matjiesfontein",
+   "https://theheritageportal.co.za/node/2567",
    "map",
    "aerial"
   ]
@@ -3724,9 +3732,9 @@
   ]
  },
  "mill-cricket-ground-bedford": {
-  "text": "Dark bush covers the hill behind this small brown field, on the very edge of the town of Bedford. There is a small hut beside it, and the Winterberg mountains go up to the north. Bedford is known for its sweet grass and its gardens, and Bangladesh came to play here in October 2002.",
+  "text": "A stone water mill of about 1840 stands a few yards from this farm ground near Bedford, with dark wooded hills close behind. The oak trees along the stream were grown from acorns brought from Jedburgh in Scotland. Bangladesh came to play here in October 2002, and the mill serves as a tea room on match days.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Bedford,_South_Africa",
+   "https://thegreatkaroo.com/listing/spring_grove_mill_bedford",
    "map",
    "aerial"
   ]
@@ -3927,8 +3935,9 @@
   ]
  },
  "nf-oppenheimer-ground-randjesfontein": {
-  "text": "This was a private ground on the Oppenheimer family's estate at Randjesfontein, in the open country between Johannesburg and Pretoria. The exact field is not known, so the pin only marks the area. The land is high and gently rolling, with clumps of trees and long pale grass, and touring sides came between 1992 and 2004.",
+  "text": "Tall trees shut in this smooth green oval at Randjesfontein, in the high, open country between Johannesburg and Pretoria. It is the private ground of the Oppenheimer family, and their own team played touring sides here between 1992 and 2004. A school team that came to play found more than 18,000 cricket books in the clubhouse.",
   "sources": [
+   "https://wbhs.org.za/?p=15374",
    "map",
    "aerial"
   ]
@@ -4260,9 +4269,10 @@
   ]
  },
  "place-of-water-alice": {
-  "text": "The scorecards call this small old oval the Place of Water. It lies among rough grass and scattered trees at Ntselamanzi, with a grassy bank half way round it and hills to the north. The town of Alice and Fort Hare university are each about a mile away. Three touring teams came between 1994 and 2000.",
+  "text": "The scorecards call this small old oval the Place of Water. It lies among rough grass and scattered trees at Ntselamanzi, with a grassy bank half way round it, and the field itself slopes sharply from one side to the other. The town of Alice and Fort Hare university are each about a mile away. Three touring teams came between 1994 and 2000.",
   "sources": [
    "https://en.wikipedia.org/wiki/Alice,_South_Africa",
+   "https://i.imgci.com/db/ARCHIVE/1999-2000/ENG_IN_RSA/SCORECARDS/ENG_COMB-EP-BOR-XI_16DEC1999_BBB-COMMS.html",
    "map",
    "aerial"
   ]
@@ -5377,7 +5387,7 @@
   ]
  },
  "town-fochville": {
-  "text": "Dry yellow grassland stretches away on two sides of this round field, on the very edge of Fochville. The town was laid out in 1920 and named after Marshal Foch, a long way from France. The records give only the town for the match of 1998, so the pin is on its oval, the most likely place.",
+  "text": "Dry yellow grassland stretches away on two sides of this round field, on the very edge of Fochville. The town was laid out in 1920 and named after Marshal Foch, a long way from France. The Sri Lankans played at the town's stadium in 1998, and this is the only oval to be seen there.",
   "sources": [
    "https://en.wikipedia.org/wiki/Fochville",
    "map",
@@ -5719,9 +5729,10 @@
   ]
  },
  "victoria-ground-king-williams-town": {
-  "text": "Lines of dark trees divide the sandy playing fields here, with a wooded slope rising to the north. King William's Town lies on the Buffalo River, at the foot of the Amathole Mountains. The exact place of the Victoria Ground is not recorded, so the pin is on the most likely field for its seven matches.",
+  "text": "The Buffalo River runs behind a line of trees a short walk to the west of this old field, and the shops and warehouses of King William's Town begin just across the road. The first English team to tour South Africa played here twice in February 1889 and found the grass very long. Today most of it has worn away to pale sand.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Qonce",
+   "https://en.wikipedia.org/wiki/Victoria_Ground_(Qonce)",
+   "https://archive.acscricket.com/cricket/1889/62",
    "map",
    "aerial"
   ]
@@ -5810,7 +5821,7 @@
   ]
  },
  "wally-wilson-oval-cape-town": {
-  "text": "Tall trees and old school buildings stand round this field at Rondebosch, one of the leafiest corners of Cape Town. Devil's Peak, 3,287 feet high, is a little over two miles to the west, with the long back of Table Mountain behind it. The club has four ovals, and the pin is on the largest one.",
+  "text": "Lines of tall trees run between the cricket fields here at Rondebosch, one of the leafiest corners of Cape Town. Devil's Peak, 3,287 feet high, is nearly three miles to the west, with the long back of Table Mountain behind it. The oval has a green bank of trees on one side and tennis and hockey on the other, and the Pakistanis played here in 2013.",
   "sources": [
    "https://en.wikipedia.org/wiki/Rondebosch",
    "map",
