@@ -83,7 +83,7 @@ function game(m, where, stop, when = '') {
   if (when) li.append(el('p', `Played ${when}.`));
   li.append(el('p', m.result ? m.result + '.' : 'The result is not on record.'));
   where_.append(where);
-  li.append(brief(m.id));
+  li.append(brief(m.id, m.scorecard_url));
   const last = el('p'); last.append(...outside(m)); li.append(last);
   if (m.note) li.append(el('p', m.note, 'note'));
   return li;
