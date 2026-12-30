@@ -122,7 +122,6 @@ function free(names = false) {
   const card = cover('stopCard') ?? cover('card'), dock = cover('dock'), key = cover('key'), trip = cover('trip'), note = cover('straight');
   if (stacked.matches) {
     if (card && cover('stopCard')) { if (beside(card)) edge.right = Math.min(edge.right, card.left); else edge.bottom = Math.min(edge.bottom, card.top); }
-    if (key) edge.top = Math.max(edge.top, key.bottom);
     if (note && !cover('stopCard')) edge.bottom = Math.min(edge.bottom, note.top);
   } else {
     if (card) edge.right = Math.min(edge.right, card.left);
@@ -130,7 +129,9 @@ function free(names = false) {
     if (trip) edge.top = Math.max(edge.top, trip.bottom);
   }
   const pad = names ? [4, 4, 4, 4] : stacked.matches ? [34, 44, 28, 26] : [70, 80, 30, 34];
-  return { left: edge.left - m.left + pad[0], right: edge.right - m.left - pad[1], top: edge.top - m.top + pad[2], bottom: edge.bottom - m.top - pad[3] };
+  // On a small screen the map switch stands on the map itself, and pins and names keep off it.
+  const lid = stacked.matches && key && [key.left - m.left - 3, key.top - m.top - 3, key.right - m.left + 3, key.bottom - m.top + 3];
+  return { lid, left: edge.left - m.left + pad[0], right: edge.right - m.left - pad[1], top: edge.top - m.top + pad[2], bottom: edge.bottom - m.top - pad[3] };
 }
 
 const aim = (duration, i = film.at) => film.follow && !enter && look(film.whole ? wholeView() : stopView(i), duration);
@@ -229,7 +230,8 @@ function drawTotals() {
   figures = {}; written = {};
   const cell = (name, key) => { const box = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = name; dd.append(figures[key] = document.createElement('span')); box.append(dd, dt); return box; };
   dl.replaceChildren(cell('days', 'days'), cell('matches', 'matches'), cell('grounds', 'grounds'), cell('miles', 'miles'));
-  if (hasRecord) for (const r of ['won', 'lost', 'drawn', 'tied']) if (r !== 'tied' || total.record.tied) dl.append(cell(r, r));
+  if (hasRecord) for (const r of ['won', 'lost', 'drawn', 'tied', 'no result']) if (total.record[r] || !['tied', 'no result'].includes(r)) dl.append(cell(r, r));
+  dl.classList.toggle('many', dl.children.length > 8);
   ul.replaceChildren(...Object.keys(TYPES).filter(k => total.types[k]).map(k => {
     const li = document.createElement('li'), mark = document.createElement('i'), n = figures['type ' + k] = document.createElement('b');
     mark.className = `mark ${TYPES[k].kind}`;

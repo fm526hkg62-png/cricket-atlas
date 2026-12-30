@@ -49,7 +49,7 @@ export function tripOf(t) {
     legs.push({ miles: a === b ? 0 : miles(a, b), ...curve(mercator(a), mercator(b), 0.15 + 0.11 * again) });
   }
   // The running totals after each stop.
-  const grounds = new Set(), types = {}, record = { won: 0, lost: 0, drawn: 0, tied: 0 };
+  const grounds = new Set(), types = {}, record = { won: 0, lost: 0, drawn: 0, tied: 0, 'no result': 0 };
   let last = first, way = 0;
   const totals = stops.map((s, i) => {
     last = Math.max(last, s.end); way += i ? legs[i - 1].miles : 0;
