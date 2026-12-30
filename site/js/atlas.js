@@ -5,6 +5,7 @@ import { creditFor, openViewer } from './photo.js';
 import { findTours, groundGames, link, plain, plural, tourGames, tourSummary } from './tours.js';
 import { addRoute } from './route.js';
 import { addFilm, aerialOnly, backToStop, closeFilm, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
+import { loadBriefs } from './brief.js';
 import { addStats, drawStats, layout } from './stats.js';
 import { amend, opened, record, share } from './address.js';
 
@@ -481,9 +482,10 @@ async function main() {
     stop(n) { state.current = null; if (!quiet) amend(where(n)); },
   };
 
-  if (!map) { follow(stub); return; }
+  if (!map) { loadBriefs(); follow(stub); return; }
   addEventListener('popstate', () => follow(map));
   const ready = () => {
+    setTimeout(loadBriefs, 1500);
     addLayers(map);
     addRoute(map, i => go(i)); addFilm(map, events);
     refresh(); idleSpin(map); roomForCredit();

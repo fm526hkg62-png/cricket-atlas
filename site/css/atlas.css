@@ -148,7 +148,7 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 #esri{margin-left:8px;color:inherit}
 .touring:has(#dock.single) #straight{bottom:112px}
 #stopCard{position:fixed;z-index:4;right:16px;bottom:calc(24px + var(--credit,36px));width:340px;border-radius:8px;overflow:hidden;background:var(--chalk);color:#14221b}
-#stopBody{display:grid;grid-template-columns:1fr;max-height:min(600px,calc(100dvh - 170px));overflow-y:auto;overscroll-behavior:contain;padding:14px 20px 16px}
+#stopBody{display:grid;grid-template-columns:minmax(0,1fr);max-height:min(600px,calc(100dvh - 170px));overflow-y:auto;overscroll-behavior:contain;padding:14px 20px 16px}
 #stopBody p{margin:0;font-size:15px;line-height:1.4}
 #stopBody h2{margin:8px 0 2px;font-size:23px;line-height:1.12;font-weight:750;font-stretch:84%}
 #stopBody .stopKind{display:flex;align-items:center;gap:8px;font-size:14px;color:#47584e}
@@ -229,12 +229,12 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
   .touring:has(#stopCard:not([hidden])) #straight:has(#esri[hidden]){visibility:hidden}
   .touring:has(#card:not([hidden])) #straight{display:none}
   .touring #stopCard{left:0;right:0;bottom:var(--dock,124px);width:auto;border-radius:14px 14px 0 0}
-  #stopBody{grid-template-columns:1fr auto;column-gap:14px;grid-template-rows:auto 1fr;max-height:min(38dvh,330px);padding:10px 16px}
+  #stopBody{grid-template-columns:1fr auto;column-gap:14px;grid-template-rows:auto auto;max-height:min(38dvh,330px);padding:10px 16px}
   #stopBody h2{margin-top:6px;font-size:20px}
   .stopPhoto{order:0;align-self:start;width:104px;height:78px;margin:0;border-radius:6px}
   #stopBody .stopWords{grid-row:1/3}
   #stopBody .stopMore{grid-column:2;margin:0;align-self:end;text-align:right}
-  #stopBody .note{grid-column:1/-1}
+  #stopBody .note{grid-column:1/-1;grid-row:3}
   .touring:has(#stopCard:not([hidden])) .maplibregl-ctrl-bottom-right{bottom:var(--sheet,180px)}
   .touring #card{left:0;right:0;width:auto;bottom:var(--dock,124px);border-radius:14px 14px 0 0}
   .touring #card #cardBody{max-height:calc(100dvh - var(--trip,120px) - var(--dock,124px) - 60px)}
@@ -410,3 +410,24 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
   .stats #time label{width:44px}.stats #yearLabel{display:none}
   .stats #stats{--bar:52px}
 }
+
+/* Score in brief and weather */
+.brief summary{display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:650;color:#8c1420;cursor:pointer;list-style:none}
+.brief summary::-webkit-details-marker{display:none}
+.brief summary::before{content:"";margin-right:8px;border:5px solid transparent;border-left:7px solid currentColor;border-right:0}
+.brief [open] summary::before{transform:rotate(90deg)}
+.brief summary:focus-visible{outline:3px solid #14221b;outline-offset:-2px}
+#stopBody .brief{grid-column:1/-1;grid-row:4}
+.brief .innings li,#cardGames .brief .innings li{padding:0 0 8px;border:0;font-size:15px;line-height:1.35}
+.brief .innings{margin:0;padding:0;list-style:none}
+.brief p{margin:0}
+#stopBody .brief .best,.brief .best{margin:1px 0 0;font-size:14px;line-height:1.4;color:#47584e}
+.sky{width:100%;margin:10px 0 6px;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.sky :is(th,td){padding:4px 6px 4px 0;text-align:left;font-weight:400;white-space:nowrap;border-top:1px solid #cfc9b5}
+.sky thead th{border:0;font-size:13px;color:#47584e}
+.sky :is(th,td):last-child{padding-right:0}
+.sky td:nth-child(4){white-space:normal}
+@media (max-width:900px) and (min-height:501px){.touring #stopBody:has(.brief [open]){max-height:max(38dvh,calc(100dvh - var(--trip,120px) - var(--dock,124px) - 190px))}}
+@media (max-height:500px){#stopBody :is(.brief,.note){grid-row:auto}}
+#cardGames ol .brief details>:not(summary){margin-left:-42px}
+#cardGames ol .brief .sky{width:calc(100% + 42px)}
