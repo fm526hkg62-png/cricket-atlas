@@ -40,7 +40,7 @@ function fill(box, id) {
 // A name and its figures stay on one line.
 const listed = (pairs = []) => pairs.flatMap(([who, what], i) => [...(i ? [', '] : []), el('span', `${who} ${what}`, 'whole')]);
 
-function score({ innings, toss, umpires }) {
+function score({ innings, toss, umpires, order, source }) {
   const ol = el('ol', '', 'innings');
   for (const x of innings) {
     const li = el('li'), top = el('p');
@@ -50,15 +50,19 @@ function score({ innings, toss, umpires }) {
     if (bat.length || bowl.length) { const p = el('p', '', 'best'); p.append(...bat, bat.length && bowl.length ? '; ' : '', ...bowl); li.append(p); }
     ol.append(li);
   }
-  const more = [toss && `Toss: ${toss}.`, umpires && `Umpires: ${umpires}.`].filter(Boolean).join(' ');
-  return more ? [ol, el('p', more, 'best')] : [ol];
+  const more = [order === false && 'The order of the innings is not on record.', toss && `Toss: ${toss}.`, umpires && `Umpires: ${umpires}.`].filter(Boolean).join(' ');
+  const out = more ? [ol, el('p', more, 'best')] : [ol];
+  // The game's own link may lead to a card behind a subscription, so a score read from a printed book links to its page.
+  if (/acscricket\.com/.test(source)) { const p = el('p', '', 'best'); p.append(away('The printed scorecard', source)); out.push(p); }
+  return out;
 }
 
+const away = (text, url) => { const a = el('a', text); a.href = url; a.target = '_blank'; a.rel = 'noopener'; return a; };
 const number = (text, digits = 0) => text === '' ? null : (+text).toFixed(digits).replace(/^-0$/, '0');
 const word = mm => mm < 0.5 ? 'Dry' : mm <= 5 ? 'Some rain' : 'Wet';
 
 function sky(days) {
-  const table = el('table', '', 'sky'), head = el('tr'), body = el('tbody'), top = el('thead'), credit = el('p', 'Estimated weather. ', 'best'), a = el('a', 'Weather data by Open-Meteo.com');
+  const table = el('table', '', 'sky'), head = el('tr'), body = el('tbody'), top = el('thead'), credit = el('p', 'Estimated weather. ', 'best');
   for (const h of ['Day', 'High °C', 'Low °C', 'Rain', 'Wind', 'Sun']) { const th = el('th', h); th.scope = 'col'; head.append(th); }
   top.append(head);
   for (const d of days) {
@@ -69,6 +73,6 @@ function sky(days) {
     body.append(tr);
   }
   table.append(top, body);
-  a.href = 'https://open-meteo.com/'; a.target = '_blank'; a.rel = 'noopener'; credit.append(a);
+  credit.append(away('Weather data by Open-Meteo.com', 'https://open-meteo.com/'));
   return [table, credit];
 }
