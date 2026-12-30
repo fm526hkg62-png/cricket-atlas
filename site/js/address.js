@@ -4,6 +4,7 @@ const KEYS = ['tour', 'stop', 'ground', 'stats'];
 const MOVED = {
   'palmerston-north-showgrounds': 'fitzherbert-park-palmerston-north',
   'town-emerald-hill': 'asylum-ground-yarra-bend',
+  'winget-ground-gloucester': 'wagon-works-ground-gloucester',
 };
 
 export function address(open) {
