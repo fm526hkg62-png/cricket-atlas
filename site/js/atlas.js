@@ -4,10 +4,12 @@ import { hasAerial, hasPlaces, LEVELS, PLACES_FADE, PLACES_FROM, aerialSource, a
 import { creditFor, openViewer } from './photo.js';
 import { findTours, groundGames, link, plain, plural, tourGames, tourSummary } from './tours.js';
 import { addRoute } from './route.js';
-import { addFilm, aerialOnly, backToStop, cardGrew, closeFilm, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
+import { addFilm, aerialOnly, backToStop, cardGrew, closeFilm, folded, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
 import { loadBriefs } from './brief.js';
 import { addStats, drawStats, layout } from './stats.js';
 import { addMenus, clearPicks, fillGrounds, fillTours, pickGrounds, pickTours, picked } from './menus.js';
+import { addGround, down, enter, follow as followDown, hasSpots, hasSurvey, leave as leaveGround, prepare, where as whereDown } from './ground.js';
+import { fingerprint, shapes } from './marks.js';
 import { amend, opened, record, share } from './address.js';
 
 const $ = id => document.getElementById(id);
@@ -222,7 +224,7 @@ function mark() {
 /* ---------- One ground ---------- */
 
 function open(map, g) {
-  unfit();
+  unfit(); leaveGround();
   if (touring() && !inTour(g)) { leaveTour(map); state.tour = null; }
   state.current = g;
   if (touring()) { pause(); hideStop(); }
@@ -245,7 +247,8 @@ function open(map, g) {
   $('cardCredit').hidden = !photo && !aerial;
   if (aerial) $('cardCredit').innerHTML = `Imagery: ${aerialCredit}`;
   $('cardNote').textContent = [!placed && 'The position of this ground is still being researched.', !photo && (aerial ? 'No free photo found yet, so this is the view from above.' : 'No free photo found yet.'), g.status && g.status + '.', g.note].filter(Boolean).join(' ');
-  $('cardPictures').hidden = photo;
+  $('cardPictures').hidden = photo || hasSpots(g.id);
+  print(g);
   $('cardPictures').href = picturesUrl(g);
   describe(g);
   // A Test ground shows its photo only; the others also list their games.
@@ -257,6 +260,14 @@ function open(map, g) {
   $('cardAerial').replaceChildren(...(aerial ? aerialTiles(+g.lat, +g.lon, 17, $('card').clientWidth, $('cardAerial').clientHeight) : []));
   mark();
   if (placed && !touring()) move(map, { center: [+g.lon, +g.lat], zoom: Math.max(3.2, Math.min(map.getZoom(), 5)), padding: clear(0.8) });
+}
+
+// The small outline beside the name, and the files of the survey, fetched ahead of the flight down.
+function print(g) {
+  $('cardPrint').hidden = true;
+  if (!hasSurvey(g.id)) return;
+  prepare(g.id).catch(console.error);
+  shapes().then(all => { if (state.current !== g || !all[g.id]) return; $('cardPrint').replaceChildren(fingerprint(all[g.id])); $('cardPrint').hidden = false; });
 }
 
 // The setting of a ground, in a few sentences. They load after the map, so a card opened early gets its text a moment later.
@@ -283,7 +294,7 @@ function show() {
 /* ---------- One tour ---------- */
 
 function openTour(map, t, stop = 0) {
-  unfit();
+  unfit(); leaveGround();
   state.tour = t; state.current = null;
   note(stop);
   panel(false);
@@ -301,7 +312,7 @@ function listGames(t) {
   $('cardWhere').textContent = tourSummary(t);
   $('cardNote').textContent = '';
   $('cardPictures').hidden = true;
-  for (const id of ['cardPhoto', 'cardAerial', 'cardCredit', 'cardText', 'cardBack', 'fly']) $(id).hidden = true;
+  for (const id of ['cardPhoto', 'cardAerial', 'cardCredit', 'cardText', 'cardBack', 'cardPrint', 'fly']) $(id).hidden = true;
   $('cardGames').replaceChildren(...tourGames(t));
   show();
   $('card').classList.add('tour');
@@ -322,6 +333,7 @@ function leaveTour(map) {
 }
 
 function closeCard(map) {
+  leaveGround();
   $('card').hidden = true;
   state.current = state.tour = null;
   if (map) leaveTour(map);
@@ -332,23 +344,25 @@ function closeCard(map) {
 /* ---------- The page's address ---------- */
 
 let quiet = false;
-const where = (stop = openStop()) => ({ tour: state.tour?.id, stop: state.tour ? stop : 0, ground: state.current?.id, stats: state.view === 'stats' && !state.tour && !state.current ? layout() : '' });
+const where = (stop = openStop()) => ({ tour: state.tour?.id, stop: state.tour ? stop : 0, ground: state.current?.id, ...whereDown(), stats: state.view === 'stats' && !state.tour && !state.current ? layout() : '' });
 const note = stop => { if (!quiet) record(where(stop)); };
 
 // Shows what the address says: at the start, and when the browser's back button is used.
 function follow(map) {
-  const { tour, stop, ground, stats } = opened(), t = state.tours.find(x => x.id === tour), g = state.grounds.find(x => x.id === ground);
+  const { tour, stop, ground, stats, ...want } = opened(), t = state.tours.find(x => x.id === tour), g = state.grounds.find(x => x.id === ground);
   quiet = true;
   if (stats) browse('stats', stats); else if (state.view === 'stats' && !t && !g) browse('grounds');
   if (t) { if (t !== state.tour || !g) openTour(map, t, stop); }
-  if (g) open(map, g); else if (!t) closeCard(map);
+  if (g && want.view && hasSurvey(g.id) && map.getSource) { if (down() && state.current === g) followDown(want); else { open(map, g); fly(map, g, want, true); } }
+  else if (g) open(map, g); else if (!t) closeCard(map);
   quiet = false;
 }
 
-function fly(map, g) {
+function fly(map, g, want, jump) {
   if (touring()) aerialOnly(true);
   const level = Math.min(19, Math.max(17, +g.imagery_max_zoom || 19));
   if (hasAerial) for (const l of LEVELS) map.setLayoutProperty('aerial' + l, 'visibility', l === level ? 'visible' : 'none');
+  if (hasSurvey(g.id)) { showRoads(false); folded(); enter(g, want, jump); note(); return; }
   low(true);
   move(map, { center: [+g.lon, +g.lat], zoom: 16.4, pitch: 0, bearing: 0, padding: clear() }, 5200);
 }
@@ -504,6 +518,7 @@ async function main() {
   });
 
   function backToTour() {
+    leaveGround();
     $('card').hidden = true; low(false);
     state.current = null;
     backToStop();
@@ -516,12 +531,28 @@ async function main() {
     stop(n) { state.current = null; if (!quiet) amend(where(n)); },
   };
 
+  // The survey of a ground says when it is left, shared or changed.
+  const survey = {
+    leave() {
+      const g = state.current;
+      showRoads(roads[touring() ? 'tour' : 'globe']);
+      if (touring()) return backToTour();
+      leaveGround(); low(false); note();
+      move(map, { center: [+g.lon, +g.lat], zoom: 3.2, pitch: 0, bearing: 0, padding: clear(0.8) }, 3200);
+    },
+    failed() { leaveGround(); said('The survey of this ground did not load'); low(true); move(map, { center: [+state.current.lon, +state.current.lat], zoom: 16.4, pitch: 0, bearing: 0, padding: clear() }, 1600); note(); },
+    backName: () => touring() ? 'Tour' : 'Globe',
+    share: () => share(state.current.name, where(), said),
+    changed: push => { if (push) note(); else if (!quiet) amend(where()); },
+    pictures: picturesUrl,
+  };
+
   if (!map) { loadBriefs(); follow(stub); return; }
   addEventListener('popstate', () => follow(map));
   const ready = () => {
     setTimeout(() => loadBriefs().then(cardGrew), 1500);
     addLayers(map);
-    addRoute(map, i => go(i)); addFilm(map, events);
+    addRoute(map, i => go(i)); addFilm(map, events); addGround(map, state.grounds, survey);
     refresh(); idleSpin(map); roomForCredit();
     follow(map);
     map.on('click', 'pins-touch', e => open(map, find(e.features[0].properties.id)));

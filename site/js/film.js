@@ -91,7 +91,7 @@ export function closeFilm() {
 }
 
 // The long map credit folds away behind its own button; "Powered by Esri" stays in view beside it.
-function folded() {
+export function folded() {
   const credit = document.querySelector('.maplibregl-ctrl-attrib');
   credit?.classList.remove('maplibregl-compact-show'); credit?.removeAttribute('open');
 }

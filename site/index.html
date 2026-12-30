@@ -9,6 +9,7 @@
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="css/atlas.css">
+<link rel="stylesheet" href="css/ground.css">
 <script type="module" src="js/atlas.js"></script>
 </head>
 <body>
@@ -76,6 +77,7 @@
   <button id="cardPhoto" hidden><img alt=""></button>
   <button id="cardAerial" hidden aria-label="Fly down to the ground"></button>
   <p id="cardCredit" hidden></p>
+  <span id="cardPrint" hidden></span>
   <h2 id="cardName"></h2>
   <p id="cardWhere"></p>
   <p id="cardText" hidden></p>
@@ -84,6 +86,13 @@
   <a id="cardPictures" target="_blank" rel="noopener" hidden>Search Google for pictures</a>
   <div id="cardGames"></div>
   </div>
+</section>
+
+<section id="survey" aria-label="Survey of the ground" hidden>
+  <header id="surveyTop"><button id="surveyBack"></button><h2 id="surveyName"></h2><button id="surveyShare">Share</button></header>
+  <div id="surveyViews" role="group" aria-label="View of the ground"></div>
+  <div id="surveyBody"></div>
+  <a id="surveyEsri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a>
 </section>
 
 <section id="trip" aria-label="Tour" hidden>
