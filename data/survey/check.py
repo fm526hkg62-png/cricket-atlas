@@ -1,6 +1,6 @@
 """Check the survey files against the contract. usage: check.py [part]   (part: weather not all fetched yet)"""
 import csv, json, math, os, sys
-from shapely.geometry import Point, Polygon
+from shapely.geometry import LineString, Point, Polygon
 from geo import ROOT, SURVEYS, load, to_m
 from measure import measures
 D = os.path.join(ROOT, 'site/data'); part = 'part' in sys.argv; bad = []
@@ -46,6 +46,10 @@ for x in sorted(os.listdir(SURVEYS)):
     if os.path.exists(q):
         for r in csv.reader(open(q)): n += 1; no(len(r) == 57, i, 'days', r[:2])
     rows.append([i, s['field'], f"{p['basis']} {p['bearing']} ±{p['within']}" if p else '-', b['basis'] if b else '-', len(s['features']), f"{s['slope']['fall_per_100m']} m to {s['slope']['towards']:.0f}" if s['slope'] else '-', 'wind' if w else '-', max(0, n - 1)])
+R = {x[:-5]: json.load(open(os.path.join(D, 'relief', x))) for x in sorted(os.listdir(os.path.join(D, 'relief')))}
+for i, r in R.items():
+    s = load(i); c = s['centre']; no(list(r) == ['source', 'interval', 'smoothed_m', 'lines'] and r['interval'] in (5, 10, 20, 50) and r['smoothed_m'] == 200 and len({l['h'] for l in r['lines']}) <= 12, i, 'relief'); field = Polygon(s['boundary']['ring']).buffer(-1e-5) if s['boundary'] else Point(c).buffer(.0007)
+    for l in r['lines']: no(l['h'] % r['interval'] == 0 and all(math.hypot(*to_m(q, c)) < 1502 for q in l['coordinates']) and not LineString(l['coordinates']).intersects(field), i, 'relief line', l['h'])
 A = list(csv.DictReader(open(D + '/air.csv'))); no({a['ground_id'] for a in A} == set(G), 'air.csv grounds'); no(all(a['tz'] and bool(a['height']) != bool(a['height_note']) for a in A), 'air.csv blanks')
 for a in A:
     if a['years']: no(all(float(a[f'tmin_{m}']) < float(a[f'tmax_{m}']) and float(a[f'dew_{m}']) < float(a[f'tmax_{m}']) for m in range(1, 13)), a['ground_id'], 'climate')

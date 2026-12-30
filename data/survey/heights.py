@@ -24,9 +24,9 @@ LOOKED = {
     'jawaharlal-nehru-stadium-kochi': (4.0, 'the level just outside the stadium; the east half of the field reads falsely low'),
     'moses-mabhida-stadium-durban': (4.0, 'the values on the field without those below the sea'),
     'merrylands-oval-sydney': (12.8, 'the open tiles; half of the Copernicus values here are missing'),
-    'docklands-stadium-melbourne': (None, 'The open height surveys read the roof and stands of the stadium here, so the height of the field is not known.'),
-    'stadium-australia-sydney': (None, 'The open height surveys give false values inside this stadium, so the height of the field is not known.'),
-    'sylhet-academy-ground-sylhet': (None, 'The open height survey differs by 18 m within this field, so its height is not given.'),
+    'docklands-stadium-melbourne': (5.8, 'the level just outside the stadium; the surveys read its roof and stands'),
+    'stadium-australia-sydney': (15.8, 'the level just outside the stadium; the surveys give false values inside it'),
+    'sylhet-academy-ground-sylhet': (29.4, 'the level just outside the field, on which the survey differs by 18 m'),
     'town-yallourn': (None, 'The town and its oval were dug away for an open coal mine, so the height of the ground is not known.'),
     'sturge-park-plymouth-montserrat': (None, 'The volcano buried the ground in 1997, so its height in the days of play is not known.')}
 # looked at and left as the middle value within 60 m: a natural slope, or a few high trees or stands that do not move it

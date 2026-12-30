@@ -2891,10 +2891,10 @@
 "before": 1456.9
 },
 "sylhet-academy-ground-sylhet": {
-"height": null,
+"height": 29.4,
 "source": "copernicus",
 "before": 34.1,
-"note": "The open height survey differs by 18 m within this field, so its height is not given."
+"looked": "the level just outside the field, on which the survey differs by 18 m"
 },
 "tafe-ground-innisfail": {
 "height": 4.4,
@@ -3408,10 +3408,10 @@
 "before": 1.9
 },
 "docklands-stadium-melbourne": {
-"height": null,
+"height": 5.8,
 "source": "copernicus",
 "before": 21.4,
-"note": "The open height surveys read the roof and stands of the stadium here, so the height of the field is not known."
+"looked": "the level just outside the stadium; the surveys read its roof and stands"
 },
 "greenfield-stadium-thiruvananthapuram": {
 "height": 36.6,
@@ -3450,10 +3450,10 @@
 "before": 1593.8
 },
 "stadium-australia-sydney": {
-"height": null,
+"height": 15.8,
 "source": "copernicus",
 "before": 30.4,
-"note": "The open height surveys give false values inside this stadium, so the height of the field is not known."
+"looked": "the level just outside the stadium; the surveys give false values inside it"
 },
 "wellington-regional-stadium-wellington": {
 "height": 2.9,
