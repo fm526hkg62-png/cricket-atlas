@@ -9,14 +9,14 @@ These rules give the way a touring side usually went from one stop to the next, 
 2. Between two host countries: by sea to 1945, by air from 1946. A tour of two countries, such as Australia and New Zealand, is meant here. The first air service across the Tasman began on 30 April 1940 [a]. South Africa and Rhodesia count as one land, because a railway joined them from 1897 [b]. (Unsure: some sides still crossed by sea in 1946 to 1950.)
 
 ## England, Wales, Scotland and Ireland
-3. By rail to 1959, by road from 1960. The main lines from London were open before the first tour in the atlas: to Bristol in 1841 [c], to York by 1850 [d], and the Midland's own line in 1868 [e]. The first long stretch of the M1 opened on 2 November 1959 [f]. (Unsure: sides used coaches for short legs before 1960, and trains for long ones after it.)
+3. By rail to 1959, by road from 1960. The main lines from London were open before the first tour in the atlas: to Bristol in 1841 [c], to York by 1850 [d], and the Midland's own line in 1868 [e]. The first long stretch of the M1 opened on 2 November 1959 [f]. In 1961 the counties went from match to match in coaches and cars, though Glamorgan still took the train and the ferry to the Isle of Wight [ab]. (Unsure: sides used coaches for short legs before 1960, and trains for long ones after it.)
 4. Between Great Britain and Ireland: by sea to 1945, by air from 1946. (Unsure.)
 
 ## Australia
 5. The eastern colonies and states, to 1945: by rail once the line was open, by sea before that. Melbourne and Sydney were joined at Albury in 1883 [g], Melbourne and Adelaide at Serviceton in 1887 [h], and Sydney and Brisbane when the last link, between Sydney and Newcastle, opened on 1 May 1889 [i]. Until 1930 the way from Sydney to Brisbane was by Wallangarra and Toowoomba [j].
 6. To and from Perth: by sea until the two halves of the Trans-Australian Railway met on 17 October 1917 [k], by rail to 1945, by air from 1946.
 7. Tasmania: across Bass Strait by the Launceston steamer to 1945 [l], with a train at each end, and by air from 1946. Within the island by rail to 1945 (Launceston to Hobart, open since 1876 [m]) and by road after that.
-8. From 1946: by road up to 120 miles, by air beyond. Trans Australia Airlines began in 1946 beside Australian National Airways [n]. (Unsure: some long legs in 1946-47 and 1950-51 may still have been by train.)
+8. From 1946: by road up to 120 miles, by air beyond. Trans Australia Airlines began in 1946 beside Australian National Airways [n]. MCC in 1950-51 were the first side to make all their journeys inside Australia by air [ac], so the long legs of 1946-47 may still have been by train.
 
 ## New Zealand
 9. Within one island, to 1946: by rail. Christchurch to Invercargill was open from January 1879 [o]. Between Auckland and the south of the North Island by sea until the main trunk line was open throughout, on 6 November 1908 [p].
@@ -24,7 +24,7 @@ These rules give the way a touring side usually went from one stop to the next, 
 11. From 1947: by road up to 200 miles, by air beyond. (Unsure on the distance.)
 
 ## South Africa and Rhodesia
-12. To 1894: by rail where there was a line, by coach where there was none, by sea between the ports. The railway reached Kimberley in 1885, Bloemfontein in 1890 and Johannesburg in 1892 [s]. `usual.py` gives road for these years; each of the two tours concerned (1888-89 and 1891-92) should be looked up leg by leg.
+12. To 1894: by rail where there was a line, by coach where there was none, by sea between the ports. The railway reached Kimberley in 1885, Bloemfontein in 1890 and Johannesburg in 1892 [s]. The side of 1888-89 went nearly 800 miles by horse-drawn coach or cart, with 60 hours on the road from Kimberley to Johannesburg [ad]. `usual.py` gives road for these years; each of the two tours concerned (1888-89 and 1891-92) should be looked up leg by leg.
 13. From 1895, when Durban was joined to Johannesburg [t], to 1951: by rail. Bulawayo was reached in 1897 [b]. Between Cape Town, Port Elizabeth, East London and Durban the mail steamers were as usual as the train. (Unsure.)
 14. From 1952: by road up to 120 miles, by air beyond. South African Airways had flown between the main cities since 1935 [u]. (Unsure on the year.)
 
@@ -72,3 +72,9 @@ A rule gives the way, not the route. In 1932-33 the side twice went by a city th
 - [y] Indian Airlines: https://en.wikipedia.org/wiki/Indian_Airlines
 - [z] Karachi–Peshawar Line: https://en.wikipedia.org/wiki/Karachi%E2%80%93Peshawar_Line
 - [aa] Pakistan International Airlines: https://en.wikipedia.org/wiki/Pakistan_International_Airlines
+- [ab] Highway patrol, espncricinfo: https://www.espncricinfo.com/print/story/145228
+- [ac] Ashes 1950-51, the pathbreaking journey, cricmash: https://cricmash.com/flashes-to-remember/ashes-1950-51-the-pathbreaking-journey
+- [ad] England's first tours of South Africa, Yahoo Sports: https://uk.sports.yahoo.com/news/england-cricket-tours-south-africa-100940524.html
+
+## Voyages out and home, for stage 2
+MCC sailed all the way to Australia in 1950-51 [ac]. In 1962-63 they flew as far as Ceylon and went on by ship, and in 1965-66 they flew all the way by jet for the first time (The Cricketer, https://thecricketer.com/Topics/news/ashes_chronicles_part_6_air_travel_spooks_england_1965_66_.html). To South Africa they went by sea in 1948-49 and 1956-57 (espncricinfo, https://www.espncricinfo.com/ci/content/story/155257.html and https://www.espncricinfo.com/ci/content/story/152662.html). A voyage is drawn only when its own ship and ports are on record.
