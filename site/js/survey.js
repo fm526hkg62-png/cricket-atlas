@@ -304,7 +304,7 @@ function place() {
   // A distance standing over a disc at the foot of the map needs its place clear.
   for (const a of rim) if (a.y > H - 66) for (const b of discs) if (!b.out && Math.abs(a.x - b.x) < 42 && a.y - b.y < 52) b.y = a.y - 52;
   // The times of sunrise and sunset and the name of the other ground step aside for the names of the ends, the lengths and the letters of the compass.
-  const solid = marks.filter(m => !m.rim && !m.dodge && m.w && m.el.offsetParent !== null).map(m => [m.x - m.w / 2, m.y - m.h / 2, m.x + m.w / 2, m.y + m.h / 2]);
+  const solid = marks.filter(m => !m.rim && !m.dodge && m.w && m.el.offsetParent !== null).map(m => { const [w, h] = m.el.classList.contains('spot') ? [14, 14] : [m.w / 2, m.h / 2]; return [m.x - w, m.y - h, m.x + w, m.y + h]; });
   for (const m of discs) solid.push([m.x - 14, m.y - 14, m.x + 14, m.y + 14], ...m.out ? [m.y > H - 66 ? [m.x - 30, m.y - 36, m.x + 30, m.y - 14] : [m.x - 30, m.y + 14, m.x + 30, m.y + 36]] : []);
   for (const m of marks) if (m.dodge && m.w) {
     const at = (dx, dy) => [m.x + dx - m.w / 2, m.y + dy - m.h / 2, m.x + dx + m.w / 2, m.y + dy + m.h / 2], hit = b => solid.some(s => s[0] < b[2] + 2 && s[2] > b[0] - 2 && s[1] < b[3] + 1 && s[3] > b[1] - 1);
