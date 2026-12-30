@@ -100,10 +100,12 @@ function pace() {
   film.restMs = Math.min(REST, (all - film.legMs.reduce((a, b) => a + b, 0)) / stops.length);
 }
 
-// The key to the lines, and the chips that replay the voyages. Without a journey on file the note about straight lines stands there.
+// The key to the lines, and the chips that replay the voyages. With a journey on file the note gives the miles both ways, since the Stats page counts straight lines for every tour.
 function legend() {
   const { byPath, legs, out, home } = film.trip, used = new Set(legs.flatMap(l => l.run?.map(r => r.mode) ?? []));
-  $('straight').firstElementChild.hidden = Boolean(byPath); $('modes').hidden = !byPath;
+  const miles = n => Math.round(n).toLocaleString('en-GB');
+  $('straight').firstElementChild.textContent = byPath ? `In all, ${miles(film.trip.total.miles)} miles by the routes drawn (${miles(film.trip.crow)} in straight lines).` : 'Legs and miles are straight lines, not the journeys taken.';
+  $('straight').classList.toggle('both', Boolean(byPath)); $('modes').hidden = !byPath;
   $('modes').replaceChildren(...Object.keys(MODES).filter(m => used.has(m)).map(m => { const i = make('span', '', `mode ${m}`); i.innerHTML = `${signOf(m)}<i></i>`; i.append(MODES[m].name); return i; }),
     ...[out, home].filter(Boolean).map(v => button(v === out ? 'Voyage out' : 'Voyage home', 'sailchip', () => sailAgain(v === out ? 'out' : 'home'))));
 }
@@ -197,7 +199,7 @@ function halt() { cancelAnimationFrame(frame); frame = 0; film.playing = false; 
 
 function wholeState() {
   film.whole = true; film.at = 0; film.head = 0; film.rest = 1; film.leg = 0; film.step = null; film.follow = true;
-  $('stopCard').hidden = true;
+  $('stopCard').hidden = true; titled(null);
   show({ head: null, at: 0 });
   controls(); totals(); told.whole();
 }

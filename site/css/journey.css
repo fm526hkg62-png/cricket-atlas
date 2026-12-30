@@ -4,6 +4,7 @@
 #profile:focus-visible{outline:3px solid var(--willow);outline-offset:3px}
 #profileSays{position:absolute;bottom:calc(100% + 4px);transform:translateX(-50%);padding:4px 10px;border-radius:6px;background:var(--chalk);color:var(--night);font-size:14px;font-weight:650;white-space:nowrap;pointer-events:none}
 #straight{bottom:206px}
+#straight.both>span:first-child{display:block;padding:3px 0}
 .touring .maplibregl-ctrl-bottom-left .maplibregl-ctrl-group{margin-bottom:264px}
 .touring:has(#dock.single) #straight{bottom:160px}
 .sign{width:20px;height:20px;flex:none;fill:currentColor;vertical-align:-4px}
