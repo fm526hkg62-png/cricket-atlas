@@ -1,7 +1,6 @@
 // Scores in brief and the weather of each game. Both load after the first view; nothing waits for them.
 import { loadCSV } from './csv.js';
 import { dates } from './tours.js';
-import { READY } from './ready.js';
 
 const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
 const file = name => new URL(`../data/${name}`, import.meta.url);
@@ -10,7 +9,7 @@ let scores = {}, weather = new Map(), waiting = new Map(), unfolded = false;
 
 export async function loadBriefs() {
   const ready = () => { for (const [box, id] of waiting) if (box.isConnected) fill(box, id); waiting = new Map(); };
-  const [a, b] = await Promise.allSettled([READY.scores ? fetch(file('scores.json')).then(r => r.ok ? r.json() : {}) : {}, READY.weather ? loadCSV(file('weather.csv')) : []]);
+  const [a, b] = await Promise.allSettled([fetch(file('scores.json')).then(r => r.ok ? r.json() : {}), loadCSV(file('weather.csv'))]);
   if (a.status === 'fulfilled') scores = a.value;
   if (b.status === 'fulfilled') for (const d of b.value) { if (!weather.has(d.match_id)) weather.set(d.match_id, []); weather.get(d.match_id).push(d); }
   loaded = true; ready();
@@ -18,10 +17,11 @@ export async function loadBriefs() {
 let loaded = false;
 
 // The place for one game's score and weather. It stays empty where neither is on record.
+// card: the address of the scorecard the game links to already.
 // keep: on the film's card a visitor's choice to unfold it holds from stop to stop.
-export function brief(id, keep = false) {
+export function brief(id, card, keep = false) {
   const box = el('div', '', 'brief');
-  box.keep = keep;
+  box.keep = keep; box.card = card;
   if (loaded) fill(box, id); else waiting.set(box, id);
   return box;
 }
@@ -30,7 +30,7 @@ function fill(box, id) {
   const s = scores[id], w = weather.get(id);
   if (!s && !w) return;
   const fold = el('details'), name = el('summary', s && w ? 'Score and weather' : s ? 'Score in brief' : 'Weather');
-  const inside = () => { if (fold.children.length === 1) fold.append(...(s ? score(s) : []), ...(w ? sky(w) : [])); };
+  const inside = () => { if (fold.children.length === 1) fold.append(...(s ? score(s, box.card) : []), ...(w ? sky(w) : [])); };
   fold.append(name);
   if (box.keep && unfolded) { fold.open = true; inside(); }
   fold.addEventListener('toggle', () => { inside(); if (box.keep) unfolded = fold.open; });
@@ -40,7 +40,7 @@ function fill(box, id) {
 // A name and its figures stay on one line.
 const listed = (pairs = []) => pairs.flatMap(([who, what], i) => [...(i ? [', '] : []), el('span', `${who} ${what}`, 'whole')]);
 
-function score({ innings, toss, umpires, order, source }) {
+function score({ innings, toss, umpires, order, source }, card) {
   const ol = el('ol', '', 'innings');
   for (const x of innings) {
     const li = el('li'), top = el('p');
@@ -52,8 +52,8 @@ function score({ innings, toss, umpires, order, source }) {
   }
   const more = [order === false && 'The order of the innings is not on record.', toss && `Toss: ${toss}.`, umpires && `Umpires: ${umpires}.`].filter(Boolean).join(' ');
   const out = more ? [ol, el('p', more, 'best')] : [ol];
-  // The game's own link may lead to a card behind a subscription, so a score read from a printed book links to its page.
-  if (/acscricket\.com/.test(source)) { const p = el('p', '', 'best'); p.append(away('The printed scorecard', source)); out.push(p); }
+  // Without a scorecard of its own, or with one behind a subscription, the game links to the free card the score was read from.
+  if (!card || /cricketarchive\./.test(card)) { const p = el('p', '', 'best'); p.append(away(/acscricket\.com/.test(source) ? 'The printed scorecard' : 'The full scorecard', source)); out.push(p); }
   return out;
 }
 
