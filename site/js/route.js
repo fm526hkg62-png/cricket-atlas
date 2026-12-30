@@ -144,10 +144,10 @@ function makePins() {
       chip.className = `chip ${s.kind}`; chip.textContent = s.tag; chip.dataset.i = i;
       b.append(chip);
     }
-    // Two grounds in one town go by their own names.
-    name.className = 'town'; name.textContent = towns.filter(x => x === g.town).length > 1 ? g.name_current : short(g.town);
+    // Two grounds in one town go by their own names; a renamed one by its first name alone where both are too long.
+    name.className = 'town'; name.textContent = towns.filter(x => x === g.town).length > 1 ? (width(g.name) <= LONGEST ? g.name : g.name_original || g.name) : short(g.town);
     b.append(name);
-    b.setAttribute('aria-label', `${g.name_current}, ${g.town}: ${list.map(i => trip.stops[i].test ? `${trip.stops[i].item.no ? 'Test ' + trip.stops[i].item.no : 'Test'}` : `stop ${i + 1}`).join(', ')}`);
+    b.setAttribute('aria-label', `${g.name}, ${g.town}: ${list.map(i => trip.stops[i].test ? `${trip.stops[i].item.no ? 'Test ' + trip.stops[i].item.no : 'Test'}` : `stop ${i + 1}`).join(', ')}`);
     return { b, name, list, chips: [...b.querySelectorAll('.chip')], at: mercator(g), wide: Math.min(LONGEST, width(name.textContent)), x: 0, y: 0, dx: 0, dy: 0, tests: list.some(i => trip.stops[i].test) };
   });
   holder.replaceChildren(...pins.map(p => p.b));
