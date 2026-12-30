@@ -153,7 +153,7 @@ function wholeState() {
   controls(); totals(); told.whole();
 }
 
-export function wholeTour() {
+function wholeTour() {
   enter?.();
   halt(); aerialOnly(false);
   wholeState(); aim(500);
