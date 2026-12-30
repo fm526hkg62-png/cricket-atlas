@@ -67,6 +67,10 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 #cardPhoto:focus-visible,#cardAerial:focus-visible{outline-offset:-4px}
 #card:has(#cardPhoto:not([hidden]),#cardAerial:not([hidden])) #cardClose{background:#f4efe2;border-radius:50%;right:8px;top:8px}
 #card p#cardText{margin:10px 0 14px;font-size:17px;line-height:1.5;text-wrap:pretty}
+/* Pale lines where the words will stand. */
+#card p#cardText.coming{height:15em;background:repeating-linear-gradient(#e3dccb 0 .7em,transparent .7em 1.5em);clip-path:polygon(0 0,100% 0,100% 13.5em,60% 13.5em,60% 100%,0 100%)}
+#card:focus{outline:none}
+#card:focus-visible{outline:3px solid var(--willow);outline-offset:-3px}
 #cardNote{font-size:14px;color:#47584e}#cardNote:empty{display:none}
 #cardPictures{display:block;width:max-content;font-size:15px;padding:8px 0;margin:0 0 8px}#cardPictures[hidden],#card.low #cardPictures{display:none}
 #card .textlink{all:unset;box-sizing:border-box;cursor:pointer;color:#8c1420;text-decoration:underline;text-underline-offset:2px;padding:4px 0}
@@ -456,3 +460,5 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 @media (max-height:500px){#stopBody :is(.brief,.note){grid-row:auto}}
 #cardGames ol .brief details>:not(summary){margin-left:-42px}
 #cardGames ol .brief .sky{width:calc(100% + 42px)}
+/* The credits' button: a finger has 44 pixels, the disc stays 24. */
+@media screen{.maplibregl-ctrl-attrib.maplibregl-compact .maplibregl-ctrl-attrib-button{width:44px;height:44px;top:-10px;right:-10px;background-color:transparent;background-position:center;background-repeat:no-repeat}}

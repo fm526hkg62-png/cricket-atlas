@@ -291,7 +291,7 @@ function lowSun() {
 function swing() {
   const own = s.day.game && s.wind.get(s.day.date), month = +s.day.date.slice(5, 7), w = windNow(), usual = s.survey.air?.months?.[month]?.hours, day = {}, figure = x => x === undefined || x === '' ? null : +x;
   if (!w) return null;
-  for (let h = 9; h <= 19; h++) { const x = w.at(h), a = own ? ['t', 'h'].map(k => figure(own[k + pad(h)])) : usual?.[h] ?? [null, null]; if (x) day[h] = { from: x[0], speed: x[1], temp: a[0], damp: a[1] }; }
+  for (let h = 9; h <= 19; h++) { const x = w.at(h), a = own ? ['t', 'h'].map(k => figure(own[k + pad(h)])) : usual?.[h] ?? [null, null]; if (x && h * 60 <= +s.ui.slider.max) day[h] = { from: x[0], speed: x[1], temp: a[0], damp: a[1] }; }
   if (!Object.keys(day).length) return null;
   const p = s.pitch, ends = p ? [p.bearing, p.bearing + 180].map(b => ({ name: endAt(b), towards: wrap(p.ends?.find(e => apart(e.towards, b) < 45)?.towards ?? b) })) : [];
   return swingPanel({ ends, day, height: s.survey.height, sea: s.survey.sea, bearing: p?.bearing ?? null, why: s.key.find(k => k.about === 'into-wind'), enclosed: s.survey.enclosed === true, go: m => { stopDay(); s.time = Math.max(START, Math.min(+s.ui.slider.max, m)); sunNow(); told.changed(false); } });
@@ -449,11 +449,11 @@ function lie() {
   return row;
 }
 
-function lieSays(box, { every, level, low, high }) {
+function lieSays(box, { every, level }) {
   const kept = s.geo.ring ? ' and none is drawn on the field' : '';
   if (level) { box.textContent = 'The land round this ground is level to within a few metres, so there are no lines to draw. The tilted view is drawn flat.'; return; }
   if (trust() === 'coarse' && !every) { box.textContent = 'The heights here are too coarse to draw, and the tilted view is flat.'; return; }
-  box.replaceChildren(trust() === 'coarse' ? `A contour line for every ${every} m of height. The heights here were measured from space and are coarse, so the lines give only the broad lie of the land${kept}, and the tilted view is drawn flat. ` : every ? `A contour line for every ${every} m of height; ${Math.round(low)} to ${Math.round(high)} m in view. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
+  box.replaceChildren(trust() === 'coarse' ? `A contour line for every ${every} m of height. The heights here were measured from space and are coarse, so the lines give only the broad lie of the land${kept}, and the tilted view is drawn flat. ` : every ? `A contour line for every ${every} m of height. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
   if (trust() === 'coarse') return;
   const credit = el('span'); credit.innerHTML = 'Terrain: '; credit.append(away('Mapzen and its sources', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md')); box.append(credit);
 }

@@ -8,6 +8,7 @@ A 3D Earth of the grounds that have hosted men's Test cricket and the warm-up ma
 - `site/config.js` holds the aerial imagery key.
 - `site/data/land.geojson` is the drawn map under the tour routes, thinned from Natural Earth's 1:10m land.
 - `data/` holds the research records. `data/grounds.csv` is copied to `site/data/` when it changes.
+- `site/data/descriptions.json` is the file to edit for the description of a ground. After a change run `python3 data/texts.py`, which writes the small files the page fetches, one for each ground.
 
 The `gh-pages` branch is what the public address serves. Its root is `site/` of `main`; its `preview/` folder is `site/` of `enhancements`, the branch where new work is tried first. To publish both:
 
