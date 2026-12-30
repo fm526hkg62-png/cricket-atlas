@@ -554,18 +554,18 @@ function spotCard(x) {
   const bar = el('div', '', 'spotbar'); bar.append(button('All spots', 'textlink', () => openSpot(0)), button('‹', 'turn', () => openSpot(s.spots[(i + n - 1) % n].n)), button('›', 'turn', () => openSpot(s.spots[(i + 1) % n].n)));
   bar.children[1].setAttribute('aria-label', 'Previous spot'); bar.children[2].setAttribute('aria-label', 'Next spot');
   const h = el('h3'); h.append(el('i', String(x.n)), x.name, x.gone ? el('em', ' (gone)') : '');
-  box.append(bar);
+  box.append(bar, h);
   if (x.photo) {
     const b = button('', 'spotphoto', () => openViewer(photoOf(x), 'img/spots/')), img = new Image();
     img.src = `img/spots/${x.photo.file.replace(/\.jpg$/, '-small.jpg')}`; img.alt = x.photo.caption || x.name; b.setAttribute('aria-label', `Enlarge the photo of ${x.name}`); b.append(img); box.append(b);
   }
   const rest = el('small', RESTS[x.basis] ?? ''), links = sources(x.sources);
   if (links.length) rest.append(', ', ...links);
-  box.append(h, el('p', x.text), el('p', lies(x), 'lies'), rest);
+  box.append(el('p', x.text), el('p', lies(x), 'lies'), rest);
   if (x.photo) { const p = el('small', '', 'by'); p.append(creditFor(photoOf(x))); box.append(p); }
   return box;
 }
-const photoOf = ({ name, photo: p }) => ({ name, photo_file: p.file, photo_caption: p.caption, photo_author: p.author, photo_licence: p.licence, photo_licence_url: p.licence_url, photo_source_url: p.source_url });
+const photoOf = ({ name, photo: p }) => ({ name, photo_file: p.file, photo_caption: p.caption && p.caption.replace(/[^.!?]$/, '$&.'), photo_author: p.author, photo_licence: p.licence, photo_licence_url: p.licence_url, photo_source_url: p.source_url });
 
 function openSpot(n) {
   if (!s?.here) return;
