@@ -435,27 +435,28 @@ function shapePanel() {
   return [v.boundary ? comparer() : '', lie(), ...out, ...notes('slope'), keyBox('slope'), laser() ? el('p', LINZ, 'fine') : ''];
 }
 // The open heights of New Zealand are worked out from map contours: no lines are drawn from them.
-const soft = () => s.g.country === 'New Zealand';
+const trust = () => s.g.country === 'New Zealand' ? 'soft' : s.g.country === 'England' || s.survey.slope ? 'fine' : 'coarse';
 const way = (m, from) => Math.abs(m) < 0.05 ? `level from ${from}` : `${metre(m)} from ${from}`;
 const metre = m => `${(+m).toFixed(1)} m`;
 
 function lie() {
   const row = el('div', '', 'buttons'), words = el('small', '', 'lieWords');
   const a = button('Lie of the land', 'press', async () => {
-    const on = !s.geo.relief; a.setAttribute('aria-pressed', String(on)); words.textContent = on && !soft() ? 'Drawing the contours…' : '';
+    const on = !s.geo.relief; a.setAttribute('aria-pressed', String(on)); words.textContent = on && trust() !== 'soft' ? 'Drawing the contours…' : '';
     const mine = s;
-    try { const r = await relief(on, soft()); if (s === mine && on && s.geo.relief) lieSays(words, r); } catch (e) { console.error(e); words.textContent = 'The contour lines did not load. The shading still shows the hills.'; }
+    try { const r = await relief(on, trust()); if (s === mine && on && s.geo.relief) lieSays(words, r); } catch (e) { console.error(e); words.textContent = 'The contour lines did not load.'; }
     if (on && !s.geo.tilt) look(frame(Math.max(s.geo.radius, 420)));
     if (!on) { tilt(false); b.setAttribute('aria-pressed', 'false'); refit(); }
   });
-  const b = button('Tilt the view', 'press', () => { const on = !s.geo.tilt; b.setAttribute('aria-pressed', String(on)); if (on && !s.geo.relief) a.click(); tilt(on); if (!on) refit(); });
+  const b = button('Tilt the view', 'press', () => { const on = !s.geo.tilt; b.setAttribute('aria-pressed', String(on)); if (on && !s.geo.relief) a.click(); tilt(on, trust() === 'coarse'); if (!on) refit(); });
   a.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-pressed', 'false');
   row.append(a, b, words);
   return row;
 }
 
 function lieSays(box, { every, low, high }) {
-  box.replaceChildren(every ? `A contour line for every ${every} m of height; ${Math.round(low)} to ${Math.round(high)} m in view. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
+  const kept = s.geo.ring ? ' and none is drawn on the field' : '';
+  box.replaceChildren(every && trust() === 'coarse' ? `A contour line for every ${every} m of height. The heights here were measured from space and are coarse, so the lines give only the broad lie of the land${kept}, and the tilted view is drawn flat. ` : every ? `A contour line for every ${every} m of height; ${Math.round(low)} to ${Math.round(high)} m in view. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
   const credit = el('span'); credit.innerHTML = 'Terrain: '; credit.append(away('Mapzen and its sources', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md')); box.append(credit);
 }
 

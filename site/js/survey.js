@@ -74,13 +74,19 @@ export function openSurvey(survey, bare, level) {
 // The levels of the aerial view can be different photographs, a few metres apart, and the survey was drawn on the deepest.
 // Smaller tiles make every screen show that one, from a little further out than the landing.
 let sharp = '';
-function sharpen(level = 19) {
+// tilted: only round the field, with the ordinary picture under it to the horizon, or the far distance would ask for tiles without end.
+let deep = 19;
+function sharpen(level = deep, tilted = false) {
+  deep = level;
+  if (!now.ring) return; // no outline to lie true
+
   const under = LEVELS.map(l => 'aerial' + l).find(id => map.getLayer(id) && map.getLayoutProperty(id, 'visibility') !== 'none'), zoom = frame().zoom, more = Math.max(1, Math.ceil(level - zoom - 0.1)), from = zoom - 0.6;
   if (!under || more < 2 && under === 'aerial' + level) return;
   sharp = under;
-  map.addSource('sv-aerial', { ...aerialSource(level), tileSize: 512 / 2 ** more });
+  const box = [225, 45].flatMap(d => now.flat.from(step(d, now.radius * 1.9)));
+  map.addSource('sv-aerial', { ...aerialSource(level), tileSize: 512 / 2 ** more, ...(tilted ? { bounds: box } : {}) });
   map.addLayer({ id: 'sv-aerial', type: 'raster', source: 'sv-aerial', minzoom: from }, 'borders');
-  map.setLayerZoomRange(under, 6, from);
+  if (!tilted) map.setLayerZoomRange(under, 6, from);
 }
 function blunt() {
   if (!sharp) return;
@@ -213,19 +219,19 @@ export function ghost(other) {
 
 const dem = () => ({ type: 'raster-dem', tiles: [TERRAIN], tileSize: 256, maxzoom: DEEPEST, encoding: 'terrarium', attribution: TERRAIN_CREDIT });
 
-// soft: shading only, where the heights are too rough for lines.
-export async function relief(on, soft) {
+// trust: 'fine' where the heights are a laser survey; 'soft' for shading only, where they are filled in between the lines of a map; 'coarse' for a few broad lines only.
+export async function relief(on, trust) {
   if (!now || now.relief === on) return now?.lines ?? {};
   const mine = now; now.relief = on;
-  if (on && !map.getSource('sv-dem')) {
+  if (on && trust !== 'coarse' && !map.getSource('sv-dem')) {
     map.addSource('sv-dem', dem());
     map.addLayer({ id: 'sv-hill', type: 'hillshade', source: 'sv-dem', layout: { visibility: 'none' }, paint: { 'hillshade-exaggeration': 0.55, 'hillshade-shadow-color': '#04100c', 'hillshade-highlight-color': '#fff3d0', 'hillshade-accent-color': '#04100c' } }, 'sv-shade');
     layers.push('sv-hill');
   }
-  seen(['sv-hill', 'sv-contour'], on);
-  if (!on || soft) return {};
+  seen(['sv-hill'].filter(id => map.getLayer(id)), on && trust !== 'coarse'); seen(['sv-contour'], on);
+  if (!on || trust === 'soft') return {};
   if (!now.lines) {
-    const found = await contours(now.mid, now.survey.slope ? null : now.ring);
+    const found = await contours(now.mid, now.survey.slope ? null : now.ring, trust === 'coarse');
     mine.lines = found;
     if (now !== mine) return;
     map.getSource('sv-contour').setData(found.lines);
@@ -233,14 +239,15 @@ export async function relief(on, soft) {
   return mine.lines;
 }
 
-export function tilt(on) {
+// flat: leans the picture and leaves the ground level, where the heights are too coarse to build hills from.
+export function tilt(on, flat) {
   if (!now || now.tilt === on) return;
   now.tilt = on;
+  blunt(); sharpen(deep, on);
   if (on) {
-    if (!map.getSource('sv-dem3d')) map.addSource('sv-dem3d', dem());
-    map.setTerrain({ source: 'sv-dem3d', exaggeration: 1 });
+    if (!flat) { if (!map.getSource('sv-dem3d')) map.addSource('sv-dem3d', dem()); map.setTerrain({ source: 'sv-dem3d', exaggeration: 1 }); }
     look({ center: now.mid, zoom: frame(now.radius * 1.5).zoom, pitch: 60, bearing: 0 }, 1600);
-  } else { map.setTerrain(null); look(frame(), 900); }
+  } else { if (map.getTerrain()) map.setTerrain(null); look(frame(), 900); }
 }
 
 /* ---------- Marks: names and buttons that stand on the map ---------- */
