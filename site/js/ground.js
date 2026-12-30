@@ -1,6 +1,5 @@
 // Down at a ground: the survey and its four views. What is drawn on the map is in survey.js; this is the panel beside it and the readings.
-import { hasAerial } from './imagery.js';
-import { SURVEYS, SPOTS, DAYS, KEY } from './have.js';
+import { SURVEYS, SPOTS, DAYS, RELIEF, KEY } from './have.js';
 import { loadCSV } from './csv.js';
 import { apart, bearing, both, eight, eightern, four, inside, line, off, slant, step, toRing, wrap, yards } from './geo.js';
 import { shaded } from './shade.js';
@@ -10,7 +9,9 @@ import { fingerprint, shapes } from './marks.js';
 import { creditFor, openViewer } from './photo.js';
 import { dates, testId, testName } from './tours.js';
 import { away, button, el, sources } from './dom.js';
-import { loadAir } from './climate.js';
+import { creditHeights, heightCredit, loadAir, spaceborne } from './climate.js';
+import { clock, dayAt } from './sun.js';
+import { mph as strength, swingPanel } from './swing.js';
 
 const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)');
 const file = path => new URL(`../data/${path}`, import.meta.url);
@@ -23,8 +24,6 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 
 let map, told, grounds, s = null; // s: the ground being visited
 
-export const hasSurvey = id => hasAerial && SURVEYS.has(id);
-export const hasSpots = id => SPOTS.has(id);
 export const down = () => Boolean(s);
 
 export function addGround(theMap, list, events) {
@@ -51,14 +50,10 @@ async function daysOf(id) {
   return windOn.get(id);
 }
 
-// The sums of the sun and the swing come with the first ground, not with the site.
-let clock, dayAt, strength, swingPanel, sums = null;
-const loadSums = () => sums ??= Promise.all([import('./sun.js'), import('./swing.js')]).then(([a, b]) => { ({ clock, dayAt } = a); ({ mph: strength, swingPanel } = b); }).catch(e => { sums = null; throw e; });
-
 const surveyOf = id => json(`surveys/${id}.json`);
 // Fetched as soon as a card opens, so that they are here before the flight is over.
 export function prepare(id) {
-  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes(), loadSums()]);
+  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes()]);
 }
 
 /* ---------- Coming and going ---------- */
@@ -429,13 +424,13 @@ function shapePanel() {
     const how = laser() ? 'Measured by laser from the air' : d.basis === 'measured' ? 'Measured from the terrain survey' : 'On record';
     reading(box, 'Slope', null, flatField(d) ? `The field is level, to within ${metre(Math.max(0.1, d.drop_across_field))} from one side to the other.` : `The field falls ${metre(d.drop_across_field)} from the ${eight(d.towards + 180)} to the ${eight(d.towards)}.${more}`, linked(how, d.source));
   } else reading(box, 'Slope', null, v.slope_note || 'No slope is on record for this field.', '');
-  if (v.height != null) reading(box, 'Height', null, `${Math.round(v.height).toLocaleString('en-GB')} m above the sea.`, 'Measured from the terrain survey');
+  if (v.height != null) reading(box, 'Height', null, `${Math.round(v.height).toLocaleString('en-GB')} m above the sea.`, spaceborne(s.g.country) ? 'Measured from space' : 'Measured by laser from the air');
   out.push(box);
   if (!v.boundary) out[0].classList.add('short');
-  return [v.boundary ? comparer() : '', lie(), ...out, ...notes('slope'), keyBox('slope'), laser() ? el('p', LINZ, 'fine') : ''];
+  return [v.boundary ? comparer() : '', lie(), ...out, ...notes('slope'), keyBox('slope'), laser() ? el('p', LINZ, 'fine') : v.height != null ? heightCredit(s.g.country) : ''];
 }
 // The open heights of New Zealand are worked out from map contours: no lines are drawn from them.
-const trust = () => s.g.country === 'New Zealand' ? 'soft' : s.g.country === 'England' || s.survey.slope ? 'fine' : 'coarse';
+const trust = () => s.g.country === 'New Zealand' ? 'soft' : spaceborne(s.g.country) ? 'coarse' : 'fine';
 const way = (m, from) => Math.abs(m) < 0.05 ? `level from ${from}` : `${metre(m)} from ${from}`;
 const metre = m => `${(+m).toFixed(1)} m`;
 
@@ -444,7 +439,7 @@ function lie() {
   const a = button('Lie of the land', 'press', async () => {
     const on = !s.geo.relief; a.setAttribute('aria-pressed', String(on)); words.textContent = on && trust() !== 'soft' ? 'Drawing the contours…' : '';
     const mine = s;
-    try { const r = await relief(on, trust()); if (s === mine && on && s.geo.relief) lieSays(words, r); } catch (e) { console.error(e); words.textContent = 'The contour lines did not load.'; }
+    try { const r = await relief(on, trust(), RELIEF.has(s.g.id) ? json(`relief/${s.g.id}.json`) : null); if (s === mine && on && s.geo.relief) lieSays(words, r); } catch (e) { console.error(e); words.textContent = 'The contour lines did not load.'; }
     if (on && !s.geo.tilt) look(frame(Math.max(s.geo.radius, 420)));
     if (!on) { tilt(false); b.setAttribute('aria-pressed', 'false'); refit(); }
   });
@@ -456,7 +451,9 @@ function lie() {
 
 function lieSays(box, { every, low, high }) {
   const kept = s.geo.ring ? ' and none is drawn on the field' : '';
-  box.replaceChildren(every && trust() === 'coarse' ? `A contour line for every ${every} m of height. The heights here were measured from space and are coarse, so the lines give only the broad lie of the land${kept}, and the tilted view is drawn flat. ` : every ? `A contour line for every ${every} m of height; ${Math.round(low)} to ${Math.round(high)} m in view. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
+  if (trust() === 'coarse' && !every) { box.textContent = 'The heights here are too coarse to draw, and the tilted view is flat.'; return; }
+  box.replaceChildren(trust() === 'coarse' ? `A contour line for every ${every} m of height. The heights here were measured from space and are coarse, so the lines give only the broad lie of the land${kept}, and the tilted view is drawn flat. ` : every ? `A contour line for every ${every} m of height; ${Math.round(low)} to ${Math.round(high)} m in view. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
+  if (trust() === 'coarse') return;
   const credit = el('span'); credit.innerHTML = 'Terrain: '; credit.append(away('Mapzen and its sources', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md')); box.append(credit);
 }
 

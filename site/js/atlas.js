@@ -10,7 +10,7 @@ import { climateReady, flagList } from './climate.js';
 import { drawJourneys } from './journeys.js';
 import { addStats, drawStats, layout } from './stats.js';
 import { addMenus, clearPicks, fillGrounds, fillTours, pickGrounds, pickTours, picked } from './menus.js';
-import { addGround, down, enter, follow as followDown, hasSpots, hasSurvey, leave as leaveGround, prepare, where as whereDown } from './ground.js';
+import { addGround, down, enter, follow as followDown, hasSpots, hasSurvey, leave as leaveGround, prepare, where as whereDown } from './down.js';
 import { fingerprint, shapes } from './marks.js';
 import { addWall, closeWall, drawWall, wall } from './wall.js';
 import { amend, opened, record, share } from './address.js';

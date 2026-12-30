@@ -216,10 +216,12 @@ export function ghost(other) {
 
 /* ---------- Relief ---------- */
 
+const broadly = file => ({ every: file?.interval ?? 0, lines: { type: 'FeatureCollection', features: (file?.lines ?? []).map(l => ({ type: 'Feature', properties: { height: l.h, strong: Math.round(l.h / file.interval) % 5 === 0 }, geometry: { type: 'LineString', coordinates: l.coordinates } })) } });
 const hills = () => import('./relief.js'); // comes with the first press
 
-// trust: 'fine' where the heights are a laser survey; 'soft' for shading only, where they are filled in between the lines of a map; 'coarse' for a few broad lines only.
-export async function relief(on, trust) {
+// trust: 'fine' where the heights are a laser survey; 'soft' for shading only, where they are filled in between the lines of a map;
+// 'coarse' for the few broad lines of broad, a promise of the ground's own relief file.
+export async function relief(on, trust, broad) {
   if (!now || now.relief === on) return now?.lines ?? {};
   const mine = now; now.relief = on;
   const { dem, contours } = on ? await hills() : {};
@@ -232,7 +234,7 @@ export async function relief(on, trust) {
   seen(['sv-hill'].filter(id => map.getLayer(id)), on && trust !== 'coarse'); seen(['sv-contour'], on);
   if (!on || trust === 'soft') return {};
   if (!now.lines) {
-    const found = await contours(now.mid, now.survey.slope ? null : now.ring, trust === 'coarse');
+    const found = trust === 'coarse' ? broadly(await broad) : await contours(now.mid, now.survey.slope ? null : now.ring);
     mine.lines = found;
     if (now !== mine) return;
     map.getSource('sv-contour').setData(found.lines);
