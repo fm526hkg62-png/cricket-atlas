@@ -1,0 +1,80 @@
+{
+ "entries": [
+  {
+   "about": "words",
+   "title": "Outswing and inswing",
+   "text": "An outswinger curves away from the batter in the air and an inswinger curves in towards the batter. The same ball is therefore one thing to a right-hander and the other to a left-hander.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Swing_bowling"
+   ]
+  },
+  {
+   "about": "cross-wind",
+   "title": "A breeze across the pitch",
+   "text": "By one worked model a breeze of 9 mph straight across the pitch adds about a fifth to the movement of a swinging ball, or takes as much away. It also changes the angle at which the air meets the seam, which may matter more and can even turn the swing round.",
+   "sources": [
+    "https://www.cambridge.org/core/product/389B2E66A420FF51FAB3EC2186AFE0AE/core-reader"
+   ]
+  },
+  {
+   "about": "into-wind",
+   "title": "Bowling into the wind",
+   "text": "Swing bowlers like a gentle breeze in the face. James Anderson has said that he feels the ball swings more that way, and that with the wind behind him it has nothing to work against.",
+   "sources": [
+    "https://www.thecricketmonthly.com/story/1036517/the-swinger"
+   ]
+  },
+  {
+   "about": "thin-air",
+   "title": "Thin air",
+   "text": "The push that swings a ball goes with the density of the air, so the thin air of a high ground gives it less to swing on. Thin air also changes how the air flows round the ball, and that can work either way.",
+   "sources": [
+    "https://www.cambridge.org/core/product/389B2E66A420FF51FAB3EC2186AFE0AE/core-reader"
+   ]
+  },
+  {
+   "about": "humidity",
+   "title": "Damp air",
+   "text": "Bowlers have always fancied a damp day for swing. Experiments reported in 2012 did not find that humidity makes a ball swing, and a later review leaves it out of its sums.",
+   "sources": [
+    "https://www.labonline.com.au/content/research-development/article/howzat-work-the-science-of-swing-debunked-973087831",
+    "https://engineeringsport.co.uk/2012/06/14/humidity-doesnt-affect-cricket-ball-swing/",
+    "https://nzherald.co.nz/sport/cricket-humidity-has-no-effect-on-swing-bowling-study/CK5E5GVADJRTUV4VX2NIDH472I",
+    "https://www.cambridge.org/core/product/389B2E66A420FF51FAB3EC2186AFE0AE/core-reader"
+   ]
+  },
+  {
+   "about": "cloud",
+   "title": "Cloud",
+   "text": "The authors of the 2012 study suggested that cloud may help by keeping the air near the ground still, and called the idea untested.",
+   "sources": [
+    "https://www.labonline.com.au/content/research-development/article/howzat-work-the-science-of-swing-debunked-973087831",
+    "https://engineeringsport.co.uk/2012/06/14/humidity-doesnt-affect-cricket-ball-swing/"
+   ]
+  },
+  {
+   "about": "slope",
+   "title": "A slope across the pitch",
+   "text": "On a pitch that falls from one side to the other the ball tends to go on down the hill after it bounces. At Lord's bowlers choose their end by it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lord%27s_slope"
+   ]
+  },
+  {
+   "about": "light",
+   "title": "A low sun",
+   "text": "Pitches are laid as near north and south as the ground allows, because a batter who faces a low sun in the west would be in danger. Where the line runs nearer east and west, the last hour of the day is the one to watch.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cricket_pitch"
+   ]
+  },
+  {
+   "about": "clock",
+   "title": "The clock",
+   "text": "All times are by today's clock at the ground. That is not always the clock that was kept in the year of a match.",
+   "sources": [
+    "https://www.iana.org/time-zones"
+   ]
+  }
+ ]
+}

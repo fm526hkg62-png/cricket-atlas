@@ -1,0 +1,329 @@
+{
+ "tour": "england-in-south-africa-1995-96",
+ "voyage_out": null,
+ "voyage_home": null,
+ "legs": [
+  {
+   "from": "england-in-south-africa-1995-96-01",
+   "to": "england-in-south-africa-1995-96-02",
+   "mode": "road",
+   "basis": "usual",
+   "path": [
+    [
+     28.15913,
+     -25.9382
+    ],
+    [
+     28.1333,
+     -26.0
+    ],
+    [
+     28.2333,
+     -26.1
+    ],
+    [
+     28.3206,
+     -26.1883
+    ],
+    [
+     28.42791,
+     -26.25176
+    ]
+   ],
+   "miles": 30,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-02",
+   "to": "england-in-south-africa-1995-96-03",
+   "mode": "road",
+   "basis": "usual",
+   "path": [
+    [
+     28.42791,
+     -26.25176
+    ],
+    [
+     28.3206,
+     -26.1883
+    ],
+    [
+     28.25,
+     -26.2167
+    ],
+    [
+     28.1667,
+     -26.2167
+    ],
+    [
+     28.0416,
+     -26.2044
+    ],
+    [
+     27.86736,
+     -26.265
+    ]
+   ],
+   "miles": 37,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-03",
+   "to": "england-in-south-africa-1995-96-04",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 466,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-04",
+   "to": "england-in-south-africa-1995-96-05",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 348,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-05",
+   "to": "england-in-south-africa-1995-96-T1",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 288,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-T1",
+   "to": "england-in-south-africa-1995-96-06",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 256,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-07",
+   "to": "england-in-south-africa-1995-96-T2",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 235,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-T2",
+   "to": "england-in-south-africa-1995-96-08",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 755,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-09",
+   "to": "england-in-south-africa-1995-96-T3",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 755,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-T3",
+   "to": "england-in-south-africa-1995-96-10",
+   "mode": "road",
+   "basis": "usual",
+   "path": [
+    [
+     31.02781,
+     -29.85006
+    ],
+    [
+     30.85,
+     -29.8167
+    ],
+    [
+     30.7628,
+     -29.78
+    ],
+    [
+     30.38083,
+     -29.61032
+    ]
+   ],
+   "miles": 42,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-10",
+   "to": "england-in-south-africa-1995-96-T4",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 411,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-T4",
+   "to": "england-in-south-africa-1995-96-T5",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 409,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-i01",
+   "to": "england-in-south-africa-1995-96-i02",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 565,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-i02",
+   "to": "england-in-south-africa-1995-96-i03",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 235,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-i03",
+   "to": "england-in-south-africa-1995-96-i04",
+   "mode": "road",
+   "basis": "usual",
+   "path": [
+    [
+     28.05741,
+     -26.13116
+    ],
+    [
+     28.1333,
+     -26.0
+    ],
+    [
+     28.1954,
+     -25.8599
+    ]
+   ],
+   "miles": 21,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-i04",
+   "to": "england-in-south-africa-1995-96-i05",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 325,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-i05",
+   "to": "england-in-south-africa-1995-96-i06",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 285,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  },
+  {
+   "from": "england-in-south-africa-1995-96-i06",
+   "to": "england-in-south-africa-1995-96-i07",
+   "mode": "air",
+   "basis": "usual",
+   "path": null,
+   "miles": 149,
+   "note": "",
+   "sources": [],
+   "rule": "14"
+  }
+ ],
+ "chapters": [
+  {
+   "name": "The voyage out",
+   "from": "",
+   "to": "",
+   "text": "England left Heathrow on 18 October 1995 and landed in Johannesburg the next day, after ten hours in the air.",
+   "sources": [
+    "http://www.sportstats.com.au/zArchive/1990s/1995SE/1995SE.html"
+   ]
+  },
+  {
+   "name": "Before the first Test",
+   "from": "england-in-south-africa-1995-96-01",
+   "to": "england-in-south-africa-1995-96-T1",
+   "text": "At Soweto, on a new pitch, Nelson Mandela came by helicopter to watch the first first-class match played there. South Africa A won at Kimberley, where Paul Adams was too much for the England batsmen.",
+   "sources": [
+    "https://www.thecricketer.com/Topics/news/south_africa_england_1995_1996_test_cricket_tour_feature.html",
+    "https://www.espncricinfo.com/ci/content/story/153526.html"
+   ]
+  },
+  {
+   "name": "Between the Tests",
+   "from": "england-in-south-africa-1995-96-T1",
+   "to": "england-in-south-africa-1995-96-T5",
+   "text": "It was the wettest summer that South Africans could remember, and rain spoiled the first Test at Centurion. The families flew in for Christmas, and the party grew to more than sixty.",
+   "sources": [
+    "https://www.espncricinfo.com/ci/content/story/153526.html"
+   ]
+  },
+  {
+   "name": "After the last Test",
+   "from": "england-in-south-africa-1995-96-T5",
+   "to": "england-in-south-africa-1995-96-i07",
+   "text": "The Test at Cape Town was over in three days, and the series was lost with it. England won only one of the seven one-day matches that followed.",
+   "sources": [
+    "https://www.espncricinfo.com/ci/content/story/153526.html"
+   ]
+  },
+  {
+   "name": "The voyage home",
+   "from": "",
+   "to": "",
+   "text": "The one-day side flew back to England on 22 January 1996, and was soon off again to Pakistan for the World Cup.",
+   "sources": [
+    "http://www.sportstats.com.au/zArchive/1990s/1995SE/1995SE.html"
+   ]
+  }
+ ]
+}

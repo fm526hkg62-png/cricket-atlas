@@ -1,0 +1,104 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The gap in the trees",
+   "at": [
+    -0.55662,
+    50.85983
+   ],
+   "feature": null,
+   "text": "The ring of trees opens once, on this side, and the ground falls away beyond it to a long view over the valley of the Arun.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Friends_of_Arundel_Castle_cricket_ground_-_geograph.org.uk_-_1028936.jpg",
+    "https://www.pitchcare.com/blogs/news/cricket-s-finest-dukedom",
+    "https://www.espncricinfo.com/page2/content/story/801265.html",
+    "Esri World Topo Map: 'River Arun'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "arundel-castle-arundel-1.jpg",
+    "caption": "Autumn leaves on the field in October 2008, with the gap in the trees beyond",
+    "author": "Nick Smith",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Friends_of_Arundel_Castle_cricket_ground_-_geograph.org.uk_-_1028936.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Arundel Castle",
+   "at": [
+    -0.55451,
+    50.85682
+   ],
+   "feature": null,
+   "text": "The home of the Dukes of Norfolk, glimpsed through the trees from parts of the ground. It was the 15th Duke who had this field laid out for cricket in 1895.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/page2/content/story/801265.html",
+    "https://www.pitchcare.com/blogs/news/cricket-s-finest-dukedom",
+    "OpenStreetMap: 'Arundel Castle'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "arundel-castle-arundel-2.jpg",
+    "caption": "The castle keep",
+    "author": "Michael Garlick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arundel_Castle_Keep_-_geograph.org.uk_-_5815578.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "church",
+   "name": "Arundel Cathedral",
+   "at": [
+    -0.55888,
+    50.85529
+   ],
+   "feature": null,
+   "text": "The same Duke paid for this tall French Gothic church, finished in 1873 to match the castle across the town. It can be seen from the Park End.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Arundel_Cathedral",
+    "https://www.espncricinfo.com/page2/content/story/801265.html"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "arundel-castle-arundel-3.jpg",
+    "caption": "Arundel Cathedral",
+    "author": "Peter Trimming",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arundel_Cathedral,_Sussex_-_geograph.org.uk_-_2649044.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "pavilion",
+   "name": "The pavilion on the bank",
+   "at": [
+    -0.55925,
+    50.85885
+   ],
+   "feature": "f1",
+   "text": "The pavilion is at the top of a steep bank, and a broad wooden staircase brings the players down from it to the grass.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/page2/content/story/801265.html"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}
