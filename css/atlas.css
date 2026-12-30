@@ -437,10 +437,10 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 .brief .best a{display:inline-block;padding:14px 0;margin:-14px 0}
 .sky{width:100%;margin:10px 0 6px;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 .sky :is(th,td){padding:4px 6px 4px 0;text-align:left;font-weight:400;white-space:nowrap;border-top:1px solid #cfc9b5}
-.sky thead th{border:0;font-size:13px;color:#47584e}
+.sky thead th{border:0;font-size:13px;color:#47584e;white-space:normal;vertical-align:bottom}
 .sky :is(th,td):last-child{padding-right:0}
 .sky td:nth-child(4){white-space:normal}
-@media (max-height:500px){.touring .sky thead th{white-space:normal;vertical-align:bottom}.touring .sky :is(th,td){padding-right:4px}}
+@media (max-height:500px){.touring .sky :is(th,td){padding-right:4px}}
 @media (max-width:900px) and (min-height:501px){.touring #stopBody:has(.brief [open]){max-height:max(var(--tall),calc(100dvh - var(--trip,120px) - var(--dock,124px) - 190px))}}
 @media (max-height:500px){#stopBody :is(.brief,.note){grid-row:auto}}
 #cardGames ol .brief details>:not(summary){margin-left:-42px}
