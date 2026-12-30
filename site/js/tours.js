@@ -7,7 +7,7 @@ export const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toL
 const THE = new Set(['West Indies', 'United Arab Emirates']);
 const the = place => THE.has(place) ? `the ${place}` : place;
 
-export const tourName = t => `${t.visitor} in ${the(t.host)}${t.opponent === t.host ? '' : ` against ${the(t.opponent)}`}, ${t.season.replace('-', '–')}`;
+const tourName = t => `${t.visitor} in ${the(t.host)}${t.opponent === t.host ? '' : ` against ${the(t.opponent)}`}, ${t.season.replace('-', '–')}`;
 export const plural = (n, one) => `${n} ${n === 1 ? one : one + 's'}`;
 
 const WHEN = { before: 'before the first Test', between: 'between the Tests', after: 'after the last Test' };
@@ -29,7 +29,6 @@ export function link(tours, matches, grounds, tests, internationals) {
   const byId = new Map(tours.map(t => [t.id, t])), ground = new Map(grounds.map(g => [g.id, g]));
   for (const t of tours) {
     t.games = []; t.tests = []; t.internationals = []; t.name = tourName(t); t.year = +t.first_test_date.slice(0, 4);
-    t.full = t.later === 'true';
     t.search = plain([`${t.visitor} in ${t.host} ${t.season}`, t.name, t.opponent, t.year].join(' '));
   }
   for (const g of grounds) { g.games = []; g.internationals = []; }
@@ -57,7 +56,7 @@ export function findTours(tours, query, year) {
 // Tests have no id of their own in the records.
 export const testId = (t, x) => `${t.id}-T${x.no}`;
 
-export const testName = (t, x) => t.full && t.tests.length === 1 ? 'The only Test' : `${NTH[x.no - 1]} Test`;
+export const testName = (t, x) => t.tests.length === 1 ? 'The only Test' : `${NTH[x.no - 1]} Test`;
 
 const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
 export const pressable = (text, kind, id) => { const b = el('button', text, 'textlink'); b.dataset[kind] = id; return b; };
@@ -102,7 +101,7 @@ export function groundGames(g) {
 // "3 warm-up games: 2 before the first Test on 8 July 1999 and 1 between the Tests."
 export function tourSummary(t) {
   const first = ` on ${dates(t.first_test_date)}`, n = t.games.length;
-  if (!n) return t.full ? `No warm-up games found. The first Test was${first}.` : `No warm-up games found before the first Test${first}.`;
+  if (!n) return `No warm-up games found. The first Test was${first}.`;
   const parts = Object.entries(WHEN).map(([k, words]) => [t.games.filter(m => m.when === k).length, words + (k === 'before' ? first : '')]).filter(([c]) => c);
   if (parts.length === 1) return `${plural(n, 'warm-up game')} ${parts[0][1]}.`;
   const said = parts.map(([c, words]) => `${c} ${words}`), tail = said.pop();
@@ -137,8 +136,7 @@ export function tourGames(t) {
     }
     if (when(x.item) !== group) {
       group = when(x.item); ol = el('ol');
-      if (t.full) out.push(el('h3', heading[group]));
-      out.push(ol);
+      out.push(el('h3', heading[group]), ol);
     }
     ol.append(game(x.item, place, x));
   }
