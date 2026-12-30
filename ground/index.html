@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="css/atlas.css">
 <link rel="stylesheet" href="css/ground.css">
+<link rel="stylesheet" href="css/journey.css">
 <script type="module" src="js/atlas.js"></script>
 </head>
 <body>
@@ -31,6 +32,7 @@
       <button data-view="tours" aria-pressed="false">Tours</button>
       <button data-view="stats" aria-pressed="false">Stats</button>
     </div>
+    <section id="journeys" aria-label="Journeys" hidden></section>
     <div class="find">
       <label class="search"><span id="qLabel">Find a ground or town</span>
         <input id="q" type="search" autocomplete="off" spellcheck="false">
@@ -111,10 +113,13 @@
 
 <section id="stopCard" aria-label="This stop" hidden><div id="stopBody"></div></section>
 
-<p id="straight" hidden><span>Legs and miles are straight lines, not the journeys taken.</span> <a id="esri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a></p>
+<p id="chapter" hidden></p>
+
+<p id="straight" hidden><span>Legs and miles are straight lines, not the journeys taken.</span><span id="modes" hidden></span> <a id="esri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a></p>
 
 <section id="dock" aria-label="Film of the tour" hidden>
   <div id="strip" role="slider" tabindex="0" aria-label="Day of the tour"><canvas></canvas><i id="stripHead" hidden></i><output id="stripDate" hidden></output></div>
+  <div id="profile" role="slider" tabindex="0" aria-label="Height and first-day temperature, stop by stop"><canvas></canvas><output id="profileSays" hidden></output></div>
   <div class="controls">
     <button id="whole">Whole tour</button>
     <button id="prev" aria-label="Back one stop"><svg viewBox="0 0 24 24"><path d="M6 5h2.6v14H6zM19 5v14L9.5 12z"/></svg></button>

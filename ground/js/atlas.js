@@ -6,6 +6,8 @@ import { findTours, groundGames, link, plain, plural, tourGames, tourSummary } f
 import { addRoute } from './route.js';
 import { addFilm, aerialOnly, backToStop, cardGrew, closeFilm, folded, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
 import { loadBriefs } from './brief.js';
+import { climateReady, flagList } from './climate.js';
+import { drawJourneys } from './journeys.js';
 import { addStats, drawStats, layout } from './stats.js';
 import { addMenus, clearPicks, fillGrounds, fillTours, pickGrounds, pickTours, picked } from './menus.js';
 import { addGround, down, enter, follow as followDown, hasSpots, hasSurvey, leave as leaveGround, prepare, where as whereDown } from './ground.js';
@@ -254,6 +256,7 @@ function open(map, g) {
   describe(g);
   // A Test ground shows its photo only; the others also list their games.
   $('cardGames').replaceChildren(...(g.type === 'test' ? [] : groundGames(g)));
+  if (hasSurvey(g.id)) climateReady().then(() => state.current === g && flagList($('cardGames'), g), console.error);
   $('cardBack').hidden = !state.tour;
   if (state.tour) $('cardBack').textContent = 'Back to the tour';
   show();
@@ -438,9 +441,13 @@ async function main() {
       const list = pickTours(findTours(state.tours, state.query, state.year));
       $('count').textContent = plural(list.length, 'tour');
       drawTours(list);
+      // The journeys stand above the search until the visitor looks for something else.
+      $('journeys').hidden = state.view !== 'tours' || Boolean(state.query) || picked('tours');
+      if (!$('journeys').hidden) drawJourneys($('journeys'), state.tours);
       map?.getSource('grounds')?.setData(features(state.grounds.filter(g => +g.first_year <= state.year || state.tour)));
       return;
     }
+    $('journeys').hidden = true;
     fillGrounds(state.grounds.filter(g => (state.type === 'all' || g.type === state.type) && +g.first_year <= state.year));
     const list = pickGrounds(visible());
     $('count').textContent = plural(list.length, 'ground');
@@ -498,6 +505,7 @@ async function main() {
     if (b.id === 'unpick') { clearPicks(state.view); refresh(); return; }
     if (state.view !== 'grounds' || b.dataset.kind === 'tour') openTour(map ?? stub, tour(b.dataset.id)); else open(map ?? stub, find(b.dataset.id));
   });
+  $('journeys').addEventListener('click', e => { const b = e.target.closest('button'); if (b) openTour(map ?? stub, tour(b.dataset.id), +b.dataset.stop || 0); });
   $('cardGames').addEventListener('click', e => {
     const { ground, tour: id } = e.target.closest('button')?.dataset ?? {};
     if (ground) open(map ?? stub, find(ground));

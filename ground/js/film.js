@@ -1,8 +1,13 @@
 // The film of a tour: totals, controls, calendar strip and stop card, and the clock that runs them.
 import { TYPES, dateOf, stopOn, tripOf } from './trip.js';
-import { closeRoute, ease, look, openRoute, repaint, setBase, show, stopView, wholeView } from './route.js';
+import { closeRoute, ease, look, openRoute, repaint, setBase, setTrip, show, stopView, wholeView } from './route.js';
 import { dates, outside, pressable, testId, testName } from './tours.js';
 import { brief } from './brief.js';
+import { button, el as make, sources } from './dom.js';
+import { climateReady, flagged, jumps, lastGames, FLAG } from './climate.js';
+import { MODES, legWords, signOf, travelled, travels } from './travel.js';
+import { addProfile, closeProfile, openProfile, profileHead } from './profile.js';
+import { addVoyage, closeVoyage, openVoyage, voyageAt, voyageMiles } from './voyage.js';
 
 const $ = id => document.getElementById(id);
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
@@ -13,7 +18,7 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 const COLOURS = { test: '#e0404c', international: '#58a6ee', 'first-class': '#f0b93f', other: '#f4efe2' };
 const TALL = { test: 1, international: 0.8, 'first-class': 0.62, other: 0.42 };
 
-const film = { trip: null, whole: true, at: 0, head: 0, rest: 1, leg: 0, playing: false, speed: 1, follow: true, step: null, restMs: REST, legMs: [] };
+const film = { trip: null, whole: true, at: 0, head: 0, rest: 1, leg: 0, playing: false, speed: 1, follow: true, step: null, restMs: REST, legMs: [], sail: null };
 let map, told, frame = 0, last = 0, base = 'drawn';
 
 export function addFilm(theMap, events) {
@@ -25,6 +30,8 @@ export function addFilm(theMap, events) {
   $('whole').addEventListener('click', wholeTour);
   $('speed').addEventListener('click', () => { film.speed = SPEEDS[(SPEEDS.indexOf(film.speed) + 1) % SPEEDS.length]; sayspeed(); });
   $('base').addEventListener('click', e => { const b = e.target.closest('button'); if (b) chooseBase(b.dataset.base); });
+  addProfile(i => { if (film.whole || film.sail || i !== film.at || film.playing) go(i); });
+  addVoyage(map);
   $('stopBody').addEventListener('click', e => { const b = e.target.closest('[data-ground]'); if (b) told.ground(b.dataset.ground); });
   $('stopBody').addEventListener('toggle', e => requestAnimationFrame(() => {
     sheet(); aim(300);
@@ -51,34 +58,61 @@ export function openFilm(t, stop = 0) {
   halt();
   clearTimeout(fade);
   const entering = Boolean(enter);
-  const trip = tripOf(t), box = $('map'), fresh = film.trip !== trip;
+  const trip = t.travelled ?? tripOf(t), box = $('map'), fresh = film.trip?.tour !== t, awaited = travels(t) && !t.travelled;
+  endSail();
   Object.assign(film, { trip, whole: true, at: 0, head: 0, rest: 1, leg: 0, follow: true, step: null });
-  const longest = Math.max(1, ...trip.legs.map(l => l.miles));
-  film.legMs = trip.legs.map(l => l.miles ? SHORT + (LONG - SHORT) * Math.sqrt(l.miles / longest) : 250);
-  film.restMs = Math.min(REST, (LIMIT - film.legMs.reduce((a, b) => a + b, 0)) / trip.stops.length);
+  pace();
   document.body.classList.add('touring');
   $('trip').hidden = $('dock').hidden = $('base').hidden = $('straight').hidden = false;
   $('tripName').textContent = t.name; $('tripName').classList.toggle('long', t.name.length > 40);
   $('dock').classList.toggle('single', trip.stops.length < 2);
-  drawTotals(); totals(); sayspeed(); chooseBase(base, false);
+  drawTotals(); totals(); sayspeed(); chooseBase(base, false); legend();
   makeRoom();
-  drawStrip();
+  drawStrip(); openProfile(trip);
   folded();
   enter = () => {
     clearTimeout(fade); enter = null;
-    openRoute(trip, free);
+    const sailed = Boolean(film.sail); endSail();
+    openRoute(film.trip, free);
     map.resize();
-    if (stop) { film.whole = false; arrive(Math.min(stop, trip.stops.length) - 1, true); aim(0); } else { wholeState(); aim(0); }
+    if (stop || sailed) { film.whole = false; arrive(Math.max(1, Math.min(stop, trip.stops.length)) - 1, true); aim(0); } else { wholeState(); aim(0); }
     box.classList.remove('turning');
   };
   if (!fresh && !entering) { if (stop) go(stop - 1); else wholeTour(); return; }
   // The globe fades out and the flat map fades in, already in its place.
-  if (calm.matches) enter(); else { box.classList.add('turning'); fade = setTimeout(() => enter?.(), 220); }
+  if (calm.matches && !awaited) opens(stop); else { box.classList.add('turning'); fade = setTimeout(() => !awaited && opens(stop), 220); }
+  // A tour whose journey is on file waits for it, but not for long.
+  if (awaited) {
+    const late = setTimeout(() => film.trip === trip && opens(stop), 4000);
+    travelled(t).then(full => {
+      if (film.trip !== trip) return;
+      film.trip = full; pace(); drawTotals(); totals(); legend(); openProfile(full); drawStrip(); setTrip(full); makeRoom();
+      if (!enter) { show({ head: film.whole ? null : film.head, at: film.at }); if (!film.whole && !$('stopCard').hidden) card(); }
+    }, console.error).finally(() => { clearTimeout(late); if (film.trip?.tour === t) setTimeout(() => film.trip?.tour === t && opens(stop), calm.matches ? 0 : 120); });
+  }
+}
+
+// Onto the flat map, or out with the ship first where the passage is on record and the tour is opened from its start.
+function opens(stop) { if (!enter) return; if (!stop && film.trip.out && !film.sail) setSail('out'); else if (!film.sail) enter(); }
+
+// The time each leg and each stop takes.
+function pace() {
+  const { legs, stops } = film.trip, longest = Math.max(1, ...legs.map(l => l.miles)), all = LIMIT - (film.trip.home ? SAIL : 0);
+  film.legMs = legs.map(l => l.miles ? SHORT + (LONG - SHORT) * Math.sqrt(l.miles / longest) * (l.run ? 1.5 : 1) : 250);
+  film.restMs = Math.min(REST, (all - film.legMs.reduce((a, b) => a + b, 0)) / stops.length);
+}
+
+// The key to the lines, and the chips that replay the voyages. Without a journey on file the note about straight lines stands there.
+function legend() {
+  const { byPath, legs, out, home } = film.trip, used = new Set(legs.flatMap(l => l.run?.map(r => r.mode) ?? []));
+  $('straight').firstElementChild.hidden = Boolean(byPath); $('modes').hidden = !byPath;
+  $('modes').replaceChildren(...Object.keys(MODES).filter(m => used.has(m)).map(m => { const i = make('span', '', `mode ${m}`); i.innerHTML = `${signOf(m)}<i></i>`; i.append(MODES[m].name); return i; }),
+    ...[out, home].filter(Boolean).map(v => button(v === out ? 'Voyage out' : 'Voyage home', 'sailchip', () => sailAgain(v === out ? 'out' : 'home'))));
 }
 
 export function closeFilm() {
   if (!film.trip) return;
-  halt(); clearTimeout(fade); enter = null; down = false;
+  halt(); clearTimeout(fade); enter = null; down = false; endSail(); closeProfile(); titled(null);
   const { ground } = film.trip.stops[0];
   film.trip = null;
   document.body.classList.remove('touring');
@@ -140,7 +174,7 @@ function free(names = false) {
   return { lid, left: edge.left - m.left + pad[0], right: edge.right - m.left - pad[1], top: edge.top - m.top + pad[2], bottom: edge.bottom - m.top - pad[3] };
 }
 
-const aim = (duration, i = film.at) => film.follow && !enter && look(film.whole ? wholeView() : stopView(i), duration);
+const aim = (duration, i = film.at) => film.follow && !enter && !film.sail && look(film.whole ? wholeView() : stopView(i), duration);
 
 /* ---------- Moving through the tour ---------- */
 
@@ -168,6 +202,7 @@ function settle() { if (film.step) { film.step = null; film.head = film.at; show
 function resume() { film.follow = true; aerialOnly(false); aim(700); }
 
 function play() {
+  if (film.sail) { sailOn(); return; }
   enter?.();
   aerialOnly(false); settle();
   if (film.whole || film.at === film.trip.stops.length - 1) arrive(0); else if ($('stopCard').hidden) card();
@@ -180,7 +215,7 @@ function play() {
 function arrive(i, done = false) {
   film.at = i; film.head = i; film.leg = 0; film.rest = done ? 1 : 0; film.whole = false;
   card(); show({ head: i, at: i }, true);
-  controls(); totals();
+  controls(); totals(); chapter(i);
   told.stop(i + 1);
 }
 
@@ -196,12 +231,13 @@ export function go(i) {
   if (near) { film.step = { from, to: i, t: 0 }; film.head = from; show({ head: from, at: i }); last = performance.now(); frame = requestAnimationFrame(tick); }
 }
 
-const step = by => { if (film.trip.stops.length > 1) go(film.at + by + (by < 0 && film.head > film.at ? 1 : 0)); };
+const step = by => { if (film.sail) { if (film.sail.way === 'out' ? by > 0 : by < 0) go(film.sail.way === 'out' ? 0 : film.trip.stops.length - 1); return; } if (film.trip.stops.length > 1) go(film.at + by + (by < 0 && film.head > film.at ? 1 : 0)); };
 
 function tick(now) {
   frame = 0;
   if (!film.trip) return;
   const dt = Math.min(250, Math.max(0, now - last)) * film.speed; last = now;
+  if (film.sail) { sailing(dt); if (film.playing) frame = requestAnimationFrame(tick); return; }
   if (film.step) {
     const s = film.step; s.t = Math.min(1, s.t + dt / film.speed / 450);
     film.head = s.from + (s.to - s.from) * ease(s.t);
@@ -212,7 +248,7 @@ function tick(now) {
       film.rest += dt / film.restMs;
       if (film.rest >= 1) {
         film.rest = 1;
-        if (film.at === film.trip.stops.length - 1) { film.playing = false; controls(); }
+        if (film.at === film.trip.stops.length - 1) { film.playing = false; controls(); if (film.trip.home) { setSail('home'); return; } }
         else if (calm.matches) { arrive(film.at + 1); aim(0); }
         else { film.leg = 1e-6; aim(film.legMs[film.at] / film.speed, film.at + 1); }
       }
@@ -251,9 +287,9 @@ const write = (key, value) => { if (written[key] !== value) { written[key] = val
 
 // What the totals and the calendar say at this moment of the film.
 function totals() {
-  const { trip } = film, now = film.whole ? trip.total : trip.totals[film.at];
-  let { days, miles } = now, day = film.whole ? null : trip.stops[film.at].end;
-  if (!film.whole) {
+  const { trip } = film, all = film.whole || film.sail, now = all ? trip.total : trip.totals[film.at];
+  let { days, miles } = now, day = all ? null : trip.stops[film.at].end;
+  if (!all) {
     const s = trip.stops[film.at], before = film.at ? trip.totals[film.at - 1].days : 1, seen = calm.matches ? 1 : Math.min(1, film.rest * film.restMs / 1000);
     if (film.rest < 1 && film.head <= film.at) { day = Math.round(s.start + (s.end - s.start) * seen); days = Math.max(before, day - trip.first + 1); }
     if (film.head > film.at) {
@@ -265,7 +301,7 @@ function totals() {
   for (const [k, one, n] of [['days', 'day', days], ['matches', 'match', now.matches], ['grounds', 'ground', now.grounds], ['miles', 'mile', Math.round(miles)]]) { write(k, n); write('name ' + k, n === 1 ? one : k); }
   for (const [r, n] of Object.entries(now.record)) if (figures[r]) write(r, n);
   for (const k of Object.keys(trip.total.types)) { const n = now.types[k] ?? 0; write('type ' + k, n); write('name ' + k, n === 1 ? TYPES[k].single ?? TYPES[k].many : TYPES[k].many); }
-  playhead(day);
+  playhead(day); profileHead(film.whole || film.sail ? null : film.head);
 }
 
 /* ---------- Controls ---------- */
@@ -276,9 +312,9 @@ function controls() {
   const end = !film.whole && film.at === film.trip.stops.length - 1;
   $('play').setAttribute('aria-label', film.playing ? 'Pause' : 'Play the tour');
   $('play').querySelector('path').setAttribute('d', film.playing ? ICONS.pause : ICONS.play);
-  $('prev').disabled = !film.whole && film.at === 0 || film.whole;
-  $('next').disabled = end;
-  $('whole').setAttribute('aria-pressed', String(film.whole));
+  $('prev').disabled = film.sail ? film.sail.way === 'out' : !film.whole && film.at === 0 || film.whole;
+  $('next').disabled = film.sail ? film.sail.way === 'home' : end;
+  $('whole').setAttribute('aria-pressed', String(film.whole && !film.sail));
   $('stopCard').setAttribute('aria-live', film.playing ? 'off' : 'polite');
 }
 
@@ -326,7 +362,10 @@ function playhead(day) {
     const high = kind ? Math.max(4, TALL[kind] * (tall - 2)) : 2;
     g.fillRect(i * one + gap / 2, tall - high, Math.max(0.7, one - gap), high);
   });
-  g.globalAlpha = 1; g.fillStyle = '#b9c7bb'; g.font = '12px Archivo, system-ui, sans-serif'; g.textBaseline = 'alphabetic';
+  g.globalAlpha = 1;
+  // A gold mark where each chapter begins.
+  for (const c of film.trip.chapters ?? []) { const x = Math.max(4, (stops[c.at].start - first) * one); g.fillStyle = '#f0c869'; g.fillRect(x - 0.75, 0, 1.5, tall); g.beginPath(); g.moveTo(x - 4.5, 0); g.lineTo(x + 4.5, 0); g.lineTo(x, 6); g.fill(); }
+  g.fillStyle = '#b9c7bb'; g.font = '12px Archivo, system-ui, sans-serif'; g.textBaseline = 'alphabetic';
   let clear = 0;
   for (let i = 0; i < days.length; i++) {
     const [y, m, d] = dateOf(first + i).split('-');
@@ -390,12 +429,113 @@ function card() {
     a.title = a.textContent; a.textContent = a.textContent.split(' (')[0];
     more.append(a); out.append(more);
   }
+  out.append(journeyed(at));
   if (x.note) out.append(el('p', x.note, 'note'));
   out.append(brief(s.test ? testId(t, x) : x.id, x.scorecard_url, true));
   $('card').hidden = true;
   $('stopCard').hidden = false;
   $('stopBody').scrollTop = 0;
   sheet();
+}
+
+// What the journey adds to a stop: the chapter it opens, how the side came here, what changed on the way, and the flag of the last game before a Test.
+function journeyed(at) {
+  const { trip } = film, box = make('div', '', 'journeyed'), here = trip.stops[at];
+  const fill = () => {
+    const out = [], c = trip.chapters?.find(x => x.at === at);
+    if (c?.text) { const p = make('p', '', 'chapterText'), links = sources(c.sources); p.append(make('b', c.name), ` ${c.text} `); if (links.length) { const small = make('small', 'On record, '); small.append(...links, '.'); p.append(small); } out.push(p); }
+    if (at) {
+      const words = legWords(trip, at - 1), jump = jumps(trip.tour, trip.stops[at - 1], here), line = words ?? (jump.length ? make('p', '', 'legWords') : null);
+      if (jump.length) line.append(make('span', `${words ? '' : 'Since the last stop: '}${words ? jump[0][0].toUpperCase() + jump[0].slice(1) : jump[0]}${jump.slice(1).map(j => `, ${j}`).join('')}.`, 'jump'));
+      if (line) out.push(line);
+    }
+    const x = !here.test && lastGames(trip.tour).get(here.item.id);
+    if (x) out.push(flagged(trip.tour, here.item, x));
+    box.replaceChildren(...out); box.hidden = !out.length;
+    if (x && box.isConnected) flagKind(); else if (x) requestAnimationFrame(flagKind);
+  };
+  const flagKind = () => { const k = box.parentNode?.querySelector('.stopKind'); if (k && !k.querySelector('.flag')) k.insertAdjacentHTML('beforeend', FLAG); };
+  fill();
+  climateReady().then(() => { if (box.isConnected) { const before = box.offsetHeight; fill(); if (box.offsetHeight !== before) cardGrew(); } }, console.error);
+  return box;
+}
+
+/* ---------- Chapters ---------- */
+
+let gone = 0;
+function chapter(i) { const c = !film.whole && film.trip.chapters?.find(x => x.at === i); if (c) titled(c.name); }
+function titled(name) {
+  clearTimeout(gone); $('chapter').hidden = !name; $('chapter').textContent = name ?? '';
+  if (name) gone = setTimeout(() => { $('chapter').hidden = true; }, 2800 / Math.sqrt(film.speed));
+}
+
+/* ---------- The voyage ---------- */
+
+const SAIL = 11000, MOOR = 1700; // milliseconds under way, and at the quay before the view changes
+
+// The padding that keeps the ship clear of the card and the controls.
+function sea() { const f = free(), m = $('map'); return { left: Math.max(0, f.left - 60), right: Math.max(0, m.clientWidth - f.right - 60), top: Math.max(0, f.top - 20), bottom: Math.max(0, m.clientHeight - f.bottom - 20) }; }
+
+function setSail(way) {
+  const box = $('map');
+  halt(); film.step = null; film.whole = false; film.at = way === 'out' ? 0 : film.trip.stops.length - 1; film.head = film.at; film.rest = 1; film.leg = 0;
+  film.sail = { way, t: calm.matches ? 1 : 0, moored: 0 };
+  // Any way on from here lands on the flat map.
+  const start = () => {
+    if (!film.sail) return;
+    if (!enter) { closeRoute(); enter = land; }
+    document.body.classList.add('sailing'); voyageCard(); openVoyage(film.trip[way], sea); voyageAt(film.sail.t);
+    box.classList.remove('turning'); controls(); totals();
+    if (!calm.matches) { film.playing = true; last = performance.now(); controls(); frame = requestAnimationFrame(tick); }
+  };
+  if (calm.matches || enter) start(); else { box.classList.add('turning'); fade = setTimeout(start, 220); }
+}
+
+function endSail() { if (!film.sail) return; film.sail = null; document.body.classList.remove('sailing'); closeVoyage(); titled(null); }
+
+// The flat map again, after a voyage.
+function land() {
+  clearTimeout(fade); enter = null;
+  endSail(); openRoute(film.trip, free); map.resize();
+  $('map').classList.remove('turning');
+}
+
+function sailAgain(way) { pause(); aerialOnly(false); if (film.sail) { film.sail.t = 0; film.sail.moored = 0; } setSail(way); }
+
+function sailing(dt) {
+  const s = film.sail;
+  if (s.t < 1) { s.t = Math.min(1, s.t + dt / SAIL); voyageAt(ease(s.t) * 0.35 + s.t * 0.65); return; }
+  s.moored += dt / MOOR;
+  if (s.moored < 1) return;
+  if (s.way === 'home') { film.playing = false; controls(); return; }
+  film.playing = false; ashore();
+}
+
+// From the ship to the first match.
+function ashore() {
+  const box = $('map'); if (calm.matches) { go(0); return; }
+  box.classList.add('turning'); clearTimeout(fade); fade = setTimeout(() => film.sail && go(0), 220);
+}
+
+function sailOn() {
+  const s = film.sail;
+  if (s.t >= 1 && s.way === 'out') return go(0);
+  if (s.t >= 1) { s.t = 0; s.moored = 0; }
+  halt(); film.playing = true; last = performance.now(); controls(); frame = requestAnimationFrame(tick);
+}
+
+function voyageCard() {
+  const { way } = film.sail, v = film.trip[way], words = make('div', '', 'stopWords'), kind = make('p', '', 'stopKind'), out = [words];
+  kind.innerHTML = signOf('sea'); kind.append(v.name);
+  const when = [v.depart, v.arrive].filter(Boolean), day = d => /^\d{4}-\d\d-\d\d$/.test(d) ? dates(d) : d;
+  words.append(kind, make('h2', v.ship ? /^the /i.test(v.ship) ? v.ship : `The ${v.ship}` : `${v.from} to ${v.to}`));
+  if (v.ship) words.append(make('p', `${v.from} to ${v.to}`));
+  if (when.length) words.append(make('p', when.length > 1 ? dates(v.depart, v.arrive) : `${v.depart ? 'Left on' : 'Arrived on'} ${day(when[0])}`));
+  if (v.calls?.length) out.push(make('p', `By ${v.calls.map(c => c.port + (c.date ? ` (${dates(c.date).replace(/ \d{4}$/, '')})` : '')).join(', ').replace(/, ([^,]*)$/, ' and $1')}.`, 'calls'));
+  for (const text of [v.text, v.chapter?.text]) if (text) out.push(make('p', text, 'calls'));
+  const rest = make('p', '', 'calls'), small = make('small', 'On record, '); small.append(...sources([...new Set([...(v.sources ?? []), ...(v.chapter?.sources ?? [])])]), '. The line between ports is drawn along the usual sea lane.'); rest.append(small); out.push(rest);
+  out.push(way === 'out' ? button('On to the first match', 'textlink', () => go(0)) : button('Back to the last match', 'textlink', () => go(film.trip.stops.length - 1)));
+  $('stopBody').replaceChildren(...out); $('card').hidden = true; $('stopCard').hidden = false; $('stopBody').scrollTop = 0; sheet();
 }
 
 // How much of the map's foot the card takes on a small screen.
@@ -408,4 +548,4 @@ export function cardGrew() { if (film.trip && !$('stopCard').hidden) { sheet(); 
 
 // The ground card takes the stop card's place, and gives it back.
 export const hideStop = () => { $('stopCard').hidden = true; };
-export function backToStop() { if (film.whole) { wholeState(); resume(); } else { card(); controls(); show({ head: film.head, at: film.at }); resume(); repaint(); told.stop(film.at + 1); } }
+export function backToStop() { if (film.sail) return; if (film.whole) { wholeState(); resume(); } else { card(); controls(); show({ head: film.head, at: film.at }); resume(); repaint(); told.stop(film.at + 1); } }
