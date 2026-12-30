@@ -1,0 +1,121 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The Old Dover Road",
+   "at": [
+    1.093058,
+    51.268278
+   ],
+   "feature": "f15",
+   "text": "This road follows the line the Romans laid between Dover and Canterbury. The cricket field beside it, open since 1847, was in the Middle Ages the land of a leper hospital, St Lawrence's, which gave it its name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground",
+    "Esri World Topo Map: 'Old Dover Road'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The St Lawrence Lime",
+   "at": [
+    1.09275,
+    51.2676
+   ],
+   "feature": null,
+   "text": "A lime tree about 90 feet tall stood inside the boundary, and a ball that struck it counted four. Four men are known to have cleared it before a gale snapped it in January 2005. Its successor grows close by.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:St_Lawrence_Lime.jpg",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Lime",
+    "https://www.espncricinfo.com/story/more-than-just-a-tree-617855"
+   ],
+   "gone": true,
+   "photo": {
+    "file": "st-lawrence-ground-canterbury-2.jpg",
+    "caption": "The old lime inside the boundary in August 2003",
+    "author": "PaddyBriggs Derivative work: Carnby",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Lawrence_Lime.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "marquee",
+   "name": "The Canterbury Week tents",
+   "at": [
+    1.0922,
+    51.2667
+   ],
+   "feature": "f9",
+   "text": "White tents go up on this side for Canterbury Week. When the ground was new the week was the only cricket played on it, and for the rest of the year it went back to being pasture.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Canterbury_Cricket.JPG",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-lawrence-ground-canterbury-3.jpg",
+    "caption": "Tents and trees at the South Africans' match in August 2003, with the old lime on the left",
+    "author": "The original uploader was PaddyBriggs at English Wikipedia .",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Canterbury_Cricket.JPG"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "stand",
+   "name": "The Les Ames Stand",
+   "at": [
+    1.091697,
+    51.266684
+   ],
+   "feature": "f6",
+   "text": "Built in 1890 and known as the Iron Stand until it was given the name of Les Ames, the Kent and England wicketkeeper. It is the oldest building on the ground, and in the First World War the army stabled horses in it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "pavilion",
+   "name": "The Chiesman Pavilion",
+   "at": [
+    1.09082,
+    51.26804
+   ],
+   "feature": "f3",
+   "text": "The pavilion opened in 1900. A painting of Kent against Lancashire in 1906, with Colin Blythe bowling from this end, hung in it until 1999 and is now in the Pavilion at Lord's.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:St_Lawrence_Ground.JPG",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-lawrence-ground-canterbury-5.jpg",
+    "caption": "Kent v Hampshire in front of the pavilion, 31 July 2008",
+    "author": "AMBerry",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Lawrence_Ground.JPG"
+   }
+  }
+ ],
+ "notes": []
+}

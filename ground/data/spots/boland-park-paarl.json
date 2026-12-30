@@ -1,0 +1,109 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The Du Toitskloof mountains",
+   "at": [
+    19.055,
+    -33.745
+   ],
+   "feature": null,
+   "text": "The range that shuts off the Cape from the rest of Africa rises on this side. Du Toits Peak, the highest point, is 6,545 feet above the sea.",
+   "basis": "map",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Boland_Park_Cricket_Ground.jpg",
+    "https://en.wikipedia.org/wiki/Du_Toits_Peak"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "boland-park-paarl-1.jpg",
+    "caption": "The field and the mountains",
+    "author": "Jshecket",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boland_Park_Cricket_Ground.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "hills",
+   "name": "The grass banks",
+   "at": [
+    18.99881,
+    -33.74179
+   ],
+   "feature": null,
+   "text": "Banks of grass for the crowd on this side. On 11 January 2012 people here saw Sri Lanka all out for 43 against South Africa, their lowest total in any one-day international.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Boland_Park"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The Afrikaans Language Monument",
+   "at": [
+    18.9425,
+    -33.76577
+   ],
+   "feature": null,
+   "text": "The Afrikaanse Taalmonument, on the slopes of Paarl Mountain, honours the Afrikaans language. The foundations of the language were laid in the town by a society of its speakers, the Genootskap van Regte Afrikaners.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paarl",
+    "OpenStreetMap: 'Afrikaanse Taalmonument'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "hills",
+   "name": "Paarl Rock",
+   "at": [
+    18.94243,
+    -33.74478
+   ],
+   "feature": null,
+   "text": "Three bare granite domes. In 1657 a Dutch traveller saw them shining after rain and wrote of a diamond and a pearl, and the town has been called Paarl, the Dutch for pearl, ever since.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Paarl",
+    "OpenStreetMap: 'Paarl Rock'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "boland-park-paarl-4.jpg",
+    "caption": "The granite domes above the vineyards",
+    "author": "Nick Boalch",
+    "licence": "CC BY-SA 1.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paarl_mountains.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "water",
+   "name": "The Berg River",
+   "at": [
+    18.97026,
+    -33.7409
+   ],
+   "feature": null,
+   "text": "The river rises in the mountains south of Franschhoek, runs north past the town, and has gone about 180 miles when it meets the Atlantic.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Berg_River"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

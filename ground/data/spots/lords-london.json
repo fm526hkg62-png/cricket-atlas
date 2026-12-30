@@ -1,0 +1,166 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The Nursery Ground",
+   "at": [
+    -0.17105,
+    51.5306
+   ],
+   "feature": null,
+   "text": "A second cricket field lies behind the stands, on land where Henderson's Nursery once grew pineapples and tulips. In the 1890s it was dug up so that railway tunnels into Marylebone could be built under it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lords-london-1.jpg",
+    "caption": "The Nursery End, from the main ground",
+    "author": "Paul Gillett",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Nursery_End_at_Lords_-_geograph.org.uk_-_3430329.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "stand",
+   "name": "The Media Centre",
+   "at": [
+    -0.17164,
+    51.53003
+   ],
+   "feature": "f3",
+   "text": "A smooth white pod raised high between two stands, opened in April 1999. Its big window leans at 25 degrees so that no glare is thrown at the players.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lords-london-2.jpg",
+    "caption": "The Media Centre on the first day of an Ashes Test in 2013",
+    "author": "Hugh Chevallier",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Media_Centre,_Lord%27s_Cricket_Ground_-_geograph.org.uk_-_3567371.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "Father Time",
+   "at": [
+    -0.1722,
+    51.52881
+   ],
+   "feature": null,
+   "text": "A weathervane of an old man lifting the bails off, given by the architect Herbert Baker in 1926. A stray barrage balloon pulled him down in the war, and since 1996 he has turned here between the Mound and Tavern Stands.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Father_Time_(weathervane)",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lords-london-3.jpg",
+    "caption": "Father Time on his perch",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lord%27s_Cricket_Ground,_Old_Father_Time_-_geograph.org.uk_-_3933414.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The Grace Gates",
+   "at": [
+    -0.17317,
+    51.52823
+   ],
+   "feature": null,
+   "text": "The iron gates on St John's Wood Road were put up in 1923 in memory of W. G. Grace. The Tavern, pulled down in 1968, was rebuilt beside them.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:W.G._Grace_Gates_(geograph_2791023).jpg",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lords-london-4.jpg",
+    "caption": "The Grace Gates",
+    "author": "Colin Smith",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:W.G._Grace_Gates_(geograph_2791023).jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "pavilion",
+   "name": "The Pavilion",
+   "at": [
+    -0.17384,
+    51.52898
+   ],
+   "feature": "f8",
+   "text": "Thomas Verity's Pavilion of brick and terracotta was built in 1889 and 1890. Albert Trott hit a ball right over it in 1899, for MCC against the Australians, and nobody has done it since.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Lord's",
+    "https://en.wikipedia.org/wiki/Lord's_Pavilion"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lords-london-5.jpg",
+    "caption": "The Pavilion in April 2012",
+    "author": "Mark Percy",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lord%27s_pavilion_-_geograph.org.uk_-_3412579.jpg"
+   }
+  },
+  {
+   "n": 6,
+   "kind": "trees",
+   "name": "The Coronation Garden",
+   "at": [
+    -0.1744,
+    51.52925
+   ],
+   "feature": null,
+   "text": "A small shady garden behind the Warner Stand, made in 1952 for the new Queen's coronation. One of the ground's old iron rollers, a model of the 1880s that worked here until 1945, is kept under the trees.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Lord%27s,_lunch_in_the_Coronation_Garden_-_geograph.org.uk_-_5913443.jpg",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lords-london-6.jpg",
+    "caption": "Lunch in the Coronation Garden in September 2018, with the old roller behind",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lord%27s,_lunch_in_the_Coronation_Garden_-_geograph.org.uk_-_5913443.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "slope",
+   "text": "The field drops by about eight feet from its northern side to its southern side, across the line of the pitch. Seam bowlers gain from it at the Pavilion End and swing bowlers at the Nursery End.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lord's_slope",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ]
+  }
+ ]
+}

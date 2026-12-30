@@ -1,0 +1,141 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "stand",
+   "name": "The Kop",
+   "at": [
+    -1.46965,
+    53.3704
+   ],
+   "feature": "f3",
+   "text": "This football end is built into a hillside and has had a roof since 1935. The roof was damaged by German bombs in the raids on Sheffield in 1940.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bramall-lane-sheffield-1.jpg",
+    "caption": "The Kop in April 2011",
+    "author": "SUFCboy",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BramallLaneKop.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The South Stand",
+   "at": [
+    -1.47058,
+    53.3698
+   ],
+   "feature": "f1",
+   "text": "The stand that ended the cricket. It opened in August 1975 across the old cricket square, and closed in the football pitch on its fourth side for the first time.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bramall-lane-sheffield-2.jpg",
+    "caption": "The South Stand in August 2003",
+    "author": "Mark Hawksworth",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:South.stand.at.bramall.lane1.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The old cricket field",
+   "at": [
+    -1.47037,
+    53.36933
+   ],
+   "feature": "f6",
+   "text": "Cars are parked where the outfield was. Yorkshire played 391 first-class matches at Bramall Lane, the last of them against Lancashire in August 1973.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bramall-lane-sheffield-3.jpg",
+    "caption": "Cricket at Bramall Lane in 1965",
+    "author": "Gerald England",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bramall_Lane_-_geograph.org.uk_-_993721.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "pavilion",
+   "name": "The cricket pavilion",
+   "at": [
+    -1.4706,
+    53.3691
+   ],
+   "feature": null,
+   "text": "A pavilion of 1900 stood at the end away from the football. It outlived the cricket by eight years and was pulled down in 1981.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "Portland Works",
+   "at": [
+    -1.4741,
+    53.36996
+   ],
+   "feature": null,
+   "text": "A cutlery works of 1877 with a tall chimney, where stainless steel knives were first made in 1914. Smoke from works like it could bring bad light on a sunny day.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Portland_Works",
+    "https://hiddensheffield.substack.com/p/the-strange-death-of-cricket-in-sheffield-34b"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bramall-lane-sheffield-5.jpg",
+    "caption": "Portland Works",
+    "author": "Dave Bevis",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sheffield_-_Portland_Works_-_geograph.org.uk_-_2993376.jpg"
+   }
+  },
+  {
+   "n": 6,
+   "kind": "church",
+   "name": "St Mary's Church",
+   "at": [
+    -1.471659,
+    53.372434
+   ],
+   "feature": "f7",
+   "text": "A church of 1830, with a tower 140 feet high. A bomb hit it in the Second World War, and when it was repaired part of the nave became a community centre.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Mary's_Church,_Bramall_Lane",
+    "Esri World Topo Map: 'St Mary's Church'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

@@ -1,11 +1,14 @@
 {
  "melbourne-cricket-ground-melbourne": {
-  "text": "Parkland and old trees surround the great grey ring of the MCG, a short walk from the middle of Melbourne. The railway runs along its southern edge, and the Yarra River is just beyond that. The walk through Yarra Park, with the floodlights rising ahead over the trees, is part of the day.",
+  "text": "The MCG stands among the old trees of Yarra Park, a short walk from the middle of Melbourne, with the railway along its southern edge and the Yarra River just beyond. James Lillywhite's side played Victoria here on Boxing Day in 1876, and came back in March for the first of all Test matches. The atlas has 106 tours with a game on this ground, out of 125 to Australia. The walk through the park, with the light towers rising ahead over the trees, is part of the day.",
   "sources": [
    "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Yarra_Park",
+   "Esri World Topo Map: 'Yarra Park'",
+   "Esri World Topo Map: 'Yarra'",
+   "Esri World Topo Map: 'Brunton Ave'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "the-oval-london": {
@@ -36,12 +39,15 @@
   ]
  },
  "lords-london": {
-  "text": "Lord's is a sloping field among the mansion blocks and leafy streets of St John's Wood, with the red-brick Pavilion at one end. Regent's Park is just to the east. On big match days people picnic in the Coronation Garden, in the shade of a weeping ash.",
+  "text": "Lord's is a sloping field among the streets of St John's Wood, with Thomas Verity's Pavilion of 1890 at one end and the Nursery Ground beyond the other. Regent's Park is just to the east. The Australians came to play Middlesex in July 1882 and a first Test followed two years later, and touring sides have now played more matches here than at any other ground in the atlas. On big days people picnic in the Coronation Garden, in the shade of a weeping ash.",
   "sources": [
    "https://en.wikipedia.org/wiki/Lord's",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Lord's_Pavilion",
+   "https://en.wikipedia.org/wiki/Lord's_slope",
+   "Esri World Topo Map: 'St Johns Wood'",
+   "Esri World Topo Map: 'Regent's Park'",
+   "Esri World Topo Map: 'St John's Wood Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "adelaide-oval-adelaide": {
@@ -75,11 +81,14 @@
   ]
  },
  "old-wanderers-johannesburg": {
-  "text": "A long gabled pavilion looked out over bare red earth here when Johannesburg was only a few years old. There was hardly a blade of grass, and players wrote of sore feet and dust. Trains now stand where the pitch was, and one big hit is said to have reached Cape Town in a railway carriage.",
+  "text": "This was a field of bare red earth between Joubert Park and the railway, laid out when Johannesburg was only a few years old. R. G. Warton's side came in January 1889, and 22 Tests were played here from March 1896 to February 1939 in a dust that dried the players' throats. The railway took the land in 1946, and the lines of Park Station cover it now. One big hit went all the way to Cape Town by train, or so the story goes.",
   "sources": [
    "https://en.wikipedia.org/wiki/Old_Wanderers",
-   "map",
-   "photo"
+   "https://en.wikipedia.org/wiki/Joubert_Park",
+   "https://en.wikipedia.org/wiki/Johannesburg_Park_station",
+   "Esri World Topo Map: 'Joubert Park'",
+   "Esri World Topo Map: 'Johannesburg Park Station'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "trent-bridge-nottingham": {
@@ -110,13 +119,17 @@
   ]
  },
  "bramall-lane-sheffield": {
-  "text": "This was a treeless city ground, close to the River Sheaf and its light steel works, where smoky air sometimes held up the cricket. In a photograph of 1902 the terraces are packed with caps and straw hats. The last match was in 1973, and a football stadium fills the site now.",
+  "text": "This was a treeless city ground between Bramall Lane and Shoreham Street, among the works of Sheffield, where smoky air sometimes held up the cricket. The Australians came in June 1882, and won the ground's only Test here in July 1902; in a photograph of that match the terraces are packed with caps and straw hats. Yorkshire played for the last time in August 1973. The South Stand of Sheffield United's football ground was built across the square, and of the old neighbours St Mary's Church, consecrated in 1830, is still just up the road.",
   "sources": [
    "https://www.espncricinfo.com/story/a-farewell-to-a-cricket-ground-140272",
+   "https://hiddensheffield.substack.com/p/the-strange-death-of-cricket-in-sheffield-34b",
    "https://en.wikipedia.org/wiki/Bramall_Lane",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/St_Mary's_Church,_Bramall_Lane",
+   "https://www.cricinfo.com/cricket-grounds/bramall-lane-sheffield-57296/photos",
+   "Esri World Topo Map: 'Bramall Lane'",
+   "Esri World Topo Map: 'Shoreham Street'",
+   "Esri World Topo Map: 'St Mary's Church'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "lords-no-1-ground-durban": {
@@ -232,13 +245,17 @@
   ]
  },
  "eden-gardens-kolkata": {
-  "text": "Eden Gardens took its name from a real garden, laid out beside the Hooghly in the 1840s, and trees and lawns still grow on its western side. The wide brown river is less than half a mile away. The open grass of the Maidan starts at the gate, and is much the best way in.",
+  "text": "Eden Gardens is said to take its name from the public garden beside the Hooghly, called after the Eden sisters in 1841, and its trees and ponds still lie along the western side of the stadium. The High Court is just to the north. MCC began three games here in the last days of 1933, and the ground's first Test began on 5 January 1934. To the south the open grass of the Maidan runs down past Fort William, and the walk in across it is much the best way to arrive.",
   "sources": [
    "https://en.wikipedia.org/wiki/Eden_Gardens",
    "https://en.wikipedia.org/wiki/Maidan_(Kolkata)",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Calcutta_High_Court",
+   "Esri World Topo Map: 'Eden Garden'",
+   "Esri World Topo Map: 'High Court'",
+   "Esri World Topo Map: 'Fort William'",
+   "Esri World Topo Map: 'Maidan'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "m-a-chidambaram-stadium-chennai": {
@@ -409,13 +426,18 @@
   ]
  },
  "waca-ground-perth": {
-  "text": "The WACA stands on former swamp land at the eastern end of Perth, with the Swan River bending round it a few hundred yards away. Queens Gardens is across the road, green and full of trees. The afternoon sea breeze, the Fremantle Doctor, is welcomed by everyone but the batsmen.",
+  "text": "The WACA was laid out on old swamp land at the eastern end of Perth, with the Swan River bending round it a few hundred yards away. Queens Gardens is across the road, green and full of trees, and the trotting track of Gloucester Park is next door. MCC first played here in October 1907, and eleven of England's tours of Australia have begun on this field, though Perth had no Test until December 1970. The afternoon sea breeze, the Fremantle Doctor, is welcomed by everyone but the batsmen.",
   "sources": [
    "https://en.wikipedia.org/wiki/WACA_Ground",
-   "https://en.wikipedia.org/wiki/Perth",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Queens_Gardens,_Perth",
+   "https://en.wikipedia.org/wiki/Gloucester_Park,_Perth",
+   "https://en.wikipedia.org/wiki/Fremantle_Doctor",
+   "Esri World Topo Map: 'WACA Ground'",
+   "Esri World Topo Map: 'Queens Gardens'",
+   "Esri World Topo Map: 'Gloucester Park Raceway'",
+   "Esri World Topo Map: 'East Perth'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "niaz-stadium-hyderabad": {
@@ -1374,13 +1396,18 @@
   ]
  },
  "arundel-castle-arundel": {
-  "text": "Tall trees close in a ring round this field in the castle park, with the chalk of the South Downs rising behind. Arundel Castle and the cathedral are a few minutes' walk to the south, above the River Arun. White marquees go up beside the grass, and nobody hurries to leave.",
+  "text": "Tall trees close in a ring round this field in the park of Arundel Castle, with the chalk of the South Downs rising behind. The 15th Duke of Norfolk had it laid out in 1895, and the castle, the cathedral he had built and the River Arun are a few minutes' walk to the south. The Australians came in April 1956 to play the Duke of Norfolk's XI, and 23 tours of England have opened here, most of them in April or May, when a warm coat is useful and nobody hurries to leave.",
   "sources": [
    "https://en.wikipedia.org/wiki/Arundel_Castle_Cricket_Ground",
    "https://en.wikipedia.org/wiki/Arundel",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Arundel_Cathedral",
+   "https://www.pitchcare.com/blogs/news/cricket-s-finest-dukedom",
+   "Esri World Topo Map: 'Castle Park'",
+   "Esri World Topo Map: 'River Arun'",
+   "OpenStreetMap: 'Arundel Castle'",
+   "OpenStreetMap: 'South Downs National Park'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "ashbrooke-sunderland": {
@@ -1445,11 +1472,14 @@
   ]
  },
  "back-creek-ground-bendigo": {
-  "text": "There were tree stumps here when the Bendigo club asked for six acres in 1861, in the years of the gold rush. The stumps came out, a two-rail fence went up, and a handsome pavilion followed. It is a bright green oval among bungalows today, with gum trees down one side and the same club still at home.",
+  "text": "There were tree stumps here when the Bendigo club asked for six acres in 1861, in the years of the gold rush. The stumps came out, a two-rail fence went up, and a pavilion followed in 1864. James Lillywhite's side began a game here on 20 March 1877, the day after the very first Test ended in Melbourne, and six more games against English teams had been started by the last day of 1887. It is the Harry Trott Oval now, in Kennington Oval Reserve, with gum trees down one side and the same club still at home.",
   "sources": [
    "https://www.bendigounited.com.au/history",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Kennington Oval Reserve'",
+   "Esri World Topo Map: 'Back Creek'",
+   "OpenStreetMap: 'Harry Trott Oval'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "bairnsdale-city-oval": {
@@ -1686,11 +1716,15 @@
   ]
  },
  "boland-park-paarl": {
-  "text": "The Drakenstein mountains stand along one side of the ground, grey-blue above the trees, and the vineyards of the Cape Winelands spread through the valley around it. Summers here are long, dry and hot. On the grass banks the cricket is watched with one eye on the peaks.",
+  "text": "The Du Toitskloof Mountains fill the sky beyond the trees, grey-blue in the heat, and the vineyards of the Cape Winelands spread through the valley around it. Past the town, across the Berg River, is the bare granite of Paarl Rock. MCC began their tour of 1956-57 here, and England spent four days on this field in December 1995, between the second Test and the third. Summers are long, dry and hot, and on the grass banks the cricket is watched with one eye on the peaks.",
   "sources": [
    "https://en.wikipedia.org/wiki/Paarl",
-   "map",
-   "photo"
+   "https://en.wikipedia.org/wiki/Du_Toits_Peak",
+   "https://en.wikipedia.org/wiki/Berg_River",
+   "https://commons.wikimedia.org/wiki/File:Boland_Park_Cricket_Ground.jpg",
+   "OpenStreetMap: 'Paarl Rock'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "boland-park-worcester": {
@@ -2056,11 +2090,16 @@
   ]
  },
  "city-oval-pietermaritzburg": {
-  "text": "The Msunduzi River bends round two sides of this ground, in the woods and gardens of Alexandra Park. A tree grows inside the boundary. Anybody who makes a hundred or takes five wickets in an innings may plant another, so a good player can come back years later and sit in his own shade.",
+  "text": "The Msunduzi River bends round two sides of this ground, in the woods and gardens of Alexandra Park. R. G. Warton's side, the first from England to tour South Africa, played twice here in February 1889, and MCC and England teams kept coming until December 2015. The Jubilee Pavilion follows the one at Queen's Park in Chesterfield, and a tree grows inside the boundary. Anybody who makes a hundred or takes five wickets in an innings may plant another, so a good player can come back years later and sit in his own shade.",
   "sources": [
    "https://en.wikipedia.org/wiki/City_Oval",
-   "map",
-   "aerial"
+   "https://m.tonight.co.za/ios/behindthenews/then-and-now-alexandra-park-pietermaritzburg-a4bdbab9-3715-4e54-9458-0247756e44b8",
+   "https://en.wikipedia.org/wiki/Msunduzi_River",
+   "https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1888%E2%80%9389",
+   "Esri World Topo Map: 'Alexandra Park'",
+   "Esri World Topo Map: 'Msunduze'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "civil-service-ground-chiswick": {
@@ -2553,13 +2592,15 @@
   ]
  },
  "eastern-oval-ballarat": {
-  "text": "Steep grass banks and very large old trees surround this oval, with a timber grandstand in red and gold on one side. The middle of Ballarat, a city that grew out of the gold rush, is a few streets away beyond the railway. The banks are made for lying back between overs.",
+  "text": "Steep grass banks and very large old trees surround the Eastern Oval, with a timber grandstand of 1904 on one side. The middle of Ballarat, a city that grew out of the gold rush, is a few streets away beyond the railway and Ballarat Station. James Lillywhite's side played here on New Year's Day in 1877, and touring sides kept coming, 24 games in all, until England met Victoria in December 1990. The banks are made for lying back between overs.",
   "sources": [
    "https://en.wikipedia.org/wiki/Eastern_Oval",
-   "https://en.wikipedia.org/wiki/Ballarat",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Ballarat_railway_station",
+   "https://www.ballarat.vic.gov.au/news/eastern-oval-grandstand-undergo-repair-works",
+   "Esri World Topo Map: 'Eastern Oval'",
+   "Esri World Topo Map: 'Ballarat Station'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "eclectics-cricket-club-ground-kimberley": {
@@ -3168,12 +3209,14 @@
   ]
  },
  "jarrett-park-montego-bay": {
-  "text": "A steep, densely wooded hillside rises on the eastern edge of this ground, above the crowded roofs of Montego Bay. The sea is about half a mile off, with the old railway station on the way. Tourists come to the town for the beaches, but the shade of those trees has always been free.",
+  "text": "A steep, densely wooded hillside rises on the eastern edge of this ground, beyond Cottage Road, with the roofs of Montego Bay below it. The sea is about half a mile off, and Montego Bay railway station, shut since 1992, is on the way. MCC ended their tour of 1948 here with a game against St James, and the Indians were the last touring side to call, in May 2006. Visitors come to the town for the beaches, but the shade of those trees has always been free.",
   "sources": [
    "https://en.wikipedia.org/wiki/Jarrett_Park",
-   "https://en.wikipedia.org/wiki/Montego_Bay",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Montego_Bay_railway_station",
+   "Esri World Topo Map: 'Cottage Road'",
+   "Esri World Topo Map: 'Montego Bay'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "jawaharlal-nehru-stadium-kochi": {
@@ -3972,12 +4015,14 @@
   ]
  },
  "north-marine-road-ground-scarborough": {
-  "text": "Tall terraced houses stand round this ground with their backs to the cricket, and the North Sea is only a few hundred yards down the hill. People sit on long wooden benches in front of the red-brick pavilion. The festival at the end of the season is a holiday in itself, coats included.",
+  "text": "The houses of North Marine Road stand along one side of this ground, and the North Sea is only a few hundred yards down the hill. People sit on long wooden benches in front of the pavilion of 1895. The Australians first came in August 1880, when they met eighteen men of Scarborough, and 28 tours of England have played their last game here, most of them at the festival at the end of the summer. The festival is a holiday in itself, coats included.",
   "sources": [
    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Scarborough_Festival",
+   "https://commons.wikimedia.org/wiki/File:Scarborough,_sunlit_cricket_crowd_-_geograph.org.uk_-_3500681.jpg",
+   "Esri World Topo Map: 'North Marine Road'",
+   "Esri World Topo Map: 'Trafalgar Square'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "north-road-sporting-complex-albany": {
@@ -4136,11 +4181,15 @@
   ]
  },
  "palam-a-stadium-delhi": {
-  "text": "Planes come in low just to the south of this ground, on their way down to the runway of Delhi's main airport, which begins across the road. Two green ovals lie side by side here among thick trees, inside the Air Force station at Palam, and the pin is on the western one. The South Africans played here in September 2015.",
+  "text": "Planes come in low just to the south of this ground, on their way down to Indira Gandhi International Airport, which begins just across Dwarka Road. Two green fields lie side by side here among thick trees inside the Air Force station, Palam A to the west and Palam B to the east, and the Services side has played at Palam since 1958. One touring side has come. The South Africans lost to India A here on 29 September 2015, at the start of their tour, with the airliners for company.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Palam_A_Ground",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Palam_A_Stadium",
+   "https://en.wikipedia.org/wiki/Palam_B_Ground",
+   "https://www.espncricinfo.com/story/searching-for-civilians-in-palam-622515",
+   "Esri World Topo Map: 'Palam AFS Sports Complex'",
+   "Esri World Topo Map: 'Dwarka Road'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "pam-brink-stadium-springs": {
@@ -4396,13 +4445,14 @@
   ]
  },
  "pukekura-park-new-plymouth": {
-  "text": "Steep terraces are cut into the banks on three sides of this small field, with dark trees thick above them. Errol Holmes, who brought an MCC side here in January 1936, wrote of hydrangeas in the park almost as big as houses. Away to the south he saw Mount Egmont, now called Taranaki, \"snow-capped, serene and splendidly aloof\".",
+  "text": "Steep terraces are cut into the banks on three sides of this small field, with the dark trees of Pukekura Park thick above them. MCC played Taranaki here in February 1930, and nineteen more touring sides had followed by the time England came in January 1997. Errol Holmes, who brought an MCC side in January 1936, wrote of hydrangeas in the park almost as big as houses. Away to the south he saw Mount Egmont, now called Taranaki, \"snow-capped, serene and splendidly aloof\".",
   "sources": [
    "https://en.wikipedia.org/wiki/Pukekura_Park",
    "https://en.wikipedia.org/wiki/Mount_Taranaki",
-   "map",
-   "aerial",
-   "photo"
+   "https://terangiaoaonunui.pukeariki.com/all-stories/taranaki-stories/pukekura-park-timeline",
+   "https://commons.wikimedia.org/wiki/File:NZ_NP_Pukekura_Park_Sports_Ground.jpg",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "punjab-university-ground-lahore": {
@@ -5097,12 +5147,15 @@
   ]
  },
  "st-lawrence-ground-canterbury": {
-  "text": "A white-painted pavilion with a tiled roof and a little clock turret looks across this ground, on the Old Dover Road out of Canterbury. The cathedral is under a mile away. For many years a lime tree grew inside the boundary, and fielders simply had to run round it.",
+  "text": "The St Lawrence Ground lies beside the Old Dover Road on the way out of Canterbury, with the cathedral under a mile away. It opened in 1847 and has been the home of Canterbury Week ever since. The Chiesman Pavilion of 1900 and the Frank Woolley Stand of 1927 are side by side, looking across a field that the Australians first saw in August 1882; touring sides have played 99 matches against county and other home teams on it. For many years a lime tree grew inside the boundary, and fielders simply had to run round it.",
   "sources": [
    "https://en.wikipedia.org/wiki/St_Lawrence_Ground",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Canterbury_Cricket_Week",
+   "https://en.wikipedia.org/wiki/St_Lawrence_Lime",
+   "https://en.wikipedia.org/wiki/Canterbury_Cathedral",
+   "Esri World Topo Map: 'Old Dover Road'",
+   "Esri World Topo Map: 'Canterbury'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "st-peters-college-adelaide": {

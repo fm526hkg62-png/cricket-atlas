@@ -1,0 +1,67 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The hillside",
+   "at": [
+    -77.91465,
+    18.46995
+   ],
+   "feature": null,
+   "text": "A green hillside begins just across the road. The street that goes up round it is Mount Salem Road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Mount Salem Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "jarrett-park-montego-bay-1.jpg",
+    "caption": "Montego Bay from a hill above the town, early in the 20th century",
+    "author": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Montego_Bay,_Jamaica_(early_20th_cent.).jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Cottage Road",
+   "at": [
+    -77.914689,
+    18.468072
+   ],
+   "feature": "f8",
+   "text": "The land by the field once held a golf course, and the parish council bought it in 1957 for £6,500. The golfers had a clubhouse here, and Cottage Road is named after it.",
+   "basis": "map",
+   "sources": [
+    "aerial",
+    "https://www.jamaicaobserver.com/2018/10/27/mobays-mayor-willie-vernon-purchased-jarrett-park/",
+    "https://en.wikipedia.org/wiki/Jarrett_Park",
+    "Esri World Topo Map: 'Cottage Road'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "railway",
+   "name": "Montego Bay railway station",
+   "at": [
+    -77.922029,
+    18.468583
+   ],
+   "feature": null,
+   "text": "Trains from Kingston, 113 miles away, ended their run at a two-storey wooden station here. It opened in 1894, and the last passenger train ran in 1992.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Montego_Bay_railway_station"
+   ],
+   "gone": true,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

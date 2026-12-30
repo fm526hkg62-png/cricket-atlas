@@ -3,7 +3,6 @@
 import { LEVELS, aerialSource } from './imagery.js';
 import { bearing, plane, reach, step } from './geo.js';
 import { drawShade, throwers } from './shade.js';
-import { TERRAIN, TERRAIN_CREDIT, DEEPEST, contours } from './relief.js';
 
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
 const CHALK = '#f4efe2', DARK = '#07120e', GOLD = '#f0c869', LONG = 20.12, WIDE = 3.05, CREASE = 1.22, WIDE_VIEW = 220;
@@ -217,12 +216,14 @@ export function ghost(other) {
 
 /* ---------- Relief ---------- */
 
-const dem = () => ({ type: 'raster-dem', tiles: [TERRAIN], tileSize: 256, maxzoom: DEEPEST, encoding: 'terrarium', attribution: TERRAIN_CREDIT });
+const hills = () => import('./relief.js'); // comes with the first press
 
 // trust: 'fine' where the heights are a laser survey; 'soft' for shading only, where they are filled in between the lines of a map; 'coarse' for a few broad lines only.
 export async function relief(on, trust) {
   if (!now || now.relief === on) return now?.lines ?? {};
   const mine = now; now.relief = on;
+  const { dem, contours } = on ? await hills() : {};
+  if (now !== mine || mine.relief !== on) return {};
   if (on && trust !== 'coarse' && !map.getSource('sv-dem')) {
     map.addSource('sv-dem', dem());
     map.addLayer({ id: 'sv-hill', type: 'hillshade', source: 'sv-dem', layout: { visibility: 'none' }, paint: { 'hillshade-exaggeration': 0.55, 'hillshade-shadow-color': '#04100c', 'hillshade-highlight-color': '#fff3d0', 'hillshade-accent-color': '#04100c' } }, 'sv-shade');
@@ -240,9 +241,11 @@ export async function relief(on, trust) {
 }
 
 // flat: leans the picture and leaves the ground level, where the heights are too coarse to build hills from.
-export function tilt(on, flat) {
+export async function tilt(on, flat) {
   if (!now || now.tilt === on) return;
-  now.tilt = on;
+  const mine = now; now.tilt = on;
+  const { dem } = on && !flat ? await hills() : {};
+  if (now !== mine || mine.tilt !== on) return;
   blunt(); sharpen(deep, on);
   if (on) {
     if (!flat) { if (!map.getSource('sv-dem3d')) map.addSource('sv-dem3d', dem()); map.setTerrain({ source: 'sv-dem3d', exaggeration: 1 }); }

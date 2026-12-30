@@ -1,0 +1,135 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The High Court",
+   "at": [
+    88.34357,
+    22.56827
+   ],
+   "feature": null,
+   "text": "Red brick, rows of Gothic arches and a tall central tower, loosely modelled on the medieval Cloth Hall at Ypres in Belgium. The tower shows over the top of the stands.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Calcutta_High_Court.jpg",
+    "https://en.wikipedia.org/wiki/Calcutta_High_Court",
+    "https://www.espncricinfo.com/story/unimposing-eden-146186",
+    "Esri World Topo Map: 'High Court'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eden-gardens-kolkata-1.jpg",
+    "caption": "The High Court in November 2007",
+    "author": "Avrajyoti Mitra",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Calcutta_High_Court.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Maidan",
+   "at": [
+    88.344,
+    22.5628
+   ],
+   "feature": null,
+   "text": "Club grounds and well-worn pitches fill this end of the Maidan, the great green space of the city. The Calcutta Cricket Club was founded on it in 1792.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Maidan_(Kolkata)",
+    "Esri World Topo Map: 'Maidan'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eden-gardens-kolkata-2.jpg",
+    "caption": "Cricket on the Maidan in July 2017",
+    "author": "Discovery Kolkata",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cricket_at_maidan.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Mohun Bagan's ground",
+   "at": [
+    88.3424,
+    22.562
+   ],
+   "feature": null,
+   "text": "A football ground just across the road, home to a club that has played on the Maidan since 1900. It has stands on three sides, and the fourth is an old rampart.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Mohun_Bagan_Ground"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eden-gardens-kolkata-3.jpg",
+    "caption": "Mohun Bagan's ground in September 2018",
+    "author": "Pinakpani",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mohun_Bagan_Ground_and_gallery_01.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "The garden and its ponds",
+   "at": [
+    88.341367,
+    22.564745
+   ],
+   "feature": "f5",
+   "text": "A long green pond in the old public garden that gave the ground its name. The garden is most often said to have been called after Emily and Fanny Eden, whose brother governed India from 1836.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Eden_Gardens",
+    "Esri World Topo Map: 'Eden Garden'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eden-gardens-kolkata-4.jpg",
+    "caption": "The Burmese pagoda in the gardens, photographed by Francis Frith's firm",
+    "author": "Francis Frith",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eden_Gardens_Pagoda,_Calcutta_by_Francis_Frith.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "water",
+   "name": "The Hooghly",
+   "at": [
+    88.340169,
+    22.567513
+   ],
+   "feature": "f6",
+   "text": "A broad brown arm of the Ganges, open to the tide. On some tides a steep wave called a bore, often more than seven feet high, runs up from the sea and on past the city.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Hooghly_River"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eden-gardens-kolkata-5.jpg",
+    "caption": "The landing stage of the ferries at Chandpal Ghat in April 2022",
+    "author": "Pinakpani",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chandpal_Ferry_Ghat_in_Kolkata_01.jpg"
+   }
+  }
+ ],
+ "notes": []
+}
