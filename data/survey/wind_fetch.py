@@ -17,10 +17,11 @@ def tourgrounds():
     return o
 def weight(a,b): return max(1,((D(b)-D(a)).days+1)/14)
 def plan():
-    P=[]                                    # (name, ground, from, to)
-    P.append(('waca-ground-perth','2020-01-01','2024-12-31','clim'))
-    # every ground for itself: since 2017 the answers come on a grid of some 9 km, finer than a quarter of a degree
-    for g in PILOT[1:]+tourgrounds(): P.append((g,'2020-01-01','2024-12-31','clim'))
+    # climate first: the 1995-96 tour, the surveyed grounds, the other tours. Every ground for itself: since 2017 the
+    # answers come on a grid of some 9 km, finer than a quarter of a degree
+    first=sorted({x[2] for x in games if x[1]==TOURS[0]}); P=[]
+    for g in ['waca-ground-perth']+first+PILOT+tourgrounds():
+        if (g,'2020-01-01','2024-12-31','clim') not in P: P.append((g,'2020-01-01','2024-12-31','clim'))
     P+= [(g,'2015-01-01','2019-12-31','clim') for g in ('waca-ground-perth','arundel-castle-arundel')]
     for g in PILOT:                         # match days, spells of 14 days at most
         ds=sorted({(D(a)+dt.timedelta(i)).isoformat() for _,_,h,a,b in games if h==g and b>='1940-01-01' for i in range((D(b)-D(a)).days+1)})
@@ -40,16 +41,17 @@ if __name__=='__main__':
     if sys.argv[1]=='plan':
         for p in todo[:45]: print(p)
         sys.exit()
-    cap=float(sys.argv[2]); used=0; bad=0
+    cap=float(sys.argv[2]); used=0; bad=0; hour=[]
     for p in todo:
         q=weight(p[1],p[2])
         if used+q>cap: print('cap reached',round(used)); break
+        while sum(x for t,x in hour if t>time.time()-3600)+q>3900: time.sleep(20)          # 4,000 an hour at most
         la,lo=G[p[0]]
         u=f'https://archive-api.open-meteo.com/v1/archive?latitude={la}&longitude={lo}&start_date={p[1]}&end_date={p[2]}&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,dew_point_2m&timezone=auto'
         while True:
             try:
                 r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'ResearchFetcher/1.0'}),timeout=120))
-                json.dump(r,open(fn(p),'w')); used+=q; bad=0; break
+                json.dump(r,open(fn(p),'w')); used+=q; bad=0; hour.append((time.time(),q)); break
             except urllib.error.HTTPError as e:
                 m=e.read()[:200]; print(time.strftime('%T'),e.code,m,p,flush=True); bad+=1
                 if b'aily' in m: sys.exit(f'daily limit; used {used:.0f}')

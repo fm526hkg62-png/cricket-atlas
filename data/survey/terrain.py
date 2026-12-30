@@ -9,10 +9,9 @@ from shapely.geometry import Point, Polygon
 from geo import CACHE, ROOT, SURVEYS, load, tile, to_ll, to_m, bearing
 Z = 15; D = os.path.join(CACHE, 'terrain'); os.makedirs(D, exist_ok=True); MEM = {}
 # Slope is written as measured only in these countries, where the source is a fine survey
-MEASURED = {'England': .1, 'New Zealand': .5}
+MEASURED = {'England': .1}
 # ... and only where the shaded picture (terrain.py shade) shows things finer than 30 m that the aerial picture shows too:
 # the path and the castle mound at Arundel, the canal at Lord's, the streets at Scarborough, the roads at Canterbury.
-# Pukekura Park does not pass: the picture is smooth, and neither its terraces nor its level field can be seen in it.
 FINE = {'arundel-castle-arundel', 'lords-london', 'north-marine-road-ground-scarborough', 'st-lawrence-ground-canterbury', 'bramall-lane-sheffield'}
 
 def get(x, y):
@@ -58,6 +57,7 @@ def survey(i, land):
     s = load(i); c = s['centre']; k, rough = fit(s); fall = math.hypot(k[0], k[1]); to = bearing(-k[0], -k[1])
     s['height'] = round(float(height(*c)), 1); s['slope'] = None
     if s['field'] == 'lost': s['slope_note'] = 'The field is built over, so its slope can no longer be measured.'
+    elif land == 'New Zealand': s['slope_note'] = 'The open height survey here is drawn from map contours and cannot show a slope within the field.'
     elif land not in MEASURED or rough > .25 or i not in FINE: s['slope_note'] = 'The terrain survey here is too coarse to show a slope within the field.'
     else:
         q = MEASURED[land]; rnd = lambda v: round(round(abs(v) / q) * q, 1); ring = s['boundary']['ring']

@@ -3,7 +3,7 @@ The wind of the surveyed grounds goes into their survey files, and the wind of m
 Raw answers: ATLAS_WEATHER, one file a request, named <ground>_<from>_<to>.json. usage: air.py [years, default 2020-2024]
 
 Open-Meteo gives a whole answer at one fixed offset from Greenwich, so a summer hour in England is an hour out as it comes.
-Every hour is put to the clock at the ground here, by today's summer-time rules for all years, as the plan has it."""
+Every hour is put here to the clock at the ground on the day itself, as the time zone database has it."""
 import collections, csv, datetime as dt, glob, json, math, os, sys
 from zoneinfo import ZoneInfo
 import numpy as np
@@ -11,21 +11,16 @@ from timezonefinder import TimezoneFinder
 from geo import ROOT, SURVEYS, load
 from terrain import height
 RAW = os.environ.get('ATLAS_WEATHER', '/home/user/w/wx'); DATA = os.path.join(ROOT, 'site/data'); HOURS = range(9, 20)
+# where today's land is not the land of the game: no height, and the reason
+NO_HEIGHT = {'town-yallourn': 'The town and its oval were dug away for an open coal mine, so the height of the ground is not known.',
+             'sturge-park-plymouth-montserrat': 'The volcano buried the ground in 1997, so its height in the days of play is not known.'}
 rd = lambda f: list(csv.DictReader(open(os.path.join(DATA, f), newline='', encoding='utf-8')))
 
-def offset(day, zone, memo={}):
-    """seconds the clock is ahead of Greenwich at noon that day, by today's rules: asked of a year with the same calendar, 2025 or later"""
-    y = day.year
-    while y < 2025: y += 28
-    k = (zone, y, day.month, day.day)
-    if k not in memo: memo[k] = dt.datetime(y, day.month, day.day, 12, tzinfo=ZoneInfo(zone)).utcoffset().total_seconds()
-    return memo[k]
-
 def hours(raw, zone):
-    """{(local day, local hour): (speed, direction, temperature, dew point)}"""
-    h = raw['hourly']; o = {}
+    """{(local day, local hour): (speed, direction, temperature, dew point)}, by the clock of the zone on the day itself"""
+    h = raw['hourly']; o = {}; z = ZoneInfo(zone); gone = dt.timedelta(seconds=raw['utc_offset_seconds'])
     for t, *v in zip(h['time'], h['wind_speed_10m'], h['wind_direction_10m'], h['temperature_2m'], h['dew_point_2m']):
-        a = dt.datetime.fromisoformat(t); a += dt.timedelta(seconds=offset(a.date(), zone) - raw['utc_offset_seconds'])
+        a = (dt.datetime.fromisoformat(t) - gone).replace(tzinfo=dt.timezone.utc).astimezone(z) + dt.timedelta(minutes=15)   # Guyana kept quarter hours
         o[a.date(), a.hour] = v
     return o
 
@@ -59,13 +54,13 @@ def games():
 if __name__ == '__main__':
     years = sys.argv[1] if len(sys.argv) > 1 else '2020-2024'; a, b = years.split('-'); T = TimezoneFinder(); rows = []; W = {}; zones = {}
     for g in rd('grounds.csv'):
-        lon, lat = float(g['lon']), float(g['lat']); z = zones[g['id']] = T.timezone_at(lng=lon, lat=lat); c = ['', ''] + [''] * 35
+        lon, lat = float(g['lon']), float(g['lat']); z = zones[g['id']] = T.timezone_at(lng=lon, lat=lat); n = NO_HEIGHT.get(g['id'], '')
         f = os.path.join(RAW, f"{g['id']}_{a}-01-01_{b}-12-31.json"); y = ''
         if os.path.exists(f): H = hours(json.load(open(f)), z); W[g['id']] = usual_wind(H); y = years; c = climate(H)
         else: c = [''] * 36
-        rows.append([g['id'], round(float(height(lon, lat))), z, y] + c)
+        rows.append([g['id'], '' if n else round(float(height(lon, lat))), z, y] + c + [n])
     w = csv.writer(open(os.path.join(DATA, 'air.csv'), 'w', newline='', encoding='utf-8'), lineterminator='\n')
-    w.writerow(['ground_id', 'height', 'tz', 'years'] + [f'{k}_{m}' for k in ('tmax', 'tmin', 'dew') for m in range(1, 13)]); w.writerows(rows)
+    w.writerow(['ground_id', 'height', 'tz', 'years'] + [f'{k}_{m}' for k in ('tmax', 'tmin', 'dew') for m in range(1, 13)] + ['height_note']); w.writerows(rows)
     os.makedirs(os.path.join(DATA, 'days'), exist_ok=True); G = games(); n = miss = 0
     for x in sorted(os.listdir(SURVEYS)):
         i = x[:-5]; s = load(i); s['wind'] = {'years': years, 'months': W[i]} if i in W else None

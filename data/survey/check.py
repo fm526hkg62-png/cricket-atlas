@@ -39,7 +39,7 @@ for x in sorted(os.listdir(SURVEYS)):
     if os.path.exists(q):
         for r in csv.reader(open(q)): n += 1; no(len(r) == 24, i, 'days', r[:2])
     rows.append([i, s['field'], f"{p['basis']} {p['bearing']} ±{p['within']}" if p else '-', b['basis'] if b else '-', len(s['features']), f"{s['slope']['fall_per_100m']} m to {s['slope']['towards']:.0f}" if s['slope'] else '-', 'wind' if w else '-', max(0, n - 1)])
-A = list(csv.DictReader(open(D + '/air.csv'))); no({a['ground_id'] for a in A} == set(G), 'air.csv grounds'); no(all(a['tz'] and a['height'] for a in A), 'air.csv blanks')
+A = list(csv.DictReader(open(D + '/air.csv'))); no({a['ground_id'] for a in A} == set(G), 'air.csv grounds'); no(all(a['tz'] and bool(a['height']) != bool(a['height_note']) for a in A), 'air.csv blanks')
 for a in A:
     if a['years']: no(all(float(a[f'tmin_{m}']) < float(a[f'tmax_{m}']) and float(a[f'dew_{m}']) < float(a[f'tmax_{m}']) for m in range(1, 13)), a['ground_id'], 'climate')
 for r in rows: print(' | '.join(map(str, r)))
