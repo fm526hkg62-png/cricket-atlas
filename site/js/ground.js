@@ -421,7 +421,7 @@ function shapePanel() {
   } else reading(box, 'Edge', null, [v.field !== 'present' && v.field_note, 'No edge of the field is drawn.'].filter(Boolean).join(' '), '');
   if (v.slope) {
     const d = v.slope, more = d.drop_end_to_end != null ? ` That is ${way(d.drop_end_to_end, 'end to end')} and ${way(d.drop_side_to_side, 'side to side')}.` : '';
-    const how = laser() ? 'Measured by laser from the air' : d.basis === 'measured' ? 'Measured from the terrain survey' : 'On record';
+    const how = laser() || d.basis === 'measured' ? 'Measured by laser from the air' : 'On record';
     reading(box, 'Slope', null, flatField(d) ? `The field is level, to within ${metre(Math.max(0.1, d.drop_across_field))} from one side to the other.` : `The field falls ${metre(d.drop_across_field)} from the ${eight(d.towards + 180)} to the ${eight(d.towards)}.${more}`, linked(how, d.source));
   } else reading(box, 'Slope', null, v.slope_note || 'No slope is on record for this field.', '');
   if (v.height != null) reading(box, 'Height', null, `${Math.round(v.height).toLocaleString('en-GB')} m above the sea.`, spaceborne(s.g.country) ? 'Measured from space' : 'Measured by laser from the air');
@@ -449,8 +449,9 @@ function lie() {
   return row;
 }
 
-function lieSays(box, { every, low, high }) {
+function lieSays(box, { every, level, low, high }) {
   const kept = s.geo.ring ? ' and none is drawn on the field' : '';
+  if (level) { box.textContent = 'The land round this ground is level to within a few metres, so there are no lines to draw. The tilted view is drawn flat.'; return; }
   if (trust() === 'coarse' && !every) { box.textContent = 'The heights here are too coarse to draw, and the tilted view is flat.'; return; }
   box.replaceChildren(trust() === 'coarse' ? `A contour line for every ${every} m of height. The heights here were measured from space and are coarse, so the lines give only the broad lie of the land${kept}, and the tilted view is drawn flat. ` : every ? `A contour line for every ${every} m of height; ${Math.round(low)} to ${Math.round(high)} m in view. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
   if (trust() === 'coarse') return;
