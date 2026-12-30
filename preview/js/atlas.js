@@ -185,9 +185,9 @@ function drawList(list) {
   const byArea = group(list, g => g.team_area);
   const out = document.createDocumentFragment();
   for (const area of [...byArea.keys()].sort((a, b) => a.localeCompare(b))) {
-    const items = byArea.get(area).sort((a, b) => a.name_current.localeCompare(b.name_current));
+    const items = byArea.get(area).sort((a, b) => a.name.localeCompare(b.name));
     const ul = document.createElement('ul');
-    for (const g of items) ul.append(entry(g.name_current, place(g), g.id));
+    for (const g of items) ul.append(entry(g.name, place(g), g.id));
     out.append(heading(area, items.length), ul);
   }
   if (!list.length) out.append(remark(state.query ? 'No ground matches that search.' : 'No ground on record that early yet.'));
@@ -209,7 +209,7 @@ function grid() {
 
 function mark() {
   grid();
-  document.title = [state.current?.name_current ?? state.tour?.name, 'Cricket Atlas'].filter(Boolean).join(' – ');
+  document.title = [state.current?.name ?? state.tour?.name, 'Cricket Atlas'].filter(Boolean).join(' – ');
   for (const b of $('list').querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.id === (state.view !== 'grounds' ? state.tour : state.current ?? state.tour)?.id));
 }
 
@@ -221,7 +221,8 @@ function open(map, g) {
   state.current = g;
   if (touring()) { pause(); hideStop(); }
   note();
-  $('cardName').textContent = g.name_current;
+  const today = document.createElement('span'); today.textContent = `(${g.name_today})`;
+  $('cardName').replaceChildren(...g.name_original ? [`${g.name_original} `, today] : [g.name]);
   $('cardWhere').textContent = [g.town, g.country].join(', ');
   const placed = g.lat !== '', photo = g.photo_file !== '';
   $('fly').hidden = !placed || !hasAerial;
@@ -229,8 +230,8 @@ function open(map, g) {
   if (photo) {
     const img = $('cardPhoto').firstElementChild;
     img.src = `img/photos/${g.photo_file.replace('.jpg', '-small.jpg')}`;
-    img.alt = g.photo_caption || g.name_current;
-    $('cardPhoto').setAttribute('aria-label', `Enlarge the photo of ${g.name_current}`);
+    img.alt = g.photo_caption || g.name;
+    $('cardPhoto').setAttribute('aria-label', `Enlarge the photo of ${g.name}`);
     $('cardCredit').replaceChildren(creditFor(g));
   }
   const aerial = !photo && placed && hasAerial;
@@ -261,7 +262,7 @@ function describe(g) {
 
 // Where the atlas has no photo it may use: a search for pictures of the ground. Names in brackets are left out.
 function picturesUrl(g) {
-  const words = [g.name_current, g.town, g.country, 'cricket'].join(' ').replace(/\s*\(.*?\)/g, '');
+  const words = [g.name_today || g.name_current, g.town, g.country, 'cricket'].join(' ').replace(/\s*\(.*?\)/g, '');
   return `https://www.google.com/search?udm=2&q=${encodeURIComponent(words)}`;
 }
 
@@ -392,7 +393,9 @@ async function main() {
   try { map = startMap(); } catch (e) { console.error(e); fail('This browser cannot draw the 3D Earth. The list of grounds still works.'); }
   try {
     const [grounds, tours, matches, tests, internationals] = await Promise.all(['grounds', 'tours', 'matches', 'tests', 'internationals'].map(name => loadCSV(new URL(`../data/${name}.csv`, import.meta.url))));
-    state.grounds = grounds.map(g => ({ ...g, search: plain([g.name_current, g.names_historic, g.town, g.country, g.team_area].join(' ')) }));
+    // A renamed ground goes by its first name, with today's in brackets.
+    for (const g of grounds) g.name = g.name_original ? `${g.name_original} (${g.name_today})` : g.name_current;
+    state.grounds = grounds.map(g => ({ ...g, search: plain([g.name, g.name_current, g.names_historic, g.town, g.country, g.team_area].join(' ')) }));
     state.tours = tours;
     link(tours, matches, state.grounds, tests, internationals);
     addStats(tours, () => { refresh(); note(); });

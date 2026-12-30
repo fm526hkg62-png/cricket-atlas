@@ -196,7 +196,7 @@ function games(b) {
   const ol = el('ol');
   for (const s of r.stops.filter(s => s.type === b.dataset.type)) {
     const x = s.item, li = el('li'), place = el('span'), t = r.t;
-    place.append(pressable(s.ground.name_current, 'ground', s.ground.id), s.ground.name_current.includes(s.ground.town.split(',')[0]) ? '' : `, ${s.ground.town}`);
+    place.append(pressable(s.ground.name, 'ground', s.ground.id), s.ground.name.includes(s.ground.town.split(',')[0]) ? '' : `, ${s.ground.town}`);
     li.append(el('span', dates(x.start_date, x.end_date), 'when'), el('strong', s.test ? `${testName(t, x)}: ${t.opponent} v ${t.visitor}` : x.team_b ? `${x.team_a} v ${x.team_b}` : x.team_a), place, el('span', x.result || (s.test ? '' : 'The result is not on record')));
     ol.append(li);
   }
