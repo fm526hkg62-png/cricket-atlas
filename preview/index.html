@@ -30,9 +30,17 @@
       <button data-view="tours" aria-pressed="false">Tours</button>
       <button data-view="stats" aria-pressed="false">Stats</button>
     </div>
-    <label class="search"><span id="qLabel">Find a ground, town or country</span>
-      <input id="q" type="search" autocomplete="off" spellcheck="false">
-    </label>
+    <div class="find">
+      <label class="search"><span id="qLabel">Find a ground or town</span>
+        <input id="q" type="search" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="menu" data-for="grounds"><span>Country</span><select id="pick-country"></select></label>
+    </div>
+    <div class="find menus" data-for="tours" hidden>
+      <label class="menu"><span>Year</span><select id="pick-year"></select></label>
+      <label class="menu"><span>Visiting country</span><select id="pick-visitor"></select></label>
+      <label class="menu"><span>Host country</span><select id="pick-host"></select></label>
+    </div>
     <div class="filter" role="group" aria-label="Show">
       <button data-type="all" aria-pressed="true">All</button>
       <button data-type="test" aria-pressed="false"><i class="dot test"></i>Test</button>
