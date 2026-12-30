@@ -28,7 +28,8 @@ export function addFilm(theMap, events) {
   $('stopBody').addEventListener('click', e => { const b = e.target.closest('[data-ground]'); if (b) told.ground(b.dataset.ground); });
   $('stopBody').addEventListener('toggle', e => requestAnimationFrame(() => {
     sheet(); aim(300);
-    if (e.target.open && stacked.matches) $('stopBody').scrollTop = e.target.offsetTop - $('stopBody').offsetTop;
+    if (!e.target.open) return;
+    if (stacked.matches) $('stopBody').scrollTop = e.target.offsetTop - $('stopBody').offsetTop; else e.target.scrollIntoView({ block: 'nearest' });
   }), true);
   scrub($('strip'));
   addEventListener('keydown', keys);
