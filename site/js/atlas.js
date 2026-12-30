@@ -212,6 +212,8 @@ function open(map, g) {
   $('cardCredit').hidden = !photo && !aerial;
   if (aerial) $('cardCredit').innerHTML = `Imagery: ${aerialCredit}`;
   $('cardNote').textContent = [!placed && 'The position of this ground is still being researched.', !photo && (aerial ? 'No free photo found yet, so this is the view from above.' : 'No free photo found yet.'), g.status && g.status + '.', g.note].filter(Boolean).join(' ');
+  $('cardPictures').hidden = photo;
+  $('cardPictures').href = picturesUrl(g);
   // A Test ground shows its photo only; a warm-up ground also lists its games.
   $('cardGames').replaceChildren(...(g.type === 'warmup' ? groundGames(g) : []));
   $('cardBack').hidden = !state.tour;
@@ -221,6 +223,12 @@ function open(map, g) {
   $('cardAerial').replaceChildren(...(aerial ? aerialTiles(+g.lat, +g.lon, 17, $('card').clientWidth, $('cardAerial').clientHeight) : []));
   mark();
   if (placed) move(map, { center: [+g.lon, +g.lat], zoom: Math.max(3.2, Math.min(map.getZoom(), 5)), padding: clear(0.8) });
+}
+
+// Where the atlas has no photo it may use: a search for pictures of the ground. Names in brackets are left out.
+function picturesUrl(g) {
+  const words = [g.name_current, g.town, g.country, 'cricket'].join(' ').replace(/\s*\(.*?\)/g, '');
+  return `https://www.google.com/search?udm=2&q=${encodeURIComponent(words)}`;
 }
 
 function show() {
@@ -238,6 +246,7 @@ function openTour(map, t) {
   $('cardName').textContent = t.name;
   $('cardWhere').textContent = tourSummary(t);
   $('cardNote').textContent = '';
+  $('cardPictures').hidden = true;
   for (const id of ['cardPhoto', 'cardAerial', 'cardCredit', 'cardBack', 'fly']) $(id).hidden = true;
   $('cardGames').replaceChildren(...tourGames(t));
   show();
