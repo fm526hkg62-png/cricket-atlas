@@ -5,6 +5,9 @@ const MOVED = {
   'palmerston-north-showgrounds': 'fitzherbert-park-palmerston-north',
   'town-emerald-hill': 'asylum-ground-yarra-bend',
   'winget-ground-gloucester': 'wagon-works-ground-gloucester',
+  'army-sports-ground-rawalpindi': 'pindi-club-ground-rawalpindi',
+  'centennial-park-marton': 'marton-park-marton',
+  'central-provinces-gymkhana-ground-nagpur': 'vidarbha-cricket-association-ground-nagpur',
 };
 
 export function address(open) {
