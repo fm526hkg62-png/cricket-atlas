@@ -1,7 +1,10 @@
 // The page's address says what is open, so any view can be shared and the back button steps back through them.
 const KEYS = ['tour', 'stop', 'ground', 'stats'];
 // Grounds that turned out to be another ground on the list: links shared before still open.
-const MOVED = { 'palmerston-north-showgrounds': 'fitzherbert-park-palmerston-north' };
+const MOVED = {
+  'palmerston-north-showgrounds': 'fitzherbert-park-palmerston-north',
+  'town-emerald-hill': 'asylum-ground-yarra-bend',
+};
 
 export function address(open) {
   const url = new URL(location.href);
