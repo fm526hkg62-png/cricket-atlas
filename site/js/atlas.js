@@ -5,6 +5,7 @@ import { creditFor, openViewer } from './photo.js';
 import { findTours, groundGames, link, plain, plural, tourGames, tourSummary } from './tours.js';
 import { addRoute } from './route.js';
 import { addFilm, aerialOnly, backToStop, closeFilm, go, hideStop, inTour, openFilm, openStop, pause, touring } from './film.js';
+import { addStats, drawStats, layout } from './stats.js';
 import { amend, opened, record, share } from './address.js';
 
 const $ = id => document.getElementById(id);
@@ -128,7 +129,7 @@ function idleSpin(map) {
   const stop = () => { on = false; };
   for (const e of ['pointerdown', 'wheel', 'keydown']) addEventListener(e, stop, { once: true, passive: true });
   const step = now => {
-    if (!on || state.tour || state.current) return;
+    if (!on || state.tour || state.current || state.view === 'stats') return;
     const c = map.getCenter();
     c.lng -= Math.min(now - last, 100) * 0.003;
     last = now;
@@ -195,9 +196,20 @@ function drawList(list) {
 
 const place = g => g.team_area === g.country ? g.town : `${g.town}, ${g.country}`;
 
+// The grid stands in front of the globe until a tour or a ground is opened from it.
+let scrolled = [0, 0];
+function grid() {
+  const on = state.view === 'stats' && !state.tour && !state.current, box = $('stats'), was = document.body.classList.contains('stats');
+  if (on === was) return;
+  if (was) scrolled = [box.scrollLeft, box.scrollTop];
+  document.body.classList.toggle('stats', on);
+  if (on) box.scrollTo(...scrolled);
+}
+
 function mark() {
+  grid();
   document.title = [state.current?.name_current ?? state.tour?.name, 'Cricket Atlas'].filter(Boolean).join(' – ');
-  for (const b of $('list').querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.id === (state.view === 'tours' ? state.tour : state.current ?? state.tour)?.id));
+  for (const b of $('list').querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.id === (state.view !== 'grounds' ? state.tour : state.current ?? state.tour)?.id));
 }
 
 /* ---------- One ground ---------- */
@@ -303,13 +315,14 @@ function closeCard(map) {
 /* ---------- The page's address ---------- */
 
 let quiet = false;
-const where = (stop = openStop()) => ({ tour: state.tour?.id, stop: state.tour ? stop : 0, ground: state.current?.id });
+const where = (stop = openStop()) => ({ tour: state.tour?.id, stop: state.tour ? stop : 0, ground: state.current?.id, stats: state.view === 'stats' && !state.tour && !state.current ? layout() : '' });
 const note = stop => { if (!quiet) record(where(stop)); };
 
 // Shows what the address says: at the start, and when the browser's back button is used.
 function follow(map) {
-  const { tour, stop, ground } = opened(), t = state.tours.find(x => x.id === tour), g = state.grounds.find(x => x.id === ground);
+  const { tour, stop, ground, stats } = opened(), t = state.tours.find(x => x.id === tour), g = state.grounds.find(x => x.id === ground);
   quiet = true;
+  if (stats) browse('stats', stats); else if (state.view === 'stats' && !t && !g) browse('grounds');
   if (t) { if (t !== state.tour || !g) openTour(map, t, stop); }
   if (g) open(map, g); else if (!t) closeCard(map);
   quiet = false;
@@ -354,6 +367,8 @@ function panel(isOpen) {
 
 /* ---------- Start ---------- */
 
+let refresh = () => {}, browse = () => {};
+
 let hush = 0;
 function said(text) {
   $('said').textContent = text; $('said').hidden = false;
@@ -370,13 +385,15 @@ async function main() {
     state.grounds = grounds.map(g => ({ ...g, search: plain([g.name_current, g.names_historic, g.town, g.country, g.team_area].join(' ')) }));
     state.tours = tours;
     link(tours, matches, state.grounds, tests, internationals);
+    addStats(tours, () => { refresh(); note(); });
   } catch (e) { console.error(e); $('count').textContent = 'The list of grounds did not load. Reload the page to try again.'; return; }
 
   $('keyInternational').hidden = !state.grounds.some(g => g.type === 'international');
   fetch(new URL('../data/descriptions.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(all => { settings = all; if (state.current) describe(state.current); }).catch(console.error);
 
-  const refresh = () => {
-    if (state.view === 'tours') {
+  refresh = () => {
+    if (state.view === 'stats') drawStats(state.year);
+    if (state.view !== 'grounds') {
       const list = findTours(state.tours, state.query, state.year);
       $('count').textContent = plural(list.length, 'tour');
       drawTours(list);
@@ -390,9 +407,11 @@ async function main() {
   };
   refresh();
 
-  const browse = view => {
+  browse = (view, to) => {
+    if (view === state.view) { if (to && to !== layout()) drawStats(state.year, to); return; }
+    if (to) drawStats(state.year, to);
     state.view = view; state.query = $('q').value = '';
-    const words = { grounds: ['Find a ground, town or country', 'Grounds used by'], tours: ['Find a tour, such as India in England 2018', 'Tours up to'] }[state.view];
+    const words = { grounds: ['Find a ground, town or country', 'Grounds used by'], tours: ['Find a tour, such as India in England 2018', 'Tours up to'] }[view === 'grounds' ? view : 'tours'];
     for (const x of document.querySelector('.views').children) x.setAttribute('aria-pressed', String(x.dataset.view === view));
     document.querySelector('.filter').hidden = state.view !== 'grounds';
     $('qLabel').textContent = words[0];
@@ -401,7 +420,7 @@ async function main() {
     refresh();
   };
   document.querySelector('.views').addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b || b.dataset.view === state.view) return;
+    const b = e.target.closest('button'); if (!b || b.dataset.view === state.view && state.view !== 'stats') return;
     browse(b.dataset.view);
     closeCard(map);
   });
@@ -425,9 +444,14 @@ async function main() {
   const find = id => state.grounds.find(g => g.id === id), tour = id => state.tours.find(t => t.id === id);
   $('list').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (state.view === 'tours' || b.dataset.kind === 'tour') openTour(map ?? stub, tour(b.dataset.id)); else open(map ?? stub, find(b.dataset.id));
+    if (state.view !== 'grounds' || b.dataset.kind === 'tour') openTour(map ?? stub, tour(b.dataset.id)); else open(map ?? stub, find(b.dataset.id));
   });
   $('cardGames').addEventListener('click', e => {
+    const { ground, tour: id } = e.target.closest('button')?.dataset ?? {};
+    if (ground) open(map ?? stub, find(ground));
+    if (id) openTour(map ?? stub, tour(id));
+  });
+  $('grid').addEventListener('click', e => {
     const { ground, tour: id } = e.target.closest('button')?.dataset ?? {};
     if (ground) open(map ?? stub, find(ground));
     if (id) openTour(map ?? stub, tour(id));
