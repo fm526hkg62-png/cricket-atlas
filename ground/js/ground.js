@@ -231,7 +231,7 @@ function lightPanel() {
   const wind = el('dl', '', 'readings'); wind.append(...box.children); s.ui.swing = swing();
   reading(box, 'Sun', 'sun');
   const shadow = shadeWords(), low = lowSun(), p = s.survey.pitch;
-  if (s.survey.field !== 'lost') reading(box, 'Shadow', null, shadow, s.geo.things.length ? 'A guide: heights are typical, not measured' : '');
+  if (s.survey.field !== 'lost') reading(box, 'Shadow', null, shadow, s.geo.things.length ? heightsSay() : '');
   if (low) reading(box, 'Low sun', null, low, 'Worked out');
   reading(box, 'Pitch', null, ...pitchWords());
   return [row, label, game, wind, s.ui.swing?.box ?? '', box, ...notes('wind', 'light'), keyBox(), credit()];
@@ -256,6 +256,12 @@ function pitchWords() {
 function daySun() { const k = s.day.date; if (!s.cache.has(k)) { const d = dayAt(k, s.tz, s.geo.mid); s.cache.set(k, d); } return s.cache.get(k); }
 
 const playEnd = d => Math.min(END, d.set ?? END);
+
+// How far the heights behind the shadows can be trusted.
+function heightsSay() {
+  const all = s.survey.features.filter(f => f.height), typical = all.filter(f => f.height_basis === 'typical').length;
+  return typical === all.length ? 'A guide: heights are typical, not measured' : typical ? 'A guide: some heights are measured or on record, the rest typical' : 'A guide, from heights measured or on record';
+}
 
 function shadeWords() {
   const d = daySun(), what = s.pitch ? 'the square' : 'the middle of the field', runs = [];
@@ -386,17 +392,22 @@ function keyBox(...about) {
   return box;
 }
 
+const LINZ = 'Contains data from Toitū Te Whenua Land Information New Zealand and Taranaki Regional Council, CC BY 4.0.';
 function credit() {
   const w = windNow(), grid = !w ? 0 : w.own ? s.day.date < '2017' ? 25 : 9 : s.survey.wind.grid_km; // the archive's finer grid begins with 2017
-  return el('p', w ? `Wind is the district’s, 10 m up over open country${grid ? `, from records on a grid of about ${grid} km` : ''}. It cannot show what one line of trees does.` : '', 'fine');
+  return el('p', [w && `Wind is the district’s, 10 m up over open country${grid ? `, from records on a grid of about ${grid} km` : ''}. It cannot show what one line of trees does.`, laser() && LINZ].filter(Boolean).join(' '), 'fine');
 }
 
 /* ---------- Shape ---------- */
 
+// A fall of less than a tenth of a metre in a hundred is no slope a visitor could see.
+const flatField = slope => slope.fall_per_100m < 0.1;
+const laser = () => /LiDAR/i.test(s.survey.slope?.source ?? '');
+
 function shapeParts() {
   const { survey: { pitch, slope }, geo } = s, out = [];
   if (pitch && geo.ring) for (const d of [0, 90, 180, 270]) out.push(span(pitch.bearing + d));
-  if (slope && geo.ring) out.push(fall(slope.towards));
+  if (slope && geo.ring && !flatField(slope)) out.push(fall(slope.towards));
   return out;
 }
 
@@ -415,12 +426,13 @@ function shapePanel() {
   } else reading(box, 'Edge', null, [v.field !== 'present' && v.field_note, 'No edge of the field is drawn.'].filter(Boolean).join(' '), '');
   if (v.slope) {
     const d = v.slope, more = d.drop_end_to_end != null ? ` That is ${way(d.drop_end_to_end, 'end to end')} and ${way(d.drop_side_to_side, 'side to side')}.` : '';
-    reading(box, 'Slope', null, `The field falls ${metre(d.drop_across_field)} from the ${eight(d.towards + 180)} to the ${eight(d.towards)}.${more}`, linked(d.basis === 'measured' ? 'Measured from the terrain survey' : 'On record', d.source));
+    const how = laser() ? 'Measured by laser from the air' : d.basis === 'measured' ? 'Measured from the terrain survey' : 'On record';
+    reading(box, 'Slope', null, flatField(d) ? `The field is level, to within ${metre(Math.max(0.1, d.drop_across_field))} from one side to the other.` : `The field falls ${metre(d.drop_across_field)} from the ${eight(d.towards + 180)} to the ${eight(d.towards)}.${more}`, linked(how, d.source));
   } else reading(box, 'Slope', null, v.slope_note || 'No slope is on record for this field.', '');
   if (v.height != null) reading(box, 'Height', null, `${Math.round(v.height).toLocaleString('en-GB')} m above the sea.`, 'Measured from the terrain survey');
   out.push(box);
   if (!v.boundary) out[0].classList.add('short');
-  return [v.boundary ? comparer() : '', lie(), ...out, ...notes('slope'), keyBox('slope')];
+  return [v.boundary ? comparer() : '', lie(), ...out, ...notes('slope'), keyBox('slope'), laser() ? el('p', LINZ, 'fine') : ''];
 }
 // The open heights of New Zealand are worked out from map contours: no lines are drawn from them.
 const soft = () => s.g.country === 'New Zealand';

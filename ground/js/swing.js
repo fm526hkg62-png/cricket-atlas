@@ -50,7 +50,7 @@ export function peakWords(day, bearing, sea) {
   }
   // The breeze turns and freshens: 40 degrees round and at least 4 km/h stronger inside two hours.
   const turn = on.find(h => day[h - 2] && apart(day[h].from, day[h - 2].from) >= 40 && day[h].speed >= day[h - 2].speed + 4 && day[h].speed >= COUNTS);
-  if (turn) out.push(sea && sea.km <= 40 && apart(day[turn].from, sea.bearing) <= 45 ? `A sea breeze arrives by about ${oclock(turn)}, from the ${eight(day[turn].from)}.` : `The breeze turns to the ${eight(day[turn].from)} and freshens by about ${oclock(turn)}.`);
+  if (turn) out.push(sea && sea.km <= 40 && apart(day[turn].from, sea.bearing) <= 60 ? `A sea breeze arrives by about ${oclock(turn)}, from the ${eight(day[turn].from)}.` : `The breeze turns to the ${eight(day[turn].from)} and freshens by about ${oclock(turn)}.`);
   const damp = on.filter(h => day[h].damp !== null);
   if (damp.length > 1) { const h = top(damp, h => day[h].damp); out.push(`The air is dampest at about ${oclock(h)}, at ${Math.round(day[h].damp)}% humidity. Bowlers have always fancied damp air, but experiments have not found that it makes the ball swing.`); }
   return out.join(' ');
