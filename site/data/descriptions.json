@@ -1365,9 +1365,10 @@
   ]
  },
  "army-ground-catterick": {
-  "text": "Catterick is an army town on the edge of the Yorkshire Dales, put up in a hurry in 1914 as a camp for forty thousand men. No source says just where its cricket ground was in 1954, so the pin shows the middle of the garrison. Moors rise to the west, and Richmond Castle is two miles off.",
+  "text": "Catterick is an army town on the edge of the Yorkshire Dales, put up in a hurry in 1914 as a camp for forty thousand men. Len Hutton and Hedley Verity were among the soldiers who played on this ground in the war. Shops and a big car park have covered it since 2015, and Richmond Castle is a little under two miles off.",
   "sources": [
    "https://en.wikipedia.org/wiki/Catterick_Garrison",
+   "https://en.wikipedia.org/wiki/Army_Ground,_Catterick",
    "map",
    "aerial"
   ]
@@ -1777,7 +1778,7 @@
   ]
  },
  "broughton-cricket-club-ground-salford": {
-  "text": "A wooded bank rises beside this field in Salford, and through its bare winter branches there is a view of pale grass and a black-and-white clubhouse. The River Irwell bends round the other side. It was a rival to Old Trafford in the 1850s, and the pin shows the district of Lower Broughton.",
+  "text": "A wooded bank rises beside this field in Salford, and through its bare winter branches there is a view of pale grass and a black-and-white clubhouse. The River Irwell bends round a quarter of a mile to the west. The ground was a rival to Old Trafford in the 1850s, and though part of it was sold for building, people still play here.",
   "sources": [
    "https://en.wikipedia.org/wiki/Salford",
    "https://en.wikipedia.org/wiki/Broughton_Cricket_Club_Ground",
@@ -1824,9 +1825,11 @@
   ]
  },
  "butcher-meadow-rochdale": {
-  "text": "No one now can say just where Butcher Meadow was, so the pin shows the middle of Rochdale. The River Roch runs through it, partly under the streets, and the moors of the South Pennines rise all round the north and east. In May 1880 the town's eighteen spent three days there against the Australians.",
+  "text": "The ladies of Rochdale held a bazaar and raised £1,600 to make a cricket ground of this low, rough land, in a loop of the River Roch. It opened in 1878, and in May 1880 the town's eighteen spent three days here against the Australians. An Asda supermarket and its car park fill the loop now.",
   "sources": [
    "https://en.wikipedia.org/wiki/Rochdale",
+   "https://realrochdale.co.uk/editions/summer-2024/200-years-of-rochdale-cricket-club",
+   "https://oldvelodromes.co.uk/HTML%20tracks/485.html",
    "map",
    "aerial"
   ]
@@ -2012,9 +2015,10 @@
   ]
  },
  "chester-road-sunderland": {
-  "text": "In 1880 Sunderland was building ships faster than almost any town on earth, and this field was out on the Chester road, three-quarters of a mile from the noise of the River Wear. The Australians played here that August. Its exact edges are not known, and the pin is on the big hospital that stands there now.",
+  "text": "In 1880 Sunderland was building ships faster than almost any town on earth, and this field was out on the Chester road, three-quarters of a mile from the noise of the River Wear. The Australians played here that August. Nobody knows exactly where it was, so the pin is on the most likely part of the road, where there is a big hospital now.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sunderland",
+   "https://www.northeastheritagelibrary.co.uk/sports-archive/su01/chester-road%2C-rugby-ground",
    "map",
    "aerial"
   ]
@@ -2561,9 +2565,10 @@
   ]
  },
  "east-road-longsight": {
-  "text": "Longsight is a crowded part of Manchester, two miles south-east of the middle of the city, with brick terraces and a big street market. Eighteen of its men played the Australians here in May 1880. The ground, on East Road, has long been built over, and the pin is on the district.",
+  "text": "Brick terraces and new houses cover this old field at Longsight, a crowded part of Manchester. The cricket club was founded in 1848, and eighteen of its men played the Australians here in May 1880. Frank Worrell of the West Indies played here in 1948. Only the bowling green is left, smooth and bright among the roofs, and the pin is on it.",
   "sources": [
    "https://en.wikipedia.org/wiki/Longsight",
+   "https://manchesterhistory.net/LONGSIGHT/BUILDINGS/cricket.html",
    "map",
    "aerial"
   ]
@@ -3010,18 +3015,21 @@
   ]
  },
  "higher-hillgate-stockport": {
-  "text": "Hillgate climbs out of the middle of Stockport, an old street of small shops and workshops. The cricket field was off it at Charles Street, though its exact edges are not known. Eighteen of Stockport met the Australians here in August 1880, and small works and flats stand there today.",
+  "text": "Hillgate climbs out of the middle of Stockport, an old street of small shops and workshops. The cricket field was just off it, near a wide green cemetery, and eighteen of Stockport met the Australians there in August 1880. The club soon left for Cale Green, where it has been since 1883, and factory sheds stand on the old field.",
   "sources": [
    "https://en.wikipedia.org/wiki/Stockport",
+   "https://en.wikipedia.org/wiki/Stockport_Cricket_Club",
+   "https://oldvelodromes.co.uk/HTML%20tracks/857.html",
    "map",
    "aerial"
   ]
  },
  "holyport-maidenhead": {
-  "text": "Holyport is a Berkshire village with a wide green, old houses and four pubs, about five miles from Windsor Castle. Hubert Martineau had his own cricket ground at the end of the street, and several touring sides began their English summer there. The pin shows the village rather than the field, so begin at the nearest pub.",
+  "text": "Holyport is a Berkshire village with a wide green, old houses and four pubs, about five miles from Windsor Castle. Hubert Martineau had his own cricket ground at the end of the street, and several touring sides began their English summer there. The pin is on the most likely field, a small one among trees, just behind the houses.",
   "sources": [
    "https://en.wikipedia.org/wiki/Holyport",
    "https://en.wikipedia.org/wiki/Hubert_Martineau",
+   "https://rt42.org/holyport-real-tennis-club/",
    "map",
    "aerial"
   ]
@@ -3046,7 +3054,7 @@
   ]
  },
  "hurst-park-east-molesey": {
-  "text": "Houseboats lie along the Thames just behind the trees here, and Hampton Court Palace is three-quarters of a mile downstream. A board at the gate says there has been cricket on this meadow since the 1730s. Horses raced round it until 1962, and a big hit on today's ground might go home by boat.",
+  "text": "Houseboats lie along the Thames just behind the trees here, and Hampton Court Palace is three-quarters of a mile downstream. A board at the gate says there has been cricket on this meadow since the 1730s. Horses raced beside it until 1962, and a big hit on today's ground might go home by boat.",
   "sources": [
    "https://en.wikipedia.org/wiki/Hurst_Park_Club_Ground",
    "https://en.wikipedia.org/wiki/Hurst_Park_Racecourse",
@@ -3134,7 +3142,7 @@
   ]
  },
  "ivydene-worcester-park": {
-  "text": "Suburban streets surround this green field at Worcester Park, a few steps from the railway station. No source says exactly where the Ivydene ground was, so the pin is on the likeliest one, in Green Lane. New Zealand teams came here five times between 1931 and 1986, usually to play their own countrymen.",
+  "text": "Suburban streets surround this green field at Worcester Park, a few steps from the railway station. It belongs to another club, and the pin is here only because no source says where the Ivydene ground was. New Zealand teams played at Ivydene five times between 1931 and 1986, usually to play their own countrymen.",
   "sources": [
    "https://en.wikipedia.org/wiki/Worcester_Park",
    "map",
@@ -3717,7 +3725,7 @@
   ]
  },
  "michelin-ground-stoke-on-trent": {
-  "text": "The Lyme Brook winds along one side of these playing fields, on its way to join the Trent just south of the Potteries. The tyre company Michelin made the ground for its workers in the 1920s, a little apart from where the pin is now. A fast road runs along the other side, full of the firm's customers.",
+  "text": "The River Trent is only a narrow stream here, running through a strip of trees beside the A500. The tyre company Michelin made this ground for its workers in the 1920s, and the Australians played on it in 1953. Offices and a lorry yard stand here now, and the cricket pitch was moved to another part of the company's land.",
   "sources": [
    "https://en.wikipedia.org/wiki/Stoke-on-Trent",
    "https://en.wikipedia.org/wiki/Michelin_Ground",
@@ -4099,9 +4107,11 @@
   ]
  },
  "oldfields-uttoxeter": {
-  "text": "An old postcard shows this ground with a wooden pavilion like a small pier, two pointed turrets, a balcony and flags flying over the tents. J. Bamford brought the South Africans here in 1907 and the Australians two years later. The pin is on the most likely field at Uttoxeter, beside a stream and the railway.",
+  "text": "An old postcard shows this ground with a wide timbered pavilion, a pointed roof at each end, a balcony between them and flags flying over the tents. John Bamford had it built in 1904, and he brought the South Africans here in 1907 and the Australians two years later. It still stands, with houses on three sides and open country to the south.",
   "sources": [
    "https://en.wikipedia.org/wiki/Uttoxeter",
+   "https://en.wikipedia.org/wiki/Oldfields_Ground",
+   "https://historicengland.org.uk/listing/the-list/list-entry/1380308",
    "map",
    "aerial",
    "photo"
@@ -4517,7 +4527,7 @@
   ]
  },
  "racecourse-ground-northampton": {
-  "text": "Single round trees stand about on this great open green in the middle of Northampton, with an avenue along the northern edge. It was the town racecourse until 1904. The county played the Australians here in July 1882, and the pin only shows the park, so a visitor may choose whichever piece of grass looks truest.",
+  "text": "Single round trees stand about on this great open green in the middle of Northampton, with an avenue along the northern edge. It was the town racecourse until 1904, and it is a park for every kind of sport now. The county played the Australians in July 1882 at this northern end, near the avenue.",
   "sources": [
    "https://en.wikipedia.org/wiki/Northampton",
    "https://en.wikipedia.org/wiki/The_Racecourse,_Northampton",
@@ -4570,10 +4580,11 @@
   ]
  },
  "recreation-ground-holbeck": {
-  "text": "Holbeck was all mills and railway yards in the 1880s, and this was where it came out to breathe. The place is known only roughly, so the pin is among the red roofs near Elland Road, and may be some streets away. Yorkshire once bowled Lancashire out here for 30 and 34.",
+  "text": "Holbeck was all mills and railway yards in the 1880s, and this was where it came out to breathe. Yorkshire once bowled Lancashire out here for 30 and 34. The field was built over in about 1897, and there are straight rows of brick terraces on it now, but eight of the streets still have Recreation in their names.",
   "sources": [
    "https://en.wikipedia.org/wiki/Holbeck",
    "https://en.wikipedia.org/wiki/Recreation_Ground_(Holbeck)",
+   "https://oldvelodromes.co.uk/HTML%20tracks/268.html",
    "map",
    "aerial"
   ]
@@ -4704,9 +4715,10 @@
   ]
  },
  "rose-brothers-ground-gainsborough": {
-  "text": "Fields and a wooded hill lie at the top end of Gainsborough, under a mile up from the River Trent. The ground belonged to Rose Brothers, a firm in the town, and it is not known exactly where it was, so the pin is on the most likely place. New houses are going up there now.",
+  "text": "The River Trent runs beside this striped green field at the north end of Gainsborough, and just above it makes a sharp bend round flat, marshy ground. Rose Brothers were the firm whose machines wrapped the chocolates that are said to be named after them. The New Zealanders played here in 1931 and 1937, and it is still a sports ground.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Gainsborough,_Lincolnshire",
+   "https://en.wikipedia.org/wiki/Rose_Brothers_Ground",
+   "https://en.wikipedia.org/wiki/Cadbury_Roses",
    "map",
    "aerial"
   ]
@@ -4720,10 +4732,11 @@
   ]
  },
  "roseworth-terrace-gosforth": {
-  "text": "Large brick houses with leafy gardens stand round this ground at Gosforth, two miles north of the middle of Newcastle. The pin is on the South Northumberland club's present home, which may not be the field of 1882. The open moor still begins just to the south, and the wind across it is free.",
+  "text": "Large brick houses with leafy gardens stand round this ground at Gosforth, two miles north of the middle of Newcastle. It was laid out in 1865, and the South Northumberland club has played on it since 1882. The open moor still begins just to the south, and the wind across it is free.",
   "sources": [
    "https://en.wikipedia.org/wiki/Gosforth",
    "https://en.wikipedia.org/wiki/South_Northumberland_Cricket_Club",
+   "https://www.northeastheritagelibrary.co.uk/sports-archive/gos02/roseworth-terrace%2C-cricket-ground",
    "map",
    "aerial"
   ]
@@ -5250,7 +5263,7 @@
   ]
  },
  "the-coppice-oldham": {
-  "text": "Oldham sits high up against the Pennines, and in 1880 it spun more cotton than any other town in the world. This field is on its southern slopes, among long terraces with slate roofs, and St Thomas's Church is just up the road. It belongs to the Werneth club, who are playing on it still.",
+  "text": "Oldham sits high up against the Pennines, and in 1880 it spun more cotton than any other town in the world. This field is on its southern slopes, among long terraces with slate roofs, and St Thomas's Church is just up the road. It belongs to the Werneth club, who play on it still, though it may not be the very field the Australians used.",
   "sources": [
    "https://en.wikipedia.org/wiki/Oldham",
    "https://en.wikipedia.org/wiki/Coppice,_Greater_Manchester",
@@ -5581,7 +5594,7 @@
   ]
  },
  "tremorvah-truro": {
-  "text": "The gardens of Alverton Manor climb a leafy hill above Truro, and the lost ground of Tremorvah was probably in them. The Australians played here in July 1899, which is as far west as first-class cricket has ever been in England. Truro Cathedral was still being built a third of a mile below, without its three great spires.",
+  "text": "This green field on a leafy hill above Truro has kept the name Tremorvah, so the pin is on it, but the lost cricket ground was probably close by, in the gardens of Alverton Manor. The Australians played there in July 1899, which is as far west as first-class cricket has ever been in England. Truro Cathedral was still being built below, without its three great spires.",
   "sources": [
    "https://en.wikipedia.org/wiki/Truro",
    "https://en.wikipedia.org/wiki/Tremorvah_Cricket_Ground",
@@ -5932,9 +5945,10 @@
   ]
  },
  "white-swan-ground-yeadon": {
-  "text": "Yeadon was a woollen town on a hill above the Aire valley when the Australians came in August 1880, to a field behind the White Swan inn. Its exact edges are not recorded, but the inn is a useful landmark. Terraces, yards and small flats fill the place now, half a mile from the lake called Yeadon Tarn.",
+  "text": "Yeadon was a woollen town on a hill above the Aire valley when the Australians came in August 1880, to this field behind the White Swan inn. The lake called Yeadon Tarn is a couple of hundred yards to the north. The town's cricketers have been here since 1865, and Brian Close was one of them before he played for England.",
   "sources": [
    "https://en.wikipedia.org/wiki/Yeadon,_West_Yorkshire",
+   "https://aireboroughhistoricalsociety.org.uk/yeadon/clubs-yeadon/cricket-club-1/",
    "map",
    "aerial"
   ]
@@ -5960,10 +5974,11 @@
   ]
  },
  "wilton-park-beaconsfield": {
-  "text": "Big trees stand along the edges of this field, in the park of a vanished country house among the beech woods of Buckinghamshire. In the last war captured German officers were kept here, and their talk was listened to in secret. The exact pitch is not certain, and the pin is on the likeliest field.",
+  "text": "Trees shut in this wide field on the edge of Beaconsfield, among the beech woods of Buckinghamshire. It has the name of a country house that stood close by, where captured German officers were kept in the last war, and their talk was listened to in secret. The county played here until 2005, and the Zimbabweans came in June 2000.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Wilton_Park,_Beaconsfield",
    "https://en.wikipedia.org/wiki/Beaconsfield",
+   "https://en.wikipedia.org/wiki/Wilton_Park,_Beaconsfield",
+   "https://en.wikipedia.org/wiki/Wilton_Park_Estate",
    "map",
    "aerial"
   ]
@@ -6011,10 +6026,11 @@
   ]
  },
  "woodhouse-hill-ground-leeds": {
-  "text": "Cricket was played here beside the Cemetery Tavern, among the engine works of Hunslet, by a club that had begun life as Evening Star. The neighbours were a team called the Peep of Day. The M621 goes over the field now, but steam engines still run on the little Middleton railway across the road.",
+  "text": "Cricket was played here beside the Cemetery Tavern, among the engine works of Hunslet, by a club that had begun life as Evening Star. The neighbours were a team called the Peep of Day. The M621 goes over part of the field now, but the tavern still stands under a new name, and the cemetery is just up the road.",
   "sources": [
    "https://en.wikipedia.org/wiki/Woodhouse_Hill_Ground,_Leeds",
    "https://en.wikipedia.org/wiki/Hunslet",
+   "https://hunslet.org/Games_and_sport_(1).html",
    "map",
    "aerial"
   ]
