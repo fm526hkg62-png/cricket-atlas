@@ -1,16 +1,16 @@
 // Scores in brief and the weather of each game. Both load after the first view; nothing waits for them.
 import { loadCSV } from './csv.js';
 import { dates } from './tours.js';
+import { READY } from './ready.js';
 
 const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
 const file = name => new URL(`../data/${name}`, import.meta.url);
 
-const WEATHER = false; // until weather.csv is on record
 let scores = {}, weather = new Map(), waiting = new Map(), unfolded = false;
 
 export async function loadBriefs() {
   const ready = () => { for (const [box, id] of waiting) if (box.isConnected) fill(box, id); waiting = new Map(); };
-  const [a, b] = await Promise.allSettled([fetch(file('scores.json')).then(r => r.ok ? r.json() : {}), WEATHER ? loadCSV(file('weather.csv')) : []]);
+  const [a, b] = await Promise.allSettled([READY.scores ? fetch(file('scores.json')).then(r => r.ok ? r.json() : {}) : {}, READY.weather ? loadCSV(file('weather.csv')) : []]);
   if (a.status === 'fulfilled') scores = a.value;
   if (b.status === 'fulfilled') for (const d of b.value) { if (!weather.has(d.match_id)) weather.set(d.match_id, []); weather.get(d.match_id).push(d); }
   loaded = true; ready();
