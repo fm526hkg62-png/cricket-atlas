@@ -10,7 +10,7 @@ def f(kind, shape, height=None, name='', line=False, hb='typical'):
     return dict(kind=kind, shape=shape, height=height, name=name, line=line, hb=hb)
 
 G = {
-'arundel-castle-arundel': dict(half=110, field='present',
+'arundel-castle-arundel': dict(half=110, field='present', ring_note='Trees hide the edge in places on the west and south sides; the line follows on between the parts that show.',
   square=[(-22, -9), (16, -2), (23, -25), (-15, -32)], bearing=165.0, within=3,
   note='The mown strips of the square can be seen. ' + MID,
   ends=[('Castle End', 165), ('Park End', 345)], ends_source=W + 'Arundel_Castle_Cricket_Ground',
@@ -105,7 +105,8 @@ G = {
     f('stand', m((-71,-6),(-121,3),(-110,-60),(-98,-72),(-60,-105),(0,-125),(18,-125),(18,-74),(-5,-75),(-40,-64),(-60,-42)), 30),
     f('building', m((25,-95),(65,-78),(80,-95),(30,-118)), 5),
     f('water', m((-123,92),(-180,30),(-251,-40)), name='The lake in Eden Gardens', line=True),
-    f('water', m((-320,320)), name='The Hooghly River')]),
+    f('water', m((-320,320)), name='The Hooghly River'),
+    f('floodlight', m((-4,138),)), f('floodlight', m((-119,52),)), f('floodlight', m((138,-49),)), f('floodlight', m((-7,-123),))]),
 'north-marine-road-ground-scarborough': dict(half=110, field='present',
   square=px((470,825),(900,590),(955,700),(530,940)), bearing=152.0, within=4,
   note='One worn pitch and the edges of the strips can be seen on the square. ' + MID,
