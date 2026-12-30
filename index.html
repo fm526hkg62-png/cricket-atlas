@@ -28,6 +28,7 @@
     <div class="views" role="group" aria-label="Browse by">
       <button data-view="grounds" aria-pressed="true">Grounds</button>
       <button data-view="tours" aria-pressed="false">Tours</button>
+      <button data-view="stats" aria-pressed="false">Stats</button>
     </div>
     <label class="search"><span id="qLabel">Find a ground, town or country</span>
       <input id="q" type="search" autocomplete="off" spellcheck="false">
@@ -37,11 +38,28 @@
       <button data-type="test" aria-pressed="false"><i class="dot test"></i>Test</button>
       <button data-type="warmup" aria-pressed="false"><i class="dot warmup"></i>Warm-up</button>
     </div>
+    <div id="statFilters">
+      <select id="statHost" aria-label="Host country"></select>
+      <select id="statVisitor" aria-label="Touring side"></select>
+      <select id="statSort" aria-label="Sort by"></select>
+    </div>
     <div id="list"></div>
   </div>
 </aside>
 
-<div id="key" aria-label="Key"><span><i class="dot test"></i>Test ground</span><span><i class="dot warmup"></i>Warm-up ground</span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
+<main id="stats" aria-label="Stats" tabindex="-1">
+  <header id="statTop">
+    <p id="statTotals" aria-live="polite"></p>
+    <div id="statLayout" role="group" aria-label="Layout"><button data-layout="tours">Tour by tour</button><button data-layout="hosts">Years and hosts</button></div>
+    <button id="statSave">Download</button>
+    <section id="statChart"><h2>Matches on an average tour</h2><p id="decadeSays" aria-live="polite"></p><div id="decades"></div></section>
+    <ul id="statKey"><li><i class="mark test"></i>Tests</li><li><i class="mark international"></i>One-day and Twenty20 internationals</li><li><i class="mark first-class"></i>Other first-class</li><li><i class="mark other"></i>Other matches</li></ul>
+  </header>
+  <table id="grid"></table>
+  <p id="statNotes">Days run from the first day of the first match to the last day of the last. Miles are straight lines between grounds. A match between two touring sides counts on both tours. The year is that of the first Test. Some internationals come from <a href="https://cricsheet.org/" target="_blank" rel="noopener">Cricsheet</a>, used under the <a href="https://opendatacommons.org/licenses/by/1-0/" target="_blank" rel="noopener">Open Data Commons Attribution Licence</a>.</p>
+</main>
+
+<div id="key" aria-label="Key"><span class="dots"><i class="dot test"></i>Test ground</span><span class="dots"><i class="dot warmup"></i>Warm-up ground</span><span class="dots" id="keyInternational" hidden><i class="dot international"></i>International ground</span><span id="base" role="group" aria-label="Map" hidden><button data-base="drawn">Drawn map</button><button data-base="satellite">Satellite</button></span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
 
 <section id="card" hidden aria-live="polite">
   <button id="cardClose" aria-label="Close">×</button>
@@ -52,12 +70,37 @@
   <p id="cardCredit" hidden></p>
   <h2 id="cardName"></h2>
   <p id="cardWhere"></p>
+  <p id="cardText" hidden></p>
   <p id="cardNote"></p>
   <button id="fly">Fly down to the ground</button>
   <a id="cardPictures" target="_blank" rel="noopener" hidden>Search Google for pictures</a>
   <div id="cardGames"></div>
   </div>
 </section>
+
+<section id="trip" aria-label="Tour" hidden>
+  <div class="tripTop"><h2 id="tripName"></h2><button id="share">Share</button><button id="tripClose" aria-label="Close the tour">×</button></div>
+  <dl id="totals"></dl>
+  <ul id="types"></ul>
+  <button id="gamesOpen"></button>
+</section>
+
+<section id="stopCard" aria-label="This stop" hidden><div id="stopBody"></div></section>
+
+<p id="straight" hidden><span>Legs and miles are straight lines, not the journeys taken.</span> <a id="esri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a></p>
+
+<section id="dock" aria-label="Film of the tour" hidden>
+  <div id="strip" role="slider" tabindex="0" aria-label="Day of the tour"><canvas></canvas><i id="stripHead" hidden></i><output id="stripDate" hidden></output></div>
+  <div class="controls">
+    <button id="whole">Whole tour</button>
+    <button id="prev" aria-label="Back one stop"><svg viewBox="0 0 24 24"><path d="M6 5h2.6v14H6zM19 5v14L9.5 12z"/></svg></button>
+    <button id="play"><svg viewBox="0 0 24 24"><path d=""/></svg></button>
+    <button id="next" aria-label="Forward one stop"><svg viewBox="0 0 24 24"><path d="M15.4 5H18v14h-2.6zM5 5v14l9.500-7z"/></svg></button>
+    <button id="speed"></button>
+  </div>
+</section>
+
+<p id="said" role="status" hidden></p>
 
 <dialog id="viewer" aria-label="Photo">
   <div id="stage"><img alt="" draggable="false"></div>

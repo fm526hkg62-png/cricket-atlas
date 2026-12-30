@@ -1,5 +1,6 @@
-// Tours and their warm-up games before, between and after the Tests: wording, lists and the route on the globe.
-import * as maplibregl from '../vendor/maplibre-gl.mjs';
+// Tours and their games before, between and after the Tests: wording and lists.
+import { TYPES, stopsOf } from './trip.js';
+import { brief } from './brief.js';
 
 export const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -24,19 +25,24 @@ export function dates(from, to = '') {
 const byDate = (a, b) => a.start_date.localeCompare(b.start_date);
 
 // Ties tours, Tests, games and grounds together.
-export function link(tours, matches, grounds, tests) {
+export function link(tours, matches, grounds, tests, internationals) {
   const byId = new Map(tours.map(t => [t.id, t])), ground = new Map(grounds.map(g => [g.id, g]));
   for (const t of tours) {
-    t.games = []; t.tests = []; t.name = tourName(t); t.year = +t.first_test_date.slice(0, 4);
+    t.games = []; t.tests = []; t.internationals = []; t.name = tourName(t); t.year = +t.first_test_date.slice(0, 4);
     t.full = t.later === 'true';
     t.search = plain([`${t.visitor} in ${t.host} ${t.season}`, t.name, t.opponent, t.year].join(' '));
   }
-  for (const g of grounds) g.games = [];
+  for (const g of grounds) { g.games = []; g.internationals = []; }
   for (const m of matches) {
     m.tour = byId.get(m.tour_id); m.ground = ground.get(m.ground_id);
     m.tour.games.push(m); m.ground.games.push(m);
   }
   for (const x of [...tours, ...grounds]) x.games.sort(byDate);
+  for (const g of grounds) g.internationals.sort(byDate);
+  for (const x of internationals) {
+    const m = { ...x, tour: byId.get(x.tour_id), ground: ground.get(x.ground_id) };
+    m.tour.internationals.push(m); m.ground.internationals.push(m);
+  }
   for (const x of tests) byId.get(x.tour_id).tests.push({ ...x, ground: ground.get(x.ground_id) });
 }
 
@@ -48,10 +54,15 @@ export function findTours(tours, query, year) {
   return whole.length ? whole : pool.filter(t => q.split(' ').every(w => t.search.includes(w)));
 }
 
-const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
-const pressable = (text, kind, id) => { const b = el('button', text, 'textlink'); b.dataset[kind] = id; return b; };
+// Tests have no id of their own in the records.
+export const testId = (t, x) => `${t.id}-T${x.no}`;
 
-function outside(m) {
+export const testName = (t, x) => t.full && t.tests.length === 1 ? 'The only Test' : `${NTH[x.no - 1]} Test`;
+
+const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+export const pressable = (text, kind, id) => { const b = el('button', text, 'textlink'); b.dataset[kind] = id; return b; };
+
+export function outside(m) {
   const url = m.scorecard_url || m.source_url;
   const a = el('a', (m.scorecard_url ? 'Scorecard' : 'Source') + (/cricketarchive\./.test(url) ? ' (may need a subscription)' : ''));
   a.href = url; a.target = '_blank'; a.rel = 'noopener';
@@ -64,26 +75,28 @@ function outside(m) {
   return [a, ', ', b];
 }
 
-function game(m, where, badge, when = '') {
+function game(m, where, stop, when = '') {
   const li = el('li'), where_ = el('p');
-  if (badge) li.append(el('span', badge, 'stop'));
+  if (stop) li.append(el('span', stop.tag, `chip ${stop.kind}`));
   li.append(el('strong', m.team_b ? `${m.team_a} v ${m.team_b}` : m.team_a), el('p', dates(m.start_date, m.end_date)), where_);
+  if (stop?.type) li.append(el('p', [TYPES[stop.type].one, m.series].filter(Boolean).join(', ') + '.'));
   if (when) li.append(el('p', `Played ${when}.`));
   li.append(el('p', m.result ? m.result + '.' : 'The result is not on record.'));
   where_.append(where);
+  li.append(brief(m.id));
   const last = el('p'); last.append(...outside(m)); li.append(last);
   if (m.note) li.append(el('p', m.note, 'note'));
   return li;
 }
 
-// Every warm-up game at one warm-up ground.
+// Every warm-up game at one warm-up ground, or every match at a ground used only for internationals, those abandoned without a ball included.
 export function groundGames(g) {
   const ul = el('ul'), seen = new Set();
   // Two touring sides that met each other share one game: it is listed once, under the first tour.
   const key = m => m.scorecard_url.replace('/link_to_database/', '/db/') + m.start_date; // Cricinfo has two addresses for one card
-  const games = g.games.filter(m => !m.scorecard_url || !seen.has(key(m)) && seen.add(key(m)));
-  for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), '', WHEN[m.when]));
-  return [el('h3', plural(games.length, 'warm-up game')), ul];
+  const other = g.type === 'international', games = (other ? [...g.internationals, ...g.games].sort(byDate) : g.games).filter(m => !m.scorecard_url || !seen.has(key(m)) && seen.add(key(m)));
+  for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), null, other ? '' : WHEN[m.when]));
+  return [el('h3', other ? games.length === 1 ? '1 match' : `${games.length} matches` : plural(games.length, 'warm-up game')), ul, ...(other && games.some(fromCricsheet) ? [cricsheet()] : [])];
 }
 
 // "3 warm-up games: 2 before the first Test on 8 July 1999 and 1 between the Tests."
@@ -96,75 +109,39 @@ export function tourSummary(t) {
   return `${plural(n, 'warm-up game')}: ${said.join(', ')} and ${tail}.`;
 }
 
-// Games and Tests in the order they were played. Where only the games before the first Test have been collected, the list ends there.
-export function stopsOf(t) {
-  const tests = t.full ? t.tests : t.tests.slice(0, 1);
-  let n = 0;
-  return [...t.games, ...tests].sort((a, b) => byDate(a, b) || (a.no ? 1 : -1)).map(x => ({ item: x, ground: x.ground, test: !!x.no, tag: x.no ? (tests.length > 1 ? `T${x.no}` : 'T') : String(++n) }));
+const fromCricsheet = m => /cricsheet\.org/.test(m.source_url);
+
+// The credit that Cricsheet's licence asks for.
+function cricsheet() {
+  const p = el('p', 'Some of these internationals come from ', 'note'), link = (text, href) => { const a = el('a', text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+  p.append(link('Cricsheet', 'https://cricsheet.org/'), ', used under the ', link('Open Data Commons Attribution Licence', 'https://opendatacommons.org/licenses/by/1-0/'), '.');
+  return p;
 }
 
 // Every stop of one tour under its headings.
 export function tourGames(t) {
   const out = [], heading = { before: 'Before the first Test', between: 'Between the Tests', after: 'After the last Test' };
   let group = '', ol = el('ol');
+  // An international has no "when" of its own: it goes by its date among the Tests.
+  const last = t.tests.at(-1)?.start_date, when = m => m.when ?? (m.start_date < t.first_test_date ? 'before' : m.start_date > last ? 'after' : 'between');
   for (const x of stopsOf(t)) {
     const place = pressable(`${x.ground.name_current}, ${x.ground.town}`, 'ground', x.ground.id);
     if (x.test) {
       const li = el('li', '', 'test'), p = el('p'); p.append(place);
-      li.append(el('span', x.tag, 'stop test'), el('strong', t.full && t.tests.length === 1 ? 'The only Test' : `${NTH[x.item.no - 1]} Test`), el('p', dates(x.item.start_date)), p); ol.append(li);
+      li.append(el('span', x.tag, 'chip test'), el('strong', testName(t, x.item)), el('p', dates(x.item.start_date, x.item.end_date)), p);
+      if (x.item.result) li.append(el('p', x.item.result + '.'));
+      li.append(brief(testId(t, x.item)));
+      ol.append(li);
       if (!out.includes(ol)) out.push(ol);
       continue;
     }
-    if (x.item.when !== group) {
-      group = x.item.when; ol = el('ol');
+    if (when(x.item) !== group) {
+      group = when(x.item); ol = el('ol');
       if (t.full) out.push(el('h3', heading[group]));
       out.push(ol);
     }
-    ol.append(game(x.item, place, x.tag));
+    ol.append(game(x.item, place, x));
   }
+  if (t.internationals.some(m => fromCricsheet(m))) out.push(cricsheet());
   return out;
-}
-
-/* ---------- Route ---------- */
-
-let markers = [];
-
-export function addRouteLayer(map) {
-  map.addSource('route', { type: 'geojson', data: line([]) });
-  map.addLayer({ id: 'route', type: 'line', source: 'route', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#f0c869', 'line-width': 2.5 } }, 'pins');
-}
-
-const line = coordinates => ({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates } });
-
-export function clearRoute(map) {
-  for (const m of markers) m.remove();
-  markers = [];
-  map.getSource('route')?.setData(line([]));
-}
-
-// Draws the stops in order and returns where they are.
-export function drawRoute(map, t, open) {
-  clearRoute(map);
-  const stops = stopsOf(t);
-  const at = stops.map(s => [+s.ground.lon, +s.ground.lat]);
-  map.getSource('route')?.setData(line(at.length > 1 ? at : []));
-  const tags = new Map();
-  for (const s of stops) tags.set(s.ground, [...(tags.get(s.ground) ?? []), s.tag]);
-  for (const [g, list] of tags) {
-    const b = el('button', shorten(list), 'stop pin' + (list.some(x => x[0] === 'T') ? ' test' : ''));
-    b.setAttribute('aria-label', `${list.map(x => x[0] === 'T' ? (x[1] ? `Test ${x.slice(1)}` : 'First Test') : `Stop ${x}`).join(', ')}: ${g.name_current}`);
-    b.addEventListener('click', e => { e.stopPropagation(); open(g); });
-    markers.push(new maplibregl.Marker({ element: b, opacityWhenCovered: '0' }).setLngLat([+g.lon, +g.lat]).addTo(map));
-  }
-  return at;
-}
-
-// 1, 2, 3 and T1 become "1–3, T1".
-function shorten(list) {
-  const out = [];
-  for (const x of list) {
-    const last = out.at(-1);
-    if (last && x[0] !== 'T' && +x === last[1] + 1) last[1] = +x; else out.push(x[0] === 'T' ? [x, x] : [+x, +x]);
-  }
-  return out.map(([a, b]) => a === b ? a : `${a}–${b}`).join(', ');
 }

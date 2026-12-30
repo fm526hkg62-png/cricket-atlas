@@ -1,0 +1,74 @@
+// Scores in brief and the weather of each game. Both load after the first view; nothing waits for them.
+import { loadCSV } from './csv.js';
+import { dates } from './tours.js';
+import { READY } from './ready.js';
+
+const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
+const file = name => new URL(`../data/${name}`, import.meta.url);
+
+let scores = {}, weather = new Map(), waiting = new Map(), unfolded = false;
+
+export async function loadBriefs() {
+  const ready = () => { for (const [box, id] of waiting) if (box.isConnected) fill(box, id); waiting = new Map(); };
+  const [a, b] = await Promise.allSettled([READY.scores ? fetch(file('scores.json')).then(r => r.ok ? r.json() : {}) : {}, READY.weather ? loadCSV(file('weather.csv')) : []]);
+  if (a.status === 'fulfilled') scores = a.value;
+  if (b.status === 'fulfilled') for (const d of b.value) { if (!weather.has(d.match_id)) weather.set(d.match_id, []); weather.get(d.match_id).push(d); }
+  loaded = true; ready();
+}
+let loaded = false;
+
+// The place for one game's score and weather. It stays empty where neither is on record.
+// keep: on the film's card a visitor's choice to unfold it holds from stop to stop.
+export function brief(id, keep = false) {
+  const box = el('div', '', 'brief');
+  box.keep = keep;
+  if (loaded) fill(box, id); else waiting.set(box, id);
+  return box;
+}
+
+function fill(box, id) {
+  const s = scores[id], w = weather.get(id);
+  if (!s && !w) return;
+  const fold = el('details'), name = el('summary', s && w ? 'Score and weather' : s ? 'Score in brief' : 'Weather');
+  const inside = () => { if (fold.children.length === 1) fold.append(...(s ? score(s) : []), ...(w ? sky(w) : [])); };
+  fold.append(name);
+  if (box.keep && unfolded) { fold.open = true; inside(); }
+  fold.addEventListener('toggle', () => { inside(); if (box.keep) unfolded = fold.open; });
+  box.replaceChildren(fold);
+}
+
+// A name and its figures stay on one line.
+const listed = (pairs = []) => pairs.flatMap(([who, what], i) => [...(i ? [', '] : []), el('span', `${who} ${what}`, 'whole')]);
+
+function score({ innings, toss, umpires }) {
+  const ol = el('ol', '', 'innings');
+  for (const x of innings) {
+    const li = el('li'), top = el('p');
+    top.append(el('strong', x.how === 'forfeited' ? x.side : `${x.side} ${x.total}`), x.how ? ` ${x.how}` : '');
+    li.append(top);
+    const bat = listed(x.bat), bowl = listed(x.bowl);
+    if (bat.length || bowl.length) { const p = el('p', '', 'best'); p.append(...bat, bat.length && bowl.length ? '; ' : '', ...bowl); li.append(p); }
+    ol.append(li);
+  }
+  const more = [toss && `Toss: ${toss}.`, umpires && `Umpires: ${umpires}.`].filter(Boolean).join(' ');
+  return more ? [ol, el('p', more, 'best')] : [ol];
+}
+
+const number = (text, digits = 0) => text === '' ? null : (+text).toFixed(digits).replace(/^-0$/, '0');
+const word = mm => mm < 0.5 ? 'Dry' : mm <= 5 ? 'Some rain' : 'Wet';
+
+function sky(days) {
+  const table = el('table', '', 'sky'), head = el('tr'), body = el('tbody'), top = el('thead'), credit = el('p', 'Estimated weather. ', 'best'), a = el('a', 'Weather data by Open-Meteo.com');
+  for (const h of ['Day', 'High °C', 'Low °C', 'Rain', 'Wind', 'Sun']) { const th = el('th', h); th.scope = 'col'; head.append(th); }
+  top.append(head);
+  for (const d of days) {
+    const tr = el('tr'), cell = (n, unit) => el('td', n === null ? '–' : n + unit), mm = d.rain === '' ? null : +d.rain;
+    const day = el('th', dates(d.date).replace(/ \d{4}$/, '').replace(/^(\d+ \w{3})\w*$/, '$1')); day.scope = 'row';
+    tr.append(day, cell(number(d.tmax), '°'), cell(number(d.tmin), '°'), el('td', mm === null ? '–' : mm < 0.5 ? 'Dry' : `${word(mm)}, ${number(d.rain, mm < 10 ? 1 : 0)} mm`),
+      cell(d.wind === '' ? null : Math.round(d.wind * 0.621371), ' mph'), cell(d.sun === '' ? null : number(d.sun), ' h'));
+    body.append(tr);
+  }
+  table.append(top, body);
+  a.href = 'https://open-meteo.com/'; a.target = '_blank'; a.rel = 'noopener'; credit.append(a);
+  return [table, credit];
+}
