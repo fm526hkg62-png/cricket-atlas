@@ -26,6 +26,10 @@ const PLACES = {
 
 export const hasPlaces = Boolean(IMAGERY.key && PLACES[IMAGERY.provider]);
 
+// They come in as the visitor zooms.
+export const PLACES_FROM = 5.5;
+export const PLACES_FADE = ['interpolate', ['linear'], ['zoom'], PLACES_FROM, 0, PLACES_FROM + 0.7, 1];
+
 export const placesSource = () => ({ type: 'raster', ...PLACES[IMAGERY.provider](IMAGERY.key) });
 
 export const hasAerial = Boolean(IMAGERY.key && PROVIDERS[IMAGERY.provider]);
