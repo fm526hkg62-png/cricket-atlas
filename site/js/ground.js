@@ -1,12 +1,12 @@
 // Down at a ground: the survey and its four views. What is drawn on the map is in survey.js; this is the panel beside it and the readings.
 import { hasAerial } from './imagery.js';
-import { SURVEYS, SPOTS, DAYS } from './have.js';
+import { SURVEYS, SPOTS, DAYS, KEY } from './have.js';
 import { loadCSV } from './csv.js';
 import { apart, bearing, both, eight, eightern, four, inside, line, off, slant, step, toRing, wrap, yards } from './geo.js';
 import { clock, dayAt } from './sun.js';
 import { shaded } from './shade.js';
 import { addWind, blow } from './wind.js';
-import { addSurvey, at, closeSurvey, fall, frame, ghost, isLanding, land, light, look, metresOf, openSurvey, parts, relief, setMarks, skip, span, tilt } from './survey.js';
+import { addSurvey, at, closeSurvey, fall, frame, ghost, isLanding, jump as jumpCamera, land, light, look, metresOf, openSurvey, parts, relief, setMarks, skip, span, tilt } from './survey.js';
 import { fingerprint, shapes } from './marks.js';
 import { creditFor, openViewer } from './photo.js';
 import { dates, testId, testName } from './tours.js';
@@ -19,6 +19,7 @@ const button = (text, cls, press) => { const b = el('button', text, cls); b.addE
 
 export const VIEWS = { light: 'Light and breeze', shape: 'Shape', rope: 'Beyond the rope', matches: 'Matches' };
 const FAMOUS = ['melbourne-cricket-ground-melbourne', 'lords-london', 'eden-gardens-kolkata', 'the-oval-london', 'adelaide-oval-adelaide', 'newlands-cape-town'];
+const UNSURE = 10; // a pitch line known only within more degrees than this is drawn as a fan, and nothing is measured against it
 const START = 600, END = 1140, MPH = 0.621371; // play is looked for between 10:00 and 19:00
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
@@ -56,7 +57,7 @@ async function daysOf(id) {
 const surveyOf = id => json(`surveys/${id}.json`);
 // Fetched as soon as a card opens, so that they are here before the flight is over.
 export function prepare(id) {
-  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), json('reading-key.json').catch(() => ({ entries: [] })), daysOf(id), shapes()]);
+  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes()]);
 }
 
 /* ---------- Coming and going ---------- */
@@ -67,7 +68,7 @@ export async function enter(g, want = {}, jump = false) {
   const mine = s = { g, view: VIEWS[want.view] ? want.view : 'light', time: 960, spot: 0, other: '', camera: () => frame(), here: false };
   flying = true;
   document.body.classList.add('survey'); document.body.dataset.view = s.view;
-  $('survey').hidden = false; $('surveyName').replaceChildren(el('span', g.name_original || g.name_current), el('small', g.town)); $('surveyName').classList.toggle('long', (g.name_original || g.name_current).length > 22); $('surveyBody').replaceChildren();
+  $('survey').hidden = false; $('surveyName').replaceChildren(el('span', g.name_original || g.name_current), el('small', [g.name_original && g.name_today, g.town].filter(Boolean).join(', '))); $('surveyName').classList.toggle('long', !g.name_original && g.name_current.length > 22); $('surveyBody').replaceChildren();
   $('surveyBack').textContent = told.backName();
   mark();
   map.resize();
@@ -75,13 +76,13 @@ export async function enter(g, want = {}, jump = false) {
   try { found = await prepare(g.id); } catch (e) { console.error(e); if (s === mine) told.failed(); return; }
   if (s !== mine) return;
   const [survey, spots, air, key, days] = found;
-  Object.assign(s, { survey, spots: spots?.spots ?? [], notes: spots?.notes ?? [], tz: air?.tz || 'UTC', key: key.entries ?? [], wind: days, cache: new Map() });
+  Object.assign(s, { survey, pitch: survey.pitch?.within <= UNSURE ? survey.pitch : null, spots: spots?.spots ?? [], notes: spots?.notes ?? [], tz: air?.tz || 'UTC', key: key.entries ?? [], wind: days, cache: new Map() });
   s.geo = openSurvey(survey, !jump && !calm.matches); s.here = true;
   s.days = dayList(); choose(want);
   hush(true);
-  const arrive = () => { flying = false; if (s !== mine) return; marksNow(); land(() => { if (s === mine) { hush(false); refresh(); } }); };
+  const arrive = () => { flying = false; if (s !== mine) return; marksNow(); land(() => { if (s === mine) { hush(false); refresh(); if (s.view === 'shape' && s.other) refit(); } }); };
   draw(); if (s.view === 'light') sunWords();
-  if (jump || calm.matches) { map.stop(); map.jumpTo(frame()); arrive(); }
+  if (jump || calm.matches) { map.stop(); jumpCamera(frame()); arrive(); }
   else { map.stop(); map.flyTo({ ...frame(), duration: 5200 }); map.once('moveend', arrive); }
   if (!jump) $('surveyViews').querySelector('[aria-pressed=true]').focus({ preventScroll: true });
 }
@@ -101,10 +102,10 @@ function hush(on) { if (on) { blow(null); setMarks([]); } }
 // What the address or the back button asks for.
 export function follow(want) {
   if (!s?.here) { if (s) Object.assign(s, { view: VIEWS[want.view] ? want.view : 'light' }); return; }
-  const was = s.other; choose(want);
-  if (VIEWS[want.view]) s.view = want.view;
+  const was = s.view + s.other; stopDay(); choose(want);
+  s.view = VIEWS[want.view] ? want.view : 'light';
   draw(); refresh();
-  if (was !== s.other) refit();
+  if (was !== s.view + s.other) refit();
 }
 
 function choose(want) {
@@ -157,7 +158,7 @@ function marksNow() {
   if (view === 'light' || view === 'rope') for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60)));
   if (view === 'light') {
     const d = daySun();
-    if (d.rise !== null) for (const [t, w, by] of [[d.rise, 'Sunrise', -20], [d.set, 'Sunset', 20]]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(nightward(d, t, by), r * 0.86)));
+    if (d.rise !== null) for (const [t, w, by] of [[d.rise, 'Sunrise', -20], [d.set, 'Sunset', 20]]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(nightward(d, t, by), r * 0.82)));
     s.sunMark = name('', 'sun', at(0, r)); s.sunMark.el.setAttribute('aria-hidden', 'true'); out.push(s.sunMark);
   }
   if (view === 'shape' && survey.pitch && geo.ring) {
@@ -169,7 +170,7 @@ function marksNow() {
     const b = button(String(x.n), 'spot', () => openSpot(x.n)), far = Math.hypot(...metresOf(x.at));
     b.setAttribute('aria-label', `${x.n}: ${x.name}`); b.setAttribute('aria-pressed', String(view === 'rope' && s.spot === x.n)); b.append(el('small', off(far)));
     if (view !== 'rope') b.classList.add('quiet');
-    out.push({ el: b, at: x.at, rim: view === 'rope' || isLanding() || !s.landed, late: true });
+    out.push({ el: b, at: x.at, rim: view === 'rope', late: true });
   }
   setMarks(out);
   if (view === 'light') sunMark();
@@ -244,6 +245,7 @@ const linked = (text, source) => { if (!/^http/.test(source)) return text; const
 
 function pitchWords() {
   const { pitch: p, field, field_note: note } = s.survey;
+  if (p && !s.pitch) return [`The pitch ran roughly from the ${eight(p.bearing)} to the ${eight(p.bearing + 180)}. The fan on the map shows how far the line is in doubt.`, linked(BASIS[p.basis], p.source)];
   if (!p) return [s.survey.pitch_note || [field !== 'present' && note, 'No pitch line is drawn, because nothing on record fixes it.'].filter(Boolean).join(' '), ''];
   return [`The pitch runs ${p.within > 5 ? 'about ' : ''}${line(p.bearing)} (${Math.round(p.bearing) % 180}°).`, linked(BASIS[p.basis], p.source)];
 }
@@ -253,7 +255,7 @@ function daySun() { const k = s.day.date; if (!s.cache.has(k)) { const d = dayAt
 const playEnd = d => Math.min(END, d.set ?? END);
 
 function shadeWords() {
-  const d = daySun(), what = s.survey.pitch ? 'the square' : 'the middle of the field', runs = [];
+  const d = daySun(), what = s.pitch ? 'the square' : 'the middle of the field', runs = [];
   if (!s.geo.things.length) return 'Nothing that throws a shadow is marked round this field.';
   let from = null;
   for (let t = START; t <= playEnd(d); t += 2) { const on = shaded(s.geo.things, d.at(t), 15); if (on && from === null) from = t; if (!on && from !== null) { runs.push([from, t]); from = null; } }
@@ -270,12 +272,12 @@ function endAt(deg) {
 const nearer = deg => { const b = s.survey.pitch.bearing; return apart(deg, b) < 90 ? b : b + 180; };
 
 function lowSun() {
-  const p = s.survey.pitch; if (!p) return '';
+  const p = s.pitch; if (!p) return '';
   const d = daySun(), out = [];
   for (const way of [p.bearing, p.bearing + 180]) {
     let from = null, to = null;
     for (let t = START; t <= playEnd(d); t++) { const x = d.at(t); if (x.lift > 0 && x.lift < 25 && apart(x.bearing, way) <= 15) { from ??= t; to = t; } }
-    if (from !== null) out.push(`From ${clock(from)}${to < playEnd(d) - 1 ? ` to ${clock(to)}` : ''} the sun stands low behind ${endAt(way)}, in the eyes of a batsman facing that way.`);
+    if (from !== null) out.push(`${to - from < 5 && to < playEnd(d) - 1 ? `About ${clock(from)}` : `From ${clock(from)}${to < playEnd(d) - 1 ? ` to ${clock(to)}` : ''}`} the sun stands low behind ${endAt(way)}, in the eyes of a batsman facing that way.`);
   }
   return out.join(' ') || 'The low sun does not line up with the pitch during play on this day.';
 }
@@ -293,7 +295,7 @@ const strength = kmh => Math.round(kmh * MPH);
 function windWords(h) {
   const w = windNow(), x = w?.at(h);
   if (!x) return ['No wind is on file for this day.', ''];
-  const [from, speed, steady] = x, p = s.survey.pitch, to = from + 180, mph = strength(speed);
+  const [from, speed, steady] = x, p = s.pitch, to = from + 180, mph = strength(speed);
   const basis = document.createDocumentFragment();
   if (w.own) basis.append('Worked out from the weather records of the day. ');
   else {
@@ -337,7 +339,9 @@ function path(d) {
   if (s.pathOf === d) return undefined;
   s.pathOf = d;
   if (d.rise === null) return null;
-  const out = []; for (let i = 0; i <= 120; i++) out.push(d.at(d.rise + (d.set - d.rise) * i / 120).bearing);
+  const out = [d.at(d.rise).bearing];
+  // Near the tropics the sun swings round quickly at noon: the line still follows the ring.
+  for (let i = 1; i <= 120; i++) { const to = d.at(d.rise + (d.set - d.rise) * i / 120).bearing, from = out.at(-1), turn = (to - from + 540) % 360 - 180, n = Math.ceil(Math.abs(turn) / 3) || 1; for (let k = 1; k <= n; k++) out.push(wrap(from + turn * k / n)); }
   return out;
 }
 
@@ -385,7 +389,7 @@ function shapeParts() {
   return out;
 }
 
-const pair = ([a, b]) => `${yards(a)} and ${yards(b)} yards (${Math.round(a)} and ${Math.round(b)} m)`;
+const pair = ([a, b], one, two) => `${yards(a)} yards to ${one} and ${yards(b)} to ${two} (${Math.round(a)} and ${Math.round(b)} m).`;
 const acres = m2 => `${(m2 / 4046.856).toFixed(1)} acres (${(m2 / 10000).toFixed(2)} ha)`;
 
 function shapePanel() {
@@ -393,13 +397,13 @@ function shapePanel() {
   s.ui = { now: {} };
   if (v.boundary) {
     const from = linked(v.boundary.basis === 'osm' ? 'From OpenStreetMap, © OpenStreetMap contributors' : 'Seen from above', v.boundary.basis === 'osm' ? 'https://www.openstreetmap.org/copyright' : '');
-    if (m.straight) { reading(box, 'Straight', null, `${pair(m.straight)}.`, ''); reading(box, 'Square', null, `${pair(m.square)}.`, ''); }
+    if (m.straight) { const b = v.pitch.bearing, side = d => `the ${eight(d)} side`; reading(box, 'Straight', null, pair(m.straight, endAt(b), endAt(b + 180)), ''); reading(box, 'Square', null, pair(m.square, side(b + 90), side(b + 270)), ''); }
     reading(box, 'Hits', null, `The longest carry is ${both(m.longest)}, the shortest ${both(m.shortest)}.`, '');
     reading(box, 'Field', null, `${acres(m.area)}.`, '');
     box.lastChild.lastChild.append(from, '. The line is the edge of the field; the rope on a match day sits a few yards inside.');
   } else reading(box, 'Edge', null, [v.field !== 'present' && v.field_note, 'No edge of the field is drawn.'].filter(Boolean).join(' '), '');
   if (v.slope) {
-    const d = v.slope, more = d.drop_end_to_end != null ? ` That is ${metre(d.drop_end_to_end)} from end to end and ${metre(d.drop_side_to_side)} from side to side.` : '';
+    const d = v.slope, more = d.drop_end_to_end != null ? ` That is ${way(d.drop_end_to_end, 'end to end')} and ${way(d.drop_side_to_side, 'side to side')}.` : '';
     reading(box, 'Slope', null, `The field falls ${metre(d.drop_across_field)} from the ${eight(d.towards + 180)} to the ${eight(d.towards)}.${more}`, linked(d.basis === 'measured' ? 'Measured from the terrain survey' : 'On record', d.source));
   } else reading(box, 'Slope', null, v.slope_note || 'No slope is on record for this field.', '');
   if (v.height != null) reading(box, 'Height', null, `${Math.round(v.height).toLocaleString('en-GB')} m above the sea.`, 'Measured from the terrain survey');
@@ -407,14 +411,17 @@ function shapePanel() {
   if (!v.boundary) out[0].classList.add('short');
   return [v.boundary ? comparer() : '', lie(), ...out, ...notes('slope'), keyBox('slope')];
 }
+// The open heights of New Zealand are worked out from map contours: no lines are drawn from them.
+const soft = () => s.g.country === 'New Zealand';
+const way = (m, from) => Math.abs(m) < 0.05 ? `level from ${from}` : `${metre(m)} from ${from}`;
 const metre = m => `${(+m).toFixed(1)} m`;
 
 function lie() {
   const row = el('div', '', 'buttons'), words = el('small', '', 'lieWords');
   const a = button('Lie of the land', 'press', async () => {
-    const on = !s.geo.relief; a.setAttribute('aria-pressed', String(on)); words.textContent = on ? 'Drawing the contours…' : '';
+    const on = !s.geo.relief; a.setAttribute('aria-pressed', String(on)); words.textContent = on && !soft() ? 'Drawing the contours…' : '';
     const mine = s;
-    try { const r = await relief(on); if (s === mine && on && s.geo.relief) lieSays(words, r); } catch (e) { console.error(e); words.textContent = 'The contour lines did not load. The shading still shows the hills.'; }
+    try { const r = await relief(on, soft()); if (s === mine && on && s.geo.relief) lieSays(words, r); } catch (e) { console.error(e); words.textContent = 'The contour lines did not load. The shading still shows the hills.'; }
     if (on && !s.geo.tilt) look(frame(Math.max(s.geo.radius, 420)));
     if (!on) { tilt(false); b.setAttribute('aria-pressed', 'false'); refit(); }
   });
@@ -425,7 +432,7 @@ function lie() {
 }
 
 function lieSays(box, { every, low, high }) {
-  box.replaceChildren(`A contour line for every ${every} m of height; ${Math.round(low)} to ${Math.round(high)} m in view. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}`);
+  box.replaceChildren(every ? `A contour line for every ${every} m of height; ${Math.round(low)} to ${Math.round(high)} m in view. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
   const credit = el('span'); credit.innerHTML = 'Terrain: '; credit.append(away('Mapzen and its sources', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md')); box.append(credit);
 }
 
@@ -480,7 +487,7 @@ const RESTS = { aerial: 'Seen from above', map: 'From a map', photo: 'From a pho
 
 // Where a thing lies, worked out from the pitch and the edge of the field.
 export function lies(x) {
-  const { survey: { pitch }, geo } = s, p = metresOf(x.at), deg = bearing(p), far = Math.hypot(...p);
+  const { pitch, geo } = s, p = metresOf(x.at), deg = bearing(p), far = Math.hypot(...p);
   const on = geo.ring && inside(geo.ring, p), gap = geo.ring ? toRing(geo.ring, p) : far, degrees = `bearing ${Math.round(deg) % 360}°`;
   if (far < 12) return `In the middle of the ${geo.ring ? 'field' : 'old field'}.`;
   const from = geo.ring ? gap < 4 ? 'at the edge of the field' : on ? `on the field, ${off(gap)} in from the boundary` : `${off(gap)} from the boundary` : `${off(far)} from the ${pitch ? 'pitch' : 'middle'}`;

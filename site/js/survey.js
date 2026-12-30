@@ -31,6 +31,7 @@ export function addSurvey(theMap) {
   layer({ id: 'sv-warm', type: 'background', paint: { 'background-color': '#ff8f2e', 'background-opacity': 0, 'background-opacity-transition': { duration: 0 } } });
   layer({ id: 'sv-shade', type: 'raster', source: 'sv-shade', paint: { 'raster-opacity': 0.5, 'raster-fade-duration': 0 } });
   layer({ id: 'sv-contour', type: 'line', source: 'sv-contour', layout: round, paint: { 'line-color': '#fff3d0', 'line-width': ['case', ['get', 'strong'], 1.9, 1], 'line-opacity': ['case', ['get', 'strong'], 0.95, 0.6] } });
+  layer({ id: 'sv-fan', type: 'fill', source: 'sv-parts', filter: ['==', ['get', 'part'], 'fan'], paint: { 'fill-color': CHALK, 'fill-opacity': 0.36, 'fill-outline-color': DARK, ...still } });
   chalk('sv-axis', 'sv-parts', 1.2, { 'line-dasharray': [5, 5], 'line-opacity': 0.75 }, 'axis');
   chalk('sv-ring', 'sv-ring', 1.6);
   chalk('sv-tick', 'sv-parts', 2, {}, 'tick');
@@ -84,7 +85,11 @@ const circle = r => Array.from({ length: 121 }, (_, i) => now.flat.from(step(i *
 export function parts(more) {
   const { survey: { pitch }, flat, radius: r } = now, out = [...more], at = p => flat.from(p);
   for (let d = 0; d < 360; d += 30) out.push(shape('LineString', [at(step(d, r)), at(step(d, r * (d ? d % 90 ? 1.025 : 1.045 : 1.07)))], { part: 'tick' }));
-  if (pitch) {
+  if (pitch?.within > 10) {
+    // The line is known only roughly: a fan as wide as the doubt, and no pitch.
+    const w = pitch.within, edge = Math.min(r * 0.96, 160);
+    for (const b of [pitch.bearing, pitch.bearing + 180]) out.push(shape('Polygon', [[at([0, 0]), ...Array.from({ length: 13 }, (_, i) => at(step(b - w + i * w / 6, edge))), at([0, 0])]], { part: 'fan' }), shape('LineString', [at([0, 0]), at(step(b, edge))], { part: 'axis' }));
+  } else if (pitch) {
     const b = pitch.bearing, half = LONG / 2, side = WIDE / 2, on = (along, across) => at(step(b + 90, across, step(b, along)));
     out.push(shape('Polygon', [[on(half, -side), on(half, side), on(-half, side), on(-half, -side), on(half, -side)]], { part: 'pitch' }));
     for (const s of [1, -1]) {
@@ -112,14 +117,17 @@ export function frame(metres = now.radius) {
   return { center: [lon, lat], zoom: Math.min(19, Math.log2(40075016.686 * Math.cos(lat * Math.PI / 180) * across / (2 * metres * 512))), bearing: 0, pitch: 0, padding: { top: 0, right: 0, bottom: 0, left: 0 } };
 }
 
+// Safari's engine can leave the old picture standing after a single jump, so the map is drawn once more.
+export function jump(camera) { map.jumpTo(camera); requestAnimationFrame(() => { map.triggerRepaint(); setTimeout(() => map.triggerRepaint(), 120); }); }
+
 export function look(camera, duration = 900) {
   map.stop();
-  if (calm.matches || !duration) map.jumpTo(camera); else map.easeTo({ ...camera, duration, essential: true });
+  if (calm.matches || !duration) jump(camera); else map.easeTo({ ...camera, duration, essential: true });
 }
 
 /* ---------- The landing ---------- */
 
-const drawn = ['sv-ring', 'sv-ring-under', 'sv-edge', 'sv-edge-under'], late = { 'sv-pitch-fill': ['fill-opacity', 0.55], 'sv-pitch': ['line-opacity', 1], 'sv-pitch-under': ['line-opacity', 0.5], 'sv-axis': ['line-opacity', 0.75], 'sv-axis-under': ['line-opacity', 0.25], 'sv-tick': ['line-opacity', 1], 'sv-tick-under': ['line-opacity', 0.5] };
+const drawn = ['sv-ring', 'sv-ring-under', 'sv-edge', 'sv-edge-under'], late = { 'sv-fan': ['fill-opacity', 0.36], 'sv-pitch-fill': ['fill-opacity', 0.55], 'sv-pitch': ['line-opacity', 1], 'sv-pitch-under': ['line-opacity', 0.5], 'sv-axis': ['line-opacity', 0.75], 'sv-axis-under': ['line-opacity', 0.25], 'sv-tick': ['line-opacity', 1], 'sv-tick-under': ['line-opacity', 0.5] };
 const share = (t, from, to) => Math.max(0, Math.min(1, (t - from) / (to - from)));
 let finish = null;
 
@@ -129,7 +137,7 @@ function draw(t) {
     const p = part[id.replace('-under', '')], c = id.endsWith('-under') ? DARK : CHALK;
     map.setPaintProperty(id, 'line-gradient', p >= 1 ? undefined : p <= 0 ? ['interpolate', ['linear'], ['line-progress'], 0, 'rgba(0,0,0,0)', 1, 'rgba(0,0,0,0)'] : ['step', ['line-progress'], c, p, 'rgba(0,0,0,0)']);
   }
-  for (const [id, [key, full]] of Object.entries(late)) map.setPaintProperty(id, key, full * part[id.replace(/-(under|fill)$/, '')]);
+  for (const [id, [key, full]] of Object.entries(late)) map.setPaintProperty(id, key, full * part[id === 'sv-fan' ? 'sv-pitch' : id.replace(/-(under|fill)$/, '')]);
   const spots = marks.filter(m => m.late), ends = part['sv-axis'];
   for (const m of marks) if (!m.late) m.el.style.opacity = ends;
   spots.forEach((m, i) => { const p = share(t, 2200 + i * Math.min(110, 700 / spots.length), 2400 + i * Math.min(110, 700 / spots.length)); m.el.style.opacity = p; m.grown = 0.5 + p / 2; });
@@ -161,7 +169,7 @@ export function light(sun, path) {
   if (path !== undefined) map.getSource('sv-sun').setData(path ? shape('LineString', path.map(b => now.flat.from(step(b, now.radius)))) : EMPTY);
   const low = sun ? share(20 - Math.max(0, sun.lift), 0, 20) : 0;
   map.setPaintProperty('sv-warm', 'background-opacity', low * low * 0.2);
-  map.setPaintProperty('sv-dim', 'background-opacity', low * low * 0.36);
+  map.setPaintProperty('sv-dim', 'background-opacity', low * low * 0.27);
   drawShade(shade, now.things, sun, now.half);
   // Hands the new picture to the map once, without redrawing it on every frame.
   const source = map.getSource('sv-shade'); source.play(); source.pause();
@@ -186,8 +194,9 @@ export function ghost(other) {
 
 const dem = () => ({ type: 'raster-dem', tiles: [TERRAIN], tileSize: 256, maxzoom: DEEPEST, encoding: 'terrarium', attribution: TERRAIN_CREDIT });
 
-export async function relief(on) {
-  if (!now || now.relief === on) return now?.lines;
+// soft: shading only, where the heights are too rough for lines.
+export async function relief(on, soft) {
+  if (!now || now.relief === on) return now?.lines ?? {};
   const mine = now; now.relief = on;
   if (on && !map.getSource('sv-dem')) {
     map.addSource('sv-dem', dem());
@@ -195,7 +204,7 @@ export async function relief(on) {
     layers.push('sv-hill');
   }
   seen(['sv-hill', 'sv-contour'], on);
-  if (!on) return;
+  if (!on || soft) return {};
   if (!now.lines) {
     const found = await contours(now.mid, now.survey.slope ? null : now.ring);
     mine.lines = found;

@@ -3,3 +3,4 @@ export const SURVEYS = new Set(["arundel-castle-arundel", "back-creek-ground-ben
 export const SPOTS = new Set([]);
 export const DAYS = new Set([]);
 export const JOURNEYS = new Set([]);
+export const KEY = false;

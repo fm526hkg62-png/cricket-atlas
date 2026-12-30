@@ -9,4 +9,5 @@ for name, folder, end in kinds:
     ids = sorted(p.stem for p in (ROOT / 'site/data' / folder).glob('*.' + end))
     out.append(f"export const {name} = new Set({json.dumps(ids)});")
     print(name, len(ids))
+out.append(f"export const KEY = {str((ROOT / 'site/data/reading-key.json').exists()).lower()};")
 (ROOT / 'site/js/have.js').write_text('\n'.join(out) + '\n')

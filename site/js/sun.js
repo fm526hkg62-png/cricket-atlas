@@ -30,9 +30,11 @@ function bend(h) {
 /* ---------- Clocks ---------- */
 
 const clocks = new Map();
-// Minutes ahead of universal time. Clock times follow today's time zones and summer-time rules, so the offset is that of the same day this year.
+// Minutes ahead of universal time. Clock times follow today's time zones and summer-time rules, so the offset is that of the same day in one fixed year,
+// the same one the wind files are made with.
+const CLOCKS = 2026;
 function ahead(tz, date) {
-  const [, m, d] = date.split('-').map(Number), noon = Date.UTC(new Date().getUTCFullYear(), m - 1, d, 12);
+  const [, m, d] = date.split('-').map(Number), noon = Date.UTC(CLOCKS, m - 1, d, 12);
   if (!clocks.has(tz)) clocks.set(tz, new Intl.DateTimeFormat('en-GB', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }));
   const p = Object.fromEntries(clocks.get(tz).formatToParts(noon).map(x => [x.type, +x.value]));
   return (Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute) - noon) / MINUTE;

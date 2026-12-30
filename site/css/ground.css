@@ -98,7 +98,7 @@
 /* Phones and upright tablets: the picture above, the four views as a strip under it, the panel below */
 @media (max-width:900px) and (min-height:501px){
   .survey{--foot:clamp(214px,37dvh,420px)}
-  #surveyName{font-size:18px;font-stretch:76%}#surveyName small{font-size:12px}#surveyName.long{font-size:17px}#surveyName.long small{display:none}
+  #surveyName{font-size:18px;font-stretch:76%}#surveyName small{font-size:12px;font-stretch:78%}#surveyName.long{font-size:17px}#surveyName.long small{display:none}
   #surveyTop{left:0;width:auto;height:calc(52px + env(safe-area-inset-top))}
   .survey #map{inset:calc(52px + env(safe-area-inset-top)) 0 calc(var(--foot) + 50px) 0!important}
   #surveyViews{left:0;width:auto;top:auto;bottom:var(--foot);height:50px;border-bottom:1px solid var(--line)}
