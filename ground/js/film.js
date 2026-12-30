@@ -5,9 +5,8 @@ import { dates, outside, pressable, testId, testName } from './tours.js';
 import { brief } from './brief.js';
 import { button, el as make, sources } from './dom.js';
 import { climateReady, flagged, jumps, lastGames, FLAG } from './climate.js';
-import { MODES, legWords, signOf, travelled, travels } from './travel.js';
+import { MODES, legWords, signOf, travelled, travels, voyage } from './travel.js';
 import { addProfile, closeProfile, openProfile, profileHead } from './profile.js';
-import { addVoyage, closeVoyage, openVoyage, voyageAt, voyageMiles } from './voyage.js';
 
 const $ = id => document.getElementById(id);
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
@@ -31,7 +30,6 @@ export function addFilm(theMap, events) {
   $('speed').addEventListener('click', () => { film.speed = SPEEDS[(SPEEDS.indexOf(film.speed) + 1) % SPEEDS.length]; sayspeed(); });
   $('base').addEventListener('click', e => { const b = e.target.closest('button'); if (b) chooseBase(b.dataset.base); });
   addProfile(i => { if (film.whole || film.sail || i !== film.at || film.playing) go(i); });
-  addVoyage(map);
   $('stopBody').addEventListener('click', e => { const b = e.target.closest('[data-ground]'); if (b) told.ground(b.dataset.ground); });
   $('stopBody').addEventListener('toggle', e => requestAnimationFrame(() => {
     sheet(); aim(300);
@@ -484,14 +482,14 @@ function setSail(way) {
   const start = () => {
     if (!film.sail) return;
     if (!enter) { closeRoute(); enter = land; }
-    document.body.classList.add('sailing'); voyageCard(); openVoyage(film.trip[way], sea); voyageAt(film.sail.t);
+    document.body.classList.add('sailing'); voyageCard(); voyage.addVoyage(map); voyage.openVoyage(film.trip[way], sea); voyage.voyageAt(film.sail.t);
     box.classList.remove('turning'); controls(); totals();
     if (!calm.matches) { film.playing = true; last = performance.now(); controls(); frame = requestAnimationFrame(tick); }
   };
   if (calm.matches || enter) start(); else { box.classList.add('turning'); fade = setTimeout(start, 220); }
 }
 
-function endSail() { if (!film.sail) return; film.sail = null; document.body.classList.remove('sailing'); closeVoyage(); titled(null); }
+function endSail() { if (!film.sail) return; film.sail = null; document.body.classList.remove('sailing'); voyage.closeVoyage(); titled(null); }
 
 // The flat map again, after a voyage.
 function land() {
@@ -504,7 +502,7 @@ function sailAgain(way) { pause(); aerialOnly(false); if (film.sail) { film.sail
 
 function sailing(dt) {
   const s = film.sail;
-  if (s.t < 1) { s.t = Math.min(1, s.t + dt / SAIL); voyageAt(ease(s.t) * 0.35 + s.t * 0.65); return; }
+  if (s.t < 1) { s.t = Math.min(1, s.t + dt / SAIL); voyage.voyageAt(ease(s.t) * 0.35 + s.t * 0.65); return; }
   s.moored += dt / MOOR;
   if (s.moored < 1) return;
   if (s.way === 'home') { film.playing = false; controls(); return; }

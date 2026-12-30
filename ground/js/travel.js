@@ -16,9 +16,11 @@ export const signOf = mode => `<svg class="sign" viewBox="0 0 24 24" aria-hidden
 
 export const travels = t => JOURNEYS.has(t.id);
 
+export let voyage = null; // the code that draws a passage comes with the first tour that has one
+
 // The trip with its journey, kept with the tour. Loaded once, when the tour is opened.
 export function travelled(t) {
-  return t.asked ??= fetch(new URL(`../data/journeys/${t.id}.json`, import.meta.url)).then(r => { if (!r.ok) throw new Error(`journey ${t.id}: ${r.status}`); return r.json(); }).then(j => t.travelled = join(tripOf(t), j), e => { t.asked = null; throw e; });
+  return t.asked ??= fetch(new URL(`../data/journeys/${t.id}.json`, import.meta.url)).then(r => { if (!r.ok) throw new Error(`journey ${t.id}: ${r.status}`); return r.json(); }).then(async j => { if (j.voyage_out || j.voyage_home) voyage = await import('./voyage.js'); return t.travelled = join(tripOf(t), j); }).catch(e => { t.asked = null; throw e; });
 }
 
 const measured = points => { const cum = [0]; for (let i = 1; i < points.length; i++) cum.push(cum[i - 1] + Math.hypot(points[i][0] - points[i - 1][0], points[i][1] - points[i - 1][1])); return cum; };
