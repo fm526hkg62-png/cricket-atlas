@@ -1724,9 +1724,10 @@
   ]
  },
  "bowral-recreation-ground": {
-  "text": "Big garden trees and quiet streets surround this field at Bowral, a hill town where Sydney's wealthy families used to spend the summer. Mount Gibraltar rises to the north. The pin is on Loseby Park, the old sports park and the most likely place, and Englishmen played in the town before Don Bradman was born.",
+  "text": "The ground at Bowral lay under a high hill, and a report of 1888 found it pretty, with long grass and a bumpy outfield. Sydney's wealthy families used to spend the summer in this hill town, and English teams played here three times before Don Bradman was born. The exact spot is not known, so the pin marks the middle of the town.",
   "sources": [
    "https://en.wikipedia.org/wiki/Bowral",
+   "https://archive.acscricket.com/cricket/1888/39/",
    "map",
    "aerial"
   ]
@@ -4921,9 +4922,10 @@
   ]
  },
  "showground-moss-vale": {
-  "text": "Moss Vale is up in the cool green highlands between Sydney and Canberra, with long lines of trees dividing the fields. Summers are mild and showery here, as an Englishman would like them. The pin is on the showground, a round grassy field with sheds and old trees, which may not be the one used in 1885.",
+  "text": "Moss Vale is up in the cool green highlands between Sydney and Canberra, with long lines of trees dividing the fields. Summers are mild and showery here, as an Englishman would like them. The pin is on the showground, a round grassy field with sheds and old trees, where the first show was held the year before the Englishmen came.",
   "sources": [
    "https://en.wikipedia.org/wiki/Moss_Vale",
+   "https://www.southernhighlandnews.com.au/story/7716417/show-societys-success-remarkable/?cs=13027",
    "map",
    "aerial"
   ]
@@ -5497,7 +5499,7 @@
   ]
  },
  "town-yallourn": {
-  "text": "Yallourn was a neat garden town, planned in the 1920s for the people who dug the coal and ran the power station. The coal went on under the houses, and by the 1980s the whole town had been cleared away. The oval went with it. The pin marks the old railway station, where there are only dirt tracks and young trees.",
+  "text": "Yallourn was a neat garden town, planned in the 1920s for the people who dug the coal and ran the power station. The coal went on under the houses, and by the 1980s the whole town had been cleared away. The oval went with it. The pin marks where the town stood, among young trees and dirt tracks beside a stretch of dark water.",
   "sources": [
    "https://en.wikipedia.org/wiki/Yallourn",
    "https://virtualyallourn.com/node/32418",
@@ -5690,7 +5692,7 @@
   ]
  },
  "vansittart-park-mount-gambier": {
-  "text": "The old grandstand here is painted a soft pink, with a pale green iron roof and room for most of the street. An extinct volcano rises a few blocks to the south, with deep lakes in its craters and a road round the rim. Football fills the seats, but touring teams came four times between 1948 and 1967.",
+  "text": "The old grandstand here is painted a soft pink, with a pale green iron roof and room for most of the street. An extinct volcano rises about a mile to the south, with deep lakes in its craters and a road round the rim. Football fills the seats, but touring teams came four times between 1948 and 1967.",
   "sources": [
    "https://en.wikipedia.org/wiki/Mount_Gambier",
    "map",
@@ -6184,10 +6186,11 @@
   ]
  },
  "racecourse-grafton": {
-  "text": "Grafton is on the flat, green land beside the Clarence River, which is wide here and under a mile from the pin. For the English game of 1884 the turf of the racecourse was shaved off with a spade, and coconut matting was stretched over the earth. This is today's racecourse, which may not be the same one.",
+  "text": "Grafton is on the flat, green land beside the Clarence River, which is wide here and under a mile from the pin. For the English game of 1884 the turf of the racecourse was shaved off with a spade, and coconut matting was stretched over the earth. Today's racecourse, where the pin is, was already in use in the 1870s.",
   "sources": [
    "https://en.wikipedia.org/wiki/Grafton,_New_South_Wales",
    "https://archive.acscricket.com/cricket/1885/18/",
+   "https://www.greyhoundderby.com/Grafton%20Racecourse.html",
    "map",
    "aerial"
   ]
