@@ -1,5 +1,7 @@
 # Cricket Atlas
 
+**[Open the atlas](https://fm526hkg62-png.github.io/cricket-atlas/)**
+
 A 3D Earth of the grounds that have hosted men's Test cricket and, stage by stage, the warm-up matches before each Test series.
 
 - `site/` is the website: plain files, no build step. Any static server run from that folder will serve it.
