@@ -13,7 +13,7 @@ export const TYPES = {
 };
 
 const DAY = 864e5;
-export const dayNumber = date => Date.parse(date) / DAY;
+const dayNumber = date => Date.parse(date) / DAY;
 export const dateOf = number => new Date(number * DAY).toISOString().slice(0, 10);
 
 const rad = Math.PI / 180;
@@ -27,9 +27,9 @@ export function miles(a, b) {
 
 const byDate = (a, b) => a.start_date.localeCompare(b.start_date);
 
-// Every match of the tour in the order it was played. Where only the games before the first Test are on record, the list ends there.
+// Every match of the tour in the order it was played.
 export function stopsOf(t) {
-  const tests = (t.full ? t.tests : t.tests.slice(0, 1)).map(x => ({ item: x, type: 'test' }));
+  const tests = t.tests.map(x => ({ item: x, type: 'test' }));
   const others = [...t.games.map(x => ({ item: x, type: TYPES[x.type] ? x.type : '' })), ...t.internationals.map(x => ({ item: x, type: x.type }))];
   return [...others, ...tests].sort((a, b) => byDate(a.item, b.item) || (a.type === 'test') - (b.type === 'test')).map((x, i) => {
     const start = dayNumber(x.item.start_date), test = x.type === 'test';

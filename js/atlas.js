@@ -174,9 +174,7 @@ function drawTours(list) {
     for (const t of byYear.get(year).sort((a, b) => b.first_test_date.localeCompare(a.first_test_date))) ul.append(entry(t.name, t.games.length ? plural(t.games.length, 'warm-up game') : 'No warm-up games found', t.id));
     out.append(heading(year, byYear.get(year).length), ul);
   }
-  const first = Math.min(...state.tours.map(t => t.year));
   if (!list.length) out.append(remark(state.query ? 'No tour matches that search.' : 'No tours that early yet.'));
-  if (first > 1877) out.append(remark(`Tours before ${first} are still being added.`));
   $('list').replaceChildren(out);
   mark();
 }
@@ -507,7 +505,6 @@ async function main() {
     map.on('mouseleave', 'pins-touch', () => { map.getCanvas().style.cursor = ''; });
   };
   if (map.isStyleLoaded()) ready(); else map.once('load', ready);
-  if (new URLSearchParams(location.search).has('test')) window.atlasMap = map;
 }
 
 // Stands in for the map when WebGL is missing, so the names still open their cards.
