@@ -9,7 +9,13 @@ const count = (n, one) => `${n.toLocaleString('en-GB')} ${n === 1 ? one : one + 
 
 // Each record: its name, the figure, the tour, and the stop where it happened.
 function records(tours) {
-  const top = {}, best = (key, value, t, more) => { if (value > (top[key]?.value ?? 0)) top[key] = { value, t, ...more }; };
+  const top = {}, even = (a, b) => Math.abs(a - b) < 0.05;
+  // Tours that share a record are counted; the earliest is the one that opens.
+  const best = (key, value, t, more) => {
+    const was = top[key];
+    if (was && even(value, was.value)) { was.tours.add(t); if (t.first_test_date < was.t.first_test_date) Object.assign(was, { value, t, ...more }); }
+    else if (value > (was?.value ?? 0)) top[key] = { value, t, ...more, tours: new Set([t]) };
+  };
   for (const t of tours) {
     const { stops, total } = tripOf(t), last = lastGames(t);
     best('days', total.days, t); best('matches', total.matches, t); best('grounds', total.grounds, t);
@@ -32,6 +38,8 @@ function records(tours) {
   ].filter(([, k]) => top[k]).map(([title, k, says]) => ({ title, says: says(top[k]), ...top[k] }));
 }
 
+// "West Indies in England, 1928, and one other tour"
+const shared = ({ t, tours: { size } }) => size < 2 ? t.name : `${t.name}, and ${size > 2 ? `${size - 1} later tours` : 'one later tour'}`;
 const card = (t, stop, ...inside) => { const li = el('li'), b = el('button'); b.dataset.id = t.id; if (stop) b.dataset.stop = stop; b.append(...inside); li.append(b); return li; };
 
 let drawn = false;
@@ -44,5 +52,5 @@ export async function drawJourneys(box, tours) {
     shapes().then(all => prints.append(...[...new Set(tripOf(t).stops.map(s => s.ground.id))].filter(id => all[id]).slice(0, 7).map(id => fingerprint(all[id]))));
   }
   try { await climateReady(); } catch (e) { console.error(e); }
-  row.append(...records(tours).map(r => card(r.t, r.stop, el('em', r.title), el('b', r.says), el('small', r.t.name))));
+  row.append(...records(tours).map(r => card(r.t, r.stop, el('em', r.title), el('b', r.says), el('small', shared(r)))));
 }

@@ -92,8 +92,8 @@ export function flagged(t, m, x) {
   if (h !== null || k !== null) row('Height', h === null ? '–' : metres(h), k === null ? '–' : metres(k));
   if (a.heat && b.heat) row('Day temperature', degrees(a.heat.t), degrees(b.heat.t), a.heat.usual && b.heat.usual ? 'usual for the month' : a.heat.usual || b.heat.usual ? `${a.heat.usual ? here : there}: usual for the month` : 'first day of each game');
   if (p !== null && q !== null) row('Dew point', degrees(p), degrees(q), `usual at 3 pm in ${months}`);
-  const { rise, warmer, air: feel } = changes(a, b), apart = Math.round(miles(a.g, b.g)).toLocaleString('en-GB');
-  const says = [rise && `${there} lies ${climb(rise)}.`, warmer && (a.heat.usual ? `It is usually ${turn(warmer)}.` : `It was ${turn(warmer)} on the first day.`), feel && `The air there is usually ${feel}.`, `The two grounds are ${apart} miles apart in a straight line.`].filter(Boolean).join(' ');
+  const { rise, warmer, air: feel } = changes(a, b), far = miles(a.g, b.g), apart = far < 1 ? 'under a mile apart' : `${Math.round(far).toLocaleString('en-GB')} ${Math.round(far) === 1 ? 'mile' : 'miles'} apart in a straight line`;
+  const says = [rise && `${there} lies ${climb(rise)}.`, warmer && (a.heat.usual ? `It is usually ${turn(warmer)}.` : `It was ${turn(warmer)} on the first day.`), feel && `The air there is usually ${feel}.`, `The two grounds are ${apart}.`].filter(Boolean).join(' ');
   const basis = el('small');
   if (a.heat || b.heat) basis.append(away('Weather data by Open-Meteo.com', 'https://open-meteo.com/'));
   box.append(head, el('p', says), table, basis, heightCredit(a.g.country, b.g.country));

@@ -58,7 +58,7 @@ export function legWords(trip, i) {
   if (!leg.run) return null;
   const by = leg.run.length > 1 ? leg.run.map((x, k) => `${k ? ', then ' + MODES[x.mode].by.toLowerCase() : MODES[x.mode].by} to ${x.to || placeOf(b)}`).join('') : `${MODES[leg.mode].by} from ${placeOf(a, b)}`;
   p.innerHTML = [...new Set(leg.run.map(x => x.mode))].map(signOf).join('');
-  p.append(`${by}, ${Math.round(leg.miles).toLocaleString('en-GB')} ${Math.round(leg.miles) === 1 ? 'mile' : 'miles'}. `);
+  p.append(`${by}, ${leg.miles < 1 ? 'under a mile' : `${Math.round(leg.miles).toLocaleString('en-GB')} ${Math.round(leg.miles) === 1 ? 'mile' : 'miles'}`}. `);
   const rest = el('small', leg.basis === 'record' ? 'On record' : 'Usual for the time'), links = sources(leg.sources);
   if (links.length) rest.append(', ', ...links);
   rest.append('.');

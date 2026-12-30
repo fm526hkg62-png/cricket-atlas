@@ -159,7 +159,7 @@ function free(names = false) {
   const cover = id => { const e = $(id); return e.hidden || !e.offsetWidth ? null : e.getBoundingClientRect(); };
   const card = cover('stopCard') ?? cover('card'), dock = cover('dock'), key = cover('key'), trip = cover('trip'), note = cover('straight');
   if (stacked.matches) {
-    if (card && cover('stopCard')) { if (beside(card)) edge.right = Math.min(edge.right, card.left); else edge.bottom = Math.min(edge.bottom, card.top); }
+    if (card && cover('stopCard')) { if (beside(card)) edge.right = Math.min(edge.right, card.left); else edge.bottom = Math.min(edge.bottom, card.top, card.bottom - ahead); }
     if (note && !cover('stopCard')) edge.bottom = Math.min(edge.bottom, note.top);
   } else {
     if (card) edge.right = Math.min(edge.right, card.left);
@@ -170,6 +170,23 @@ function free(names = false) {
   // On a small screen the map switch stands on the map itself, and pins and names keep off it.
   const lid = stacked.matches && key && [key.left - m.left - 3, key.top - m.top - 3, key.right - m.left + 3, key.bottom - m.top + 3];
   return { lid, left: edge.left - m.left + pad[0], right: edge.right - m.left - pad[1], top: edge.top - m.top + pad[2], bottom: edge.bottom - m.top - pad[3] };
+}
+
+// While a leg is drawn the camera already makes room for the card of the stop it leads to: its height, measured out of sight.
+let ahead = 0;
+function tall(at) {
+  if (!stacked.matches || $('stopCard').hidden) return 0;
+  const c = $('stopCard').cloneNode(false), body = $('stopBody').cloneNode(false);
+  c.style.visibility = 'hidden'; c.removeAttribute('aria-live'); body.append(...pieces(at)); c.append(body); $('stopCard').after(c);
+  const h = c.offsetHeight; c.remove();
+  return h;
+}
+
+// Is the stop on show hidden by a card that has grown?
+function covered() {
+  if (!stacked.matches || !film.follow || film.whole || film.sail || enter) return false;
+  const { lon, lat } = film.trip.stops[film.at].ground, p = map.project([+lon, +lat]), f = free();
+  return p.y > f.bottom + 12 || p.x > f.right + 12;
 }
 
 const aim = (duration, i = film.at) => film.follow && !enter && !film.sail && look(film.whole ? wholeView() : stopView(i), duration);
@@ -248,11 +265,11 @@ function tick(now) {
         film.rest = 1;
         if (film.at === film.trip.stops.length - 1) { film.playing = false; controls(); if (film.trip.home) { setSail('home'); return; } }
         else if (calm.matches) { arrive(film.at + 1); aim(0); }
-        else { film.leg = 1e-6; aim(film.legMs[film.at] / film.speed, film.at + 1); }
+        else { film.leg = 1e-6; ahead = tall(film.at + 1); aim(film.legMs[film.at] / film.speed, film.at + 1); ahead = 0; }
       }
     } else {
       film.leg += dt / film.legMs[film.at];
-      if (film.leg >= 1) arrive(film.at + 1);
+      if (film.leg >= 1) { arrive(film.at + 1); if (covered()) aim(300); }
       else { film.head = film.at + ease(film.leg); show({ head: film.head, at: film.at }); }
     }
   }
@@ -402,7 +419,16 @@ function scrub(strip) {
 /* ---------- Stop card ---------- */
 
 function card() {
-  const { trip, at } = film, s = trip.stops[at], x = s.item, t = trip.tour, out = $('stopBody');
+  $('stopBody').replaceChildren(...pieces(film.at));
+  $('card').hidden = true;
+  $('stopCard').hidden = false;
+  $('stopBody').scrollTop = 0;
+  sheet();
+}
+
+// Everything that stands on the card of a stop.
+function pieces(at) {
+  const { trip } = film, s = trip.stops[at], x = s.item, t = trip.tour, out = [];
   const el = (tag, text = '', cls = '') => { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; };
   const kind = el('p', '', 'stopKind'), mark = el('span', s.tag, `chip ${s.kind}`);
   kind.append(mark, `Stop ${at + 1} of ${trip.stops.length}, ${s.test ? 'Test match' : TYPES[s.type].one.toLowerCase().replace('twenty20', 'Twenty20')}${s.type && !s.test && s.kind !== 'international' ? ' match' : ''}`);
@@ -416,24 +442,22 @@ function card() {
   const g = s.ground, where = el('p', '', 'stopGround');
   where.append(pressable(g.name, 'ground', g.id), g.name.includes(g.town.split(',')[0]) ? '' : `, ${g.town}`);
   words.append(where);
-  out.replaceChildren(words);
+  out.push(words);
   if (g.photo_file) {
     const b = pressable('', 'ground', g.id), img = new Image();
     img.src = `img/photos/${g.photo_file.replace('.jpg', '-small.jpg')}`; img.alt = '';
-    b.className = 'stopPhoto'; b.setAttribute('aria-label', `${g.name}, ${g.town}`); b.append(img); out.append(b);
+    b.className = 'stopPhoto'; b.setAttribute('aria-label', `${g.name}, ${g.town}`); b.append(img); out.push(b);
   }
   if (x.scorecard_url || x.source_url) {
     const more = el('p', '', 'stopMore'), [a] = outside(x);
     a.title = a.textContent; a.textContent = a.textContent.split(' (')[0];
-    more.append(a); out.append(more);
+    more.append(a); out.push(more);
   }
-  out.append(journeyed(at));
-  if (x.note) out.append(el('p', x.note, 'note'));
-  out.append(brief(s.test ? testId(t, x) : x.id, x.scorecard_url, true));
-  $('card').hidden = true;
-  $('stopCard').hidden = false;
-  $('stopBody').scrollTop = 0;
-  sheet();
+  out.push(journeyed(at));
+  if (!s.test && lastGames(t).has(x.id)) kind.insertAdjacentHTML('beforeend', FLAG);
+  if (x.note) out.push(el('p', x.note, 'note'));
+  out.push(brief(s.test ? testId(t, x) : x.id, x.scorecard_url, true));
+  return out;
 }
 
 // What the journey adds to a stop: the chapter it opens, how the side came here, what changed on the way, and the flag of the last game before a Test.
@@ -452,9 +476,7 @@ function journeyed(at) {
     if (x) out.push(flagged(trip.tour, here.item, x));
     if (at === trip.stops.length - 1 && trip.wentBy) tell(trip.wentBy);
     box.replaceChildren(...out); box.hidden = !out.length;
-    if (x && box.isConnected) flagKind(); else if (x) requestAnimationFrame(flagKind);
   };
-  const flagKind = () => { const k = box.parentNode?.querySelector('.stopKind'); if (k && !k.querySelector('.flag')) k.insertAdjacentHTML('beforeend', FLAG); };
   fill();
   climateReady().then(() => { if (box.isConnected) { const before = box.offsetHeight; fill(); if (box.offsetHeight !== before) cardGrew(); } }, console.error);
   return box;
@@ -546,7 +568,7 @@ function sheet() {
 }
 
 // Scores that load while a card is open make it taller.
-export function cardGrew() { if (film.trip && !$('stopCard').hidden) { sheet(); if (!film.playing) aim(300); } }
+export function cardGrew() { if (film.trip && !$('stopCard').hidden) { sheet(); if (!film.playing || !film.leg && covered()) aim(300); } }
 
 // The ground card takes the stop card's place, and gives it back.
 export const hideStop = () => { $('stopCard').hidden = true; };
