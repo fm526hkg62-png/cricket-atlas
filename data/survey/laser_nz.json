@@ -1,0 +1,150 @@
+{
+"aorangi-oval-timaru": [
+60.7,
+"Canterbury LiDAR 1m DEM (2010), Land Information New Zealand, CC BY 4.0"
+],
+"basin-reserve-wellington": [
+6.5,
+"Wellington City LiDAR 1m DEM (2019-2020), Land Information New Zealand, CC BY 4.0"
+],
+"bay-oval-mount-maunganui": [
+3.2,
+"Bay of Plenty - Tauranga LiDAR 1m DEM (2022), Land Information New Zealand, CC BY 4.0"
+],
+"bay-oval-no-2-mount-maunganui": [
+6.5,
+"Bay of Plenty - Tauranga LiDAR 1m DEM (2022), Land Information New Zealand, CC BY 4.0"
+],
+"bert-sutcliffe-oval-lincoln": [
+14.2,
+"Canterbury - Selwyn LiDAR 1m DEM (2023), Land Information New Zealand, CC BY 4.0"
+],
+"carisbrook-dunedin": [
+1.2,
+"Otago - Dunedin and Mosgiel LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0"
+],
+"cobham-oval-whangarei": [
+5.0,
+"Northland LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0"
+],
+"colin-maiden-park-auckland": [
+36.5,
+"Auckland Part 1 LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0"
+],
+"cooks-gardens-whanganui": [
+10.7,
+"Manawatū-Whanganui - Whanganui Urban LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0"
+],
+"eden-park-auckland": [
+33.8,
+"Auckland Part 1 LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0"
+],
+"eden-park-outer-oval-auckland": [
+33.6,
+"Auckland Part 1 LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0"
+],
+"fitzherbert-park-palmerston-north": [
+29.7,
+"Manawatū-Whanganui - Palmerston North LiDAR 1m DEM (2018), Land Information New Zealand, CC BY 4.0"
+],
+"fraser-park-timaru": [
+44.9,
+"Canterbury LiDAR 1m DEM (2010), Land Information New Zealand, CC BY 4.0"
+],
+"hagley-oval-christchurch": [
+6.7,
+"Canterbury - Christchurch LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0"
+],
+"harry-barker-reserve-gisborne": [
+5.5,
+"Gisborne LiDAR 1m DEM (2018-2020), Land Information New Zealand, CC BY 4.0"
+],
+"hutt-recreation-ground-lower-hutt": [
+3.6,
+"Wellington - Hutt City LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0"
+],
+"lancaster-park-christchurch": [
+3.5,
+"Canterbury - Christchurch LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0"
+],
+"lincoln-green-canterbury": [
+15.2,
+"Canterbury - Selwyn LiDAR 1m DEM (2023), Land Information New Zealand, CC BY 4.0"
+],
+"mclean-park-napier": [
+2.7,
+"New Zealand LiDAR 1m DEM, Land Information New Zealand, CC BY 4.0"
+],
+"molyneux-park-alexandra": [
+149.9,
+"Otago - Central Otago LiDAR 1m DEM (2022-2023), Land Information New Zealand, CC BY 4.0"
+],
+"nelson-park-napier": [
+2.8,
+"New Zealand LiDAR 1m DEM, Land Information New Zealand, CC BY 4.0"
+],
+"owen-delany-park-taupo": [
+401.9,
+"New Zealand LiDAR 1m DEM, Land Information New Zealand, CC BY 4.0"
+],
+"pukekura-park-new-plymouth": [
+28.7,
+"Taranaki LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0"
+],
+"queen-elizabeth-park-masterton": [
+106.5,
+"Wellington LiDAR 1m DEM (2013-2014), Land Information New Zealand, CC BY 4.0"
+],
+"queens-park-invercargill": [
+6.5,
+"New Zealand LiDAR 1m DEM, Land Information New Zealand, CC BY 4.0"
+],
+"queenstown-events-centre-queenstown": [
+356.0,
+"Otago - Queenstown LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0"
+],
+"saxton-oval-nelson": [
+8.9,
+"Nelson LiDAR 1m DEM (2025), Land Information New Zealand, CC BY 4.0"
+],
+"seddon-park-hamilton": [
+38.9,
+"Waikato - Hamilton LiDAR 1m DEM (2019), Land Information New Zealand, CC BY 4.0"
+],
+"smallbone-park-rotorua": [
+289.6,
+"Bay of Plenty LiDAR 1m DEM (2018-2019), Land Information New Zealand, CC BY 4.0"
+],
+"temuka-oval-temuka": [
+17.9,
+"Canterbury - Timaru Rivers LiDAR 1m DEM (2014), Land Information New Zealand, CC BY 4.0"
+],
+"trafalgar-park-nelson": [
+2.4,
+"Nelson LiDAR 1m DEM (2025), Land Information New Zealand, CC BY 4.0"
+],
+"university-of-otago-oval-dunedin": [
+2.5,
+"Otago - Dunedin and Mosgiel LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0"
+],
+"victoria-park-whanganui": [
+44.5,
+"Manawatū-Whanganui - Whanganui Urban LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0"
+],
+"village-green-christchurch": [
+3.0,
+"Canterbury - Christchurch LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0"
+],
+"waitaki-boys-high-school-oamaru": [
+10.8,
+"Otago LiDAR 1m DEM (2016), Land Information New Zealand, CC BY 4.0"
+],
+"wellington-regional-stadium-wellington": [
+2.9,
+"Wellington City LiDAR 1m DEM (2019-2020), Land Information New Zealand, CC BY 4.0"
+],
+"whangarei-high-school-ground": [
+8.7,
+"Northland LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0"
+]
+}

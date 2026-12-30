@@ -6,7 +6,7 @@ import csv, math, os, subprocess, sys, json
 import numpy as np
 from PIL import Image
 from shapely.geometry import Point, Polygon
-from geo import CACHE, ROOT, SURVEYS, load, tile, to_ll, to_m, bearing
+from geo import CACHE, HERE, ROOT, SURVEYS, load, tile, to_ll, to_m, bearing
 Z = 15; D = os.path.join(CACHE, 'terrain'); os.makedirs(D, exist_ok=True); MEM = {}
 # Slope is written as measured only in these countries, where the source is a fine survey
 MEASURED = {'England': .1}   # and a New Zealand ground with laser heights (laser.py), looked at in its shaded picture: the terraces at Pukekura Park stand out one by one
@@ -62,7 +62,7 @@ def country():
 def survey(i, land):
     from laser import SURVEY as LASER
     s = load(i); c = s['centre']; high = ground(i); laser = high is not height; k, rough = fit(s, high); fall = math.hypot(k[0], k[1]); to = bearing(-k[0], -k[1])
-    s['height'] = round(float(high(*c)), 1); s['slope'] = None
+    s['height'] = json.load(open(os.path.join(HERE, 'heights.json')))[i]['height']; s['slope'] = None
     if s['field'] == 'lost': s['slope_note'] = 'The field is built over, so its slope can no longer be measured.'
     elif land == 'New Zealand' and not laser: s['slope_note'] = 'The open height survey here is drawn from map contours and cannot show a slope within the field.'
     elif not laser and (land not in MEASURED or i not in FINE) or rough > .25: s['slope_note'] = 'The terrain survey here is too coarse to show a slope within the field.'

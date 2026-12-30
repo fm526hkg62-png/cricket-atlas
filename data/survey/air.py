@@ -9,12 +9,8 @@ import collections, csv, datetime as dt, glob, json, math, os, sys
 from zoneinfo import ZoneInfo
 import numpy as np
 from timezonefinder import TimezoneFinder
-from geo import ROOT, SURVEYS, load
-from terrain import height
+from geo import HERE, ROOT, SURVEYS, load
 RAW = os.environ.get('ATLAS_WEATHER', '/home/user/w/wx'); DATA = os.path.join(ROOT, 'site/data'); HOURS = range(9, 20); GRID = 9
-# where today's land is not the land of the game: no height, and the reason
-NO_HEIGHT = {'town-yallourn': 'The town and its oval were dug away for an open coal mine, so the height of the ground is not known.',
-             'sturge-park-plymouth-montserrat': 'The volcano buried the ground in 1997, so its height in the days of play is not known.'}
 rd = lambda f: list(csv.DictReader(open(os.path.join(DATA, f), newline='', encoding='utf-8')))
 
 def offset(day, zone, memo={}):
@@ -67,14 +63,13 @@ def games():
     return g + [(f"{t['tour_id']}-T{t['no']}", t['ground_id'], t['start_date'], t['end_date'] or t['start_date']) for t in rd('tests.csv')]
 
 if __name__ == '__main__':
-    years = sys.argv[1] if len(sys.argv) > 1 else '2020-2024'; a, b = years.split('-'); T = TimezoneFinder(); rows = []; W = {}; zones = {}
+    years = sys.argv[1] if len(sys.argv) > 1 else '2020-2024'; a, b = years.split('-'); T = TimezoneFinder(); rows = []; HIGH = json.load(open(os.path.join(HERE, 'heights.json'))); W = {}; zones = {}
     for g in rd('grounds.csv'):
-        lon, lat = float(g['lon']), float(g['lat']); z = zones[g['id']] = T.timezone_at(lng=lon, lat=lat); n = NO_HEIGHT.get(g['id'], '')
+        lon, lat = float(g['lon']), float(g['lat']); z = zones[g['id']] = T.timezone_at(lng=lon, lat=lat); n = HIGH[g['id']].get('note', '')
         f = os.path.join(RAW, f"{g['id']}_{a}-01-01_{b}-12-31.json"); y = ''
         if os.path.exists(f): H = hours(json.load(open(f)), z); W[g['id']] = usual_wind(H), usual_air(H); y = years; c = climate(H)
         else: c = [''] * 36
-        p = os.path.join(SURVEYS, g['id'] + '.json'); tall = load(g['id'])['height'] if os.path.exists(p) else height(lon, lat)   # a surveyed ground: the height in its survey
-        rows.append([g['id'], '' if n else round(float(tall)), z, y] + c + [n])
+        rows.append([g['id'], '' if n else round(HIGH[g['id']]['height']), z, y] + c + [n])
     w = csv.writer(open(os.path.join(DATA, 'air.csv'), 'w', newline='', encoding='utf-8'), lineterminator='\n')
     w.writerow(['ground_id', 'height', 'tz', 'years'] + [f'{k}_{m}' for k in ('tmax', 'tmin', 'dew') for m in range(1, 13)] + ['height_note']); w.writerows(rows)
     os.makedirs(os.path.join(DATA, 'days'), exist_ok=True); G = games(); n = miss = 0
