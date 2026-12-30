@@ -8,6 +8,7 @@
 .survey #map{inset:0 420px 0 0!important}
 #surveyTop{position:fixed;z-index:4;right:0;top:0;width:420px;height:calc(60px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 8px 0;display:flex;align-items:center;gap:4px;background:var(--board)}
 #surveyName{flex:1;min-width:0;margin:0;text-align:center;font-size:20px;line-height:1.1;font-weight:750;font-stretch:80%;text-wrap:balance}
+#surveyName span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 #surveyName small{display:block;font-size:13px;font-weight:400;font-stretch:100%;color:var(--soft)}
 #surveyTop button{min-width:68px;min-height:44px;padding:0 10px;border:0;background:none;font-weight:650;color:var(--willow);white-space:nowrap}
 #surveyBack{text-align:left}#surveyShare{text-align:right}
@@ -25,7 +26,11 @@
 #surveyBody :focus-visible{outline:3px solid #14221b;outline-offset:1px}
 
 .dayRow{display:flex;align-items:center;gap:12px}
-.dayRow input{flex:1;min-width:0;height:44px;margin:0;accent-color:#c07f12;cursor:pointer;touch-action:none}
+.dayRow input{appearance:none;-webkit-appearance:none;flex:1;min-width:0;height:44px;margin:0;background:none;cursor:pointer;touch-action:none}
+.dayRow input::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(to right,#c07f12 var(--gone,50%),#cbc4ad var(--gone,50%))}
+.dayRow input::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(to right,#c07f12 var(--gone,50%),#cbc4ad var(--gone,50%))}
+.dayRow input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border:3px solid #fffdf6;border-radius:50%;background:#c07f12;box-shadow:0 1px 5px #14221b80}
+.dayRow input::-moz-range-thumb{width:22px;height:22px;border:3px solid #fffdf6;border-radius:50%;background:#c07f12;box-shadow:0 1px 5px #14221b80}
 .dayRow output{width:52px;text-align:right;font-size:20px;font-weight:750;font-variant-numeric:tabular-nums}
 .dayplay{display:grid;place-items:center;flex:none;width:46px;height:44px;padding:0;border:0;border-radius:8px;background:#a81c28;color:#fff}
 .dayplay svg{width:22px;height:22px;fill:currentColor}
@@ -93,7 +98,7 @@
 /* Phones and upright tablets: the picture above, the four views as a strip under it, the panel below */
 @media (max-width:900px) and (min-height:501px){
   .survey{--foot:clamp(214px,37dvh,420px)}
-  #surveyName{font-size:18px;font-stretch:76%}#surveyName small{font-size:12px}
+  #surveyName{font-size:18px;font-stretch:76%}#surveyName small{font-size:12px}#surveyName.long{font-size:17px}#surveyName.long small{display:none}
   #surveyTop{left:0;width:auto;height:calc(52px + env(safe-area-inset-top))}
   .survey #map{inset:calc(52px + env(safe-area-inset-top)) 0 calc(var(--foot) + 50px) 0!important}
   #surveyViews{left:0;width:auto;top:auto;bottom:var(--foot);height:50px;border-bottom:1px solid var(--line)}
@@ -112,3 +117,24 @@
   #surveyName{font-size:17px}#surveyName small{display:none}
   #surveyViews button{font-size:13px;font-stretch:75%;padding:0 2px}
 }
+
+/* Every field at one scale */
+#wallOpen{margin:0 20px 12px;min-height:44px;border:1px solid var(--line);border-radius:6px;background:none;font-weight:600;color:var(--willow);flex:none}
+.stats #wallOpen{display:none}
+#wall{position:fixed;inset:0;z-index:5;overflow-y:auto;overscroll-behavior:contain;padding:0 calc(20px + env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left));background:var(--night);outline:none}
+#wall header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:12px;margin:0 -20px;padding:calc(8px + env(safe-area-inset-top)) 8px 8px 20px;background:var(--board)}
+#wall h2{flex:1;margin:0;font-size:24px;line-height:1.05;font-weight:750;font-stretch:80%}
+#wallSort{display:flex;border:1px solid var(--line);border-radius:6px}
+#wallSort button{min-height:44px;padding:0 14px;border:0;border-radius:5px;background:none;color:var(--soft)}
+#wallSort button[aria-pressed=true]{background:var(--chalk);color:var(--night);font-weight:650}
+#wallClose{width:44px;height:44px;border:0;background:none;font-size:26px;line-height:1}
+#wallSays{max-width:640px;margin:14px 0 6px;color:var(--soft)}
+#wall h3{margin:20px 0 4px;font-size:18px}
+#wall ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:4px;margin:8px 0 0;padding:0;list-style:none}
+#wall li{content-visibility:auto;contain-intrinsic-size:auto 190px}
+#wall li button{all:unset;box-sizing:border-box;display:block;width:100%;height:100%;padding:6px 6px 10px;border-radius:8px;text-align:center;cursor:pointer}
+#wall li button:hover{background:var(--board)}#wall li button:focus-visible{outline:3px solid var(--willow);outline-offset:-3px}
+#wall .print{width:100%;height:auto;max-width:150px;margin:0 auto;overflow:hidden}
+#wall .print .edge{fill:#1f4a34}#wall .print .north{stroke:var(--soft)}
+#wall li span{display:block;font-size:14px;font-weight:600;line-height:1.2;text-wrap:balance}
+#wall li small{font-size:13px;color:var(--soft)}

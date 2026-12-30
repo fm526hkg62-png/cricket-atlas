@@ -1,6 +1,6 @@
 // The page's address says what is open, so any view can be shared and the back button steps back through them.
-const KEYS = ['tour', 'stop', 'ground', 'stats', 'view', 'day', 'time', 'with', 'spot'];
-const DOWN = KEYS.slice(4); // what is open in the survey of a ground
+const KEYS = ['tour', 'stop', 'ground', 'stats', 'view', 'day', 'time', 'with', 'spot', 'shapes'];
+const DOWN = KEYS.slice(4, 9); // what is open in the survey of a ground
 // Grounds that turned out to be another ground on the list: links shared before still open.
 const MOVED = {
   'palmerston-north-showgrounds': 'fitzherbert-park-palmerston-north',
@@ -17,6 +17,7 @@ export function address(open) {
   // A ground opened from a tour has its own address; the tour is kept beside it for the back button.
   if (open.ground) { url.searchParams.set('ground', open.ground); for (const k of DOWN) if (open[k]) url.searchParams.set(k, open[k]); }
   else if (open.tour) { url.searchParams.set('tour', open.tour); if (open.stop) url.searchParams.set('stop', open.stop); }
+  else if (open.shapes) url.searchParams.set('shapes', open.shapes);
   else if (open.stats) url.searchParams.set('stats', open.stats);
   url.hash = '';
   return url.href;
@@ -25,12 +26,12 @@ export function address(open) {
 export function opened() {
   if (history.state?.atlas) return history.state;
   const q = new URLSearchParams(location.search), stop = parseInt(q.get('stop'), 10), ground = q.get('ground') ?? '';
-  return { atlas: true, tour: q.get('tour') ?? '', stop: stop > 0 ? stop : 0, ground: MOVED[ground] ?? ground, stats: q.has('stats') ? q.get('stats') === 'hosts' ? 'hosts' : 'tours' : '', ...Object.fromEntries(DOWN.map(k => [k, q.get(k) ?? ''])) };
+  return { atlas: true, tour: q.get('tour') ?? '', stop: stop > 0 ? stop : 0, ground: MOVED[ground] ?? ground, stats: q.has('stats') ? q.get('stats') === 'hosts' ? 'hosts' : 'tours' : '', shapes: q.has('shapes') ? q.get('shapes') === 'country' ? 'country' : 'size' : '', ...Object.fromEntries(DOWN.map(k => [k, q.get(k) ?? ''])) };
 }
 
 const same = (a, b) => KEYS.every(k => (a?.[k] || '') === (b?.[k] || ''));
 let later = 0;
-const stateOf = open => ({ atlas: true, tour: open.tour || '', stop: open.stop || 0, ground: open.ground || '', stats: open.stats || '', ...Object.fromEntries(DOWN.map(k => [k, open[k] || ''])) });
+const stateOf = open => ({ atlas: true, tour: open.tour || '', stop: open.stop || 0, ground: open.ground || '', stats: open.stats || '', shapes: open.shapes || '', ...Object.fromEntries(DOWN.map(k => [k, open[k] || ''])) });
 
 export function record(open) {
   clearTimeout(later);

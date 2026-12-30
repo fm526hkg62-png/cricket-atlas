@@ -67,7 +67,7 @@ export async function enter(g, want = {}, jump = false) {
   const mine = s = { g, view: VIEWS[want.view] ? want.view : 'light', time: 960, spot: 0, other: '', camera: () => frame(), here: false };
   flying = true;
   document.body.classList.add('survey'); document.body.dataset.view = s.view;
-  $('survey').hidden = false; $('surveyName').replaceChildren(g.name_original || g.name_current, el('small', g.town)); $('surveyBody').replaceChildren();
+  $('survey').hidden = false; $('surveyName').replaceChildren(el('span', g.name_original || g.name_current), el('small', g.town)); $('surveyName').classList.toggle('long', (g.name_original || g.name_current).length > 22); $('surveyBody').replaceChildren();
   $('surveyBack').textContent = told.backName();
   mark();
   map.resize();
@@ -83,7 +83,7 @@ export async function enter(g, want = {}, jump = false) {
   draw(); if (s.view === 'light') sunWords();
   if (jump || calm.matches) { map.stop(); map.jumpTo(frame()); arrive(); }
   else { map.stop(); map.flyTo({ ...frame(), duration: 5200 }); map.once('moveend', arrive); }
-  $('surveyViews').querySelector('[aria-pressed=true]').focus({ preventScroll: true });
+  if (!jump) $('surveyViews').querySelector('[aria-pressed=true]').focus({ preventScroll: true });
 }
 
 export function leave() {
@@ -157,7 +157,7 @@ function marksNow() {
   if (view === 'light' || view === 'rope') for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60)));
   if (view === 'light') {
     const d = daySun();
-    if (d.rise !== null) for (const [t, w] of [[d.rise, 'Sunrise'], [d.set, 'Sunset']]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(d.at(t).bearing, r * 0.86)));
+    if (d.rise !== null) for (const [t, w, by] of [[d.rise, 'Sunrise', -20], [d.set, 'Sunset', 20]]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(nightward(d, t, by), r * 0.86)));
     s.sunMark = name('', 'sun', at(0, r)); s.sunMark.el.setAttribute('aria-hidden', 'true'); out.push(s.sunMark);
   }
   if (view === 'shape' && survey.pitch && geo.ring) {
@@ -175,6 +175,8 @@ function marksNow() {
   if (view === 'light') sunMark();
 }
 
+// A little past the point where the sun rises or sets, on the side it never crosses that day.
+const nightward = (d, t, by) => { const here = d.at(t).bearing, later = d.at(t + by).bearing, turn = (later - here + 540) % 360 - 180; return here + Math.sign(turn || 1) * 13; };
 const reachOf = deg => { const { survey: { measures: m, pitch }, geo } = s; return !pitch || !m ? geo.far : slant(deg, pitch.bearing) < 1 ? m.straight[apart(deg, pitch.bearing) < 90 ? 0 : 1] : geo.far; };
 const ground = id => grounds.find(g => g.id === id);
 const short = g => (g.name_original || g.name_current).replace('Melbourne Cricket Ground', 'MCG').replace(/ (Cricket )?Ground$/, '');
@@ -242,7 +244,7 @@ const linked = (text, source) => { if (!/^http/.test(source)) return text; const
 
 function pitchWords() {
   const { pitch: p, field, field_note: note } = s.survey;
-  if (!p) return [[field !== 'present' && note, 'No pitch line is drawn, because nothing on record fixes it.'].filter(Boolean).join(' '), ''];
+  if (!p) return [s.survey.pitch_note || [field !== 'present' && note, 'No pitch line is drawn, because nothing on record fixes it.'].filter(Boolean).join(' '), ''];
   return [`The pitch runs ${p.within > 5 ? 'about ' : ''}${line(p.bearing)} (${Math.round(p.bearing) % 180}°).`, linked(BASIS[p.basis], p.source)];
 }
 
@@ -313,7 +315,7 @@ function windWords(h) {
 // What the panel says of this minute of the day.
 function sunWords() {
   const d = daySun(), now = d.at(s.time), { ui } = s, h = Math.round(hourOf(s.time / 60));
-  ui.out.textContent = clock(s.time); ui.slider.value = s.time; ui.slider.setAttribute('aria-valuetext', clock(s.time));
+  ui.out.textContent = clock(s.time); ui.slider.value = s.time; ui.slider.style.setProperty('--gone', `${(s.time - START) / (ui.slider.max - START) * 100}%`); ui.slider.setAttribute('aria-valuetext', clock(s.time));
   const [sun, sunBasis] = ui.now.sun;
   sun.textContent = `${now.lift > 0.3 ? `In the ${eight(now.bearing)}, ${Math.round(now.lift)}° above the horizon` : `On the horizon in the ${eight(now.bearing)}`}. It ${d.rise === null ? 'does not set' : `rises at ${clock(d.rise)} and sets at ${clock(d.set)}`}.`;
   sunBasis.textContent = 'Worked out. Clock times follow today’s time zones.';

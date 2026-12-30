@@ -10,6 +10,7 @@ import { addStats, drawStats, layout } from './stats.js';
 import { addMenus, clearPicks, fillGrounds, fillTours, pickGrounds, pickTours, picked } from './menus.js';
 import { addGround, down, enter, follow as followDown, hasSpots, hasSurvey, leave as leaveGround, prepare, where as whereDown } from './ground.js';
 import { fingerprint, shapes } from './marks.js';
+import { addWall, closeWall, drawWall, wall } from './wall.js';
 import { amend, opened, record, share } from './address.js';
 
 const $ = id => document.getElementById(id);
@@ -224,7 +225,7 @@ function mark() {
 /* ---------- One ground ---------- */
 
 function open(map, g) {
-  unfit(); leaveGround();
+  unfit(); leaveGround(); closeWall();
   if (touring() && !inTour(g)) { leaveTour(map); state.tour = null; }
   state.current = g;
   if (touring()) { pause(); hideStop(); }
@@ -294,7 +295,7 @@ function show() {
 /* ---------- One tour ---------- */
 
 function openTour(map, t, stop = 0) {
-  unfit(); leaveGround();
+  unfit(); leaveGround(); closeWall();
   state.tour = t; state.current = null;
   note(stop);
   panel(false);
@@ -333,7 +334,7 @@ function leaveTour(map) {
 }
 
 function closeCard(map) {
-  leaveGround();
+  leaveGround(); closeWall();
   $('card').hidden = true;
   state.current = state.tour = null;
   if (map) leaveTour(map);
@@ -344,17 +345,17 @@ function closeCard(map) {
 /* ---------- The page's address ---------- */
 
 let quiet = false;
-const where = (stop = openStop()) => ({ tour: state.tour?.id, stop: state.tour ? stop : 0, ground: state.current?.id, ...whereDown(), stats: state.view === 'stats' && !state.tour && !state.current ? layout() : '' });
+const where = (stop = openStop()) => ({ tour: state.tour?.id, stop: state.tour ? stop : 0, ground: state.current?.id, ...whereDown(), shapes: wall(), stats: state.view === 'stats' && !state.tour && !state.current ? layout() : '' });
 const note = stop => { if (!quiet) record(where(stop)); };
 
 // Shows what the address says: at the start, and when the browser's back button is used.
 function follow(map) {
-  const { tour, stop, ground, stats, ...want } = opened(), t = state.tours.find(x => x.id === tour), g = state.grounds.find(x => x.id === ground);
+  const { tour, stop, ground, stats, shapes: sort, ...want } = opened(), t = state.tours.find(x => x.id === tour), g = state.grounds.find(x => x.id === ground);
   quiet = true;
   if (stats) browse('stats', stats); else if (state.view === 'stats' && !t && !g) browse('grounds');
   if (t) { if (t !== state.tour || !g) openTour(map, t, stop); }
   if (g && want.view && hasSurvey(g.id) && map.getSource) { if (down() && state.current === g) followDown(want); else { open(map, g); fly(map, g, want, true); } }
-  else if (g) open(map, g); else if (!t) closeCard(map);
+  else if (g) open(map, g); else if (!t) { closeCard(map); if (sort) drawWall(sort); }
   quiet = false;
 }
 
@@ -455,7 +456,7 @@ async function main() {
     state.view = view; state.query = $('q').value = '';
     const words = { grounds: ['Find a ground or town', 'Grounds used by'], tours: ['Find a tour, such as India in England 2018', 'Tours up to'] }[view === 'grounds' ? view : 'tours'];
     for (const x of document.querySelector('.views').children) x.setAttribute('aria-pressed', String(x.dataset.view === view));
-    document.querySelector('.filter').hidden = state.view !== 'grounds';
+    document.querySelector('.filter').hidden = $('wallOpen').hidden = state.view !== 'grounds';
     for (const x of document.querySelectorAll('.find [data-for],.find[data-for]')) x.hidden = x.dataset.for !== view;
     $('qLabel').textContent = words[0];
     $('yearLabel').textContent = words[1];
@@ -489,6 +490,8 @@ async function main() {
   $('tripClose').addEventListener('click', () => closeCard(map));
   $('gamesOpen').addEventListener('click', () => { pause(); hideStop(); listGames(state.tour); });
   $('share').addEventListener('click', () => share(state.tour.name, where(), said));
+  $('wallOpen').addEventListener('click', () => { closeCard(map); panel(false); drawWall('size'); note(); $('wall').focus(); });
+  addWall(state.grounds, { close: () => { closeWall(); note(); }, changed: () => note(), open: id => { open(map ?? stub, find(id)); if (map) fly(map, find(id)); } });
   const find = id => state.grounds.find(g => g.id === id), tour = id => state.tours.find(t => t.id === id);
   $('list').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
