@@ -724,11 +724,27 @@
  },
  "voyage_home": {
   "ship": "Maunganui, Aorangi and Duchess of Atholl",
-  "from": "Sydney",
+  "from": "Adelaide",
   "to": "Greenock",
-  "depart": "1933-03-16",
+  "depart": "",
   "arrive": "1933-05-06",
   "calls": [
+   {
+    "port": "Melbourne",
+    "at": [
+     144.952,
+     -37.818
+    ],
+    "date": "1933-03-15"
+   },
+   {
+    "port": "Sydney",
+    "at": [
+     151.21,
+     -33.857
+    ],
+    "date": "1933-03-16"
+   },
    {
     "port": "Wellington",
     "at": [
@@ -746,7 +762,7 @@
     "date": "1933-04-04"
    },
    {
-    "port": "Suva",
+    "port": "Fiji",
     "at": [
      178.42,
      -18.14
@@ -779,6 +795,166 @@
    }
   ],
   "parts": [
+   {
+    "mode": "rail",
+    "basis": "usual",
+    "rule": "5",
+    "to": "Melbourne",
+    "path": [
+     [
+      138.59611,
+      -34.91556
+     ],
+     [
+      139.2765,
+      -35.1189
+     ],
+     [
+      139.45,
+      -35.25
+     ],
+     [
+      139.85,
+      -35.6833
+     ],
+     [
+      140.35,
+      -36.0833
+     ],
+     [
+      140.767,
+      -36.3
+     ],
+     [
+      140.9881,
+      -36.3756
+     ],
+     [
+      141.65,
+      -36.3333
+     ],
+     [
+      142.0167,
+      -36.45
+     ],
+     [
+      142.2,
+      -36.7167
+     ],
+     [
+      142.4833,
+      -36.6
+     ],
+     [
+      142.78,
+      -37.057
+     ],
+     [
+      142.933,
+      -37.285
+     ],
+     [
+      143.382,
+      -37.433
+     ],
+     [
+      143.8475,
+      -37.5608
+     ],
+     [
+      144.4389,
+      -37.675
+     ],
+     [
+      144.952,
+      -37.818
+     ]
+    ],
+    "miles": 440
+   },
+   {
+    "mode": "rail",
+    "to": "Sydney",
+    "path": [
+     [
+      144.952,
+      -37.818
+     ],
+     [
+      145.13,
+      -37.03
+     ],
+     [
+      145.9817,
+      -36.5519
+     ],
+     [
+      146.312,
+      -36.3583
+     ],
+     [
+      146.8881,
+      -36.1214
+     ],
+     [
+      146.9144,
+      -36.0733
+     ],
+     [
+      147.0344,
+      -35.665
+     ],
+     [
+      147.1178,
+      -35.265
+     ],
+     [
+      147.3667,
+      -35.1194
+     ],
+     [
+      147.5822,
+      -34.8661
+     ],
+     [
+      148.0344,
+      -34.6483
+     ],
+     [
+      148.3628,
+      -34.5531
+     ],
+     [
+      148.9136,
+      -34.8203
+     ],
+     [
+      149.7186,
+      -34.7547
+     ],
+     [
+      150.3678,
+      -34.5483
+     ],
+     [
+      150.4511,
+      -34.4483
+     ],
+     [
+      150.6011,
+      -34.1817
+     ],
+     [
+      150.8261,
+      -34.0733
+     ],
+     [
+      151.21,
+      -33.857
+     ]
+    ],
+    "miles": 512
+   },
    {
     "mode": "sea",
     "ship": "Maunganui",
@@ -1604,12 +1780,148 @@
     "miles": 3323
    }
   ],
-  "text": "The Maunganui took them to New Zealand, and the Aorangi from Auckland to Vancouver by Fiji and Honolulu. After four days in a train across Canada they had so rough a passage in the Duchess of Atholl that the furniture was strapped down.",
+  "text": "The day after the last game they were back in Melbourne, where they lost a football match by three goals to one. The next day they took the express to Sydney and sailed. The Maunganui carried them to New Zealand, and the Aorangi from Auckland to Vancouver by Fiji and Honolulu. After four days in a train across Canada they had so rough a passage in the Duchess of Atholl that the furniture was strapped down.",
   "sources": [
    "https://www.espncricinfo.com/print/story/316843",
    "https://sportstats.com.au/zArchive/1930s/1932AE/1932AE.htm"
   ],
   "path": [
+   [
+    138.59611,
+    -34.91556
+   ],
+   [
+    139.2765,
+    -35.1189
+   ],
+   [
+    139.45,
+    -35.25
+   ],
+   [
+    139.85,
+    -35.6833
+   ],
+   [
+    140.35,
+    -36.0833
+   ],
+   [
+    140.767,
+    -36.3
+   ],
+   [
+    140.9881,
+    -36.3756
+   ],
+   [
+    141.65,
+    -36.3333
+   ],
+   [
+    142.0167,
+    -36.45
+   ],
+   [
+    142.2,
+    -36.7167
+   ],
+   [
+    142.4833,
+    -36.6
+   ],
+   [
+    142.78,
+    -37.057
+   ],
+   [
+    142.933,
+    -37.285
+   ],
+   [
+    143.382,
+    -37.433
+   ],
+   [
+    143.8475,
+    -37.5608
+   ],
+   [
+    144.4389,
+    -37.675
+   ],
+   [
+    144.952,
+    -37.818
+   ],
+   [
+    145.13,
+    -37.03
+   ],
+   [
+    145.9817,
+    -36.5519
+   ],
+   [
+    146.312,
+    -36.3583
+   ],
+   [
+    146.8881,
+    -36.1214
+   ],
+   [
+    146.9144,
+    -36.0733
+   ],
+   [
+    147.0344,
+    -35.665
+   ],
+   [
+    147.1178,
+    -35.265
+   ],
+   [
+    147.3667,
+    -35.1194
+   ],
+   [
+    147.5822,
+    -34.8661
+   ],
+   [
+    148.0344,
+    -34.6483
+   ],
+   [
+    148.3628,
+    -34.5531
+   ],
+   [
+    148.9136,
+    -34.8203
+   ],
+   [
+    149.7186,
+    -34.7547
+   ],
+   [
+    150.3678,
+    -34.5483
+   ],
+   [
+    150.4511,
+    -34.4483
+   ],
+   [
+    150.6011,
+    -34.1817
+   ],
+   [
+    150.8261,
+    -34.0733
+   ],
    [
     151.21,
     -33.857
@@ -2379,7 +2691,7 @@
     55.955
    ]
   ],
-  "miles": 14924
+  "miles": 15876
  },
  "legs": [
   {
@@ -3833,7 +4145,7 @@
     ]
    ],
    "miles": 574,
-   "note": "The train from Sydney took 21 hours to Brisbane. The game at Toowoomba came next, two days later.",
+   "note": "The train from Sydney took 21 hours and came in to Brisbane on 29 January. The side went up to Toowoomba the next day.",
    "sources": [
     "https://www.espncricinfo.com/bodyline/content/story/316652.html"
    ],
@@ -4191,7 +4503,7 @@
   },
   {
    "name": "Between the Tests",
-   "from": "england-in-australia-1932-33-T1",
+   "from": "england-in-australia-1932-33-07",
    "to": "england-in-australia-1932-33-T5",
    "text": "The side crossed to Tasmania and back at Christmas, and played country elevens at Bendigo, Ballarat, Toowoomba and Newcastle. At Adelaide in January Woodfull and Oldfield were both hit, and the quarrel went as far as the two governments.",
    "sources": [
@@ -4202,7 +4514,7 @@
   },
   {
    "name": "After the last Test",
-   "from": "england-in-australia-1932-33-T5",
+   "from": "england-in-australia-1932-33-16",
    "to": "england-in-australia-1932-33-17",
    "text": "England had won the series by four Tests to one. The match with Victoria in the first week of March ended in a tie, and two days after the last ball at Adelaide the party sailed from Sydney.",
    "sources": [

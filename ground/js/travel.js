@@ -49,7 +49,7 @@ function join(trip, j) {
   const voyage = (v, name) => v && v.path?.length > 1 ? { ...v, name, chapter: chapters.find(c => c.name === name) } : null;
   // A crossing told in words, with no ship's path to draw, goes with the first stop or the last.
   const crossing = (v, name) => voyage(v, name) ? null : chapters.find(c => c.name === name && c.text) ?? null;
-  return { ...trip, legs, totals, cameBy: crossing(j.voyage_out, 'The voyage out'), wentBy: crossing(j.voyage_home, 'The voyage home'), total: totals.at(-1), chapters: chapters.filter(c => c.at >= 0 && !/^The voyage/.test(c.name)), out: voyage(j.voyage_out, 'The voyage out'), home: voyage(j.voyage_home, 'The voyage home'), byPath: true };
+  return { ...trip, legs, totals, crow: trip.total.miles, cameBy: crossing(j.voyage_out, 'The voyage out'), wentBy: crossing(j.voyage_home, 'The voyage home'), total: totals.at(-1), chapters: chapters.filter(c => c.at >= 0 && !/^The voyage/.test(c.name)), out: voyage(j.voyage_out, 'The voyage out'), home: voyage(j.voyage_home, 'The voyage home'), byPath: true };
 }
 
 // "By rail to Melbourne, then by sea to Launceston, 483 miles. On record, source."
@@ -58,7 +58,7 @@ export function legWords(trip, i) {
   if (!leg.run) return null;
   const by = leg.run.length > 1 ? leg.run.map((x, k) => `${k ? ', then ' + MODES[x.mode].by.toLowerCase() : MODES[x.mode].by} to ${x.to || placeOf(b)}`).join('') : `${MODES[leg.mode].by} from ${placeOf(a, b)}`;
   p.innerHTML = [...new Set(leg.run.map(x => x.mode))].map(signOf).join('');
-  p.append(`${by}, ${Math.round(leg.miles).toLocaleString('en-GB')} ${Math.round(leg.miles) === 1 ? 'mile' : 'miles'}. `);
+  p.append(`${by}, ${leg.miles < 1 ? 'under a mile' : `${Math.round(leg.miles).toLocaleString('en-GB')} ${Math.round(leg.miles) === 1 ? 'mile' : 'miles'}`}. `);
   const rest = el('small', leg.basis === 'record' ? 'On record' : 'Usual for the time'), links = sources(leg.sources);
   if (links.length) rest.append(', ', ...links);
   rest.append('.');
