@@ -1,0 +1,140 @@
+/* Down at a ground: the aerial picture with the survey drawn on it, and the panel beside or below it */
+#cardPrint{float:right;margin:2px 34px 0 8px}
+#card:has(#cardPhoto:not([hidden]),#cardAerial:not([hidden])) #cardPrint{margin-right:0}
+.print{display:block;width:46px;height:46px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.print path{vector-effect:non-scaling-stroke;stroke-width:1.6}.print .pitch{stroke-width:2.6}
+.survey :is(#panel,#key,#trip,#dock,#stopCard,#straight),.survey:not([data-view=matches]) #card{display:none!important}
+.survey .maplibregl-ctrl-top-right,.survey .maplibregl-ctrl-bottom-left{display:none}
+.survey #map{inset:0 420px 0 0!important}
+#surveyTop{position:fixed;z-index:4;right:0;top:0;width:420px;height:calc(60px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 8px 0;display:flex;align-items:center;gap:4px;background:var(--board)}
+#surveyName{flex:1;min-width:0;margin:0;text-align:center;font-size:20px;line-height:1.1;font-weight:750;font-stretch:80%;text-wrap:balance}
+#surveyName span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#surveyName small{display:block;font-size:13px;font-weight:400;font-stretch:100%;color:var(--soft)}
+#surveyTop button{min-width:68px;min-height:44px;padding:0 10px;border:0;background:none;font-weight:650;color:var(--willow);white-space:nowrap}
+#surveyBack{text-align:left}#surveyShare{text-align:right}
+#surveyBack::before{content:"";display:inline-block;width:9px;height:9px;margin-right:6px;border:solid currentColor;border-width:0 0 2.4px 2.4px;transform:rotate(45deg)}
+#surveyViews{position:fixed;z-index:4;right:0;top:calc(60px + env(safe-area-inset-top));width:420px;height:52px;display:flex;background:var(--board);border-bottom:1px solid var(--line)}
+#surveyViews button{flex:auto;min-width:0;padding:0 6px;border:0;border-bottom:3px solid transparent;background:none;color:var(--soft);font-weight:650;font-size:15px;font-stretch:88%;white-space:nowrap}
+#surveyViews button[aria-pressed=true]{color:var(--chalk);border-color:var(--ball)}
+#surveyBody,.survey #card{position:fixed;z-index:3;right:0;left:auto;top:calc(112px + env(safe-area-inset-top));bottom:0;width:420px;overflow-y:auto;overscroll-behavior:contain;background:var(--chalk);color:#14221b}
+#surveyBody{padding:14px 20px calc(24px + env(safe-area-inset-bottom))}
+.survey #card{border-radius:0;z-index:4}
+.survey #card #cardBody{max-height:none;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+.survey #card :is(#cardClose,#cardBack,#fly,#cardName,#cardWhere,#cardPrint,#cardAerial,#cardPictures){display:none}
+#surveyEsri{position:fixed;z-index:2;left:10px;bottom:10px;padding:2px 7px;border-radius:4px;font-size:12px;color:var(--chalk);background:#0a1712b8}
+#surveyBody a{color:#8c1420}
+#surveyBody :focus-visible{outline:3px solid #14221b;outline-offset:1px}
+
+.dayRow{display:flex;align-items:center;gap:12px}
+.dayRow input{appearance:none;-webkit-appearance:none;flex:1;min-width:0;height:44px;margin:0;background:none;cursor:pointer;touch-action:none}
+.dayRow input::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(to right,#c07f12 var(--gone,50%),#cbc4ad var(--gone,50%))}
+.dayRow input::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(to right,#c07f12 var(--gone,50%),#cbc4ad var(--gone,50%))}
+.dayRow input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border:3px solid #fffdf6;border-radius:50%;background:#c07f12;box-shadow:0 1px 5px #14221b80}
+.dayRow input::-moz-range-thumb{width:22px;height:22px;border:3px solid #fffdf6;border-radius:50%;background:#c07f12;box-shadow:0 1px 5px #14221b80}
+.dayRow output{width:52px;text-align:right;font-size:20px;font-weight:750;font-variant-numeric:tabular-nums}
+.dayplay{display:grid;place-items:center;flex:none;width:46px;height:44px;padding:0;border:0;border-radius:8px;background:#a81c28;color:#fff}
+.dayplay svg{width:22px;height:22px;fill:currentColor}
+#surveyBody label{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:14px;color:#47584e}
+#surveyBody select{appearance:none;flex:1;min-width:0;height:44px;padding:0 30px 0 10px;font:inherit;font-size:16px;color:#14221b;background:#fffdf6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2314221b' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 11px center;border:1px solid #b9b29b;border-radius:6px;text-overflow:ellipsis;cursor:pointer}
+.readings{display:grid;grid-template-columns:auto 1fr;gap:0 14px;margin:14px 0 0}
+.readings :is(dt,dd){margin:0;padding:9px 0;border-top:1px solid #d8d2bf}
+.readings dt{font-size:14px;color:#47584e;padding-top:10px}
+.readings p{margin:0;font-size:16px;line-height:1.38}
+#surveyBody small{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:#47584e}
+#surveyBody small:empty{display:none}
+#surveyBody .dayGame{margin:4px 0 -4px}
+#surveyBody .said{margin:12px 0 0;font-size:16px;line-height:1.42}
+#surveyBody .fine{margin:12px 0 0;font-size:13px;line-height:1.4;color:#47584e}
+.howto{margin-top:10px;font-size:15px}
+.howto summary{display:flex;align-items:center;min-height:44px;font-weight:650;color:#8c1420;cursor:pointer;list-style:none}
+.howto summary::-webkit-details-marker{display:none}
+.howto summary::before{content:"";margin-right:8px;border:5px solid transparent;border-left:7px solid currentColor;border-right:0}
+.howto[open] summary::before{transform:rotate(90deg)}
+.howto p{margin:0 0 10px;line-height:1.4}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.press{min-height:44px;padding:0 14px;border:1px solid #14221b;border-radius:6px;background:none;color:#14221b;font-weight:650}
+.press[aria-pressed=true]{background:#14221b;color:var(--chalk)}
+.press.wide{width:100%;margin-top:12px}
+.buttons small{flex:1 0 100%}
+.versus table{width:100%;margin-top:10px;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.versus :is(th,td){padding:6px 8px 6px 0;text-align:left;font-weight:400;border-top:1px solid #d8d2bf;vertical-align:top}
+.versus tr:first-child th{border:0;font-weight:650}.versus tr:first-child th:first-child,.versus tbody th{color:#47584e}
+#surveyBody .textlink{all:unset;box-sizing:border-box;min-height:44px;display:inline-flex;align-items:center;cursor:pointer;color:#8c1420;text-decoration:underline;text-underline-offset:2px}
+.spotlist{margin:0;padding:0;list-style:none}
+.spotlist button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;min-height:48px;border-bottom:1px solid #d8d2bf;cursor:pointer;font-size:16px;font-weight:600;line-height:1.2}
+.spotlist span{flex:1}#surveyBody .spotlist small{margin:0;font-weight:400;font-size:14px}
+:is(.spotlist,.spotcard) i{flex:none;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#14221b;color:var(--chalk);font-size:14px;font-weight:700;font-style:normal}
+.spotcard h3{display:flex;align-items:center;gap:10px;margin:8px 0 6px;font-size:21px;line-height:1.1;font-weight:750;font-stretch:84%}
+.spotcard h3 em{font-weight:400;font-size:16px}
+.spotcard p{margin:0 0 8px;font-size:17px;line-height:1.45;text-wrap:pretty}
+#surveyBody .spotcard .lies{font-size:15px;line-height:1.35;color:#47584e;margin-bottom:4px}
+.spotbar{display:flex;align-items:center;gap:4px;margin-top:-8px}.spotbar .textlink:first-child{margin-right:auto}
+.turn{width:48px;height:44px;border:0;background:none;color:#14221b;font-size:28px;line-height:1}
+.spotphoto{display:block;width:100%;height:190px;padding:0;border:0;border-radius:6px;overflow:hidden;background:#d9d5c6;cursor:zoom-in}
+.spotphoto img{display:block;width:100%;height:100%;object-fit:cover}
+.archive{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-size:14px}
+
+/* What stands on the map */
+.wind{position:absolute;left:0;top:0;pointer-events:none}
+.marks{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.marks>*{position:absolute;left:0;top:0;will-change:transform}
+.marks span{font:650 13px/1.2 Archivo,system-ui,sans-serif;color:var(--chalk);white-space:nowrap;text-shadow:0 0 3px #07120e,0 0 3px #07120e,0 1px 6px #07120e}
+.marks .compass{font-size:14px}.marks .north{font-size:18px;font-weight:800}
+.marks .end{padding:2px 7px;border-radius:4px;background:#0a1712c4;text-shadow:none;font-stretch:88%}
+.marks .length{padding:2px 6px;border-radius:4px;background:#0a1712d9;text-shadow:none;font-variant-numeric:tabular-nums}
+.marks .ghostname{color:var(--willow);padding:2px 6px;border-radius:4px;background:#0a1712d9;text-shadow:none}
+.marks.small .near{display:none}
+.marks .sunmark{color:#ffd978;font-size:12px}
+.marks .sun{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#fff6d0 0 34%,#ffc531 62%);box-shadow:0 0 0 2px #5a3a06b0,0 0 22px 8px #ffc53180}
+.marks .spot{pointer-events:auto;width:44px;height:44px;padding:0;border:0;background:none;font:700 14px/1 Archivo,system-ui,sans-serif;color:#14221b;touch-action:manipulation;-webkit-tap-highlight-color:transparent;z-index:0}
+.marks .spot::before{content:"";position:absolute;inset:9px;z-index:-1;border-radius:50%;background:var(--chalk);box-shadow:0 0 0 1.5px #07120e,0 2px 8px #07120e80}
+.marks .spot.quiet::before{inset:12px}.marks .spot.quiet{font-size:12px}.marks .spot.quiet.out::after{transform:rotate(var(--way)) translateY(-16px) rotate(-45deg)}
+.marks .spot[aria-pressed=true]{z-index:1;color:#fff}.marks .spot[aria-pressed=true]::before{inset:6px;background:#a81c28;box-shadow:0 0 0 2px var(--chalk),0 2px 8px #07120e80}
+.marks .spot:focus-visible{outline:3px solid var(--willow);outline-offset:-3px;border-radius:50%}
+.marks .spot small{display:none}
+.marks .spot.out::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-4.5px;border:solid var(--chalk);border-width:2.5px 2.5px 0 0;transform:rotate(var(--way)) translateY(-20px) rotate(-45deg);filter:drop-shadow(0 0 2px #07120e)}
+.marks .spot.out:not(.quiet) small{display:block;position:absolute;top:36px;left:50%;transform:translateX(calc(-50% + var(--nudge,0px)));padding:1px 5px;border-radius:4px;background:#0a1712d9;color:var(--chalk);font:600 12px/1.3 Archivo,system-ui,sans-serif;white-space:nowrap}
+
+/* Phones and upright tablets: the picture above, the four views as a strip under it, the panel below */
+@media (max-width:900px) and (min-height:501px){
+  .survey{--foot:clamp(214px,37dvh,420px)}
+  #surveyName{font-size:18px;font-stretch:76%}#surveyName small{font-size:12px;font-stretch:78%}#surveyName.long{font-size:17px}#surveyName.long small{display:none}
+  #surveyTop{left:0;width:auto;height:calc(52px + env(safe-area-inset-top))}
+  .survey #map{inset:calc(52px + env(safe-area-inset-top)) 0 calc(var(--foot) + 50px) 0!important}
+  #surveyViews{left:0;width:auto;top:auto;bottom:var(--foot);height:50px;border-bottom:1px solid var(--line)}
+  #surveyBody,.survey #card{left:0;width:auto;top:auto;height:var(--foot)}
+  .survey #card #cardBody{height:100%}
+  #surveyBody{padding:8px 16px calc(20px + env(safe-area-inset-bottom))}
+  #surveyEsri{bottom:calc(var(--foot) + 56px);left:6px}
+}
+@media (max-width:420px){#surveyViews button{font-size:14px;font-stretch:78%;padding:0 3px}}
+/* A phone held sideways */
+@media (max-height:500px){
+  .survey #map{inset:0 330px 0 0!important}
+  #surveyTop,#surveyViews,#surveyBody,.survey #card{width:330px}
+  #surveyTop{height:48px;padding-top:0}#surveyViews{top:48px;height:46px}
+  #surveyBody,.survey #card{top:94px}
+  #surveyName{font-size:17px}#surveyName small{display:none}
+  #surveyViews button{font-size:13px;font-stretch:75%;padding:0 2px}
+}
+
+/* Every field at one scale */
+#wallOpen{margin:0 20px 12px;min-height:44px;border:1px solid var(--line);border-radius:6px;background:none;font-weight:600;color:var(--willow);flex:none}
+.stats #wallOpen{display:none}
+#wall{position:fixed;inset:0;z-index:5;overflow-y:auto;overscroll-behavior:contain;padding:0 calc(20px + env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left));background:var(--night);outline:none}
+#wall header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:12px;margin:0 -20px;padding:calc(8px + env(safe-area-inset-top)) 8px 8px 20px;background:var(--board)}
+#wall h2{flex:1;margin:0;font-size:24px;line-height:1.05;font-weight:750;font-stretch:80%}
+#wallSort{display:flex;border:1px solid var(--line);border-radius:6px}
+#wallSort button{min-height:44px;padding:0 14px;border:0;border-radius:5px;background:none;color:var(--soft)}
+#wallSort button[aria-pressed=true]{background:var(--chalk);color:var(--night);font-weight:650}
+#wallClose{width:44px;height:44px;border:0;background:none;font-size:26px;line-height:1}
+#wallSays{max-width:640px;margin:14px 0 6px;color:var(--soft)}
+#wall h3{margin:20px 0 4px;font-size:18px}
+#wall ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:4px;margin:8px 0 0;padding:0;list-style:none}
+#wall li{content-visibility:auto;contain-intrinsic-size:auto 190px}
+#wall li button{all:unset;box-sizing:border-box;display:block;width:100%;height:100%;padding:6px 6px 10px;border-radius:8px;text-align:center;cursor:pointer}
+#wall li button:hover{background:var(--board)}#wall li button:focus-visible{outline:3px solid var(--willow);outline-offset:-3px}
+#wall .print{width:100%;height:auto;max-width:150px;margin:0 auto;overflow:hidden}
+#wall .print .edge{fill:#1f4a34}#wall .print .north{stroke:var(--soft)}
+#wall li span{display:block;font-size:14px;font-weight:600;line-height:1.2;text-wrap:balance}
+#wall li small{font-size:13px;color:var(--soft)}
