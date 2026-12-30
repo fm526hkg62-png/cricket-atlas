@@ -45,7 +45,8 @@ h1{margin:0;font-size:34px;line-height:1.05;font-weight:800;font-stretch:78%}
 #places[aria-pressed=true]::before{background:radial-gradient(circle at 21px 9px,#f4efe2 6px,transparent 6.6px) #a51c26}
 #card{position:fixed;z-index:4;right:16px;bottom:78px;width:min(340px,calc(100vw - 32px));background:var(--chalk);color:#14221b;border-radius:8px;overflow:hidden}
 #cardBody{max-height:min(640px,calc(100dvh - 150px));overflow-y:auto;overscroll-behavior:contain;padding:18px 20px 20px}
-#card h2{margin:0 40px 2px 0;font-size:24px;line-height:1.1;font-weight:750;font-stretch:84%}
+#card h2{margin:0 40px 2px 0;font-size:24px;line-height:1.1;font-weight:750;font-stretch:84%;text-wrap:balance}
+#card h2 span{font-weight:500}
 #card p{margin:0 0 10px}
 #card p#cardCredit{font-size:13px;line-height:1.35;color:#47584e;margin:0 0 12px}
 #card a{color:#8c1420}

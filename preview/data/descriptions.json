@@ -1247,10 +1247,9 @@
   ]
  },
  "albert-ground-sydney": {
-  "text": "This ground in Redfern was the best that Sydney had when it opened in 1864, on swampy land just south of the city. It had a proper fence at last, and a row of trees planted by George Parr's English tourists of that year. It closed in 1877, and rows of terraced houses cover it now.",
+  "text": "This ground in Redfern was the best that Sydney had when it opened in 1864, on swampy land just south of the city. It had a proper fence at last, and a row of trees planted by George Parr's English tourists of that year. It closed in 1877. Blocks of flats stand here now, among a good many trees.",
   "sources": [
    "https://en.wikipedia.org/wiki/Albert_Ground,_Sydney",
-   "https://en.wikipedia.org/wiki/Redfern,_New_South_Wales",
    "map",
    "aerial"
   ]
@@ -1279,9 +1278,9 @@
   ]
  },
  "albion-ground-maitland": {
-  "text": "Ploughed fields come right up to the edge of the old town of Maitland, where the Hunter River winds about on its way to the sea. The river has flooded many times, so there are banks to keep it out. Nobody now knows quite where the Albion Ground was, and the pin is on the main cricket field.",
+  "text": "The Albion club's old cricket ground is part of Maitland Showground now, on the flat land south of the town. A trotting track goes round the grass, with stock sheds and stables beside it, and ploughed fields begin across the road. English teams came here six times between 1881 and 1925. The runners today are greyhounds and horses.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Maitland,_New_South_Wales",
+   "https://en.wikipedia.org/wiki/Maitland_Showground",
    "map",
    "aerial"
   ]
@@ -1830,9 +1829,10 @@
   ]
  },
  "cahill-oval-belmont": {
-  "text": "Belmont is on a sandy neck of land, with the wide water of Lake Macquarie on one side and the Tasman Sea on the other. Thick coastal bush comes right up to these playing fields. The pin is on the likelier of two neighbouring ovals, and after stumps there is a choice of swims.",
+  "text": "Belmont is on a sandy neck of land, with the wide water of Lake Macquarie on one side and the Tasman Sea on the other. Thick coastal bush begins just beyond the playing fields next door. The oval is named after Pat Cahill of the Belmont club, and after stumps there is a choice of swims.",
   "sources": [
    "https://en.wikipedia.org/wiki/Belmont,_New_South_Wales",
+   "https://www.cricconnect.com/profile/1608",
    "map",
    "aerial"
   ]
@@ -1892,7 +1892,7 @@
   ]
  },
  "centennial-oval-albany": {
-  "text": "Two rocky hills stand between this ground and the harbour at Albany, the first British settlement in Western Australia. The cold Southern Ocean is only a few miles beyond them. There are two ovals side by side and the pin is on the likelier one, where a sweater is worth packing even in summer.",
+  "text": "Two rocky hills stand between this ground and the harbour at Albany, the first British settlement in Western Australia. The cold Southern Ocean is only a few miles beyond them. The West Indians played here in 1981 and 1985, and a sweater is worth packing even in summer.",
   "sources": [
    "https://en.wikipedia.org/wiki/Albany,_Western_Australia",
    "map",
@@ -2200,7 +2200,7 @@
   ]
  },
  "cooma-showground": {
-  "text": "Cooma is high, dry and windy country, 2,600 feet up on the way to the Snowy Mountains. Tall dark trees in long rows shelter this oval on the western side of the town, with bare brown hills beyond. No source gives the exact field used in 1964, so this is the likeliest one.",
+  "text": "Cooma is high, dry and windy country, 2,600 feet up on the way to the Snowy Mountains. Tall dark trees in long rows shelter this oval on the western side of the town, with bare brown hills beyond. The South Africans played here one day in February 1964, when jerseys may be left in the bag.",
   "sources": [
    "https://en.wikipedia.org/wiki/Cooma",
    "map",
@@ -2632,9 +2632,10 @@
   ]
  },
  "exies-oval-griffith": {
-  "text": "Griffith was laid out in circles and crescents by the American couple who designed Canberra, on hot red plains watered by canal. Vineyards were planted early, and more than half the town now claims an Italian background. The pin is on a likely sports field near the middle, with every hope of a good lunch.",
+  "text": "This green oval has rust-red earth showing at its edges, and a low wooded hill to the north. Griffith was laid out in circles and crescents by the American couple who designed Canberra, on hot plains watered by canal. Some eight thousand people came here to see the MCC in the 1960s, and the vineyards are not far off.",
   "sources": [
    "https://en.wikipedia.org/wiki/Griffith,_New_South_Wales",
+   "https://www.austadiums.com/stadiums/exies-oval",
    "map",
    "aerial"
   ]
@@ -2795,7 +2796,7 @@
   ]
  },
  "gatton-main-oval-lawes": {
-  "text": "Little wooden houses look out on this oval from under the gum trees, in the grounds of a farming college west of Brisbane. It has its own fields and two small lakes. The pin is on the western of its two ovals, a good place in 1986 for leaving the cows alone.",
+  "text": "Little wooden houses look out on this oval from under the gum trees, in the grounds of a farming college west of Brisbane. It has its own fields and two small lakes. The English team came in October 1986, when this was the college's main oval, and left the cows alone.",
   "sources": [
    "https://en.wikipedia.org/wiki/Lawes,_Queensland",
    "map",
@@ -2803,9 +2804,10 @@
   ]
  },
  "george-jackman-oval-southport": {
-  "text": "A thickly wooded creek runs behind these playing fields at Southport, the oldest of the resorts that have joined up to make the Gold Coast. No source gives the oval's exact place, so the pin is on the town's old showground. The calm water of the Broadwater is less than a mile to the east.",
+  "text": "A thickly wooded creek runs behind these playing fields at Southport, the oldest of the resorts that have joined up to make the Gold Coast. The oval was part of the town's old showground, and the South Africans played on it in 1963. The calm water of the Broadwater is about a mile to the north-east.",
   "sources": [
    "https://en.wikipedia.org/wiki/Southport,_Queensland",
+   "https://www.southportsharkshistory.com.au/timeline/1964/",
    "map",
    "aerial"
   ]
@@ -2853,7 +2855,7 @@
   ]
  },
  "goulburn-sportsground": {
-  "text": "Goulburn made its living from sheep, and has a giant concrete ram to prove it. This round field is in the corner of a big wooded park, near the middle of the town, with old trees shading one side. The pin is on the likeliest oval, and tourists were here as early as 1876.",
+  "text": "Goulburn made its living from sheep, and has a giant concrete ram to prove it. This round field is in the corner of a big wooded park, near the middle of the town, with old trees shading one side. A pavilion went up in 1912, and this is most likely the old Sportsground under a newer name.",
   "sources": [
    "https://en.wikipedia.org/wiki/Goulburn",
    "map",
@@ -3027,9 +3029,10 @@
   ]
  },
  "howe-park-singleton": {
-  "text": "Vineyards, coal mines and stud farms share the valley round Singleton, where the Hunter River makes slow, wide loops. The pin is on the showground, the most likely oval in the town, with old sheds and trees round it. The town has one of the world's biggest sundials, a great help to umpires.",
+  "text": "The fairways of a golf course lie along two sides of this oval in Singleton, behind a row of trees. Vineyards, coal mines and stud farms share the valley all about, where the Hunter River makes slow, wide loops. Howe Park became a public park in 1887, so the English games of 1885 and 1887 may have been on another field.",
   "sources": [
    "https://en.wikipedia.org/wiki/Singleton,_New_South_Wales",
+   "https://www.singleton.nsw.gov.au/Council/Integrated-Planning-and-Reporting/Plans-and-Strategies/Plans-of-Management/Howe-Park-Plan-of-Management",
    "map",
    "aerial"
   ]
@@ -3629,9 +3632,10 @@
   ]
  },
  "mcquades-paddock-windsor": {
-  "text": "Windsor is one of the oldest towns in Australia, on farmland beside the Hawkesbury River north-west of Sydney. The pin is on today's McQuade Park, just below the church of St Matthew and its graveyard, which may not be the field used in the 1880s. Long lines of trees make the shade.",
+  "text": "Green fairways and clumps of trees lie beside a long brown lagoon here, on the south-western side of Windsor. In the 1880s it was Mr McQuade's own land, and the English played on a concrete wicket with a carpet laid over it. Much of the place is a golf course now, and the carpet has gone.",
   "sources": [
    "https://en.wikipedia.org/wiki/Windsor,_New_South_Wales",
+   "https://hawkesburyheritage.blogspot.com/2013/09/all-england-cricket-team-plays-in.html",
    "map",
    "aerial"
   ]
@@ -3682,9 +3686,11 @@
   ]
  },
  "merrylands-oval-sydney": {
-  "text": "Merrylands took its cheerful name from the English home of a man who bought land here in 1855. It is a suburb in the west of Sydney now, and tiled roofs go on for miles in every direction. The pin is on the oval in the local park, the most likely place, with a swimming pool next door.",
+  "text": "Cumberland Oval was among fine trees above a bend of the river at Parramatta, laid out inside an old racecourse. English teams played here six times between 1881 and 1891, when Parramatta was still a country town, and W. G. Grace made a duck. A big white football stadium stands on the spot now.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Merrylands,_New_South_Wales",
+   "https://en.wikipedia.org/wiki/Western_Sydney_Stadium",
+   "https://en.wikipedia.org/wiki/Parramatta_Stadium",
+   "https://www.cricconnect.com/profile/406/parramatta-district-cricket-club/blog/3711/parramatta-district-cricket-club-and-parramatta-park-ndash-a-historical-association",
    "map",
    "aerial"
   ]
@@ -3812,7 +3818,7 @@
   ]
  },
  "nambour-showground": {
-  "text": "Dark subtropical forest wraps round three sides of this field, at the foot of the Blackall Range. Nambour was a sugar town, and until 2001 little trains carried the cane to the mill, right through the middle of the place. The pin is on the likeliest field, and the forest is a good one for losing cricket balls.",
+  "text": "Dark subtropical forest wraps round three sides of this field, at the foot of the Blackall Range. Nambour was a sugar town, and until 2001 little trains carried the cane to the mill, right through the middle of the place. The town has played cricket here since the 1890s, and the forest is a good one for losing balls.",
   "sources": [
    "https://en.wikipedia.org/wiki/Nambour",
    "map",
@@ -4172,7 +4178,7 @@
   ]
  },
  "parramatta-park-cairns": {
-  "text": "A thick block of tropical forest grows right up to the edge of these playing fields, only a mile from the middle of Cairns. Mountains covered in more forest fill the western sky. The pin is on the likeliest field in this part of the city, and a ball hit into the trees needs a brave finder.",
+  "text": "Cairns holds its annual show on this ground, and from the air there are stalls and rides standing on the grass. Streets of bungalows lie on most sides, and mountains covered in rainforest fill the western sky. It was the Parramatta Park sports reserve before the show came in 1931, and the West Indians played here in 1975.",
   "sources": [
    "https://en.wikipedia.org/wiki/Parramatta_Park,_Queensland",
    "https://en.wikipedia.org/wiki/Cairns",
@@ -4576,7 +4582,7 @@
   ]
  },
  "recreation-reserve-bunbury": {
-  "text": "The Indian Ocean breaks on dark rocks just across the road from this green field at Bunbury. The town is on a narrow point, with the open sea on one side and the harbour on the other. The pin is on the recreation ground by the shore, the most likely place, and a breezy one to bat.",
+  "text": "The Indian Ocean breaks on dark rocks just across the road from this green field at Bunbury. The town is on a narrow point, with the open sea on one side and the harbour on the other. Cricket was being played on this ground by 1888, and it is a breezy place to bat.",
   "sources": [
    "https://en.wikipedia.org/wiki/Bunbury,_Western_Australia",
    "map",
@@ -4635,9 +4641,10 @@
   ]
  },
  "rm-hooper-oval-hastings": {
-  "text": "Only a path and a few trees divide this oval from the quiet grey water of Western Port. Hastings is a fishing and sailing town, south-east of Melbourne, with mudflats and some of the most southerly mangroves in the world along its shore. The pin is on the foreshore oval, the most likely one.",
+  "text": "Dark woodland closes in on two sides of this round green oval, on a country road about three miles west of Hastings. Paddocks and market gardens lie all about, with rows of trees between them to break the wind. The Indians of 1977 and the Sri Lankans of 1989 came out here, a good way from the nearest shop.",
   "sources": [
    "https://en.wikipedia.org/wiki/Hastings,_Victoria",
+   "https://www.mornpen.vic.gov.au/Things-to-do/Parks-and-reserves/RM-Hooper-Reserve",
    "map",
    "aerial"
   ]
@@ -4653,7 +4660,7 @@
   ]
  },
  "rockhampton-cricket-ground": {
-  "text": "Rockhampton is on the wide Fitzroy River, only just inside the Tropics, with a line of grand old buildings along the bank. Steep wooded hills rise behind the northern side of the town, where the pin is, on the most likely of the sports fields. The grass comes in green or in straw, by the pitch.",
+  "text": "The wide Fitzroy River goes by a couple of hundred yards from this field, with the old centre of Rockhampton on the other bank. The curve of a racecourse comes right up to the eastern side. The city is only just inside the Tropics, and there is shade under the trees for whichever side is batting.",
   "sources": [
    "https://en.wikipedia.org/wiki/Rockhampton",
    "map",
@@ -4937,9 +4944,10 @@
   ]
  },
  "showgrounds-toowoomba": {
-  "text": "A photograph of 1928 shows a sea of hats here, in front of iron-roofed halls and a large sign for matured wines. These were the old showgrounds of Toowoomba, close to the middle of the hilltop city. The show moved away in 1985, and quiet streets of houses with big garden trees cover the place.",
+  "text": "A photograph of 1928 shows a sea of hats here, in front of iron-roofed halls and a large sign for matured wines. These were the old showgrounds of Toowoomba, across the road from the botanic gardens. The show moved away in 1985. A college has the place now, with its cars parked neatly round the old ring.",
   "sources": [
    "https://en.wikipedia.org/wiki/Toowoomba",
+   "https://queenslandplaces.com.au/node/302",
    "map",
    "aerial",
    "photo"
@@ -5087,7 +5095,7 @@
   ]
  },
  "st-peters-college-adelaide": {
-  "text": "Warm stone buildings look out over the ovals of this old school, a short walk from the botanic garden in Adelaide. The chapel went up in 1864, and the trees along the edge have had nearly as long to grow. The school has seven ovals and the pin is on the likeliest, with blue hills in the east.",
+  "text": "Warm stone buildings look out over the ovals of this old school, a short walk from the botanic garden in Adelaide. The chapel went up in 1864, and the trees along the edge have had nearly as long to grow. The school has seven ovals, and this is the main one, with blue hills in the east.",
   "sources": [
    "https://en.wikipedia.org/wiki/St_Peter's_College,_Adelaide",
    "map",
@@ -5290,9 +5298,10 @@
   ]
  },
  "town-ararat": {
-  "text": "Low wooded hills close in to the north and west of Ararat, a town founded by Chinese gold miners in 1857. The records give just the town, so the pin is on its most likely ground, Alexandra Oval, beside the public gardens and a little lake. An English side was here only twenty years after the gold.",
+  "text": "This is a rough brown field with a few gum trees now, just north of the hospital at Ararat. It was the town's cricket reserve in gold-rush days, when a grandstand for 700 people was put up to see an English team in 1864. The records of 1877 name only the town, but this is the likeliest place.",
   "sources": [
    "https://en.wikipedia.org/wiki/Ararat,_Victoria",
+   "https://araratfootballnetball.com.au/wp-content/uploads/2021/07/Alexandra-oval-a-chronology-1.pdf",
    "map",
    "aerial"
   ]
@@ -5314,7 +5323,7 @@
   ]
  },
  "town-brookton": {
-  "text": "Red earth and grey-green bush surround this oval at Brookton, a small wheat and sheep town in Western Australia. Low hills roll away to the west. The records give only the town, so the pin is on its one oval, the likeliest place for the touring side that turned up in 1990.",
+  "text": "Red earth and grey-green bush surround this oval at Brookton, a small wheat and sheep town in Western Australia. Low hills roll away to the west. The land was set aside for sport in 1925, and a touring side turned up in 1990.",
   "sources": [
    "https://en.wikipedia.org/wiki/Brookton,_Western_Australia",
    "map",
@@ -5330,9 +5339,10 @@
   ]
  },
  "town-candelo": {
-  "text": "Candelo is a village among bare rolling hills, some way inland from the southern beaches of New South Wales. The records name only the place, so the pin is on an open field at its edge, high above the houses. A touring English side played here in 1885, a long way from anywhere.",
+  "text": "Single dark trees stand about on these bare, tawny hills, part of the old Kameruka estate, a couple of miles from the village of Candelo. In January 1885 an English eleven played twenty-two local men here on a hay paddock. The exact field is not known. The owner planted English trees too, and made an ornamental lake.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Candelo,_New_South_Wales",
+   "https://en.wikipedia.org/wiki/Kameruka,_New_South_Wales",
+   "https://www.southcoasthistory.org.au/history-stories-nsw-south-coast/kameruka-estate",
    "map",
    "aerial"
   ]
@@ -5388,9 +5398,10 @@
   ]
  },
  "town-glen-innes": {
-  "text": "Glen Innes is high up on the New England tableland, in some of the coldest country in Australia. A long strip of parks and trees runs through the middle of the town, and its last green field is the likeliest place for the two English matches, in 1897 and 1901. Summer evenings here still call for a jersey.",
+  "text": "A ring of dark trees goes round this field, with the red-roofed sheds of the Glen Innes show behind them. The town is high up on the New England tableland, in some of the coldest country in Australia. Stoddart's Englishmen played on the showground in 1897, and summer evenings here still call for a jersey.",
   "sources": [
    "https://en.wikipedia.org/wiki/Glen_Innes,_New_South_Wales",
+   "https://www.gleninnesexaminer.com.au/story/8449331/honoring-mayor-follet-johns-thomas-in-thomas-street-glen-innes/",
    "map",
    "aerial"
   ]
@@ -5413,7 +5424,7 @@
   ]
  },
  "town-harvey": {
-  "text": "Harvey is known for its milk and its oranges, on green flat land south of Perth with a long line of forested hills behind it. Only the town is on record, so the pin is on its oval, right next to the Catholic church. A touring side came in 1967, and the drinks were surely local.",
+  "text": "Harvey is known for its milk and its oranges, on green flat land south of Perth with a long line of forested hills behind it. The records name only the town, so the pin is on its old recreation ground, right next to the Catholic church. A touring side came in 1967, and the drinks were surely local.",
   "sources": [
    "https://en.wikipedia.org/wiki/Harvey,_Western_Australia",
    "map",
@@ -5421,7 +5432,7 @@
   ]
  },
  "town-moora": {
-  "text": "The grass turns the colour of sand by the end of summer at Moora, a small wheat town on the railway north of Perth. Farms with sheep and barley go on to the horizon. The scorecard gives no field, so the pin is on the town oval, between the primary school and the line.",
+  "text": "The grass turns the colour of sand by the end of summer at Moora, a small wheat town on the railway north of Perth. Farms with sheep and barley go on to the horizon. The MCC began their Australian tour of 1965 on this oval, between the primary school and the line.",
   "sources": [
    "https://en.wikipedia.org/wiki/Moora,_Western_Australia",
    "map",
@@ -5445,7 +5456,7 @@
   ]
  },
  "town-portland": {
-  "text": "Portland is the oldest European town in Victoria, on a wide bay where whalers used to work. The records name only the town, so the pin is on the local club's home ground, a flat green field a short way from the bluff with the lighthouse. Nothing much lies between here and Antarctica, and jerseys are advised.",
+  "text": "Portland is the oldest European town in Victoria, on a wide bay where whalers used to work. The records name only the town, so the pin is on its club's home ground, Hanlon Park, a neat green oval among quiet streets. The sea is less than half a mile to the east, and jerseys are advised.",
   "sources": [
    "https://en.wikipedia.org/wiki/Portland,_Victoria",
    "map",
@@ -5453,7 +5464,7 @@
   ]
  },
  "town-richmond-new-south-wales": {
-  "text": "Pink blossom lines the streets round this old park in spring, and thick dark trees make a ring about the oval itself. Richmond is on the flat farmland of the Hawkesbury River, with the Blue Mountains rising beyond. The records name only the town, but this is much the likeliest place, five minutes from the train.",
+  "text": "Pink blossom lines the streets round this old park in spring, and thick dark trees make a ring about the oval itself. Richmond is on the flat farmland of the Hawkesbury River, with the Blue Mountains rising beyond. English tourists played in the park in the 1880s, and it is five minutes from the train.",
   "sources": [
    "https://en.wikipedia.org/wiki/Richmond,_New_South_Wales",
    "map",
@@ -5695,7 +5706,7 @@
   ]
  },
  "victoria-barracks-sydney": {
-  "text": "A long, handsome range of golden sandstone looks across this parade ground, inside the old Victoria Barracks. It was built in the 1840s, partly by convicts, on a rise to the east of the city. Lord Harris's team played the officers of the army and navy here in 1879, on a very well-swept field.",
+  "text": "A long, handsome range of golden sandstone looks across this parade ground, inside the old Victoria Barracks. It was built in the 1840s, partly by convicts, on a rise to the east of the city. Lord Harris's team played officers of the army and navy at the barracks in 1879, but the records do not say on which field.",
   "sources": [
    "https://en.wikipedia.org/wiki/Victoria_Barracks,_Sydney",
    "https://en.wikipedia.org/wiki/Paddington,_New_South_Wales",
@@ -5832,7 +5843,7 @@
   ]
  },
  "wattle-flat-castlemaine": {
-  "text": "Dry orange paddocks and lines of gum trees meet at a country crossroads here, a mile or so north of the gold town of Castlemaine. English teams played on this flat twice in the 1880s. The place is taken from a plaque to an earlier match, in 1862, and is only approximate.",
+  "text": "Dry orange paddocks and lines of gum trees surround this flat, beside a country crossroads a mile or so north of the gold town of Castlemaine. An English team played here in 1862, and there is a plaque to it. Others came in 1882 and 1887. There is no oval today, so the pin is only approximate.",
   "sources": [
    "https://en.wikipedia.org/wiki/Castlemaine,_Victoria",
    "map",
