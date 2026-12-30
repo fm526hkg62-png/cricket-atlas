@@ -89,14 +89,14 @@ function game(m, where, stop, when = '') {
   return li;
 }
 
-// Every warm-up game at one warm-up ground, or every international at a ground that held nothing else.
+// Every warm-up game at one warm-up ground, or every match at a ground used only for internationals, those abandoned without a ball included.
 export function groundGames(g) {
   const ul = el('ul'), seen = new Set();
   // Two touring sides that met each other share one game: it is listed once, under the first tour.
   const key = m => m.scorecard_url.replace('/link_to_database/', '/db/') + m.start_date; // Cricinfo has two addresses for one card
-  const other = g.type === 'international', games = (other ? g.internationals : g.games).filter(m => !m.scorecard_url || !seen.has(key(m)) && seen.add(key(m)));
-  for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), null, WHEN[m.when] ?? ''));
-  return [el('h3', plural(games.length, other ? 'international' : 'warm-up game')), ul, ...(other && games.some(fromCricsheet) ? [cricsheet()] : [])];
+  const other = g.type === 'international', games = (other ? [...g.internationals, ...g.games].sort(byDate) : g.games).filter(m => !m.scorecard_url || !seen.has(key(m)) && seen.add(key(m)));
+  for (const m of games) ul.append(game(m, pressable(m.tour.name, 'tour', m.tour.id), null, other ? '' : WHEN[m.when]));
+  return [el('h3', other ? games.length === 1 ? '1 match' : `${games.length} matches` : plural(games.length, 'warm-up game')), ul, ...(other && games.some(fromCricsheet) ? [cricsheet()] : [])];
 }
 
 // "3 warm-up games: 2 before the first Test on 8 July 1999 and 1 between the Tests."
