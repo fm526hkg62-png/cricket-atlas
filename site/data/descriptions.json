@@ -1614,7 +1614,7 @@
   ]
  },
  "berea-park-pretoria": {
-  "text": "This ground began as a cow pasture, given over to cricket in 1882, close to the little Apies River on the southern side of old Pretoria. The first English team to visit, in January 1892, bowled at twenty-two men. A fire in 2010 left the place derelict, and large new buildings stand on most of it now.",
+  "text": "This ground began as a cow pasture, given over to cricket in 1882, close to the little Apies River on the southern side of old Pretoria. The first English team to visit, in January 1892, bowled at twenty-two men. A fire in 2010 left the place derelict, and a large new building stands on the eastern part of it now.",
   "sources": [
    "https://en.wikipedia.org/wiki/Berea_Park",
    "https://en.wikipedia.org/wiki/Pretoria",
@@ -5234,7 +5234,7 @@
   ]
  },
  "the-coppice-oldham": {
-  "text": "Oldham sits high up against the Pennines, and in 1880 it spun more cotton than any other town in the world. The Coppice is on its southern slopes, a district of terraces and solid villas with trees between them, and the pin shows the area and not the pitch. The Werneth club still plays hereabouts.",
+  "text": "Oldham sits high up against the Pennines, and in 1880 it spun more cotton than any other town in the world. This field is on its southern slopes, among long terraces with slate roofs, and St Thomas's Church is just up the road. It belongs to the Werneth club, who are playing on it still.",
   "sources": [
    "https://en.wikipedia.org/wiki/Oldham",
    "https://en.wikipedia.org/wiki/Coppice,_Greater_Manchester",
@@ -5868,7 +5868,7 @@
   ]
  },
  "west-bridgford-nottingham": {
-  "text": "Rows of terraced houses hide this small green park at West Bridgford, a short walk from Trent Bridge and the river. Sir Julien Cahn, who sold furniture, had his own cricket ground here and his own team to play on it. They lost only 19 matches out of 621, with Sir Julien as captain.",
+  "text": "Rows of terraced houses line one side of this small green park at West Bridgford, with allotments and thick trees on the other. The River Trent is a third of a mile to the north. Sir Julien Cahn, who sold furniture, had his own cricket ground here and his own team, which lost only 19 matches out of 621.",
   "sources": [
    "https://en.wikipedia.org/wiki/West_Bridgford",
    "https://en.wikipedia.org/wiki/Julien_Cahn",
@@ -6072,6 +6072,110 @@
   "text": "Curved terraces go round this deep green field at Sahiwal, in a park full of trees and other games. A wide canal runs a few hundred yards to the south, with the railway just behind it. Touring teams stopped here from 1955 to 1987, mostly in the cool months, which was wise.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sahiwal",
+   "map",
+   "aerial"
+  ]
+ },
+ "albion-sports-complex-albion": {
+  "text": "Red and white roofs stand in long straight rows on two sides of this ground, and wide green fields begin on the third. The Atlantic is about two miles off, across the flat coast of Berbice. It belongs to the sugar company, and in 1977 it became the first ground in Guyana to hold a one-day international.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albion_Sports_Complex",
+   "https://en.wikipedia.org/wiki/Albion,_Guyana",
+   "map",
+   "aerial"
+  ]
+ },
+ "bugti-stadium-quetta": {
+  "text": "Bare mountains stand all round the city of Quetta, more than 5,000 feet above the sea. This ground is a bright green circle among thousands of flat, sand-coloured roofs, with the running track of another stadium next door. It was called the Racecourse Ground until 1989, and Zimbabwe played a one-day international here in 1996.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bugti_Stadium",
+   "https://en.wikipedia.org/wiki/Quetta",
+   "map",
+   "aerial"
+  ]
+ },
+ "docklands-stadium-melbourne": {
+  "text": "The dark water of Victoria Harbour is a short walk to the west of this stadium, and a broad fan of railway lines runs past the other side. All this was swamp until the docks were dug in the 1880s. The roof can be closed over the grass, so here at last is a cricket ground where rain may be ignored.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Docklands_Stadium",
+   "https://en.wikipedia.org/wiki/Docklands,_Victoria",
+   "map",
+   "aerial"
+  ]
+ },
+ "greenfield-stadium-thiruvananthapuram": {
+  "text": "Thick green trees surround this great white ring, on land that belongs to the University of Kerala. Small houses show among the leaves on one side, and the Arabian Sea is a little under three miles away. The West Indies came to play one-day cricket here in 2018 and Twenty20 the year after.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greenfield_International_Stadium",
+   "map",
+   "aerial"
+  ]
+ },
+ "madhavrao-scindia-cricket-stadium-gwalior": {
+  "text": "A patchwork of small brown and green fields comes right up to the walls of this new stadium, outside Gwalior. A dry, stony hillside rises across the main road. The great hill fort of the city is a little under three miles to the east, and Bangladesh were the first visitors, in October 2024.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shrimant_Madhavrao_Scindia_Cricket_Stadium",
+   "https://en.wikipedia.org/wiki/Gwalior_Fort",
+   "map",
+   "aerial"
+  ]
+ },
+ "moses-mabhida-stadium-durban": {
+  "text": "A great white arch, more than 300 feet high, crosses this stadium from end to end, and a small railway climbs it to a platform with a view of the Indian Ocean. The beach is less than half a mile away. It was built for football, but India came for one evening of Twenty20 cricket in January 2011.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moses_Mabhida_Stadium",
+   "map",
+   "aerial"
+  ]
+ },
+ "nehru-stadium-margao": {
+  "text": "Red-tiled roofs and thick trees lie all round this oval at Margao, in the south of Goa, with open green fields just beyond. The beaches of the Arabian Sea are nearly four miles to the west. The whole stadium was put up in six months in 1989, and football has it for most of the year.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium_(Margao)",
+   "map",
+   "aerial"
+  ]
+ },
+ "rangiri-dambulla-international-stadium-dambulla": {
+  "text": "A wide lake comes within three hundred yards of this ground, and the huge bare rock of Dambulla rises about a mile to the east. There are painted cave temples in the rock, and the cricket field is on land that belongs to them. The country between is flat and green, and England played the first one-day international here in 2001.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rangiri_Dambulla_International_Stadium",
+   "https://en.wikipedia.org/wiki/Dambulla_cave_temple",
+   "map",
+   "aerial"
+  ]
+ },
+ "shaheed-veer-narayan-singh-stadium-raipur": {
+  "text": "Dry brown fields and a dark block of woodland surround this enormous bowl, with a green lake a third of a mile to the west. It has 65,000 seats and hardly a house in sight. A whole new city is being laid out on the plain near by, so the neighbours are expected to arrive in due course.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shaheed_Veer_Narayan_Singh_International_Cricket_Stadium",
+   "https://en.wikipedia.org/wiki/Nava_Raipur",
+   "map",
+   "aerial"
+  ]
+ },
+ "sher-i-kashmir-stadium-srinagar": {
+  "text": "Tall dark trees close round this small ground in Srinagar, and the Jhelum River bends past about two hundred yards to the south. A steep green hill rises to the north-east, with an ancient temple of Shiva on the top. In 1983 the match with the West Indies was stopped by a dust storm, and then by rain.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sher-e-Kashmir_Stadium",
+   "https://en.wikipedia.org/wiki/Shankaracharya_Temple",
+   "map",
+   "aerial"
+  ]
+ },
+ "stadium-australia-sydney": {
+  "text": "Wide paved avenues and rows of trees lead up to this stadium in the west of Sydney, built for the Olympic Games of 2000. There were brickworks and a vast abattoir on the land before, and a creek runs through the parkland to the west. Cathy Freeman won her gold medal here, and cricket has only been an occasional visitor.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stadium_Australia",
+   "https://en.wikipedia.org/wiki/Sydney_Olympic_Park",
+   "map",
+   "aerial"
+  ]
+ },
+ "wellington-regional-stadium-wellington": {
+  "text": "Ships tie up a couple of hundred yards from this round silver stadium, beside wharves stacked with golden logs. Railway yards run along the other side, and Wellington's steep green hills rise behind the houses. The ground was built on land the railway no longer needed, and everybody in the city calls it the Cake Tin.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wellington_Regional_Stadium",
    "map",
    "aerial"
   ]
