@@ -244,10 +244,10 @@ function attempt(o, at, f, now, kept, posts, from) {
   const [L, T, R, B] = [0, 1, 2, 3].map(k => hold.map((h, i) => at[i][k % 2] + h[k]));
   const push = (i, x, y) => { L[i] += x; R[i] += x; T[i] += y; B[i] += y; };
   from?.forEach(([x, y], i) => push(i, x, y));
-  // Out of a box by the shortest way that stays on the map.
+  // Out of a box by the shortest way that stays on the map: never up where nothing but the edge lies above.
   const leave = (i, b, gap) => {
     if (L[i] >= b[2] || R[i] <= b[0] || T[i] >= b[3] || B[i] <= b[1]) return;
-    const x = L[i] + R[i] < b[0] + b[2] ? b[0] - R[i] - gap : b[2] - L[i] + gap, y = T[i] + B[i] < b[1] + b[3] ? b[1] - B[i] - gap : b[3] - T[i] + gap;
+    const x = L[i] + R[i] < b[0] + b[2] ? b[0] - R[i] - gap : b[2] - L[i] + gap, up = b[1] - B[i] - gap, y = T[i] + B[i] < b[1] + b[3] && T[i] + up >= f.top ? up : b[3] - T[i] + gap;
     if (Math.abs(x) < Math.abs(y) && L[i] + x >= f.left && R[i] + x <= f.right) push(i, x, 0); else push(i, 0, y);
   };
   // Where pins stay jammed, they are pushed towards the sides of the map with more empty room.
