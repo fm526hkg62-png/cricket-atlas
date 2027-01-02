@@ -1,0 +1,174 @@
+{
+ "description": {
+  "text": "Lord's is a sloping field among the streets of St John's Wood, with Thomas Verity's Pavilion of 1890 at one end and the Nursery Ground beyond the other. Regent's Park is just to the east. The Australians came to play Middlesex in July 1882 and a first Test followed two years later, and touring sides have now played more matches here than at any other ground in the atlas. On big days people picnic in the Coronation Garden, in the shade of a weeping ash.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lord's",
+   "https://en.wikipedia.org/wiki/Lord's_Pavilion",
+   "https://en.wikipedia.org/wiki/Lord's_slope",
+   "Esri World Topo Map: 'St Johns Wood'",
+   "Esri World Topo Map: 'Regent's Park'",
+   "Esri World Topo Map: 'St John's Wood Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "St John's Wood",
+    "Esri World Topo Map: 'St Johns Wood'"
+   ],
+   [
+    "the Pavilion, Thomas Verity",
+    "https://en.wikipedia.org/wiki/Lord's_Pavilion"
+   ],
+   [
+    "the Nursery Ground",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   [
+    "Regent's Park",
+    "Esri World Topo Map: 'Regent's Park'"
+   ],
+   [
+    "the Coronation Garden and its weeping ash",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The Nursery Ground",
+   "ll": "51.530600,-0.171050",
+   "feature": null,
+   "text": "A second cricket field lies behind the stands, on land where Henderson's Nursery once grew pineapples and tulips. In the 1890s it was dug up so that railway tunnels into Marylebone could be built under it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "photo": {
+    "title": "Nursery Ground, Lord's - geograph.org.uk - 3430343.jpg",
+    "caption": "The Nursery Ground, covers on and nets out"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The Media Centre",
+   "ll": "51.530030,-0.171640",
+   "feature": "f3",
+   "text": "A smooth white pod raised high between two stands, opened in April 1999. Its big window leans at 25 degrees so that no glare is thrown at the players.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "photo": {
+    "title": "The Media Centre, Lord's Cricket Ground - geograph.org.uk - 3567371.jpg",
+    "caption": "The Media Centre on the first day of an Ashes Test in 2013"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "Father Time",
+   "ll": "51.528810,-0.172200",
+   "feature": null,
+   "text": "A weathervane of an old man lifting the bails off, given by the architect Herbert Baker in 1926. A stray barrage balloon pulled him down in the war, and since 1996 he has turned here between the Mound and Tavern Stands.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Father_Time_(weathervane)",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "photo": {
+    "title": "Lord's Cricket Ground, Old Father Time - geograph.org.uk - 3933414.jpg",
+    "caption": "Father Time on his perch"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Grace Gates",
+   "ll": "51.528230,-0.173170",
+   "feature": null,
+   "text": "The iron gates on St John's Wood Road were put up in 1923 in memory of W. G. Grace. The Tavern, pulled down in 1968, was rebuilt beside them.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "photo": {
+    "title": "W.G. Grace Gates (geograph 2791023).jpg",
+    "caption": "The Grace Gates"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The Pavilion",
+   "ll": "51.528980,-0.173840",
+   "feature": "f8",
+   "text": "Thomas Verity's Pavilion of brick and terracotta was built in 1889 and 1890. Albert Trott hit a ball right over it in 1899, for MCC against the Australians, and nobody has done it since.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Lord's",
+    "https://en.wikipedia.org/wiki/Lord's_Pavilion"
+   ],
+   "photo": {
+    "title": "Lord's pavilion - geograph.org.uk - 3412579.jpg",
+    "caption": "The Pavilion in April 2012"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The Coronation Garden",
+   "ll": "51.529250,-0.174400",
+   "feature": null,
+   "text": "A small shady garden behind the Warner Stand, made in 1952 for the new Queen's coronation. One of the ground's old iron rollers, a model of the 1880s that worked here until 1945, is kept under the trees.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ],
+   "photo": {
+    "title": "Lord's, lunch in the Coronation Garden - geograph.org.uk - 5913443.jpg",
+    "caption": "Lunch in the Coronation Garden in September 2018, with the old roller behind"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "slope",
+   "text": "The field drops by about eight feet from its northern side to its southern side, across the line of the pitch. Seam bowlers gain from it at the Pavilion End and swing bowlers at the Nursery End.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lord's_slope",
+    "https://en.wikipedia.org/wiki/Lord's"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The square has twenty-three pitches of Ongar loam, with about 30 per cent of clay in it, as Karl McDermott, the head groundsman, described it in 2021. Under the whole field, his predecessor Mick Hunt wrote in 2001, lies thick London clay, which lets hardly any water through.",
+   "year": 2021,
+   "sources": [
+    "http://www.cag.org.uk/information/odds-and-ends/lords-head-groundsman/",
+    "https://www.pitchcare.com/blogs/news/the-lords-progression"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "W. G. Grace wrote in 1899 that the clay in the soil had always handicapped the groundsmen. He remembered picking up a handful of gravel from the pitch, and how a ball would sometimes hit a small stone and fly; in 1864 Sussex had refused to play here because the ground was so rough.",
+   "year": 1899,
+   "sources": [
+    "https://archive.org/stream/wgcricketingremi00grac/wgcricketingremi00grac_djvu.txt"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "The Telegraph wrote in October 2026 that the soil of the square had been deadened by overuse, after the first \"unsatisfactory\" rating that Lord's had ever had from the International Cricket Council. One pitch had just been dug out a foot deep, to be rebuilt with gravel and new Ongar loam.",
+   "year": 2026,
+   "sources": [
+    "https://sports.yahoo.com/articles/lord-radical-plan-end-pitch-050200848.html"
+   ]
+  }
+ ]
+}

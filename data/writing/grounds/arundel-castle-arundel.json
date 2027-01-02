@@ -1,0 +1,118 @@
+{
+ "description": {
+  "text": "Tall trees close in a ring round this field in the park of Arundel Castle, with the chalk of the South Downs rising behind. The 15th Duke of Norfolk had it laid out in 1895, and the castle, the cathedral he had built and the River Arun are a few minutes' walk to the south. The Australians came in April 1956 to play the Duke of Norfolk's XI, and 23 tours of England have opened here, most of them in April or May, when a warm coat is useful and nobody hurries to leave.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arundel_Castle_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Arundel",
+   "https://en.wikipedia.org/wiki/Arundel_Cathedral",
+   "https://www.pitchcare.com/blogs/news/cricket-s-finest-dukedom",
+   "Esri World Topo Map: 'Castle Park'",
+   "Esri World Topo Map: 'River Arun'",
+   "OpenStreetMap: 'Arundel Castle'",
+   "OpenStreetMap: 'South Downs National Park'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Arundel Castle and its park",
+    "OpenStreetMap: 'Arundel Castle'; Esri World Topo Map: 'Castle Park'"
+   ],
+   [
+    "the South Downs",
+    "OpenStreetMap: 'South Downs National Park'"
+   ],
+   [
+    "Arundel Cathedral",
+    "https://en.wikipedia.org/wiki/Arundel_Cathedral"
+   ],
+   [
+    "the River Arun",
+    "Esri World Topo Map: 'River Arun'"
+   ],
+   [
+    "the 15th Duke of Norfolk, 1895",
+    "https://www.pitchcare.com/blogs/news/cricket-s-finest-dukedom"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "hills",
+   "name": "The gap in the trees",
+   "ll": "50.859830,-0.556620",
+   "feature": null,
+   "text": "The ring of trees opens once, on this side, and the ground falls away beyond it to a long view over the valley of the Arun.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://www.pitchcare.com/blogs/news/cricket-s-finest-dukedom",
+    "https://www.espncricinfo.com/page2/content/story/801265.html",
+    "Esri World Topo Map: 'River Arun'"
+   ],
+   "photo": {
+    "title": "Friends of Arundel Castle cricket ground - geograph.org.uk - 1028936.jpg",
+    "caption": "Autumn leaves on the field in October 2008, with the gap in the trees beyond"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Arundel Castle",
+   "ll": "50.856820,-0.554510",
+   "feature": null,
+   "text": "The home of the Dukes of Norfolk, glimpsed through the trees from parts of the ground. It was the 15th Duke who had this field laid out for cricket in 1895.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/page2/content/story/801265.html",
+    "https://www.pitchcare.com/blogs/news/cricket-s-finest-dukedom",
+    "OpenStreetMap: 'Arundel Castle'"
+   ],
+   "photo": {
+    "title": "Arundel Castle Keep - geograph.org.uk - 5815578.jpg",
+    "caption": "The castle keep"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "Arundel Cathedral",
+   "ll": "50.855290,-0.558880",
+   "feature": null,
+   "text": "The same Duke paid for this tall French Gothic church, finished in 1873 to match the castle across the town. It can be seen from the Park End.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Arundel_Cathedral",
+    "https://www.espncricinfo.com/page2/content/story/801265.html"
+   ],
+   "photo": {
+    "title": "Arundel Cathedral, Sussex - geograph.org.uk - 2649044.jpg",
+    "caption": "Arundel Cathedral"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The pavilion on the bank",
+   "ll": "50.858850,-0.559250",
+   "feature": "f1",
+   "text": "The pavilion is at the top of a steep bank, and a broad wooden staircase brings the players down from it to the grass.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/page2/content/story/801265.html"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The ground is chalk not far down, and the pitches are dressed with Ongar loam to match what they are built of. One was rebuilt in 2014 by the Sussex groundstaff for the county's matches, and two newer ones are hybrids, the grass stitched through with 3 per cent of artificial fibre.",
+   "year": 2023,
+   "sources": [
+    "https://pitchcare.com/blogs/news/bowled-over-at-arundel-castle-cricket-ground"
+   ]
+  }
+ ]
+}

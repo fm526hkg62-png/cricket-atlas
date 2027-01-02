@@ -9,6 +9,8 @@
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="css/atlas.css">
+<link rel="stylesheet" href="css/ground.css">
+<link rel="stylesheet" href="css/journey.css">
 <script type="module" src="js/atlas.js"></script>
 </head>
 <body>
@@ -30,6 +32,7 @@
       <button data-view="tours" aria-pressed="false">Tours</button>
       <button data-view="stats" aria-pressed="false">Stats</button>
     </div>
+    <section id="journeys" aria-label="Journeys" hidden></section>
     <div class="find">
       <label class="search"><span id="qLabel">Find a ground or town</span>
         <input id="q" type="search" autocomplete="off" spellcheck="false">
@@ -46,6 +49,7 @@
       <button data-type="test" aria-pressed="false"><i class="dot test"></i>Test</button>
       <button data-type="warmup" aria-pressed="false"><i class="dot warmup"></i>Warm-up</button>
     </div>
+    <button id="wallOpen">Every field at one scale</button>
     <div id="statFilters">
       <select id="statHost" aria-label="Host country"></select>
       <select id="statVisitor" aria-label="Touring side"></select>
@@ -69,13 +73,14 @@
 
 <div id="key" aria-label="Key"><span class="dots"><i class="dot test"></i>Test ground</span><span class="dots"><i class="dot warmup"></i>Warm-up ground</span><span class="dots" id="keyInternational" hidden><i class="dot international"></i>International ground</span><span id="base" role="group" aria-label="Map" hidden><button data-base="drawn">Drawn map</button><button data-base="satellite">Satellite</button></span><button id="places" aria-pressed="true" hidden>Roads and names</button></div>
 
-<section id="card" hidden aria-live="polite">
+<section id="card" hidden aria-live="polite" tabindex="-1" aria-labelledby="cardName">
   <button id="cardClose" aria-label="Close">×</button>
   <div id="cardBody">
   <button id="cardBack" class="textlink" hidden></button>
   <button id="cardPhoto" hidden><img alt=""></button>
   <button id="cardAerial" hidden aria-label="Fly down to the ground"></button>
   <p id="cardCredit" hidden></p>
+  <span id="cardPrint" hidden></span>
   <h2 id="cardName"></h2>
   <p id="cardWhere"></p>
   <p id="cardText" hidden></p>
@@ -84,6 +89,19 @@
   <a id="cardPictures" target="_blank" rel="noopener" hidden>Search Google for pictures</a>
   <div id="cardGames"></div>
   </div>
+</section>
+
+<main id="wall" aria-label="Every field at one scale" tabindex="-1" hidden>
+  <header><h2>Every field at one scale</h2><div id="wallSort" role="group" aria-label="Sort by"><button data-sort="size">Size</button><button data-sort="country">Country</button></div><button id="wallClose" aria-label="Close">×</button></header>
+  <p id="wallSays" aria-live="polite"></p>
+  <div id="wallAll"></div>
+</main>
+
+<section id="survey" aria-label="Survey of the ground" hidden>
+  <header id="surveyTop"><button id="surveyBack"></button><h2 id="surveyName"></h2><button id="surveyShare">Share</button></header>
+  <div id="surveyViews" role="group" aria-label="View of the ground"></div>
+  <div id="surveyBody"></div>
+  <a id="surveyEsri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a>
 </section>
 
 <section id="trip" aria-label="Tour" hidden>
@@ -95,10 +113,13 @@
 
 <section id="stopCard" aria-label="This stop" hidden><div id="stopBody"></div></section>
 
-<p id="straight" hidden><span>Legs and miles are straight lines, not the journeys taken.</span> <a id="esri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a></p>
+<p id="chapter" hidden></p>
+
+<p id="straight" hidden><span>Legs and miles are straight lines, not the journeys taken.</span><span id="modes" hidden></span> <a id="esri" href="https://www.esri.com" target="_blank" rel="noopener">Powered by Esri</a></p>
 
 <section id="dock" aria-label="Film of the tour" hidden>
   <div id="strip" role="slider" tabindex="0" aria-label="Day of the tour"><canvas></canvas><i id="stripHead" hidden></i><output id="stripDate" hidden></output></div>
+  <div id="profile" role="slider" tabindex="0" aria-label="Height and first-day temperature, stop by stop"><canvas></canvas><output id="profileSays" hidden></output></div>
   <div class="controls">
     <button id="whole">Whole tour</button>
     <button id="prev" aria-label="Back one stop"><svg viewBox="0 0 24 24"><path d="M6 5h2.6v14H6zM19 5v14L9.5 12z"/></svg></button>
