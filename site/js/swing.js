@@ -51,10 +51,11 @@ export function peakWords(day, bearing, sea, usual) {
   // The breeze turns and freshens: 40 degrees round and at least 4 km/h stronger inside two hours, or four in the usual figures.
   const span = usual ? 4 : 2, turn = on.find(h => day[h - span] && apart(day[h].from, day[h - span].from) >= 40 && day[h].speed >= day[h - span].speed + 4 && day[h].speed >= COUNTS);
   if (turn) {
-    const to = eight(day[turn].from), when = `by about ${oclock(turn)}`, off = sea && sea.km <= 40 && apart(day[turn].from, sea.bearing) <= 60;
-    out.push(!off ? `The breeze ${does('turns', 'turned')} to the ${to} and ${usual ? 'freshens' : 'freshened'} ${when}.`
-      : sea.named ? `A sea breeze ${does('arrives', 'arrived')} ${when}, from the ${to}.`
-      : `The breeze ${does('turns', 'turned')} to come off the sea ${when}, from the ${to}.`);
+    const to = eight(day[turn].from), when = `by about ${oclock(turn)}`, side = sea ? apart(day[turn].from, sea.bearing) : 180;
+    // Where a source tells of it, any wind from the seaward half will do: the Fremantle Doctor comes from well to the south of the nearest shore.
+    out.push(sea?.named && side < 90 ? `A sea breeze ${does('arrives', 'arrived')} ${when}, from the ${to}.`
+      : sea && sea.km <= 40 && side <= 60 ? `The breeze ${does('turns', 'turned')} to come off the sea ${when}, from the ${to}.`
+      : `The breeze ${does('turns', 'turned')} to the ${to} and ${usual ? 'freshens' : 'freshened'} ${when}.`);
   }
   const damp = on.filter(h => day[h].damp !== null);
   if (damp.length > 1) { const h = top(damp, h => day[h].damp); out.push(`The air ${is} dampest at about ${oclock(h)}, at ${Math.round(day[h].damp)}% humidity. Bowlers have always fancied damp air, but experiments have not found that it makes the ball swing.`); }
