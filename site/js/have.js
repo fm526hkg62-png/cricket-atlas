@@ -4,5 +4,5 @@ export const SPOTS = new Set(["arundel-castle-arundel", "back-creek-ground-bendi
 export const DAYS = new Set(["arundel-castle-arundel", "boland-park-paarl", "city-oval-pietermaritzburg", "eastern-oval-ballarat", "eden-gardens-kolkata", "lords-london", "melbourne-cricket-ground-melbourne", "north-marine-road-ground-scarborough", "pukekura-park-new-plymouth", "st-lawrence-ground-canterbury", "waca-ground-perth"]);
 export const RELIEF = new Set(["back-creek-ground-bendigo", "boland-park-paarl", "city-oval-pietermaritzburg", "eastern-oval-ballarat", "eden-gardens-kolkata", "jarrett-park-montego-bay", "melbourne-cricket-ground-melbourne", "old-wanderers-johannesburg", "palam-a-stadium-delhi", "waca-ground-perth"]);
 export const KEY = true;
-export const WICKETS = false;
+export const WICKETS = true;
 export const JOURNEYS = new Map(Object.entries({"england-in-australia-1932-33": "Out in the Orontes, then 7,530 miles by rail, sea and road", "england-in-south-africa-1995-96": "5,612 miles by air and road", "england-in-west-indies-1929-30": "Out in the Carare, then 2,239 miles by sea and road"}));

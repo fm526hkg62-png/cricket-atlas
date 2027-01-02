@@ -54,7 +54,7 @@ async function daysOf(id) {
 const surveyOf = id => json(`surveys/${id}.json`);
 // Fetched as soon as a card opens, so that they are here before the flight is over.
 export function prepare(id) {
-  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes(), WICKETS ? json('wickets.json').catch(e => { console.error(e); return null; }) : null]);
+  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes(), WICKETS ? json('wickets.json').catch(e => { console.error(e); return null; }) : undefined]);
 }
 
 /* ---------- Coming and going ---------- */
