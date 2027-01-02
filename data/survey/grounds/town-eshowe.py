@@ -1,0 +1,15 @@
+GROUND = dict(half=110, level=18, field='altered', field_note='The pin is on a school field that has football goals on it today and no sign of cricket.',
+  ring_note='Trees and forest close the field in, but no edge of a cricket field can be made out, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen on the field, and no source found says how the pitch lay.',
+  features=[
+    f('building', m((-1,90),(24,93),(24,87),(-1,84)), 6),
+    f('trees', m((-95,70),(-80,82),(-22,86),(-22,72),(-45,65),(-70,60),(-95,60)), 18),
+    f('trees', m((22,85),(45,92),(60,102),(110,105),(110,75),(50,75),(22,78)), 18),
+    f('trees', m((85,-30),(110,-20),(110,-110),(-100,-110),(-95,-78),(-20,-75),(5,-62),(60,-50)), 18),
+    f('trees', m((-110,-20),(-103,-30),(-103,-75),(-110,-90)), 18),
+    f('building', m((145,55),(150,18),(275,30),(272,38),(215,45),(245,60),(210,62),(145,50)), 9),
+    f('building', m((170,90),(265,92),(268,60),(245,62),(240,75),(172,72)), 9),
+    f('building', m((-150,65),(-115,30),(-118,25),(-155,-2),(-170,8),(-150,30),(-180,45)), 9),
+    f('building', m((-145,175),(-130,172),(-123,75),(-135,72)), 9),
+    f('other', m((67,75)), name='Eshowe High School', src=OSM + "'Eshowe High School'"),
+    f('road', m((-300,188),(-170,202),(120,240),(300,257)), name='Kangela Street', src=ESRI + "'Kangela St'", line=True)])

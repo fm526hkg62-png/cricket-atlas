@@ -1,0 +1,16 @@
+GROUND = dict(half=110, level=18, field='present', ring_note='The field is a plot of bare earth between buildings and scrub, with no line round it, so no boundary is drawn.',
+  square=m((-19,24),(-19,21),(0,19),(0,22)), bearing=97, within=3,
+  note='One narrow green strip about 20 metres long can be seen on the bare earth, and it is taken for the pitch.', ends=[],
+  features=[
+    f('building', m((-52,76),(-11,70),(-12,65),(-52,71)), 5),
+    f('building', m((-2,63),(3,63),(3,56),(-2,56)), 5),
+    f('building', m((-60,-2),(-10,-12),(-10,-24),(-60,-16)), 9),
+    f('building', m((-67,1),(-60,1),(-62,-15),(-67,-14)), 5),
+    f('building', m((-55,-28),(-30,-32),(-34,-50),(-57,-46)), 9),
+    f('building', m((-98,48),(-82,52),(-80,10),(-102,14)), 9),
+    f('trees', m((-30,60),(-10,65),(-6,55),(-15,50),(-28,52)), 18),
+    f('trees', m((-68,48),(-60,52),(-57,45),(-64,41)), 8),
+    f('trees', m((-110,0),(-85,-5),(-75,-25),(-70,-45),(-100,-50),(-110,-30)), 18),
+    f('church', m((-89,67)), 5, name='Pink Church', src=OSM + "'Pink Church'"),
+    f('railway', m((-300,-62),(-140,-92),(300,-172)), line=True),
+    f('road', m((-300,-12),(-95,-52),(50,-77),(130,-118),(300,-142)), line=True)])
