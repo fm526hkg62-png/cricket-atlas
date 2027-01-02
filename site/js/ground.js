@@ -133,7 +133,7 @@ function draw() {
   const body = $('surveyBody');
   body.replaceChildren(...{ light: lightPanel, shape: shapePanel, rope: ropePanel, matches: () => [] }[s.view]());
   body.scrollTop = 0;
-  if (s.view === 'matches') $('cardBody').scrollTop = 0;
+  if (s.view === 'matches') $('card').scrollTop = $('cardBody').scrollTop = 0; // the card itself scrolls on a desktop, its body on a phone
 }
 
 function refresh() {
