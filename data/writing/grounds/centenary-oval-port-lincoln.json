@@ -1,6 +1,6 @@
 {
  "description": {
-  "text": "The water of Boston Bay is only a few streets from Centenary Oval, and the town's boats go out from it for tuna. The oval opened in 1936 and was given a turf pitch two years later, the only one on the Eyre Peninsula at the time. Don Bradman came to play in October 1939, and a local man, Tom Mahoney, bowled him for one. Six touring teams were given a match here between 1953 and 1990, and two of them, MCC in 1974 and the Indians in 1977, began their tours with it. Fresh fish is easily found afterwards.",
+  "text": "The water of Boston Bay is only a few streets from Centenary Oval, and the town's boats go out from it for tuna. The oval opened in 1936 and was given a turf pitch two years later, the only one on the Eyre Peninsula at the time. Don Bradman came to play in October 1939, and a local man, Tom Mahoney, bowled him for one. Six touring teams were given a match here between 1953 and 1990, and it was the first fixture on the tours of MCC in 1974 and the Indians in 1977. Fresh fish is easily found afterwards.",
   "sources": [
    "https://en.wikipedia.org/wiki/Centenary_Oval",
    "https://en.wikipedia.org/wiki/Port_Lincoln",
@@ -23,7 +23,7 @@
    "kind": "water",
    "name": "Boston Bay",
    "ll": "-34.718811,135.857647",
-   "feature": "f11",
+   "feature": "f9",
    "text": "Matthew Flinders sailed the Investigator into this harbour on 25 February 1802 and named it after Lincoln, in his home county. The boats that fish for southern bluefin tuna go out from here now.",
    "basis": "aerial",
    "sources": [
@@ -56,7 +56,7 @@
    "kind": "trees",
    "name": "The trees by Hallett Place",
    "ll": "-34.720950,135.856104",
-   "feature": "f7",
+   "feature": "f5",
    "text": "A few trees grow between the boundary and Hallett Place, the road along this side of the oval.",
    "basis": "aerial",
    "sources": [

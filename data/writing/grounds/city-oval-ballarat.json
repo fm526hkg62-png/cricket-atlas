@@ -1,0 +1,84 @@
+{
+ "description": {
+  "text": "The City Oval Grandstand has iron lace along its front and three small turrets on its roof. Clegg, Kell and Miller designed it for the city, and it was built in 1898, when Ballarat was nearly fifty years on from its first gold. Lake Wendouree begins a few streets to the north, and trees grow nearly all the way round the boundary. MCC played Victoria Country here in January 1933, two days after the bitter Test of the Bodyline series at Adelaide. The match was drawn.",
+  "sources": [
+   "https://vhd.heritagecouncil.vic.gov.au/places/161412/download-report",
+   "https://commons.wikimedia.org/wiki/File:Ballarat_city_oval.jpg",
+   "https://en.wikipedia.org/wiki/Ballarat",
+   "OpenStreetMap: 'Lake Wendouree'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Bodyline",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "City Oval Grandstand",
+    "https://vhd.heritagecouncil.vic.gov.au/places/161412/download-report"
+   ],
+   [
+    "Lake Wendouree",
+    "https://en.wikipedia.org/wiki/Lake_Wendouree"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The City Oval Grandstand",
+   "ll": "-37.557207,143.837656",
+   "feature": "f1",
+   "text": "Designed by Clegg, Kell and Miller and built in 1898, with seats above and brick rooms below. The Bodyline tourists of 1933 found it here.",
+   "basis": "source",
+   "sources": [
+    "https://vhd.heritagecouncil.vic.gov.au/places/161412/download-report",
+    "photo",
+    "Atlas records: matches.csv, tests.csv"
+   ],
+   "photo": {
+    "title": "Ballarat city oval.jpg",
+    "caption": "The grandstand in July 2006"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "Lake Wendouree",
+   "ll": "-37.555839,143.837965",
+   "feature": "f20",
+   "text": "It was a reedy swamp until the gold rush, when it was dammed to hold the town's water. The Olympic rowers of 1956 raced on it.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Wendouree",
+    "photo"
+   ],
+   "photo": {
+    "title": "Lake Wendouree in Ballarat.jpg",
+    "caption": "A paddle boat on the lake in September 2013"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "City Oval Bowling Club",
+   "ll": "-37.558709,143.836672",
+   "feature": "f3",
+   "text": "The greens of the bowling club are just outside the boundary trees.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'City Oval Bowling Club Rooms'",
+    "aerial"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on Pleasant Street",
+   "ll": "-37.558089,143.839044",
+   "feature": "f10",
+   "text": "Broad trees grow between the boundary and Pleasant Street North, and shade most of this side.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Pleasant St N'"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,104 @@
+{
+ "description": {
+  "text": "Lawn tennis has as good a claim to this field as cricket. The first Australasian championships, which became the Australian Open, were played on its courts in 1905, when it was the Warehouseman's Ground, and two Davis Cup finals followed in 1908 and 1912. The Melbourne Cricket Club took the lease in 1890 and still plays here, between the traffic of Queens Road and St Kilda Road. New Zealand's only match was on 2 December 2004, a one-day game that they won by 34 runs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albert_Cricket_Ground",
+   "Esri World Topo Map: 'Queens Rd'",
+   "Esri World Topo Map: 'St Kilda Rd'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Warehouseman's Ground",
+    "https://en.wikipedia.org/wiki/Albert_Cricket_Ground"
+   ],
+   [
+    "Melbourne Cricket Club",
+    "https://en.wikipedia.org/wiki/Albert_Cricket_Ground"
+   ],
+   [
+    "Queens Road",
+    "Esri World Topo Map: 'Queens Rd'"
+   ],
+   [
+    "St Kilda Road",
+    "Esri World Topo Map: 'St Kilda Rd'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The Clive Fairbairn Pavilion",
+   "ll": "-37.845041,144.976694",
+   "feature": "f1",
+   "text": "The only pavilion on the ground. It has the name of a player who was later an administrator and a life member of the Melbourne Cricket Club.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Cricket_Ground"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "The tennis of 1905",
+   "ll": "-37.844600,144.977500",
+   "feature": null,
+   "text": "Rodney Heath beat Arthur Curtis in the final of the first Australasian championship. The tournament came back here in 1911, 1914 and 1924, before tennis moved to Kooyong.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Cricket_Ground"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Newburn Flats",
+   "ll": "-37.842861,144.975866",
+   "feature": null,
+   "text": "White flats on Queens Road by Frederick Romberg and Mary Turner Shaw, designed in 1939 and finished in 1941. They were among the first modern flats in the country.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Newburn_Flats",
+    "photo"
+   ],
+   "photo": {
+    "title": "Newburn Flats rear.jpg",
+    "caption": "The balconies at the back of the flats, July 2019",
+    "crop": [
+     0,
+     0.1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "kind": "water",
+   "name": "Albert Park Lake",
+   "ll": "-37.845000,144.970500",
+   "feature": null,
+   "text": "Black swans and small boats share this long lake. The road round it is closed once a year for the Australian Grand Prix.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
+    "OpenStreetMap: 'Albert Park Lake'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Lake of Albert Park.jpg",
+    "caption": "The lake, with the city beyond it"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The women's Test of 1979",
+   "ll": "-37.845500,144.977700",
+   "feature": null,
+   "text": "Australia and New Zealand played a women's Test on this field in January 1979.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Cricket_Ground"
+   ]
+  }
+ ],
+ "notes": []
+}

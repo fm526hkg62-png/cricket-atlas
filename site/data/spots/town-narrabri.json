@@ -1,0 +1,74 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Maitland Street",
+   "at": [
+    149.7826,
+    -30.324
+   ],
+   "feature": null,
+   "text": "The main street of the town is two rows of shops with awnings over the pavement, one block back from the field.",
+   "basis": "photo",
+   "sources": [
+    "OpenStreetMap: 'Maitland Street'",
+    "https://commons.wikimedia.org/wiki/File:Maitland_St_Narrabri_-_panoramio.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-narrabri-1.jpg",
+    "caption": "Maitland Street on a July afternoon in 2010",
+    "author": "Lobster1",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Maitland_St_Narrabri_-_panoramio.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "Narrabri Creek",
+   "at": [
+    149.779184,
+    -30.325538
+   ],
+   "feature": "f13",
+   "text": "The creek is brown and slow for most of the year. Narrabri lies low among its rivers, and has often been flooded.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Narrabri",
+    "OpenStreetMap: 'Narrabri Creek'",
+    "https://commons.wikimedia.org/wiki/File:Narrabri_Creek_Narrabri_-_panoramio.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-narrabri-2.jpg",
+    "caption": "The creek in July 2010",
+    "author": "Lobster1",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Narrabri_Creek_Narrabri_-_panoramio.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The trees by the creek",
+   "at": [
+    149.779995,
+    -30.325048
+   ],
+   "feature": "f8",
+   "text": "Tall trees fill the strip between the boundary and the water, and a path runs through their shade.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "OpenStreetMap: 'Narrabri Creek'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,66 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "The rows of trees",
+   "at": [
+    145.1396,
+    -38.2856
+   ],
+   "feature": null,
+   "text": "The fields over the lane are divided by long rows of trees, planted close, which break the wind.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "Western Port",
+   "at": [
+    145.205,
+    -38.307
+   ],
+   "feature": null,
+   "text": "Hastings began as a fishing village on this bay in the 1840s. At low tide more than a third of the bay is mud flat, and mangroves grow along its edge.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hastings,_Victoria",
+    "https://en.wikipedia.org/wiki/Western_Port",
+    "https://commons.wikimedia.org/wiki/File:Hastings_Nth_Mangroves_._Mangroves_around_Westernport_Bay,_Hastings_Victoria_8.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "rm-hooper-oval-hastings-2.jpg",
+    "caption": "The mangroves on the north side of Hastings in June 2021",
+    "author": "Roof66",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hastings_Nth_Mangroves_._Mangroves_around_Westernport_Bay,_Hastings_Victoria_8.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The wood beyond the boundary",
+   "at": [
+    145.137916,
+    -38.286497
+   ],
+   "feature": "f6",
+   "text": "Thick dark woodland fills the rest of R. M. Hooper Reserve, right up to the edge of the field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'R M Hooper Reserve'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

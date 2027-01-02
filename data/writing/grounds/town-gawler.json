@@ -1,0 +1,88 @@
+{
+ "description": {
+  "text": "The North Para and South Para rivers come together among tall gum trees just below Gawler Oval, and the town climbs the low hills on the other side. Colonel Light's firm laid Gawler out in 1839, and James Martin's works here made steam engines for the railways. The records name only the town, so this is the likeliest field for the match that opened Andrew Stoddart's tour, on 3 November 1894. It was drawn. The Exhibition Building beside the oval was twelve years old by then, though it had to wait until the 1890s for its roof.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gawler",
+   "https://gawlerhistory.com/index.php/Gawler_Oval_-_Nixon_Terrace",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Gawler Oval",
+    "https://gawlerhistory.com/index.php/Gawler_Oval_-_Nixon_Terrace"
+   ],
+   [
+    "North Para and South Para rivers",
+    "https://en.wikipedia.org/wiki/Gawler"
+   ],
+   [
+    "Exhibition Building",
+    "https://gawlerhistory.com/index.php/Gawler_Oval_-_Nixon_Terrace"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The Exhibition Building",
+   "ll": "-34.598400,138.739300",
+   "feature": null,
+   "text": "Built by the town for the Gawler Agricultural Society and opened by the Governor, Sir William Jervois, on 9 November 1882.",
+   "basis": "source",
+   "sources": [
+    "https://gawlerhistory.com/index.php/Gawler_Oval_-_Nixon_Terrace",
+    "photo"
+   ],
+   "photo": {
+    "title": "Sec 24 Nixon Terrace (7506381434).jpg",
+    "caption": "The stone front of the building in 2012"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The bridge over the South Para",
+   "ll": "-34.598020,138.737940",
+   "feature": null,
+   "text": "The railway on towards Angaston crosses the South Para on this iron bridge.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Gawler-Angaston Railway'",
+    "photo"
+   ],
+   "photo": {
+    "title": "South para river railway bridge 12june2012 pb188 (7506440434).jpg",
+    "caption": "The bridge in 2012"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "Football day",
+   "ll": "-34.599240,138.740450",
+   "feature": null,
+   "text": "Football fills the oval in winter, with a track of pale dirt round the grass and the town's gum trees beyond.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "aerial"
+   ],
+   "photo": {
+    "title": "GCFC Gawler Oval.jpg",
+    "caption": "The oval from the air in June 2026"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees by the river",
+   "ll": "-34.600130,138.740129",
+   "feature": "f8",
+   "text": "Gum trees and a path fill the low ground between the oval and the South Para River.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Gawler",
+    "https://commons.wikimedia.org/wiki/File:South_para_river_railway_bridge_12june2012_pb188_(7506440434).jpg"
+   ]
+  }
+ ],
+ "notes": []
+}

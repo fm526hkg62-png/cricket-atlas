@@ -1,0 +1,81 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "railway",
+   "name": "Beaudesert station",
+   "at": [
+    152.995,
+    -27.9853
+   ],
+   "feature": null,
+   "text": "The branch from Bethania reached the town on 16 May 1888. Passengers were carried until 1961, and the line has since closed.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beaudesert_railway_line",
+    "https://en.wikipedia.org/wiki/Beaudesert,_Queensland",
+    "https://commons.wikimedia.org/wiki/File:Railway_station_at_Beaudesert,_1914_(8773604327).jpg"
+   ],
+   "gone": true,
+   "photo": {
+    "file": "selwyn-park-beaudesert-1.jpg",
+    "caption": "Logs and passengers at the station in 1914",
+    "author": "State Library of Queensland, Australia",
+    "licence": "No known copyright restrictions",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Railway_station_at_Beaudesert,_1914_(8773604327).jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Mercy Hall",
+   "at": [
+    152.991806,
+    -27.990622
+   ],
+   "feature": null,
+   "text": "The Sisters of Mercy opened St Mary's School in this timber building on 19 August 1901, with 101 pupils.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beaudesert,_Queensland",
+    "https://commons.wikimedia.org/wiki/File:Mercy_Hall,_the_original_school_building,_of_St_Mary%27s_Catholic_School,_Beaudesert,_2020.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "selwyn-park-beaudesert-2.jpg",
+    "caption": "Mercy Hall in May 2020",
+    "author": "Kerry Raymond",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mercy_Hall,_the_original_school_building,_of_St_Mary%27s_Catholic_School,_Beaudesert,_2020.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "Il-Bogan Lagoon",
+   "at": [
+    152.97139,
+    -27.99333
+   ],
+   "feature": null,
+   "text": "The cattlemen of the district held their campdraft beside this lagoon. The Duke and Duchess of York came to watch on 9 April 1927.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Duke_and_Duchess_of_York_at_Annual_Campdrafting_Carnival_at_Ilbogan_Rececourse,_Beaudesert,_Queensland,_9_Apr_1927_(7954808502).jpg",
+    "https://commons.wikimedia.org/wiki/File:Il-Bogan_Lagoon,_Beaudesert,_2022.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "selwyn-park-beaudesert-3.jpg",
+    "caption": "The lagoon in 2022",
+    "author": "Anonymous",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Il-Bogan_Lagoon,_Beaudesert,_2022.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

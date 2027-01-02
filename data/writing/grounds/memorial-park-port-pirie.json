@@ -1,0 +1,97 @@
+{
+ "description": {
+  "text": "Port Pirie smelts the lead of Broken Hill, and Memorial Oval is a deep green field among its dry red streets, less than a mile from the works. The park of old trees beside it was laid out in memory of the men lost in the First World War. MCC came here from Perth in October 1946 and beat South Australia Country by an innings and 308 runs. The team of 1970 opened its tour on the same grass and won by ten wickets. The wharves are half a mile away, for anyone who was out early.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Port_Pirie",
+   "https://commons.wikimedia.org/wiki/File:Building_a_playground_in_one_day_at_Memorial_Park,_Port_Pirie,_1918_(HTSA_GN11975).jpg",
+   "Esri World Topo Map: 'Memorial Dr'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Memorial Oval",
+    "https://placesofpride.awm.gov.au/stories/237526/260082"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The playground built in a day",
+   "ll": "-33.180100,138.005300",
+   "feature": null,
+   "text": "The town gave up 18 August 1918 to building a playground in the new Memorial Park, and finished it in the one day. Port Pirie lost 234 men in the First World War.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Building_a_playground_in_one_day_at_Memorial_Park,_Port_Pirie,_1918_(HTSA_GN11975).jpg",
+    "photo"
+   ],
+   "photo": {
+    "title": "Building a playground in one day at Memorial Park, Port Pirie, 1918 (HTSA GN11975).jpg",
+    "caption": "The volunteers at work in August 1918"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "St Mark's Cathedral",
+   "ll": "-33.179400,138.007997",
+   "feature": null,
+   "text": "The first church here was opened in 1882 and became the cathedral of the new Catholic diocese in 1887.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Mark's_Cathedral,_Port_Pirie",
+    "photo"
+   ],
+   "photo": {
+    "title": "PortPirie StMarkCathedral.JPG",
+    "caption": "The cathedral in November 2012"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The smelters",
+   "ll": "-33.168400,138.009400",
+   "feature": null,
+   "text": "Ore came by narrow railway from Broken Hill from 1888, and the smelters grew up beside the wharves. They are still among the largest lead works in the world.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Port_Pirie",
+    "photo"
+   ],
+   "photo": {
+    "title": "Broken Hill smelters, Port Pirie, view of works, c.1911 (Ross and Keith Smith Collection, State Library of South Australia).jpg",
+    "caption": "The works in about 1911"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "Ellen Street station",
+   "ll": "-33.175891,138.010379",
+   "feature": null,
+   "text": "Trains ran along the middle of Ellen Street to this station, among the shops. It is a museum now.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Port_Pirie",
+    "https://commons.wikimedia.org/wiki/File:Wheat_train_on_Ellen_Street,_Port_Pirie,_South_Australia,_looking_south,_about_1875_(SLSA_B_8363).jpg",
+    "photo"
+   ],
+   "photo": {
+    "title": "Port Pirie railway station (now museum), Ellen Street, Port Pirie, South Australia 27 July 2019.jpg",
+    "caption": "The old station in July 2019"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees of Memorial Park",
+   "ll": "-33.180548,138.006172",
+   "feature": "f5",
+   "text": "Old trees grow thickly in the park on the other side of Memorial Drive.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Memorial Dr'"
+   ]
+  }
+ ],
+ "notes": []
+}

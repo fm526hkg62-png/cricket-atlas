@@ -1,0 +1,97 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The woodland",
+   "at": [
+    150.859356,
+    -33.768208
+   ],
+   "feature": "f6",
+   "text": "Trees stand thickly behind the boundary on this side and carry on to the railway.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Blacktown_International_Sportspark.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "blacktown-international-sportspark-sydney-1.jpg",
+    "caption": "The oval from the air, with the woodland behind",
+    "author": "Austadiums",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blacktown_International_Sportspark.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Blacktown Softball Stadium",
+   "at": [
+    150.8535,
+    -33.7716
+   ],
+   "feature": null,
+   "text": "The Olympic softball of 2000 was played here, in the corner of the park.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark",
+    "https://commons.wikimedia.org/wiki/File:Blacktown_Softball_Stadium_01.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "blacktown-international-sportspark-sydney-2.jpg",
+    "caption": "The seats and the first field in November 2025",
+    "author": "Walmaul",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blacktown_Softball_Stadium_01.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Blacktown Baseball Stadium",
+   "at": [
+    150.85535,
+    -33.77046
+   ],
+   "feature": null,
+   "text": "Built for the Olympic baseball of 2000. The Sydney Blue Sox made it their home in 2010.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "stand",
+   "name": "The Cricket Centre",
+   "at": [
+    150.858463,
+    -33.769383
+   ],
+   "feature": null,
+   "text": "The cricket and football centre was opened by the Mayor of Blacktown on 22 August 2009. New South Wales have brought Sheffield Shield cricket to it since.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark",
+    "https://commons.wikimedia.org/wiki/File:BlacktownISPoval.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "blacktown-international-sportspark-sydney-4.jpg",
+    "caption": "New South Wales and Tasmania in the Sheffield Shield, 31 October 2013",
+    "author": "Crico",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BlacktownISPoval.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

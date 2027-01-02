@@ -1,0 +1,79 @@
+{
+ "description": {
+  "text": "Woodland grows close behind this oval on two sides, a surprise among the western suburbs of Sydney. The park at Rooty Hill was built for the baseball and softball of the 2000 Olympics, and the cricket and football centre was added in 2008. The New Zealanders had one match here, from 29 October 2015. Aaron Finch and Ryan Carters put on 503 for the first wicket against them, an Australian record, and then the match was given up because of the pitch. The bowlers had a good case.",
+  "sources": [
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark",
+   "https://en.wikipedia.org/wiki/Ryan_Carters",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the cricket and football centre",
+    "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The woodland",
+   "ll": "-33.768436,150.859340",
+   "feature": "f6",
+   "text": "Trees stand thickly behind the boundary on this side and carry on to the railway.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo"
+   ],
+   "photo": {
+    "title": "Blacktown International Sportspark.jpg",
+    "caption": "The oval from the air, with the woodland behind"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Blacktown Baseball Stadium",
+   "ll": "-33.770460,150.855350",
+   "feature": null,
+   "text": "Built for the Olympic baseball of 2000. The Sydney Blue Sox made it their home in 2010.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Blacktown Softball Stadium",
+   "ll": "-33.771600,150.853500",
+   "feature": null,
+   "text": "The Olympic softball of 2000 was played here, in the corner of the park.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark",
+    "photo"
+   ],
+   "photo": {
+    "title": "Blacktown Softball Stadium 01.jpg",
+    "caption": "The seats and the first field in November 2025"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The Cricket Centre",
+   "ll": "-33.769383,150.858463",
+   "feature": null,
+   "text": "The cricket and football centre was opened by the Mayor of Blacktown on 22 August 2009. New South Wales have brought Sheffield Shield cricket to it since.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark",
+    "photo"
+   ],
+   "photo": {
+    "title": "BlacktownISPoval.jpg",
+    "caption": "New South Wales and Tasmania in the Sheffield Shield, 31 October 2013"
+   }
+  }
+ ],
+ "notes": []
+}

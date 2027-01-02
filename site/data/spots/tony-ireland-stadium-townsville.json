@@ -1,0 +1,117 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees of Pioneer Park",
+   "at": [
+    146.73287,
+    -19.318153
+   ],
+   "feature": "f13",
+   "text": "Broad trees grow between the field and the river, with a path through their shade.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Pioneer Park'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The Ross River",
+   "at": [
+    146.73338,
+    -19.318831
+   ],
+   "feature": "f20",
+   "text": "The river is wide and still beside the park, with water lilies along its edge.",
+   "basis": "photo",
+   "sources": [
+    "OpenStreetMap: 'Ross River'",
+    "https://commons.wikimedia.org/wiki/File:Ross_River_from_Riverway.jpg",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "tony-ireland-stadium-townsville-2.jpg",
+    "caption": "The river from Riverway in November 2012",
+    "author": "Leonhard Fortier",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ross_River_from_Riverway.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The Riverway lagoon",
+   "at": [
+    146.7316,
+    -19.3197
+   ],
+   "feature": null,
+   "text": "One of the swimming lagoons of the park, which opened in July 2006.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Riverway,_Townsville",
+    "https://commons.wikimedia.org/wiki/File:Riverway_(Townsville).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "tony-ireland-stadium-townsville-3.jpg",
+    "caption": "Swimmers in the lagoon in November 2012",
+    "author": "Leonhard Fortier",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Riverway_(Townsville).jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Pinnacles Gallery",
+   "at": [
+    146.73052,
+    -19.319786
+   ],
+   "feature": null,
+   "text": "An art gallery in the Riverway Arts Centre, a short stroll from the boundary.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pinnacles_Gallery",
+    "OpenStreetMap: 'Pinnacles Gallery'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "stand",
+   "name": "The grandstand",
+   "at": [
+    146.731096,
+    -19.317741
+   ],
+   "feature": null,
+   "text": "The stand has 1,013 seats. More than ten thousand people came on New Year's Eve 2007, and most of them sat on the grass.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Riverway_Stadium",
+    "https://commons.wikimedia.org/wiki/File:Riverway_Stadium.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "tony-ireland-stadium-townsville-5.jpg",
+    "caption": "The grandstand in April 2019",
+    "author": "City of Townsville",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Riverway_Stadium.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

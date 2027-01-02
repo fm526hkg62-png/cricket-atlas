@@ -1,0 +1,98 @@
+{
+ "description": {
+  "text": "Great dark trees shade the path between Riverway Stadium and the Ross River, in the park of eleven kilometres that opened along the bank in 2006. The field was modelled on the Gabba, and India won the Under-19 World Cup on it in August 2012. England came in November 2017 for the last match before the Brisbane Test. It was drawn, and Jason Sangha made a hundred against them, which only Sachin Tendulkar had done at a younger age. Bathers in the lagoon by the river had the cooler day.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riverway_Stadium",
+   "https://en.wikipedia.org/wiki/Riverway,_Townsville",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Jason_Sangha",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Riverway Stadium",
+    "https://en.wikipedia.org/wiki/Riverway_Stadium"
+   ],
+   [
+    "Ross River",
+    "OpenStreetMap: 'Ross River'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The grandstand",
+   "ll": "-19.317741,146.731096",
+   "feature": null,
+   "text": "The stand has 1,013 seats. More than ten thousand people came on New Year's Eve 2007, and most of them sat on the grass.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Riverway_Stadium",
+    "photo"
+   ],
+   "photo": {
+    "title": "Riverway Stadium.jpg",
+    "caption": "The grandstand in April 2019"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The Ross River",
+   "ll": "-19.318831,146.733380",
+   "feature": "f20",
+   "text": "The river is wide and still beside the park, with water lilies along its edge.",
+   "basis": "photo",
+   "sources": [
+    "OpenStreetMap: 'Ross River'",
+    "photo",
+    "aerial"
+   ],
+   "photo": {
+    "title": "Ross River from Riverway.jpg",
+    "caption": "The river from Riverway in November 2012"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The Riverway lagoon",
+   "ll": "-19.319700,146.731600",
+   "feature": null,
+   "text": "One of the swimming lagoons of the park, which opened in July 2006.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Riverway,_Townsville",
+    "photo"
+   ],
+   "photo": {
+    "title": "Riverway (Townsville).jpg",
+    "caption": "Swimmers in the lagoon in November 2012"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Pinnacles Gallery",
+   "ll": "-19.319786,146.730520",
+   "feature": null,
+   "text": "An art gallery in the Riverway Arts Centre, a short stroll from the boundary.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pinnacles_Gallery",
+    "OpenStreetMap: 'Pinnacles Gallery'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees of Pioneer Park",
+   "ll": "-19.318153,146.732870",
+   "feature": "f13",
+   "text": "Broad trees grow between the field and the river, with a path through their shade.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Pioneer Park'"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,75 @@
+{
+ "description": {
+  "text": "Narrabri Creek runs under tall trees along one side of Hogan Park, and the back doors of the shops in Maitland Street are close to the other. The records name only the town, and this is the likeliest field for its two games. Alfred Shaw's team came in February 1885, the year after the railway reached Narrabri, and won by an innings and 44 runs. The same captain was back in February 1887 for a draw. Cotton grows on the hot flat plains now, and shade is the thing to look for first.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Narrabri",
+   "https://en.wikipedia.org/wiki/Mungindi_railway_line",
+   "Esri World Topo Map: 'Tibbereena St'",
+   "OpenStreetMap: 'Narrabri Creek'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Hogan Park",
+    "https://www.narrabri.nsw.gov.au/Community-Facilities/Sporting-Ovals-Fields"
+   ],
+   [
+    "Narrabri Creek",
+    "OpenStreetMap: 'Narrabri Creek'"
+   ],
+   [
+    "Maitland Street",
+    "OpenStreetMap: 'Maitland Street'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "water",
+   "name": "Narrabri Creek",
+   "ll": "-30.325339,149.779560",
+   "feature": "f13",
+   "text": "The creek is brown and slow for most of the year. Narrabri lies low among its rivers, and has often been flooded.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Narrabri",
+    "OpenStreetMap: 'Narrabri Creek'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Narrabri Creek Narrabri - panoramio.jpg",
+    "caption": "The creek in July 2010"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Maitland Street",
+   "ll": "-30.324000,149.782600",
+   "feature": null,
+   "text": "The main street of the town is two rows of shops with awnings over the pavement, one block back from the field.",
+   "basis": "photo",
+   "sources": [
+    "OpenStreetMap: 'Maitland Street'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Maitland St Narrabri - panoramio.jpg",
+    "caption": "Maitland Street on a July afternoon in 2010"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees by the creek",
+   "ll": "-30.325048,149.779995",
+   "feature": "f8",
+   "text": "Tall trees fill the strip between the boundary and the water, and a path runs through their shade.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "OpenStreetMap: 'Narrabri Creek'"
+   ]
+  }
+ ],
+ "notes": []
+}

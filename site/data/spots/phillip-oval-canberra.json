@@ -1,0 +1,74 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The belt of trees",
+   "at": [
+    149.087438,
+    -35.339789
+   ],
+   "feature": "f10",
+   "text": "A wide belt of trees runs past this side of the oval, with cars parked in its shade on match days.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:MURvCOO2026GF_34.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "phillip-oval-canberra-1.jpg",
+    "caption": "The trees behind the scoreboard in August 2026",
+    "author": "Totallynotarandomalt69",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MURvCOO2026GF_34.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Canberra College",
+   "at": [
+    149.088993,
+    -35.339603
+   ],
+   "feature": "f19",
+   "text": "The school opened in 1976 as Phillip College, for pupils in their last two years.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Canberra_College",
+    "OpenStreetMap: 'The Canberra College'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Woden Town Centre",
+   "at": [
+    149.086,
+    -35.3445
+   ],
+   "feature": null,
+   "text": "The shops, offices and flats of the Woden Valley are gathered here, across Launceston Street.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Phillip,_Australian_Capital_Territory",
+    "Esri World Topo Map: 'Launceston St'",
+    "https://commons.wikimedia.org/wiki/File:MURvCOO2026GF_15.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "phillip-oval-canberra-3.jpg",
+    "caption": "The towers behind the oval before a football final in August 2026",
+    "author": "Totallynotarandomalt69",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MURvCOO2026GF_15.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,107 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "The tennis of 1905",
+   "at": [
+    144.9775,
+    -37.8446
+   ],
+   "feature": null,
+   "text": "Rodney Heath beat Arthur Curtis in the final of the first Australasian championship. The tournament came back here in 1911, 1914 and 1924, before tennis moved to Kooyong.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Cricket_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The women's Test of 1979",
+   "at": [
+    144.9777,
+    -37.8455
+   ],
+   "feature": null,
+   "text": "Australia and New Zealand played a women's Test on this field in January 1979.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Cricket_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "Albert Park Lake",
+   "at": [
+    144.9705,
+    -37.845
+   ],
+   "feature": null,
+   "text": "Black swans and small boats share this long lake. The road round it is closed once a year for the Australian Grand Prix.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
+    "OpenStreetMap: 'Albert Park Lake'",
+    "https://commons.wikimedia.org/wiki/File:Lake_of_Albert_Park.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "albert-cricket-ground-melbourne-3.jpg",
+    "caption": "The lake, with the city beyond it",
+    "author": "Donaldytong",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lake_of_Albert_Park.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "pavilion",
+   "name": "The Clive Fairbairn Pavilion",
+   "at": [
+    144.976694,
+    -37.845041
+   ],
+   "feature": "f1",
+   "text": "The only pavilion on the ground. It has the name of a player who was later an administrator and a life member of the Melbourne Cricket Club.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Cricket_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "Newburn Flats",
+   "at": [
+    144.975866,
+    -37.842861
+   ],
+   "feature": null,
+   "text": "White flats on Queens Road by Frederick Romberg and Mary Turner Shaw, designed in 1939 and finished in 1941. They were among the first modern flats in the country.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Newburn_Flats",
+    "https://commons.wikimedia.org/wiki/File:Newburn_Flats_rear.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "albert-cricket-ground-melbourne-5.jpg",
+    "caption": "The balconies at the back of the flats, July 2019",
+    "author": "Rohanstorey",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Newburn_Flats_rear.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

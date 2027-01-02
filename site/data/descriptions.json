@@ -1265,11 +1265,12 @@
   ]
  },
  "albert-cricket-ground-melbourne": {
-  "text": "Tall flats and offices look down on this green field from two sides, a couple of miles south of the middle of Melbourne. Across the road are a golf course and the long lake of Albert Park, where the little yachts go round on sunny days. The Grand Prix cars go round it too, rather faster.",
+  "text": "Lawn tennis has as good a claim to this field as cricket. The first Australasian championships, which became the Australian Open, were played on its courts in 1905, when it was the Warehouseman's Ground, and two Davis Cup finals followed in 1908 and 1912. The Melbourne Cricket Club took the lease in 1890 and still plays here, between the traffic of Queens Road and St Kilda Road. New Zealand's only match was on 2 December 2004, a one-day game that they won by 34 runs.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Albert_Park_and_Lake",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Albert_Cricket_Ground",
+   "Esri World Topo Map: 'Queens Rd'",
+   "Esri World Topo Map: 'St Kilda Rd'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "albert-ground-sydney": {
@@ -1695,11 +1696,12 @@
   ]
  },
  "blacktown-international-sportspark-sydney": {
-  "text": "Dark bushland closes in on two sides of this ground, a surprise in the middle of Sydney's western suburbs. It is part of a big sports park that was built for the baseball and softball of the 2000 Olympics, with a second oval next door. There is a wildlife park about a mile and a half away.",
+  "text": "Woodland grows close behind this oval on two sides, a surprise among the western suburbs of Sydney. The park at Rooty Hill was built for the baseball and softball of the 2000 Olympics, and the cricket and football centre was added in 2008. The New Zealanders had one match here, from 29 October 2015. Aaron Finch and Ryan Carters put on 503 for the first wicket against them, an Australian record, and then the match was given up because of the pitch. The bowlers had a good case.",
   "sources": [
+   "Esri World Imagery (aerial): trees, water and open ground only",
    "https://en.wikipedia.org/wiki/Blacktown_International_Sportspark",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Ryan_Carters",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "bodes-ground-wollongong": {
@@ -1922,7 +1924,7 @@
   ]
  },
  "centenary-oval-port-lincoln": {
-  "text": "The water of Boston Bay is only a few streets from Centenary Oval, and the town's boats go out from it for tuna. The oval opened in 1936 and was given a turf pitch two years later, the only one on the Eyre Peninsula at the time. Don Bradman came to play in October 1939, and a local man, Tom Mahoney, bowled him for one. Six touring teams were given a match here between 1953 and 1990, and two of them, MCC in 1974 and the Indians in 1977, began their tours with it. Fresh fish is easily found afterwards.",
+  "text": "The water of Boston Bay is only a few streets from Centenary Oval, and the town's boats go out from it for tuna. The oval opened in 1936 and was given a turf pitch two years later, the only one on the Eyre Peninsula at the time. Don Bradman came to play in October 1939, and a local man, Tom Mahoney, bowled him for one. Six touring teams were given a match here between 1953 and 1990, and it was the first fixture on the tours of MCC in 1974 and the Indians in 1977. Fresh fish is easily found afterwards.",
   "sources": [
    "https://en.wikipedia.org/wiki/Centenary_Oval",
    "https://en.wikipedia.org/wiki/Port_Lincoln",
@@ -2080,12 +2082,15 @@
   ]
  },
  "city-oval-ballarat": {
-  "text": "Lake Wendouree begins only a few hundred yards north of this oval, broad and shallow and often busy with rowing boats. Full green trees grow nearly all the way round the boundary. The gold rush built Ballarat, and its best street, planted down the middle with gardens, goes past the southern gate.",
+  "text": "The City Oval Grandstand has iron lace along its front and three small turrets on its roof. Clegg, Kell and Miller designed it for the city, and it was built in 1898, when Ballarat was nearly fifty years on from its first gold. Lake Wendouree begins a few streets to the north, and trees grow nearly all the way round the boundary. MCC played Victoria Country here in January 1933, two days after the bitter Test of the Bodyline series at Adelaide. The match was drawn.",
   "sources": [
+   "https://vhd.heritagecouncil.vic.gov.au/places/161412/download-report",
+   "https://commons.wikimedia.org/wiki/File:Ballarat_city_oval.jpg",
    "https://en.wikipedia.org/wiki/Ballarat",
-   "https://en.wikipedia.org/wiki/Lake_Wendouree",
-   "map",
-   "aerial"
+   "OpenStreetMap: 'Lake Wendouree'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Bodyline",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "city-oval-horsham": {
@@ -2661,11 +2666,12 @@
   ]
  },
  "endeavour-park-townsville": {
-  "text": "Three round cricket fields are laid out side by side here, on flat ground a few miles inland from the sea at Townsville. Bare brown hills stand up to the south, and the Ross River winds past to the north. The pin is on the likeliest of the three, in more than eight hours of sunshine a day.",
+  "text": "Three round fields lie side by side at Endeavour Park, on the flat land by the Ross River, between three and four miles inland from the middle of Townsville. A brick chimney of the old meatworks rises 130 feet over the houses nearby. The New Zealanders began their tour of 1985 here on 18 October with a drawn match against a Queensland Invitational XI. They went on to win the Test series, the only one they have won in Australia. The pin is on the likeliest of the three fields.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Townsville",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Ross_River_Meatworks_Chimney",
+   "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1985–86",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "everest-cricket-club-ground-georgetown": {
@@ -3019,11 +3025,13 @@
   ]
  },
  "heritage-oval-toowoomba": {
-  "text": "Broad steps are cut into the bank along one side of this round field, and a dark wood climbs the slope behind it. It is on the northern side of Toowoomba, close to where the high ground breaks off and the road winds down towards Brisbane. The top step is the place for a long lunch.",
+  "text": "Heritage Oval is in Southern Cross Reserve at Harlaxton, on the high northern side of Toowoomba, where the Great Dividing Range drops away to the east. Toowoomba played Queensland in 1972 in the first match on record here. The England party of 1994 came in the week before the Melbourne Test and beat Queensland by 37 runs, and no other first-class match has been given to the ground. The West Indians won by 36 runs in January 1997. Neither side had much to spare, and the tea interval was no time to leave.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Heritage_Oval",
+   "https://en.wikipedia.org/wiki/Harlaxton,_Queensland",
    "https://en.wikipedia.org/wiki/Toowoomba",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Southern Cross Reserve'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "highclere-castle-ground": {
@@ -3414,11 +3422,12 @@
   ]
  },
  "leongatha-recreation-reserve": {
-  "text": "Rolling green dairy hills begin just beyond this oval at Leongatha, in the farming country south-east of Melbourne. An avenue of trees leads up one side of it, with the golf course on the other. There is a big milk factory in the town, so tea at the interval is well provided for.",
+  "text": "A double line of tall trees leads up one side of this oval, beside the Strzelecki Highway, with the green dairy hills of South Gippsland all round the town. Milk is the business of Leongatha, and there is a big dairy on the north side. An England XI came on 8 November 1978, in the first week of a long tour, and beat Victoria Country by 71 runs in a single day. Tea, at any rate, would have come with plenty of milk.",
   "sources": [
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Esri World Topo Map: 'Strzelecki Hwy'",
    "https://en.wikipedia.org/wiki/Leongatha",
-   "map",
-   "aerial"
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "leyland-motors-ground-kingston": {
@@ -3732,11 +3741,12 @@
   ]
  },
  "memorial-park-port-pirie": {
-  "text": "Port Pirie smelts lead from the mines of Broken Hill, and ships come up a narrow winding inlet almost to the main street. The oval is about half a mile from the water, a deep green patch on dry red ground with a park of old trees next door. Beyond the plain are the Flinders Ranges.",
+  "text": "Port Pirie smelts the lead of Broken Hill, and Memorial Oval is a deep green field among its dry red streets, less than a mile from the works. The park of old trees beside it was laid out in memory of the men lost in the First World War. MCC came here from Perth in October 1946 and beat South Australia Country by an innings and 308 runs. The team of 1970 opened its tour on the same grass and won by ten wickets. The wharves are half a mile away, for anyone who was out early.",
   "sources": [
    "https://en.wikipedia.org/wiki/Port_Pirie",
-   "map",
-   "aerial"
+   "https://commons.wikimedia.org/wiki/File:Building_a_playground_in_one_day_at_Memorial_Park,_Port_Pirie,_1918_(HTSA_GN11975).jpg",
+   "Esri World Topo Map: 'Memorial Dr'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "merchant-taylors-school-northwood": {
@@ -4306,13 +4316,13 @@
   ]
  },
  "phillip-oval-canberra": {
-  "text": "A low wooded hill shows over the pavilion roof here, under one of Canberra's hard blue skies. The ground is in the southern suburb of Phillip, among car parks, bus stops and new blocks of flats. It is a football oval as well as a cricket one, and the balconies nearby have the best of both.",
+  "text": "The towers of Woden Town Centre rise behind Phillip Oval, in the south of Canberra, and a thick belt of trees runs down the other side. The suburb is named after Arthur Phillip, the first Governor of New South Wales. Football has the field in winter. A new pavilion, floodlights and an electronic scoreboard came in 2018, and the women of England played here in January 2020. The West Indians opened their tour here on 17 November 2022, with a drawn match of three days against an XI of New South Wales and the ACT.",
   "sources": [
    "https://en.wikipedia.org/wiki/Phillip_Oval",
-   "https://en.wikipedia.org/wiki/Canberra",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Phillip,_Australian_Capital_Territory",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://commons.wikimedia.org/wiki/File:MURvCOO2026GF_15.jpg",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "piggott-park-farnworth": {
@@ -4730,12 +4740,15 @@
   ]
  },
  "rm-hooper-oval-hastings": {
-  "text": "Dark woodland closes in on two sides of this round green oval, on a country road about three miles west of Hastings. Paddocks and market gardens lie all about, with rows of trees between them to break the wind. The Indians of 1977 and the Sri Lankans of 1989 came out here, a good way from the nearest shop.",
+  "text": "Dark woodland closes in round R. M. Hooper Oval on two sides, on Graydens Road at Tuerong, between three and four miles inland from the fishing town of Hastings. Rows of trees divide the fields over the lane. The Indians won here by five wickets in November 1977, and Victoria Country beat the Sri Lankans by three wickets in December 1989, three days after the Hobart Test ended. The field falls about ten feet from one side to the other, so the low boundary was the one to aim at.",
   "sources": [
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Tuerong",
    "https://en.wikipedia.org/wiki/Hastings,_Victoria",
-   "https://www.mornpen.vic.gov.au/Things-to-do/Parks-and-reserves/RM-Hooper-Reserve",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Graydens Rd'",
+   "Esri World Topo Map: 'R M Hooper Reserve'",
+   "Atlas survey: slope",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "robertson-oval-wagga-wagga": {
@@ -4952,11 +4965,13 @@
   ]
  },
  "selwyn-park-beaudesert": {
-  "text": "Brown paddocks begin just past the last houses to the west of this oval, and the shops of Beaudesert are a few streets the other way. No source shows that it was the same park when the MCC came in 1965, but it is the likeliest. Hills run along the skyline to the south, up towards New South Wales.",
+  "text": "St Mary's School looks over Selwyn Park from one side, and the brown paddocks begin just past the houses on the other. The town had a branch railway from 1888 until 1996. No source shows that this was the field in 1965, but it is the likeliest. MCC came on 8 December, two days before the first Test in Brisbane, and beat Queensland Country by seven wickets. It was over in a day, which left one more for the nets.",
   "sources": [
+   "OpenStreetMap: 'Saint Mary's Catholic Primary School'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
    "https://en.wikipedia.org/wiki/Beaudesert,_Queensland",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Beaudesert_railway_line",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "settlers-hill-baldivis": {
@@ -5394,12 +5409,13 @@
   ]
  },
  "tony-ireland-stadium-townsville": {
-  "text": "The Ross River slides by a hundred yards or so from this ground, broad and dark, behind big shady trees. It is all part of one park, a few miles inland from the centre of Townsville. There is a bright turquoise bathing lagoon on the bank, much on the mind of anyone fielding in November.",
+  "text": "Great dark trees shade the path between Riverway Stadium and the Ross River, in the park of eleven kilometres that opened along the bank in 2006. The field was modelled on the Gabba, and India won the Under-19 World Cup on it in August 2012. England came in November 2017 for the last match before the Brisbane Test. It was drawn, and Jason Sangha made a hundred against them, which only Sachin Tendulkar had done at a younger age. Bathers in the lagoon by the river had the cooler day.",
   "sources": [
    "https://en.wikipedia.org/wiki/Riverway_Stadium",
-   "https://en.wikipedia.org/wiki/Townsville",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Riverway,_Townsville",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Jason_Sangha",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "town-ararat": {
@@ -5489,11 +5505,11 @@
   ]
  },
  "town-gawler": {
-  "text": "Two small rivers meet just west of this oval, among tall gum trees, and set off together across the plain to the sea. The town of Gawler is where the wine hills north of Adelaide begin. The records give only the town, so this is its likeliest ground for the Englishmen who came in 1894.",
+  "text": "The North Para and South Para rivers come together among tall gum trees just below Gawler Oval, and the town climbs the low hills on the other side. Colonel Light's firm laid Gawler out in 1839, and James Martin's works here made steam engines for the railways. The records name only the town, so this is the likeliest field for the match that opened Andrew Stoddart's tour, on 3 November 1894. It was drawn. The Exhibition Building beside the oval was twelve years old by then, though it had to wait until the 1890s for its roof.",
   "sources": [
    "https://en.wikipedia.org/wiki/Gawler",
-   "map",
-   "aerial"
+   "https://gawlerhistory.com/index.php/Gawler_Oval_-_Nixon_Terrace",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "town-glen-innes": {
@@ -5539,11 +5555,14 @@
   ]
  },
  "town-narrabri": {
-  "text": "Big shady trees line the water on one side of this small green oval, and the shops of Narrabri are along the other. All round the town are hot flat plains of wheat and cotton. The records name only the town, and this is the most likely ground, with the best seats down among the trees.",
+  "text": "Narrabri Creek runs under tall trees along one side of Hogan Park, and the back doors of the shops in Maitland Street are close to the other. The records name only the town, and this is the likeliest field for its two games. Alfred Shaw's team came in February 1885, the year after the railway reached Narrabri, and won by an innings and 44 runs. The same captain was back in February 1887 for a draw. Cotton grows on the hot flat plains now, and shade is the thing to look for first.",
   "sources": [
    "https://en.wikipedia.org/wiki/Narrabri",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Mungindi_railway_line",
+   "Esri World Topo Map: 'Tibbereena St'",
+   "OpenStreetMap: 'Narrabri Creek'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "town-penrith": {

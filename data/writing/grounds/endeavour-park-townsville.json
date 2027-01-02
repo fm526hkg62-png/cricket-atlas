@@ -1,0 +1,68 @@
+{
+ "description": {
+  "text": "Three round fields lie side by side at Endeavour Park, on the flat land by the Ross River, between three and four miles inland from the middle of Townsville. A brick chimney of the old meatworks rises 130 feet over the houses nearby. The New Zealanders began their tour of 1985 here on 18 October with a drawn match against a Queensland Invitational XI. They went on to win the Test series, the only one they have won in Australia. The pin is on the likeliest of the three fields.",
+  "sources": [
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Ross_River_Meatworks_Chimney",
+   "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1985–86",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Endeavour Park",
+    "https://www.townsvillecricket.com/about-us"
+   ],
+   [
+    "Ross River",
+    "https://en.wikipedia.org/wiki/Ross_River_Meatworks_Chimney"
+   ],
+   [
+    "chimney of the old meatworks",
+    "https://en.wikipedia.org/wiki/Ross_River_Meatworks_Chimney"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Ross River Meatworks Chimney",
+   "ll": "-19.305000,146.804200",
+   "feature": null,
+   "text": "Queensland's first purpose-built works for freezing meat opened here in 1892. The chimney, of 130 feet, is the chief thing left of it.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ross_River_Meatworks_Chimney",
+    "photo"
+   ],
+   "photo": {
+    "title": "Ross River Meatworks Chimney (2009).jpg",
+    "caption": "The chimney in 2009"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The tour of 1985",
+   "ll": "-19.310600,146.804200",
+   "feature": null,
+   "text": "The New Zealanders' first match was here. In the Tests that followed Richard Hadlee took 33 wickets in three matches, fifteen of them at Brisbane.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1985–86",
+    "Atlas records: matches.csv, tests.csv"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on Murray Lyons Crescent",
+   "ll": "-19.310951,146.803269",
+   "feature": "f4",
+   "text": "A few trees beside the road give the only shade on this side of the field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Murray Lyons Cres'"
+   ]
+  }
+ ],
+ "notes": []
+}

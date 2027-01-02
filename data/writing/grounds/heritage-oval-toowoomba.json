@@ -1,0 +1,81 @@
+{
+ "description": {
+  "text": "Heritage Oval is in Southern Cross Reserve at Harlaxton, on the high northern side of Toowoomba, where the Great Dividing Range drops away to the east. Toowoomba played Queensland in 1972 in the first match on record here. The England party of 1994 came in the week before the Melbourne Test and beat Queensland by 37 runs, and no other first-class match has been given to the ground. The West Indians won by 36 runs in January 1997. Neither side had much to spare, and the tea interval was no time to leave.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heritage_Oval",
+   "https://en.wikipedia.org/wiki/Harlaxton,_Queensland",
+   "https://en.wikipedia.org/wiki/Toowoomba",
+   "Esri World Topo Map: 'Southern Cross Reserve'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Southern Cross Reserve",
+    "Esri World Topo Map: 'Southern Cross Reserve'"
+   ],
+   [
+    "Heritage Oval",
+    "https://en.wikipedia.org/wiki/Heritage_Oval"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "hills",
+   "name": "The edge of the range",
+   "ll": "-27.535000,151.975500",
+   "feature": null,
+   "text": "The ground falls steeply beyond the last houses of Harlaxton, and from the edge the view goes out over the lower country towards Brisbane.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harlaxton,_Queensland",
+    "https://en.wikipedia.org/wiki/Toowoomba",
+    "photo"
+   ],
+   "photo": {
+    "title": "View eastwards from Gilmore Court Harlaxton.jpg",
+    "caption": "The view east from Harlaxton in November 2014"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Harlaxton House",
+   "ll": "-27.529836,151.959956",
+   "feature": null,
+   "text": "Built in 1869 for Francis Thomas Gregory, who had explored Western Australia. Lord Lamington, Governor of Queensland from 1896 to 1901, used it as his summer house.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harlaxton,_Queensland",
+    "photo"
+   ],
+   "photo": {
+    "title": "Harlaxton House.jpg",
+    "caption": "Harlaxton House in November 2014"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on North Street",
+   "ll": "-27.543118,151.963110",
+   "feature": "f5",
+   "text": "Trees shade the side of the field that runs along North Street.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'North St'"
+   ]
+  },
+  {
+   "kind": "hills",
+   "name": "The steps in the bank",
+   "ll": "-27.542196,151.963866",
+   "feature": "f4",
+   "text": "The ground is higher on this side, and the bank has been cut into long steps.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  }
+ ],
+ "notes": []
+}

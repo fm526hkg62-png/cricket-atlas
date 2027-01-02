@@ -1,0 +1,67 @@
+{
+ "description": {
+  "text": "Dark woodland closes in round R. M. Hooper Oval on two sides, on Graydens Road at Tuerong, between three and four miles inland from the fishing town of Hastings. Rows of trees divide the fields over the lane. The Indians won here by five wickets in November 1977, and Victoria Country beat the Sri Lankans by three wickets in December 1989, three days after the Hobart Test ended. The field falls about ten feet from one side to the other, so the low boundary was the one to aim at.",
+  "sources": [
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://en.wikipedia.org/wiki/Tuerong",
+   "https://en.wikipedia.org/wiki/Hastings,_Victoria",
+   "Esri World Topo Map: 'Graydens Rd'",
+   "Esri World Topo Map: 'R M Hooper Reserve'",
+   "Atlas survey: slope",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "R. M. Hooper Oval",
+    "Esri World Topo Map: 'R M Hooper Reserve'"
+   ],
+   [
+    "Graydens Road",
+    "Esri World Topo Map: 'Graydens Rd'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The wood beyond the boundary",
+   "ll": "-38.286497,145.137916",
+   "feature": "f6",
+   "text": "Thick dark woodland fills the rest of R. M. Hooper Reserve, right up to the edge of the field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'R M Hooper Reserve'"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "Western Port",
+   "ll": "-38.307000,145.205000",
+   "feature": null,
+   "text": "Hastings began as a fishing village on this bay in the 1840s. At low tide more than a third of the bay is mud flat, and mangroves grow along its edge.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hastings,_Victoria",
+    "https://en.wikipedia.org/wiki/Western_Port",
+    "photo"
+   ],
+   "photo": {
+    "title": "Hastings Nth Mangroves . Mangroves around Westernport Bay, Hastings Victoria 8.jpg",
+    "caption": "The mangroves on the north side of Hastings in June 2021"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The rows of trees",
+   "ll": "-38.285600,145.139600",
+   "feature": null,
+   "text": "The fields over the lane are divided by long rows of trees, planted close, which break the wind.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  }
+ ],
+ "notes": []
+}

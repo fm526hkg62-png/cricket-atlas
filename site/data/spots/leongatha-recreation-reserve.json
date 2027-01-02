@@ -1,0 +1,67 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees by the highway",
+   "at": [
+    145.949812,
+    -38.469332
+   ],
+   "feature": "f10",
+   "text": "Two lines of large trees stand between the boundary and the Strzelecki Highway.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Strzelecki Hwy'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "Leongatha station",
+   "at": [
+    145.947778,
+    -38.477222
+   ],
+   "feature": null,
+   "text": "The railway from Melbourne reached the town in 1891, and the last regular passenger train ran in 1993. Walkers and cyclists have the line now.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leongatha",
+    "https://en.wikipedia.org/wiki/Great_Southern_Rail_Trail",
+    "https://commons.wikimedia.org/wiki/File:Leongatha_station_viewed_from_rail_trail_%E2%80%94_March_2022.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "leongatha-recreation-reserve-2.jpg",
+    "caption": "The station from the trail in March 2022",
+    "author": "Alison Newman",
+    "licence": "CC0 (public domain)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leongatha_station_viewed_from_rail_trail_%E2%80%94_March_2022.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Leongatha Football Netball Club",
+   "at": [
+    145.947523,
+    -38.469243
+   ],
+   "feature": "f1",
+   "text": "The winter neighbours. Football is played on the oval and netball on the courts beside it.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Leongatha Football Netball Club'",
+    "https://thestar.com.au/?p=3167"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

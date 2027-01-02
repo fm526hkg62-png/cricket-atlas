@@ -1,0 +1,123 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The smelters",
+   "at": [
+    138.0094,
+    -33.1684
+   ],
+   "feature": null,
+   "text": "Ore came by narrow railway from Broken Hill from 1888, and the smelters grew up beside the wharves. They are still among the largest lead works in the world.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Port_Pirie",
+    "https://commons.wikimedia.org/wiki/File:Broken_Hill_smelters,_Port_Pirie,_view_of_works,_c.1911_(Ross_and_Keith_Smith_Collection,_State_Library_of_South_Australia).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "memorial-park-port-pirie-1.jpg",
+    "caption": "The works in about 1911",
+    "author": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Broken_Hill_smelters,_Port_Pirie,_view_of_works,_c.1911_(Ross_and_Keith_Smith_Collection,_State_Library_of_South_Australia).jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "church",
+   "name": "St Mark's Cathedral",
+   "at": [
+    138.007997,
+    -33.1794
+   ],
+   "feature": null,
+   "text": "The first church here was opened in 1882 and became the cathedral of the new Catholic diocese in 1887.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Mark's_Cathedral,_Port_Pirie",
+    "https://commons.wikimedia.org/wiki/File:PortPirie_StMarkCathedral.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "memorial-park-port-pirie-2.jpg",
+    "caption": "The cathedral in November 2012",
+    "author": "JohnArmagh",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PortPirie_StMarkCathedral.JPG"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "railway",
+   "name": "Ellen Street station",
+   "at": [
+    138.010379,
+    -33.175891
+   ],
+   "feature": null,
+   "text": "Trains ran along the middle of Ellen Street to this station, among the shops. It is a museum now.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Port_Pirie",
+    "https://commons.wikimedia.org/wiki/File:Wheat_train_on_Ellen_Street,_Port_Pirie,_South_Australia,_looking_south,_about_1875_(SLSA_B_8363).jpg",
+    "https://commons.wikimedia.org/wiki/File:Port_Pirie_railway_station_(now_museum),_Ellen_Street,_Port_Pirie,_South_Australia_27_July_2019.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "memorial-park-port-pirie-3.jpg",
+    "caption": "The old station in July 2019",
+    "author": "SCHolar44",
+    "licence": "CC0 (public domain)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Port_Pirie_railway_station_(now_museum),_Ellen_Street,_Port_Pirie,_South_Australia_27_July_2019.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The playground built in a day",
+   "at": [
+    138.0053,
+    -33.1801
+   ],
+   "feature": null,
+   "text": "The town gave up 18 August 1918 to building a playground in the new Memorial Park, and finished it in the one day. Port Pirie lost 234 men in the First World War.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Building_a_playground_in_one_day_at_Memorial_Park,_Port_Pirie,_1918_(HTSA_GN11975).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "memorial-park-port-pirie-4.jpg",
+    "caption": "The volunteers at work in August 1918",
+    "author": "South Australian Government photographer",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Building_a_playground_in_one_day_at_Memorial_Park,_Port_Pirie,_1918_(HTSA_GN11975).jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "trees",
+   "name": "The trees of Memorial Park",
+   "at": [
+    138.006172,
+    -33.180548
+   ],
+   "feature": "f5",
+   "text": "Old trees grow thickly in the park on the other side of Memorial Drive.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Memorial Dr'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

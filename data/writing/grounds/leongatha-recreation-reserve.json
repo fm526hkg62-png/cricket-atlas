@@ -1,0 +1,61 @@
+{
+ "description": {
+  "text": "A double line of tall trees leads up one side of this oval, beside the Strzelecki Highway, with the green dairy hills of South Gippsland all round the town. Milk is the business of Leongatha, and there is a big dairy on the north side. An England XI came on 8 November 1978, in the first week of a long tour, and beat Victoria Country by 71 runs in a single day. Tea, at any rate, would have come with plenty of milk.",
+  "sources": [
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Esri World Topo Map: 'Strzelecki Hwy'",
+   "https://en.wikipedia.org/wiki/Leongatha",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Strzelecki Highway",
+    "Esri World Topo Map: 'Strzelecki Hwy'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees by the highway",
+   "ll": "-38.469332,145.949812",
+   "feature": "f10",
+   "text": "Two lines of large trees stand between the boundary and the Strzelecki Highway.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Strzelecki Hwy'"
+   ]
+  },
+  {
+   "kind": "railway",
+   "name": "Leongatha station",
+   "ll": "-38.477222,145.947778",
+   "feature": null,
+   "text": "The railway from Melbourne reached the town in 1891, and the last regular passenger train ran in 1993. Walkers and cyclists have the line now.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leongatha",
+    "https://en.wikipedia.org/wiki/Great_Southern_Rail_Trail",
+    "photo"
+   ],
+   "photo": {
+    "title": "Leongatha station viewed from rail trail — March 2022.jpg",
+    "caption": "The station from the trail in March 2022"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Leongatha Football Netball Club",
+   "ll": "-38.469243,145.947523",
+   "feature": "f1",
+   "text": "The winter neighbours. Football is played on the oval and netball on the courts beside it.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Leongatha Football Netball Club'",
+    "https://thestar.com.au/?p=3167"
+   ]
+  }
+ ],
+ "notes": []
+}

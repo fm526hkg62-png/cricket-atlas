@@ -1,0 +1,70 @@
+{
+ "description": {
+  "text": "The towers of Woden Town Centre rise behind Phillip Oval, in the south of Canberra, and a thick belt of trees runs down the other side. The suburb is named after Arthur Phillip, the first Governor of New South Wales. Football has the field in winter. A new pavilion, floodlights and an electronic scoreboard came in 2018, and the women of England played here in January 2020. The West Indians opened their tour here on 17 November 2022, with a drawn match of three days against an XI of New South Wales and the ACT.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phillip_Oval",
+   "https://en.wikipedia.org/wiki/Phillip,_Australian_Capital_Territory",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://commons.wikimedia.org/wiki/File:MURvCOO2026GF_15.jpg",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Woden Town Centre",
+    "https://en.wikipedia.org/wiki/Phillip,_Australian_Capital_Territory"
+   ],
+   [
+    "Phillip Oval",
+    "https://en.wikipedia.org/wiki/Phillip_Oval"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Woden Town Centre",
+   "ll": "-35.344500,149.086000",
+   "feature": null,
+   "text": "The shops, offices and flats of the Woden Valley are gathered here, across Launceston Street.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Phillip,_Australian_Capital_Territory",
+    "Esri World Topo Map: 'Launceston St'",
+    "photo"
+   ],
+   "photo": {
+    "title": "MURvCOO2026GF 15.jpg",
+    "caption": "The towers behind the oval before a football final in August 2026"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The belt of trees",
+   "ll": "-35.339792,149.087392",
+   "feature": "f10",
+   "text": "A wide belt of trees runs past this side of the oval, with cars parked in its shade on match days.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo"
+   ],
+   "photo": {
+    "title": "MURvCOO2026GF 34.jpg",
+    "caption": "The trees behind the scoreboard in August 2026"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Canberra College",
+   "ll": "-35.339603,149.088993",
+   "feature": "f19",
+   "text": "The school opened in 1976 as Phillip College, for pupils in their last two years.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Canberra_College",
+    "OpenStreetMap: 'The Canberra College'"
+   ]
+  }
+ ],
+ "notes": []
+}
