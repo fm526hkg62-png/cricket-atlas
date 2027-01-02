@@ -1,292 +1,38 @@
-"""What was read off the aerial pictures, one entry a ground. draw.py turns it into the survey files.
+"""What was read off the aerial pictures: one file a ground, grounds/<id>.py, which sets GROUND = dict(...) with the words below.
 Two scales are used. px(...): pixels of a 1500-pixel picture, `half` metres from the pin to its edge (aerial.py <id> 19 <half>).
-m(...): metres east and north of the pin, read off the grid of the wide picture (aerial.py <id> 17 330)."""
+m(...): metres east and north of the pin, read off the grid of the wide picture (aerial.py <id> 17 330).
+
+GROUND = dict(skip='why') leaves a ground without a survey: its pin marks only a town, and no field can be tied to the match.
+Otherwise GROUND holds: half, field ('present', 'altered', 'lost') and field_note; ring and ring_note; square (or pitch_centre), bearing, within, note, ends, ends_source, ends_note,
+basis and source where the line does not come from the aerial, or pitch_note where there is none; features, each made by f(...); and where they are needed
+  level=18         the level of the aerial picture it was drawn on, when that is not 19
+  fine=True        the shaded laser heights were looked at and show what the aerial shows too: only then is a slope written
+  flat='why'       the land is level and no contour lines are drawn (outside England, New Zealand and Australia's laser model)
+  height=(5.8, 'why')   the height taken by eye, when the one in heights.json is wrong; (None, 'the sentence for the page') leaves it blank
+  banks=[('east', 5, 117), ...]   the sides of a New Zealand ground whose banks laser.py measures, from bearing to bearing"""
+import os
 def px(*p): return ('px', p)
 def m(*p): return ('m', p)
 W = 'https://en.wikipedia.org/wiki/'
 MID = 'The pitch in use changes from game to game, so its centre is the middle of the square.'
 
-def f(kind, shape, height=None, name='', src='', line=False, hb='typical'):
+def f(kind, shape, height=None, name='', src='', line=False, hb='typical', hs=''):
     """a name needs src: the map and its label as printed, or the address of a page that places the thing. No source, no name:
-    a building nobody has identified is kind 'building' with an empty name, whatever it looks like from above."""
-    return dict(kind=kind, shape=shape, height=height, name=name, src=src, line=line, hb=hb)
+    a building nobody has identified is kind 'building' with an empty name, whatever it looks like from above.
+    hb: where the height comes from, 'typical' for its kind, 'counted' (storeys in a photograph), 'source', or 'measured' (a laser surface model); hs: the address or survey behind it, needed for the last two."""
+    return dict(kind=kind, shape=shape, height=height, name=name, src=src, line=line, hb=hb, hs=hs)
 ESRI, OSM, OS10, OS6 = 'Esri World Topo Map: ', 'OpenStreetMap: ', 'Ordnance Survey 1:10,560, 1950s: ', 'Ordnance Survey six-inch, second edition: '
 
-EASTERN = 'https://hdp-au-prod-app-blrt-mysay-files.s3.ap-southeast-2.amazonaws.com/3217/0313/4170/Eastern_Oval_Draft_Masterplan_-_January_2015.pdf page 5, labelled '
-# drawn on level 18 where Esri has no level 19, or shows another photograph there
-LEVEL = {'eastern-oval-ballarat': 18, 'back-creek-ground-bendigo': 18}
+DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'grounds')
+def drawn():
+    """the grounds that have a file and are not left out, in the order of their names"""
+    return [i for i in sorted(x[:-3] for x in os.listdir(DIR) if x.endswith('.py')) if 'skip' not in read(i)]
+def skipped():
+    return [i for i in sorted(x[:-3] for x in os.listdir(DIR) if x.endswith('.py')) if 'skip' in read(i)]
 
-G = {
-'arundel-castle-arundel': dict(half=110, field='present', ring_note='Trees hide the edge in places on the west and south sides; the line follows on between the parts that show.',
-  square=[(-22, -9), (16, -2), (23, -25), (-15, -32)], bearing=165.0, within=3,
-  note='The mown strips of the square can be seen. ' + MID,
-  ends=[('Castle End', 165), ('Park End', 345)], ends_source=W + 'Arundel_Castle_Cricket_Ground',
-  ends_note='The castle lies to the south-east and the park to the north.',
-  ring=px((243,650),(270,585),(330,500),(400,425),(490,360),(600,322),(700,308),(800,310),(900,328),(1000,365),(1090,420),(1170,480),(1230,560),(1270,630),(1295,720),(1300,820),(1290,920),(1265,1000),(1220,1080),(1155,1170),(1060,1270),(980,1370),(900,1430),(770,1435),(640,1430),(500,1405),(410,1362),(345,1330),(300,1300),(282,1210),(286,1100),(285,1000),(268,880),(246,740)),
-  features=[
-    f('pavilion', m((-118,20),(-99,20),(-98,-11),(-118,-13)), 5, 'The pavilion', 'https://www.espncricinfo.com/page2/content/story/801265.html'),
-    f('trees', m((-95,64),(-70,69),(-40,80),(-10,92),(15,100),(40,110)), 18, line=True),
-    f('trees', m((-80,-8),(-72,-20)), 18, line=True),
-    f('trees', m((86,15),(90,2),(88,-14),(86,-30)), 18, line=True),
-    f('trees', m((72,-60),(66,-66)), 18, line=True),
-    f('trees', m((-12,-104),(5,-102),(22,-104)), 18, line=True),
-    f('trees', m((44,-98),(54,-102)), 18, line=True),
-    f('trees', m((98,100),(96,70),(95,48),(112,30),(112,0),(102,-30),(98,-58),(78,-75),(74,-100)), 18, line=True),
-    f('marquee', m((92,20),(100,20),(101,11),(94,10)), 4),
-    f('marquee', m((95,7),(103,7),(103,3),(96,2)), 4),
-    f('building', m((-97,-79),(-83,-73),(-80,-79),(-95,-86)), 5)]),
-# the Pavilion: three storeys of some 4 m, https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg
-'lords-london': dict(half=110, field='present',
-  square=px((550,655),(690,570),(930,920),(790,1010)), bearing=53.6, within=1,
-  note='The strips of the square and the covered pitch can be seen. ' + MID,
-  ends=[('Nursery End', 53.6), ('Pavilion End', 233.6)], ends_source=W + "Lord%27s",
-  ends_note='The source puts the Pavilion End at the south-west and the Nursery End at the north-east.',
-  ring=px((790,190),(885,168),(960,180),(1025,212),(1085,270),(1150,357),(1215,440),(1272,520),(1312,600),(1331,680),(1331,760),(1313,840),(1273,905),(1210,970),(1120,1040),(1000,1130),(880,1225),(800,1290),(740,1340),(680,1368),(610,1371),(548,1348),(492,1298),(443,1235),(335,1085),(256,985),(188,885),(157,800),(150,740),(162,680),(197,627),(300,560),(390,505),(485,440),(580,350),(692,254)),
-  features=[
-    f('stand', px((155,470),(700,55),(762,185),(692,250),(485,436),(215,600)), 20, 'Grand Stand', W + "Lord%27s"),
-    f('stand', m((1.9,92.1), (13.3,117.3), (32.8,128.4), (39.3,129.8), (51.4,127.4), (62.5,115.4), (70.9,98.7), (68.1,85.7), (64.3,82.9), (49.5,70.8), (43.0,78.5), (30.9,84.1), (19.8,85.7), (5.8,83.2)), 20, 'Compton Stand', W + "Lord%27s"),
-    f('building', px((1175,215),(1250,185),(1340,225),(1392,310),(1375,400),(1335,428)), 20, 'Media Centre', W + "Lord%27s"),
-    f('stand', m((69.0,45.7), (92.2,46.6), (96.9,54.1), (110.8,56.0), (123.8,46.6), (130.3,31.8), (130.3,13.2), (124.7,2.0), (104.3,7.6), (98.7,1.1), (86.1,1.1), (82.5,24.4), (75.5,37.4)), 20, 'Edrich Stand', W + "Lord%27s"),
-    f('stand', m((86.3,-1.7), (98.7,-0.8), (100.6,3.6), (112.6,1.1), (110.8,-18.4), (99.7,-38.8), (81.1,-57.4), (48.6,-73.2), (38.3,-56.0), (68.1,-32.8), (82.9,-13.8)), 20, 'Mound Stand', W + "Lord%27s"),
-    f('stand', m((36.5,-56.9), (43.0,-65.8), (38.3,-76.0), (12.4,-99.2), (-10.0,-110.4), (-24.8,-110.4), (-35.0,-96.3), (-34.5,-90.8), (-19.2,-92.1), (-0.7,-87.1)), 20, 'Tavern Stand', W + "Lord%27s"),
-    f('stand', px((365,1310),(410,1280),(540,1372),(500,1420)), 6, 'Allen Stand', W + "Lord%27s"),
-    f('pavilion', px((50,1040),(172,905),(436,1238),(350,1300),(270,1320)), 12, 'The Pavilion', W + "Lord%27s", hb='counted'),
-    f('stand', m((-109.4,29.9), (-93.5,39.6), (-81.5,17.8), (-87.6,2.0), (-83.1,-19.5), (-102.8,-23.0), (-118.6,0.2), (-119.6,16.9)), 20, 'Warner Stand', W + "Lord%27s")]),
-'melbourne-cricket-ground-melbourne': dict(half=125, field='present',
-  square=px((690,690),(815,688),(820,860),(705,862)), bearing=178.0, within=3,
-  note='The strips of the square and the sightscreens north and south of it can be seen. ' + MID,
-  ends=[('Shane Warne Stand End', 178), ('Members End', 358)], ends_source=W + 'Melbourne_Cricket_Ground',
-  ends_note='The source puts the Members End at the north and the Shane Warne Stand End at the south.',
-  ring=px((750,348),(840,350),(920,362),(1000,385),(1080,430),(1150,490),(1205,560),(1240,620),(1262,690),(1270,760),(1262,840),(1240,910),(1200,980),(1150,1040),(1090,1095),(1010,1140),(930,1178),(850,1203),(760,1218),(690,1216),(610,1203),(530,1175),(460,1140),(400,1095),(350,1050),(305,985),(270,910),(250,840),(245,770),(252,700),(275,640),(312,590),(362,535),(422,483),(492,432),(562,395),(642,364)),
-  features=[
-    f('stand', m((-135,-35),(-135,20),(-120,80),(-70,125),(0,143),(60,138),(110,110),(135,60),(87,20),(70,45),(45,59),(15,68),(-20,65),(-50,47),(-75,25),(-85,-5),(-80,-27)), 30, 'The Members, Olympic and Ponsford stands', W + 'Melbourne_Cricket_Ground'),
-    f('stand', m((140,50),(145,0),(135,-45),(100,-90),(50,-115),(0,-125),(-50,-115),(-95,-85),(-125,-50),(-76,-41),(-60,-58),(-35,-72),(0,-79),(30,-73),(55,-60),(78,-36),(88,0),(87,15)), 30, 'Shane Warne Stand', W + 'Melbourne_Cricket_Ground'),
-    f('sightscreen', px((760,336),(858,336)), 4, line=True),
-    f('sightscreen', px((762,1232),(908,1214)), 4, line=True),
-    f('trees', m((105,-100),(150,-60),(165,0),(170,60),(160,110)), 18, line=True),
-    f('railway', m((-330,24),(-220,-42),(-110,-115),(0,-168),(110,-209),(286,-279)), line=True),
-    *[f('floodlight', m(q,), 85, hb='source') for q in ((-116,80),(7,136),(128,57),(121,-78),(-4,-138),(-123,-56))]]),   # 85 m: https://mcg.org.au/the-stadium/stadium-operations/light-towers
-'eastern-oval-ballarat': dict(half=120, field='present',
-  square=px((700,705),(845,735),(815,890),(680,870)), bearing=9.5, within=2,
-  note='The strips of the square can be seen. ' + MID,
-  ends=[('Bowling Club End', 9.5), ('City End', 189.5)], ends_source=W + 'Eastern_Oval',
-  ends_note='The bowling greens lie on the north side of the oval.',
-  ring=px((750,392),(880,386),(1000,398),(1090,425),(1170,475),(1230,540),(1265,600),(1287,680),(1293,760),(1285,840),(1265,905),(1235,965),(1190,1015),(1120,1070),(1030,1125),(940,1165),(880,1190),(800,1206),(700,1210),(600,1205),(500,1190),(440,1175),(380,1140),(314,1083),(265,1020),(238,960),(215,880),(210,820),(216,760),(234,700),(275,640),(335,575),(392,522),(452,480),(530,450),(590,427),(660,406)),
-  features=[
-    f('trees', px((340,350),(470,360),(530,370)), 18, line=True),
-    f('trees', px((1060,340),(1220,400),(1310,510)), 18, line=True),
-    f('trees', px((1335,680),(1315,830),(1310,910),(1290,990)), 18, line=True),
-    f('trees', px((510,1270),(700,1265),(840,1255),(945,1310)), 18, line=True),
-    f('stand', px((215,530),(370,390),(402,430),(255,562)), 9, 'The Grandstand', EASTERN + "'Grandstand'"),
-    f('building', px((55,765),(110,770),(65,930),(5,910)), 5),
-    f('building', px((145,1080),(195,1045),(322,1185),(290,1205)), 5, 'The main clubrooms', EASTERN + "'Main clubrooms'"),
-    f('sightscreen', px((715,1198),(806,1197)), 4, line=True),
-    f('other', px((635,70),(1140,100),(1115,310),(930,340),(595,300)), name='The bowling club', src=EASTERN + "'Bowling club'"),
-    f('road', m((110,104),(102,8),(86,-104)), name='Peel Street', src=ESRI + "'Peel St'", line=True),
-    f('railway', m((-242,-176),(-110,-195),(0,-210),(150,-220),(286,-223)), line=True),
-    f('building', m((-40.6,-88.1), (-1.8,-88.1), (-3.5,-115.2), (-41.5,-103.4)), 5),
-    f('floodlight', m((-56.0,-72.6),), 25), f('floodlight', m((22.4,-70.6),), 25), f('floodlight', m((58.9,50.5),), 25), f('floodlight', m((-22.3,65.4),), 25),
-    f('scoreboard', m((71.5,-66),(78.5,-58.5)), 9, 'The scoreboard', EASTERN + "'Main scoreboard'", line=True)]),
-'waca-ground-perth': dict(half=110, field='present',
-  square=px((715,635),(940,635),(940,838),(715,838)), bearing=180.0, within=1,
-  note='The strips of the square and the worn ends of its pitches can be seen. ' + MID,
-  ends=[("Members' End", 180), ('Gloucester Park End', 0)], ends_source=W + 'WACA_Ground',
-  ends_note='Gloucester Park, the trotting track, lies to the north-east; the Lillee-Marsh Stand, the other name of the Members\' End, is on the south side.',
-  ring=px((250,745),(258,650),(280,560),(310,490),(360,430),(430,375),(500,335),(572,305),(655,280),(740,262),(825,261),(910,262),(990,283),(1085,310),(1155,335),(1225,390),(1295,440),(1345,500),(1370,570),(1390,650),(1396,740),(1388,840),(1370,910),(1348,965),(1290,1030),(1210,1080),(1130,1125),(1070,1165),(960,1190),(860,1205),(760,1202),(670,1190),(580,1165),(490,1125),(410,1070),(350,1020),(300,965),(268,880),(252,810)),
-  features=[
-    f('stand', px((585,1178),(760,1206),(860,1209),(1068,1170),(1110,1260),(1090,1420),(800,1480),(530,1400)), 20, 'Lillee-Marsh Stand', W + 'WACA_Ground'),
-    f('building', px((285,985),(575,1170),(530,1310),(190,1080)), 6),
-    f('building', px((1090,1165),(1320,1010),(1430,1200),(1200,1350)), 6),
-    f('building', m((-35.1,120.6), (51.9,120.6), (55.1,108.6), (90.3,110.6), (136.0,74.1), (109.9,45.4), (85.6,65.3), (69.9,79.0), (45.5,82.7), (-25.9,83.6), (-35.1,87.0)), 9),
-    f('bank', px((300,500),(225,450),(150,620),(140,760),(240,1010),(296,965),(248,800),(250,650)), 2),
-    f('bank', px((1376,560),(1490,520),(1530,740),(1470,980),(1384,910),(1400,740)), 2),
-    f('trees', m((-118,100),(-116,40),(-117,-10)), 18, line=True),
-    f('other', px((100,330),(310,155),(400,245),(140,455)), name='The Pavilion Swimming Pool', src=OSM + "'The Pavilion Swimming Pool'"),
-    f('water', m((-270,90)), name='The ponds of Queens Gardens', src=ESRI + "'Queens Gardens'"),
-    f('other', m((200,210)), name='Gloucester Park', src=OSM + "'Gloucester Park'")]),
-'eden-gardens-kolkata': dict(half=110, field='present',
-  square=px((610,735),(795,630),(905,830),(725,935)), bearing=150.5, within=3,
-  note='The strips of the square can be seen. ' + MID,
-  ends=[('Pavilion End', 150.5), ('High Court End', 330.5)], ends_source=W + 'Eden_Gardens',
-  ends_note='The High Court stands to the north of the ground, so the Pavilion End is the other.',
-  ring=px((270,760),(280,660),(312,560),(367,465),(442,387),(522,333),(590,303),(680,285),(760,281),(860,288),(960,314),(1050,360),(1130,427),(1190,502),(1230,590),(1248,680),(1250,770),(1240,870),(1210,960),(1160,1045),(1100,1110),(1020,1170),(930,1215),(840,1245),(750,1254),(650,1248),(560,1223),(470,1173),(390,1105),(335,1020),(295,930),(275,840)),
-  features=[
-    f('building', m((-71,-3),(-121,5),(-118,60),(-80,105),(-30,120),(30,122),(75,100),(110,50),(72,36),(45,61),(5,70),(-30,66),(-60,40)), 30),
-    f('building', m((72,36),(110,50),(130,20),(128,-20),(110,-65),(92,-88),(56,-54),(70,-25),(75,5)), 30),
-    f('building', m((-71,-6),(-121,3),(-110,-60),(-98,-72),(-60,-105),(0,-125),(18,-125),(18,-74),(-5,-75),(-40,-64),(-60,-42)), 30),
-    f('building', m((25,-95),(65,-78),(80,-95),(30,-118)), 5),
-    f('water', m((-123,92),(-180,30),(-251,-40)), name='The lake in Eden Gardens', src=ESRI + "'Eden Garden Park'", line=True),
-    f('water', m((-320,320)), name='The Hooghly River', src=W + 'Hooghly_River'),
-    f('floodlight', m((-4,138),), 55), f('floodlight', m((-119,52),), 55), f('floodlight', m((138,-49),), 55), f('floodlight', m((-7,-123),), 55)]),
-'north-marine-road-ground-scarborough': dict(half=110, field='present',
-  square=px((470,825),(900,590),(955,700),(530,940)), bearing=152.0, within=4,
-  note='One worn pitch and the edges of the strips can be seen on the square. ' + MID,
-  ends=[('Trafalgar Square End', 152), ('Peasholm Park End', 332)], ends_source=W + 'North_Marine_Road_Ground,_Scarborough',
-  ends_note='Trafalgar Square is the street along the south side; Peasholm Park lies to the north-west.',
-  ring=px((600,287),(680,276),(760,286),(860,301),(925,300),(952,305),(1010,390),(1060,480),(1120,580),(1180,680),(1230,760),(1256,815),(1253,860),(1225,890),(1160,950),(1060,1048),(960,1108),(880,1148),(760,1208),(650,1268),(560,1323),(535,1333),(500,1270),(440,1200),(400,1150),(385,1060),(368,970),(348,910),(323,850),(293,780),(278,700),(265,650),(243,610),(228,572),(252,538),(340,482),(440,417),(530,342)),
-  features=[
-    f('pavilion', px((735,150),(905,160),(880,270),(725,245)), 9, 'The pavilion', OS6 + "'Pavilion'"),
-    f('building', px((175,500),(500,260),(530,300),(235,532)), 6),
-    f('building', px((958,300),(1000,300),(1250,600),(1415,860),(1300,930),(1260,850),(1258,815)), 6),
-    f('building', px((1232,892),(1290,960),(1000,1180),(680,1360),(580,1360),(562,1327),(960,1112),(1062,1052)), 6),
-    f('building', px((210,700),(274,700),(318,850),(364,970),(392,1140),(285,1180)), 6),
-    f('building', px((0,460),(690,0)), 9, line=True),
-    f('building', px((930,120),(1240,440),(1500,780)), 9, line=True),
-    f('building', px((850,1400),(1500,1060)), 9, line=True),
-    f('water', m((130,330),(200,240),(330,110)), name='North Bay', src=W + 'Scarborough,_North_Yorkshire', line=True),
-    f('water', m((-290,240)), name='Peasholm Lake', src=OS10 + "'Peasholm Lake'"),
-    f('building', m((-33.2,72.1), (-21.2,83.1), (-9.1,81.5), (-11.6,73.8), (-25.5,73.4)), 6)]),
-'st-lawrence-ground-canterbury': dict(half=110, field='present',
-  square=px((580,850),(850,590),(970,670),(680,980)), bearing=135.0, within=1,
-  note='The strips of the square can be seen. ' + MID,
-  ends=[('Nackington Road End', 135), ('Pavilion End', 315)], ends_source=W + 'St_Lawrence_Ground',
-  ends_note='Nackington Road runs along the south-east side; the pavilion is on the north-west side.',
-  ring=px((237,740),(232,880),(300,970),(360,1035),(420,1110),(480,1190),(540,1255),(600,1308),(650,1328),(740,1308),(860,1270),(950,1225),(1030,1190),(1085,1150),(1150,1080),(1215,1015),(1250,960),(1273,890),(1281,820),(1278,740),(1268,680),(1250,620),(1215,547),(1160,483),(1090,423),(1000,368),(900,323),(810,278),(750,258),(690,243),(615,236),(540,263),(490,293),(440,347),(395,392),(345,442),(300,540),(260,630),(237,700)),
-  features=[
-    f('stand', px((80,750),(215,745),(215,900),(85,880)), 9, 'Colin Cowdrey Stand', 'https://heritage.kentcricket.co.uk/?p=100'),
-    f('stand', px((240,430),(325,460),(222,700),(140,640)), 9, 'Frank Woolley Stand', 'https://heritage.kentcricket.co.uk/?p=100'),
-    f('pavilion', m((-75.1,48.6),(-68,56.6),(-45.9,79.6),(-37.9,73),(-59.1,46.8),(-62.7,43.3)), 9, 'The Chiesman Pavilion', W + 'St_Lawrence_Ground'),
-    f('building', px((610,60),(690,0),(775,80),(790,215),(620,215)), 9),
-    f('building', m((48.9,86.8), (55.7,90.1), (73.4,80.1), (95.3,54.0), (109.6,35.4), (107.9,20.2), (116.3,11.8), (112.9,4.2), (102.8,5.1), (89.3,28.7), (75.9,54.0), (64.1,64.1), (47.3,75.9)), 9),
-    f('stand', px((655,1338),(855,1278),(870,1380),(700,1435)), 9, 'Les Ames Stand', W + 'St_Lawrence_Ground'),
-    f('building', px((868,1272),(1030,1200),(1040,1250),(880,1330)), 6),
-    f('marquee', m((49.8,-58.6), (53.1,-57.6), (61.6,-70.8), (54.0,-76.7), (50.6,-69.9)), 4),
-    f('marquee', px((970,1350),(1050,1290),(1075,1340),(1000,1385)), 4),
-    f('marquee', px((310,1330),(370,1285),(440,1370),(400,1410)), 4),
-    f('trees', px((1292,680)), 8),
-    f('trees', px((1500,900),(1330,1170),(1200,1300),(1050,1450)), 18, line=True),
-    f('trees', px((90,450),(200,320),(290,230)), 18, line=True),
-    f('road', m((150,27),(78,-72),(-41,-243)), name='Nackington Road', src=ESRI + "'Nackington Road'", line=True),
-    f('road', m((-97,273),(0,194),(75,115),(150,27)), name='Old Dover Road', src=ESRI + "'Old Dover Road'", line=True),
-    f('building', m((55.7,-55.5), (66.6,-42.1), (71.7,-46.3), (60.7,-60.6)), 5),
-    f('stand', m((-45.4,79.6),(-24.2,86.7),(-19.7,77.4),(-37.4,70.7)), 9, 'Underwood and Knott Stand', W + 'St_Lawrence_Ground')]),
-'pukekura-park-new-plymouth': dict(half=110, field='present',
-  square=px((625,735),(765,680),(830,850),(695,900)), bearing=158.6, within=1,
-  note='The strips of the square and the creases of the pitch in use can be seen. ' + MID,
-  ends=[('South Terrace End', 158.6), ('North City End', 338.6)], ends_source=W + 'Pukekura_Park',
-  ends_note='The names give the south and the north; the terraces on the south side can be seen.',
-  ring=px((395,440),(352,500),(318,590),(308,680),(315,750),(332,840),(362,940),(392,1030),(432,1110),(474,1190),(533,1238),(610,1276),(680,1285),(770,1268),(900,1218),(1020,1173),(1120,1133),(1195,1103),(1217,1070),(1195,970),(1150,840),(1098,690),(1048,570),(1000,465),(962,408),(925,385),(860,366),(770,352),(680,345),(600,360),(500,385)),
-  features=[
-    f('sightscreen', px((535,372),(605,350)), 4, line=True),
-    f('sightscreen', px((815,1244),(928,1203)), 4, line=True),
-    f('building', px((715,300),(800,293),(805,325),(718,330)), 5),
-    f('trees', px((960,150),(1000,320),(1100,470),(1190,650),(1175,870),(1235,1050),(1210,1200)), 35, line=True, hb='measured'),
-    f('trees', px((235,540),(230,700),(265,900),(290,1100)), 23, line=True, hb='measured'),
-    f('trees', px((560,1290),(720,1370),(1020,1260)), 28, line=True, hb='measured'),
-    f('bank', m((11,81),(10,85),(15,89),(34,84),(51,75),(60,65),(78,29),(93,-15),(100,-39),(99,-50),(68,-34),(65,-25),(61,-18),(56,6),(42,40),(39,43),(38,46),(26,70),(22,71),(20,74),(12,75),(12,78),(17,80)), 4.5, hb='measured'),   # east, 4085 m2
-    f('bank', m((-13,-90),(-11,-81),(6,-77),(10,-74),(34,-67),(58,-56),(69,-55),(72,-50),(70,-39),(68,-38),(69,-36),(99,-51),(93,-68),(84,-78),(53,-91),(9,-107),(-8,-110),(-10,-97),(-6,-93),(-11,-92)), 4.5, hb='measured'),   # south, 3484 m2
-    f('water', m((-123,-79)), name='Fountain Lake', src=W + 'Pukekura_Park'),
-    f('water', m((-31,-242)), name='The main lake', src=W + 'Pukekura_Park'),
-    f('road', px((0,520),(450,340),(900,130)), line=True),
-    # the banks from the laser heights (laser.py banks): each step is what stands so high above the field or higher
-    f('bank', m((-94,-12),(-97,12),(-94,32),(-89,36),(-83,36),(-80,39),(-73,40),(-69,35),(-72,18),(-72,5),(-68,-17),(-69,-23),(-70,-25),(-74,-25),(-81,-18),(-89,-16)), 4.5, hb='measured'),   # west, 1408 m2
-    f('bank', m((38,62),(33,72),(38,78),(43,80),(54,73),(60,65),(66,54),(78,28),(94,-18),(89,-17),(78,-20),(71,-19),(70,-17),(64,-15),(63,-6),(51,29),(35,58),(38,60)), 8, hb='measured'),   # east, 2558 m2
-    f('bank', m((46,74),(48,76),(54,73),(65,57),(81,20),(89,-5),(83,-3),(77,-9),(74,-9),(71,-5),(67,-4),(62,15),(49,44),(50,51),(48,52),(45,64)), 12, hb='measured'),   # east, 1577 m2
-    f('bank', m((56,49),(55,60),(59,67),(70,45),(82,18),(86,4),(75,2),(70,5),(59,35),(60,41)), 15.5, hb='measured'),   # east, 842 m2
-    f('bank', m((65,37),(66,46),(70,47),(81,20),(84,9),(78,8),(72,11),(66,30),(67,33)), 18, hb='measured'),   # east, 383 m2
-    f('bank', m((4,-93),(2,-81),(7,-82),(10,-79),(33,-72),(42,-67),(45,-69),(46,-74),(51,-79),(61,-81),(67,-80),(72,-76),(73,-73),(73,-66),(70,-58),(75,-53),(77,-45),(87,-46),(99,-52),(93,-68),(84,-78),(19,-104),(10,-107),(9,-98)), 8, hb='measured'),   # south, 2073 m2
-    f('bank', m((81,-58),(89,-55),(97,-59),(93,-68),(85,-77),(81,-64)), 12, hb='measured'),   # south, 227 m2
-    f('bank', m((12,-106),(10,-87),(14,-83),(37,-76),(41,-81),(54,-90)), 12, hb='measured'),   # south, 755 m2
-    f('bank', m((18,-96),(18,-89),(20,-87),(34,-82),(36,-83),(35,-87),(43,-94),(20,-104)), 15.5, hb='measured'),   # south, 327 m2
-    f('bank', m((-95,28),(-92,31),(-76,35),(-74,27),(-76,3),(-72,-10),(-76,-15),(-82,-9),(-86,-8),(-96,0),(-97,14)), 8, hb='measured'),   # west, 867 m2
-    f('bank', m((-96,18),(-95,26),(-83,30),(-81,12),(-83,7),(-90,10),(-92,14),(-95,14)), 12, hb='measured'),   # west, 239 m2
-    ]),
-'boland-park-paarl': dict(half=110, field='present',
-  square=px((632,636),(868,625),(878,810),(645,828)), bearing=176.8, within=2,
-  note='The edges of the strips and the sightscreens north and south of the square can be seen. ' + MID, ends=[],
-  ring=px((230,575),(245,490),(275,420),(330,345),(400,280),(470,225),(540,190),(640,168),(750,158),(850,163),(930,185),(1010,213),(1080,260),(1150,325),(1185,395),(1205,470),(1225,590),(1238,700),(1241,800),(1237,920),(1228,985),(1200,1040),(1150,1100),(1080,1160),(1010,1220),(900,1270),(770,1288),(650,1281),(560,1253),(480,1208),(402,1158),(342,1098),(302,1030),(277,950),(264,900),(263,870),(257,760),(247,650)),
-  features=[
-    f('building', px((60,590),(240,580),(258,880),(75,930)), 9),
-    f('building', px((245,240),(400,90),(600,20),(800,10),(790,70),(610,70),(430,120),(270,270)), 5),
-    f('marquee', px((300,305),(358,248),(420,205)), 4, line=True),
-    f('sightscreen', px((720,1328),(858,1322)), 4, line=True),
-    f('sightscreen', px((690,124),(782,114)), 4, line=True),
-    f('building', px((430,1330),(455,1275),(535,1310),(510,1375)), 9),
-    f('building', px((1320,1130),(1360,1080),(1402,1110),(1380,1165)), 5),
-    f('trees', px((1290,330),(1240,480),(1290,610),(1300,860)), 8, line=True),
-    f('floodlight', px((1255,100)), 25), f('floodlight', px((1328,140)), 25), f('floodlight', px((1412,572)), 25),
-    f('floodlight', px((1250,1330)), 25), f('floodlight', px((372,1262)), 25), f('floodlight', px((165,125)), 25),
-    f('road', m((-330,290),(-150,285),(0,240),(150,200),(330,160)), line=True)]),
-'city-oval-pietermaritzburg': dict(half=110, field='present', ring_note='Trees hide the edge on the east and south-west sides; the line follows on between the parts that show.',
-  square=px((640,630),(815,625),(825,870),(650,880)), bearing=175.6, within=2,
-  note='The strips of the square can be seen. ' + MID,
-  ends=[('Hulett End', 175.6), ('Duzi End', 355.6)], ends_source=W + 'City_Oval',
-  ends_note='The Msunduzi River, called the Duzi, bends round the north side, so the Hulett End is the other.',
-  ring=px((287,985),(278,860),(268,740),(257,610),(272,520),(302,440),(342,380),(402,312),(472,262),(560,237),(650,224),(750,217),(840,232),(920,264),(1000,322),(1060,387),(1100,450),(1140,550),(1160,650),(1165,770),(1158,830),(1140,900),(1110,1000),(1080,1090),(1020,1180),(940,1230),(850,1243),(750,1237),(650,1234),(560,1220),(480,1170),(400,1125),(340,1060)),
-  features=[
-    f('pavilion', m((-94.8,12.0), (-80.0,12.0), (-72.9,5.7), (-73.2,-35.0), (-94.8,-35.0)), 9, 'Jubilee Pavilion', 'https://m.tonight.co.za/ios/behindthenews/then-and-now-alexandra-park-pietermaritzburg-a4bdbab9-3715-4e54-9458-0247756e44b8 (the name), https://commons.wikimedia.org/wiki/File:00000-Alexandra_Park_Pavilion-Pietermaritzburg-s.jpg'),
-    f('building', px((600,60),(730,60),(735,205),(620,205)), 9),
-    f('trees', m((54.5,44.8), (58.4,27.6), (64.6,10.4), (70.9,-6.9), (65.5,-20.9), (61.5,-33.4), (52.9,-53.8)), 18, line=True),
-    f('trees', px((490,1205),(600,1260),(840,1315),(1010,1300)), 18, line=True),
-    f('trees', m((-55.8,-42.0), (-63.5,-52.2), (-69.8,-58.4), (-83.9,-45.9)), 18, line=True),
-    f('trees', px((190,550),(230,340),(265,280),(305,235),(415,150)), 8, line=True),
-    f('building', px((655,1252),(860,1250),(860,1282),(655,1286)), 6),
-    f('sightscreen', px((657,1246),(745,1244)), 4, line=True),
-    f('floodlight', px((1100,105)), 25), f('floodlight', px((212,170)), 25),
-    f('water', m((-330,-246),(-242,-185),(-185,-66),(-176,22),(-145,84),(-97,163),(-22,158),(44,167),(145,180),(190,163),(264,132),(330,154)), name='The Msunduzi River', src=ESRI + "'Msunduze'", line=True),
-    f('other', m((176,62))),
-    f('trees', m((8.3,97.9), (33.4,96.3), (42.7,85.5), (45.9,78.4), (52.1,72.9)), 8, line=True)]),
-'jarrett-park-montego-bay': dict(half=110, field='altered', field_note='The field is marked for football today.', ring_note='Trees and a shadow hide the edge at the south-east corner.',
-  pitch_note='Only the lines of a football pitch can be seen, so no cricket pitch is drawn.',
-  ring=px((317,680),(314,780),(342,880),(377,960),(422,1028),(500,1083),(580,1138),(650,1163),(745,1163),(840,1163),(960,1118),(1078,1058),(1115,960),(1163,840),(1178,740),(1183,650),(1173,560),(1148,480),(1108,407),(1050,332),(1000,292),(930,252),(860,232),(740,223),(640,243),(570,273),(500,313),(452,357),(402,431),(362,511),(332,601)),
-  features=[
-    f('building', px((1185,572),(1275,562),(1320,750),(1187,743)), 6),
-    f('building', px((1180,757),(1322,765),(1355,900),(1330,915),(1170,842)), 6),
-    f('building', px((890,1172),(1130,1080),(1195,1230),(960,1330)), 9),
-    f('building', px((275,340),(345,340),(350,500),(325,560),(272,555)), 5),
-    f('trees', px((1130,930),(1250,930),(1330,950)), 18, line=True),
-    f('trees', px((680,1200),(720,1290),(760,1350)), 18, line=True),
-    f('other', px((45,425),(205,425),(210,690),(50,695))),
-    f('road', m((62,229),(75,101),(95,-35),(103,-88)), line=True)]),
-'palam-a-stadium-delhi': dict(half=150, field='present',
-  pitch_note='The square can be seen from above but not the strips on it, so no pitch line is drawn.',
-  ring=px((416,740),(422,640),(446,558),(488,489),(548,438),(606,404),(680,380),(750,379),(830,388),(900,410),(965,450),(1015,510),(1050,590),(1068,670),(1075,750),(1068,840),(1045,920),(1005,985),(950,1035),(880,1070),(790,1087),(700,1083),(620,1065),(545,1030),(490,975),(450,910),(430,850),(418,790)),
-  features=[
-    f('building', px((830,262),(960,300),(1085,375),(1050,425),(1000,440),(815,355)), 6),
-    f('building', px((525,375),(605,335),(628,370),(545,420)), 5),
-    f('building', px((465,460),(510,425),(530,445),(482,482)), 5),
-    f('building', px((400,515),(443,517),(438,585),(393,580)), 5),
-    f('marquee', px((460,1018),(520,1045),(575,1055),(565,1105),(480,1090)), 4),
-    f('marquee', px((970,1070),(1120,980),(1165,1060),(1020,1130)), 4),
-    f('marquee', px((830,1125),(890,1120),(897,1160),(835,1165)), 4),
-    f('trees', px((925,1080)), 18),
-    f('trees', px((370,420),(370,700),(420,960),(470,1130)), 18, line=True),
-    f('road', px((160,0),(210,500),(300,900),(380,1200),(470,1400)), line=True),
-    f('other', m((126,8)))]),
-'back-creek-ground-bendigo': dict(half=120, field='present',
-  square=px((735,675),(800,690),(757,842),(688,815)), bearing=18.5, within=4,
-  note='The strips of the square and the worn ends of its pitches can be seen. ' + MID, ends=[],
-  ring=px((245,720),(250,650),(262,590),(300,520),(360,440),(430,380),(500,340),(570,320),(650,318),(740,335),(830,360),(900,390),(980,430),(1060,490),(1130,540),(1190,610),(1215,690),(1225,780),(1215,870),(1190,950),(1150,1020),(1090,1080),(1010,1122),(930,1146),(850,1152),(750,1145),(640,1125),(540,1090),(442,1041),(364,982),(304,910),(268,830),(251,780)),
-  features=[
-    f('building', px((740,95),(785,35),(1145,215),(1110,320),(1060,300),(780,250),(820,130)), 5),
-    f('trees', px((1200,480),(1280,580),(1290,720),(1270,850),(1240,940)), 18, line=True),
-    f('trees', px((140,700),(170,780),(180,930),(265,945)), 18, line=True),
-    f('trees', px((560,1180),(700,1195),(830,1250),(1010,1250)), 18, line=True),
-    f('trees', px((1010,1112)), 8),
-    f('building', px((1090,1095),(1130,1070),(1175,1120),(1135,1150)), 5),
-    f('other', px((150,0),(580,0),(580,190),(145,185)), name='Tennis and netball courts', src=OSM + 'a pitch for netball and tennis'),
-    f('road', m((-110,250),(-115,0),(-118,-150)), name='Neale Street', src=ESRI + "'Neale St'", line=True)]),
-'old-wanderers-johannesburg': dict(half=110, field='lost', field_note='The platforms and tracks of Park Station, and the streets beside them, cover the field today.',
-  pitch_note='The field is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
-  features=[
-    f('railway', m((-118.8,-13.0), (-55.7,-31.6), (24.2,-48.3)), name='The tracks of Park Station', src=OSM + "'Johannesburg Park Station'", line=True),
-    f('railway', m((-88,70),(8,78),(10,5),(-80,0))),
-    f('building', m((120,105),(165,105),(195,-70),(140,-65)), name='Park Station', src=OSM + "'Johannesburg Park Station'"),
-    f('road', m((5,250),(30,120),(50,0),(65,-100),(70,-200)), line=True),
-    f('road', m((-150,150),(-130,20),(-113,-100),(-102,-160)), line=True),
-    f('other', m((45,180),(95,165),(120,-30),(60,5))),
-    f('building', m((-68.7,94.7), (-65.0,122.5), (14.9,129.1), (14.9,117.9), (5.6,97.5), (-66.9,87.3)))]),
-'bramall-lane-sheffield': dict(half=110, field='lost', field_note="The football ground's South Stand and its car park cover the cricket field today.",
-  pitch_centre=(10, -55), bearing=170.0, within=20, basis='ends', source='https://www.espncricinfo.com/story/a-farewell-to-a-cricket-ground-140272',
-  ends=[('Pavilion End', 170), ('Football Ground End', 350)], ends_source=W + 'Bramall_Lane',
-  note='The ends were the Pavilion End and the Football Ground End. The source puts the pavilion at the southern end and the football end at the northern, so the pitch ran between them, taken here along the line of the outer walls on a map of the 1950s. Its centre is taken as the middle of the South Stand, which was built over the square.',
-  features=[
-    f('stand', m((-44,-40),(62,-22),(73,-53),(-31,-77)), name='South Stand', src=W + 'Bramall_Lane'),
-    f('stand', m((-70,70),(44,90),(70,84),(77,70),(51,62),(-62,33)), name='John Street Stand', src=W + 'Bramall_Lane'),
-    f('stand', m((51,59),(88,68),(106,-31),(68,-37)), name='The Kop', src=W + 'Bramall_Lane'),
-    f('stand', m((-90,66),(-66,64),(-48,-40),(-70,-35)), name='Bramall Lane Stand', src=W + 'Bramall_Lane'),
-    f('other', m((-58.5,31.2), (47.9,52.0), (61.3,-19.5), (-45.5,-39.4)), name='The football field', src=OSM + "'Sheffield United F.C.', a football pitch"),
-    f('other', m((-22,-81),(59,-57),(81,-110),(-2,-136))),
-    f('church', m((-55,240)), name="St Mary's Church", src=OS10 + "'St Mary's Church'"),
-    f('road', m((-120,230),(-102,60),(-75,-90),(-50,-250)), name='Bramall Lane', src=OS10 + "'Bramall Lane'", line=True)]),
-}
+def read(i):
+    """what was read off the pictures of one ground; an empty dict for a ground without a file"""
+    p = os.path.join(DIR, i + '.py')
+    if not os.path.exists(p): return {}
+    ns = {k: globals()[k] for k in ('px', 'm', 'f', 'W', 'MID', 'ESRI', 'OSM', 'OS10', 'OS6')}
+    exec(compile(open(p, encoding='utf-8').read(), p, 'exec'), ns); return ns['GROUND']

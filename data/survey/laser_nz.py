@@ -1,5 +1,5 @@
 """The height of every New Zealand ground from the 1 m laser surveys (Toitu Te Whenua Land Information New Zealand, CC BY 4.0): the middle value within 60 m of the pin.
-usage: laser_nz.py [ids]   adds to laser_nz.json {id: [height, survey]}; a ground already there is not fetched again. Needs rasterio and pyproj."""
+usage: laser_nz.py [ids]   adds to laser_nz.json {id: [height, survey, its folder]}; a ground already there is not fetched again. Needs rasterio and pyproj."""
 import csv, json, os, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, rasterio
@@ -34,7 +34,7 @@ def one(g):
             if near(b):
                 with rasterio.open(base + name[:-5] + '.tiff') as d: a = d.read(1, window=from_bounds(e - 60, n - 60, e + 60, n + 60, d.transform)).astype(float); a[a == d.nodata] = np.nan
                 r, c = np.mgrid[0:a.shape[0], 0:a.shape[1]]; a = a[np.hypot(r - 59.5, c - 59.5) <= 60] if a.shape == (120, 120) else a
-                if np.isfinite(a).mean() > .6: return g['id'], [round(float(np.nanmedian(a)), 1), title + ', Land Information New Zealand, CC BY 4.0']
+                if np.isfinite(a).mean() > .6: return g['id'], [round(float(np.nanmedian(a)), 1), title + ', Land Information New Zealand, CC BY 4.0', h.replace('dem_1m/2193/collection.json', '')]
     return g['id'], None
 
 if __name__ == '__main__':

@@ -7,10 +7,10 @@ import json, math, os, sys
 import numpy as np
 from scipy.ndimage import gaussian_filter, percentile_filter
 from shapely.geometry import LineString, Point, Polygon
+import drawings
 from geo import CACHE, ROOT, SURVEYS, load, per_degree, to_ll, to_m
 OUT = os.path.join(ROOT, 'site/data/relief'); HALF, EDGE, STEP = 1500, 2100, 25
 SMALL = 1200   # a closed line shorter than this is left out: buildings and trees make such rings, and a real knoll so small is not the broad lie of the land
-FLAT = {'eden-gardens-kolkata': 'the land lies within a few metres of level; what lines there were followed trees and blocks of houses'}   # looked at: no lines
 SKIP = ('England', 'New Zealand')
 
 def grid(i):
@@ -28,7 +28,7 @@ def grid(i):
             except rasterio.errors.RasterioIOError: continue   # a sheet of nothing but sea does not exist
             with d: v = d.read(1, window=from_bounds(w, s, e, n, d.transform), out_shape=(N, N), boundless=True, fill_value=np.nan, resampling=Resampling.bilinear).astype(float)[::-1]
             out = np.where(np.isnan(out), v, out)
-    np.save(p, out); return out
+    os.makedirs(os.path.dirname(p), exist_ok=True); np.save(p, out); return out
 
 def smooth(z):
     """the land under the buildings: at each point a low value (the 20th in a hundred) of how far the heights within 100 m stand off the broad slope, put back on that slope.
@@ -42,7 +42,7 @@ def make(i):
     lo, hi = z[inside].min(), z[inside].max(); levels = lambda q: [h for h in np.arange(math.ceil(lo / q) * q, hi, q) if h > 0]
     q = next(q for q in (5, 10, 20, 50) if len(levels(q)) <= 12)
     field = Polygon([to_m(p, c) for p in s['boundary']['ring']]) if s['boundary'] else Point(0, 0).buffer(80); disc = Point(0, 0).buffer(HALF, 64); g = contour_generator(ax, ax, z); L = []
-    for h in [] if i in FLAT else levels(q):
+    for h in [] if drawings.read(i).get('flat') else levels(q):
         for line in g.lines(h):
             if np.allclose(line[0], line[-1]) and LineString(line).length < SMALL: continue
             m = LineString(line).simplify(4).intersection(disc).difference(field)
@@ -53,7 +53,7 @@ def make(i):
 if __name__ == '__main__':
     look = sys.argv[1:2] == ['look']; ids = sys.argv[3 if look else 1:]
     from terrain import country
-    land = country(); ids = ids or [x[:-5] for x in sorted(os.listdir(SURVEYS)) if land[x[:-5]] not in SKIP]; os.makedirs(OUT, exist_ok=True)
+    land = country(); ids = ids or [x[:-5] for x in sorted(os.listdir(SURVEYS)) if land[x[:-5]] not in SKIP]; ids = [i for i in ids if land[i] not in SKIP]; os.makedirs(OUT, exist_ok=True)
     for i in ids:
         r, z, (lo, hi) = make(i); m = z.shape[0] // 2
         if look:

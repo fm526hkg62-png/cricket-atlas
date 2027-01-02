@@ -1,17 +1,18 @@
 """Heights from New Zealand's laser surveys (Toitu Te Whenua Land Information New Zealand, CC BY 4.0): cut out the square round a ground.
 usage: laser.py <id>          cache/laser-<id>-dem.npy, -dsm.npy (dsm holds trees and roofs) and a shaded picture, 150 m each way
-       laser.py <id> banks    the banks beside the field in steps, and how high the trees stand above the field, for drawings.py
+       laser.py <id> banks    the banks beside the field in steps, and how high the trees stand above the field, for grounds/<id>.py, which names the sides in `banks`
 Needs rasterio and pyproj. The sheet that holds the ground is found from the survey's own list."""
 import json, math, os, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, rasterio
+import drawings
 from rasterio.windows import from_bounds
 from pyproj import Transformer
 from shapely.geometry import Point, Polygon
 from aerial import CACHE, where
 from geo import load, to_ll, to_m
 B = 'https://nz-elevation.s3-ap-southeast-2.amazonaws.com/'
-SURVEY = {'pukekura-park-new-plymouth': ('taranaki/taranaki_2021/', 'Taranaki LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0')}
+SURVEY = {i: (v[2], v[1]) for i, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'laser_nz.json'))).items()}   # made by laser_nz.py
 HALF = 150
 T = Transformer.from_crs(4326, 2193, always_xy=True)
 def get(u): return json.load(urllib.request.urlopen(u, timeout=60))
@@ -43,7 +44,6 @@ def level(a, i):
     return float(np.median([at(a, i, *to_ll(e, n, pin)) for e in range(-90, 91, 3) for n in range(-90, 91, 3) if P.contains(Point(e, n))]))
 
 STEPS = {3: 4.5, 6: 8, 10: 12, 14: 15.5, 17: 18}   # ground at least so high above the field: drawn at the height in the middle of the step
-SIDES = {'pukekura-park-new-plymouth': [('east', 5, 117), ('south', 117, 215), ('west', 215, 345)]}
 
 def banks(i, a, b):
     from affine import Affine
@@ -52,7 +52,7 @@ def banks(i, a, b):
     pin = where(i); lv = level(a, i); print('field', round(lv, 2)); P = Polygon([to_m(q, pin) for q in load(i)['boundary']['ring']]); near = P.buffer(32).difference(P.buffer(.5))
     e0, n0 = T.transform(*pin); e1, n1 = T.transform(pin[0], pin[1] + .001); g = math.atan2(e1 - e0, n1 - n0)   # the grid's north is a little off true north
     turn = lambda x, y: (x * math.cos(g) - y * math.sin(g), x * math.sin(g) + y * math.cos(g)); h = a - lv
-    for side, t0, t1 in SIDES[i]:
+    for side, t0, t1 in drawings.read(i)['banks']:
         cone = Polygon([(0, 0)] + [(300 * math.sin(math.radians(t)), 300 * math.cos(math.radians(t))) for t in np.linspace(t0, t1, 30)])
         for lo, height in STEPS.items():
             for geo, v in shapes((h >= lo).astype('uint8'), mask=h >= lo, transform=Affine(1, 0, -HALF, 0, -1, HALF)):

@@ -6,7 +6,7 @@ from geo import SURVEYS, load, to_ll, to_m
 COL = {'trees': '#7CFC00', 'hedge': '#7CFC00', 'pavilion': '#ff8c00', 'stand': '#ffd400', 'building': '#ff69b4', 'sightscreen': '#ffffff', 'marquee': '#ff00ff',
        'railway': '#00e5ff', 'road': '#c0c0c0', 'water': '#3fa9ff', 'church': '#ff0000', 'bank': '#b8ff9a', 'floodlight': '#ffff99'}
 def overlay(i, out, zoom=None, half=None, size=1800):
-    s = load(i); z = zoom or (18 if i in ('eastern-oval-ballarat', 'back-creek-ground-bendigo') else 19); c = s['centre']
+    s = load(i); z = zoom or s['drawn_level']; c = s['centre']
     reach = [max(map(abs, to_m(q, c))) for q in (s['boundary'] or {'ring': []})['ring']]
     h = half or (max(reach) * 1.45 if reach else 130)
     v = View(c[0], c[1], z, h, up=1); v = View(c[0], c[1], z, h, up=size / v.im.size[0]); d = ImageDraw.Draw(v.im); f = ImageFont.load_default(20)

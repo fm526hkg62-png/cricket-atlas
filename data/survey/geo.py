@@ -3,7 +3,7 @@ import math, os, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SURVEYS = os.path.join(ROOT, 'site', 'data', 'surveys')
-CACHE = os.environ.get('ATLAS_CACHE', os.path.join(HERE, 'cache'))   # tiles, never committed
+CACHE = os.environ.get('ATLAS_CACHE', os.path.expanduser('~/atlas-cache'))   # tiles and other fetched things, never in the repository
 
 def tile(lat, lon, z):
     n = 2 ** z

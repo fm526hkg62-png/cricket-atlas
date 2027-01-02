@@ -1,7 +1,7 @@
 {
 "melbourne-cricket-ground-melbourne": {
-"height": 7.4,
-"source": "copernicus",
+"height": 7.7,
+"source": "ga",
 "before": 7.7
 },
 "the-oval-london": {
@@ -10,8 +10,8 @@
 "before": 4.3
 },
 "sydney-cricket-ground-sydney": {
-"height": 37.2,
-"source": "copernicus",
+"height": 37.8,
+"source": "ga",
 "before": 44.2
 },
 "old-trafford-cricket-ground-manchester": {
@@ -25,8 +25,8 @@
 "before": 39.8
 },
 "adelaide-oval-adelaide": {
-"height": 22.8,
-"source": "copernicus",
+"height": 25.3,
+"source": "ga",
 "before": 25.3
 },
 "st-georges-park-gqeberha": {
@@ -75,8 +75,8 @@
 "before": 5.4
 },
 "brisbane-exhibition-ground-brisbane": {
-"height": 8.3,
-"source": "copernicus",
+"height": 7.6,
+"source": "ga",
 "before": 11.2
 },
 "lancaster-park-christchurch": {
@@ -115,8 +115,8 @@
 "before": 35.6
 },
 "the-gabba-brisbane": {
-"height": 6.3,
-"source": "copernicus",
+"height": 5.4,
+"source": "ga",
 "before": 6.4
 },
 "bombay-gymkhana-ground-mumbai": {
@@ -222,8 +222,8 @@
 "before": 322.0
 },
 "waca-ground-perth": {
-"height": 1.8,
-"source": "copernicus",
+"height": 1.7,
+"source": "ga",
 "before": 16.2
 },
 "niaz-stadium-hyderabad": {
@@ -307,8 +307,8 @@
 "before": 426.1
 },
 "bellerive-oval-hobart": {
-"height": 10.4,
-"source": "copernicus",
+"height": 10.3,
+"source": "ga",
 "before": 15.9
 },
 "sector-16-stadium-chandigarh": {
@@ -442,13 +442,13 @@
 "before": 11.2
 },
 "marrara-stadium-darwin": {
-"height": 27.1,
-"source": "copernicus",
+"height": 27.0,
+"source": "ga",
 "before": 27.3
 },
 "cazalys-stadium-cairns": {
-"height": 3.1,
-"source": "copernicus",
+"height": 2.6,
+"source": "ga",
 "before": 9.1
 },
 "zohur-ahmed-chowdhury-stadium-chittagong": {
@@ -632,8 +632,8 @@
 "before": 26.9
 },
 "great-barrier-reef-arena-mackay": {
-"height": 4.3,
-"source": "copernicus",
+"height": 4.2,
+"source": "ga",
 "before": -0.4
 },
 "abbeydale-park-sheffield": {
@@ -662,13 +662,13 @@
 "before": 20.0
 },
 "albert-cricket-ground-melbourne": {
-"height": 7.6,
-"source": "copernicus",
+"height": 8.1,
+"source": "ga",
 "before": 13.1
 },
 "albert-ground-sydney": {
-"height": 34.3,
-"source": "copernicus",
+"height": 30.7,
+"source": "ga",
 "before": 38.2
 },
 "albert-park-cootamundra": {
@@ -683,8 +683,8 @@
 "looked": "the values on the open field; the rest are trees"
 },
 "albert-park-gympie": {
-"height": 55.9,
-"source": "copernicus",
+"height": 55.4,
+"source": "ga",
 "before": 52.3
 },
 "albion-ground-maitland": {
@@ -693,8 +693,8 @@
 "before": 13.2
 },
 "albury-sports-ground": {
-"height": 153.3,
-"source": "copernicus",
+"height": 153.0,
+"source": "ga",
 "before": 147.9
 },
 "alexandra-athletic-ground-crewe": {
@@ -713,8 +713,8 @@
 "before": 1480.2
 },
 "allan-border-field-brisbane": {
-"height": 5.6,
-"source": "copernicus",
+"height": 3.9,
+"source": "ga",
 "before": 11.9
 },
 "amar-singh-club-ground-srinagar": {
@@ -758,8 +758,8 @@
 "before": 97.9
 },
 "asylum-ground-yarra-bend": {
-"height": 29.8,
-"source": "copernicus",
+"height": 28.2,
+"source": "ga",
 "before": 34.1
 },
 "athletic-club-ground-kimberley": {
@@ -788,8 +788,8 @@
 "before": 227.8
 },
 "bairnsdale-city-oval": {
-"height": 13.4,
-"source": "copernicus",
+"height": 13.2,
+"source": "ga",
 "before": 14.7
 },
 "bandodkar-ground-panaji": {
@@ -803,8 +803,8 @@
 "before": 6.7
 },
 "bankstown-oval-sydney": {
-"height": 14.7,
-"source": "copernicus",
+"height": 14.6,
+"source": "ga",
 "before": 13.8
 },
 "barkatullah-khan-stadium-jodhpur": {
@@ -813,8 +813,8 @@
 "before": 241.8
 },
 "barlow-park-cairns": {
-"height": 3.8,
-"source": "copernicus",
+"height": 3.0,
+"source": "ga",
 "before": 0.2
 },
 "bashundhara-sports-city-dhaka": {
@@ -903,14 +903,13 @@
 "before": 17.9
 },
 "blacktown-international-sportspark-sydney": {
-"height": 35.0,
-"source": "copernicus",
-"before": 34.8,
-"looked": "the values round the edge of the field; those in its middle are noise"
+"height": 34.0,
+"source": "ga",
+"before": 34.8
 },
 "bodes-ground-wollongong": {
-"height": 3.6,
-"source": "copernicus",
+"height": 2.9,
+"source": "ga",
 "before": 4.9
 },
 "bohranwala-ground-faisalabad": {
@@ -954,18 +953,18 @@
 "before": 679.7
 },
 "brelsford-park-coffs-harbour": {
-"height": 5.0,
-"source": "copernicus",
+"height": 5.1,
+"source": "ga",
 "before": 7.6
 },
 "brighton-beach-oval": {
 "height": 7.3,
-"source": "copernicus",
+"source": "ga",
 "before": 7.3
 },
 "brighton-grammar-school-ground": {
-"height": 8.7,
-"source": "copernicus",
+"height": 8.3,
+"source": "ga",
 "before": 13.4
 },
 "broughton-cricket-club-ground-salford": {
@@ -999,8 +998,8 @@
 "before": 118.1
 },
 "cahill-oval-belmont": {
-"height": 4.2,
-"source": "copernicus",
+"height": 4.4,
+"source": "ga",
 "before": 7.1
 },
 "callie-de-wet-robertson": {
@@ -1015,13 +1014,13 @@
 "looked": "the values on the open field; the rest are stands"
 },
 "caringbah-oval-sydney": {
-"height": 41.2,
-"source": "copernicus",
+"height": 41.0,
+"source": "ga",
 "before": 37.2
 },
 "carrara-oval-gold-coast": {
-"height": 5.1,
-"source": "copernicus",
+"height": 4.0,
+"source": "ga",
 "before": 0.5
 },
 "castle-park-colchester": {
@@ -1150,8 +1149,8 @@
 "before": 3.5
 },
 "cleveland-showgrounds": {
-"height": 10.9,
-"source": "copernicus",
+"height": 10.4,
+"source": "ga",
 "before": 9.6
 },
 "close-ground-clifton-bristol": {
@@ -1205,8 +1204,8 @@
 "before": 796.7
 },
 "corio-oval-geelong": {
-"height": 10.0,
-"source": "copernicus",
+"height": 6.2,
+"source": "ga",
 "before": 11.0
 },
 "corrigin-oval": {
@@ -1340,8 +1339,8 @@
 "before": 22.0
 },
 "devonport-oval-devonport": {
-"height": 6.0,
-"source": "copernicus",
+"height": 5.7,
+"source": "ga",
 "before": 7.9
 },
 "dhruve-pandove-stadium-patiala": {
@@ -1366,7 +1365,7 @@
 },
 "drummoyne-oval-sydney": {
 "height": 3.9,
-"source": "copernicus",
+"source": "ga",
 "before": 2.0
 },
 "dy-patil-stadium-navi-mumbai": {
@@ -1376,7 +1375,7 @@
 },
 "eagle-farm-racecourse-brisbane": {
 "height": 12.6,
-"source": "copernicus",
+"source": "ga",
 "before": 14.7
 },
 "ealing-cricket-club-ground": {
@@ -1385,8 +1384,8 @@
 "before": 64.8
 },
 "east-melbourne-cricket-ground": {
-"height": 12.2,
-"source": "copernicus",
+"height": 6.8,
+"source": "ga",
 "before": 17.4
 },
 "east-rand-proprietary-mines-ground-boksburg": {
@@ -1430,8 +1429,8 @@
 "before": 8.6
 },
 "endeavour-park-townsville": {
-"height": 5.2,
-"source": "copernicus",
+"height": 5.1,
+"source": "ga",
 "before": 8.0
 },
 "everest-cricket-club-ground-georgetown": {
@@ -1490,8 +1489,8 @@
 "before": 40.9
 },
 "fremantle-oval": {
-"height": 4.9,
-"source": "copernicus",
+"height": 4.4,
+"source": "ga",
 "before": 12.2
 },
 "ftz-sports-complex-katunayake": {
@@ -1530,13 +1529,13 @@
 "before": 28.2
 },
 "gatton-main-oval-lawes": {
-"height": 103.0,
-"source": "copernicus",
+"height": 102.4,
+"source": "ga",
 "before": 99.0
 },
 "george-jackman-oval-southport": {
-"height": 4.9,
-"source": "copernicus",
+"height": 4.6,
+"source": "ga",
 "before": 5.5
 },
 "geraldton-recreation-ground": {
@@ -1550,8 +1549,8 @@
 "before": 10.5
 },
 "glenelg-oval-adelaide": {
-"height": 5.9,
-"source": "copernicus",
+"height": 6.2,
+"source": "ga",
 "before": 6.3
 },
 "gold-park-toowoomba": {
@@ -1565,8 +1564,8 @@
 "before": 23.8
 },
 "goulburn-sportsground": {
-"height": 658.3,
-"source": "copernicus",
+"height": 658.6,
+"source": "ga",
 "before": 655.4
 },
 "government-house-pretoria": {
@@ -1630,8 +1629,8 @@
 "before": 10.5
 },
 "henzell-park-caloundra": {
-"height": 5.3,
-"source": "copernicus",
+"height": 4.8,
+"source": "ga",
 "before": 5.7
 },
 "heritage-oval-toowoomba": {
@@ -1680,8 +1679,8 @@
 "before": 14.5
 },
 "ian-healy-oval-brisbane": {
-"height": 6.6,
-"source": "copernicus",
+"height": 5.9,
+"source": "ga",
 "before": 9.4
 },
 "icc-academy-ground-dubai": {
@@ -1735,8 +1734,8 @@
 "before": 118.0
 },
 "james-oval-perth": {
-"height": 5.3,
-"source": "copernicus",
+"height": 5.1,
+"source": "ga",
 "before": 5.0
 },
 "jan-smuts-ground-east-london": {
@@ -1771,8 +1770,8 @@
 "before": 153.0
 },
 "junction-oval-melbourne": {
-"height": 8.3,
-"source": "copernicus",
+"height": 8.1,
+"source": "ga",
 "before": 23.1
 },
 "jw-hobbs-ground-norbury": {
@@ -1796,8 +1795,8 @@
 "before": 5.9
 },
 "karen-rolton-oval-adelaide": {
-"height": 26.8,
-"source": "copernicus",
+"height": 27.0,
+"source": "ga",
 "before": 27.0
 },
 "keenan-stadium-jamshedpur": {
@@ -1806,8 +1805,8 @@
 "before": 149.4
 },
 "kensington-oval-adelaide": {
-"height": 86.9,
-"source": "copernicus",
+"height": 86.7,
+"source": "ga",
 "before": 86.8
 },
 "kitcheners-field-berkhamsted": {
@@ -1841,8 +1840,8 @@
 "before": 12.3
 },
 "latrobe-recreation-ground": {
-"height": 12.4,
-"source": "copernicus",
+"height": 11.7,
+"source": "ga",
 "before": 15.9
 },
 "lavington-sports-ground-albury": {
@@ -1871,8 +1870,8 @@
 "before": 89.7
 },
 "lilac-hill-park-perth": {
-"height": 2.9,
-"source": "copernicus",
+"height": 3.2,
+"source": "ga",
 "before": 3.1
 },
 "lincoln-green-canterbury": {
@@ -1912,8 +1911,8 @@
 "before": 16.2
 },
 "lower-domain-ground-hobart": {
-"height": 14.6,
-"source": "copernicus",
+"height": 12.5,
+"source": "ga",
 "before": 13.9
 },
 "lowveld-country-club-nelspruit": {
@@ -1968,12 +1967,12 @@
 },
 "malvern-cricket-ground": {
 "height": 63.9,
-"source": "copernicus",
+"source": "ga",
 "before": 68.7
 },
 "manly-oval": {
-"height": 5.9,
-"source": "copernicus",
+"height": 5.7,
+"source": "ga",
 "before": 5.7
 },
 "manor-fields-bletchley": {
@@ -2002,18 +2001,18 @@
 "before": 479.1
 },
 "mcdonald-park-mount-gambier": {
-"height": 39.2,
-"source": "copernicus",
+"height": 40.2,
+"source": "ga",
 "before": 40.4
 },
 "mckittrick-park-grafton": {
-"height": 3.9,
-"source": "copernicus",
+"height": 3.6,
+"source": "ga",
 "before": 5.5
 },
 "mcquades-paddock-windsor": {
-"height": 9.8,
-"source": "copernicus",
+"height": 9.2,
+"source": "ga",
 "before": 11.4
 },
 "melbourne-park-kingston": {
@@ -2042,10 +2041,9 @@
 "before": 55.7
 },
 "merrylands-oval-sydney": {
-"height": 12.8,
-"source": "copernicus",
-"before": 12.3,
-"looked": "the open tiles; half of the Copernicus values here are missing"
+"height": 9.4,
+"source": "ga",
+"before": 12.3
 },
 "merton-college-ground-oxford": {
 "height": 59.3,
@@ -2118,13 +2116,13 @@
 "before": 204.4
 },
 "nambour-showground": {
-"height": 12.3,
-"source": "copernicus",
+"height": 12.1,
+"source": "ga",
 "before": 13.9
 },
 "narrandera-park": {
-"height": 158.6,
-"source": "copernicus",
+"height": 158.4,
+"source": "ga",
 "before": 157.7
 },
 "narrogin-racecourse": {
@@ -2194,8 +2192,8 @@
 "before": 382.4
 },
 "no-1-sports-ground-newcastle": {
-"height": 2.2,
-"source": "copernicus",
+"height": 2.3,
+"source": "ga",
 "before": 8.0
 },
 "nondescripts-cricket-club-ground-colombo": {
@@ -2204,8 +2202,8 @@
 "before": 4.9
 },
 "north-ipswich-reserve": {
-"height": 19.9,
-"source": "copernicus",
+"height": 19.3,
+"source": "ga",
 "before": 23.3
 },
 "north-marine-road-ground-scarborough": {
@@ -2219,8 +2217,8 @@
 "before": 21.3
 },
 "north-sydney-oval-sydney": {
-"height": 84.5,
-"source": "copernicus",
+"height": 83.9,
+"source": "ga",
 "before": 89.8
 },
 "nsca-ground-jorhat": {
@@ -2229,13 +2227,13 @@
 "before": 95.7
 },
 "ntca-ground-launceston": {
-"height": 5.2,
-"source": "copernicus",
+"height": 4.5,
+"source": "ga",
 "before": 5.2
 },
 "oakes-oval-lismore": {
-"height": 9.1,
-"source": "copernicus",
+"height": 8.6,
+"source": "ga",
 "before": 12.6
 },
 "officers-club-ground-aldershot": {
@@ -2324,8 +2322,8 @@
 "before": 21.9
 },
 "parramatta-park-cairns": {
-"height": 2.6,
-"source": "copernicus",
+"height": 2.1,
+"source": "ga",
 "before": 3.2
 },
 "pelsham-peasmarsh": {
@@ -2344,8 +2342,8 @@
 "before": 6.0
 },
 "peter-burge-oval-brisbane": {
-"height": 4.0,
-"source": "copernicus",
+"height": 3.5,
+"source": "ga",
 "before": 2.0
 },
 "phillip-oval-canberra": {
@@ -2404,8 +2402,8 @@
 "before": 28.4
 },
 "pratten-park-ashfield": {
-"height": 25.4,
-"source": "copernicus",
+"height": 25.3,
+"source": "ga",
 "before": 25.6
 },
 "prince-of-wales-stadium-cheltenham": {
@@ -2454,8 +2452,8 @@
 "before": 198.3
 },
 "punt-road-oval": {
-"height": 6.8,
-"source": "copernicus",
+"height": 7.1,
+"source": "ga",
 "before": 11.0
 },
 "pvg-raju-complex-vizianagaram": {
@@ -2549,8 +2547,8 @@
 "before": 3.3
 },
 "recreation-reserve-bunbury": {
-"height": 5.4,
-"source": "copernicus",
+"height": 5.9,
+"source": "ga",
 "before": 9.0
 },
 "rectory-field-blackheath": {
@@ -2559,8 +2557,8 @@
 "before": 45.8
 },
 "reid-oval-warrnambool": {
-"height": 36.7,
-"source": "copernicus",
+"height": 37.1,
+"source": "ga",
 "before": 37.4
 },
 "reliance-stadium-vadodara": {
@@ -2574,8 +2572,8 @@
 "before": 19.9
 },
 "richardson-park-perth": {
-"height": 5.0,
-"source": "copernicus",
+"height": 4.2,
+"source": "ga",
 "before": 7.4
 },
 "richmond-drive-skegness": {
@@ -2584,18 +2582,18 @@
 "before": 2.7
 },
 "rm-hooper-oval-hastings": {
-"height": 83.2,
-"source": "copernicus",
+"height": 83.4,
+"source": "ga",
 "before": 89.4
 },
 "robertson-oval-wagga-wagga": {
-"height": 179.9,
-"source": "copernicus",
+"height": 179.3,
+"source": "ga",
 "before": 180.8
 },
 "rockhampton-cricket-ground": {
-"height": 7.4,
-"source": "copernicus",
+"height": 6.5,
+"source": "ga",
 "before": 20.0
 },
 "roop-singh-stadium-gwalior": {
@@ -2629,8 +2627,8 @@
 "before": 205.8
 },
 "rushton-park-mandurah": {
-"height": 9.0,
-"source": "copernicus",
+"height": 8.6,
+"source": "ga",
 "before": 7.0
 },
 "rutland-recreation-ground-ilkeston": {
@@ -2649,8 +2647,8 @@
 "before": 148.1
 },
 "sale-oval-sale": {
-"height": 8.8,
-"source": "copernicus",
+"height": 8.6,
+"source": "ga",
 "before": 9.0
 },
 "salem-oval-montserrat": {
@@ -2659,13 +2657,13 @@
 "before": 109.2
 },
 "salk-oval-palm-beach": {
-"height": 2.3,
-"source": "copernicus",
+"height": 1.8,
+"source": "ga",
 "before": 10.8
 },
 "salter-oval-bundaberg": {
-"height": 14.8,
-"source": "copernicus",
+"height": 14.3,
+"source": "ga",
 "before": 14.1
 },
 "sandringham-ground-queenstown": {
@@ -2704,13 +2702,13 @@
 "before": 12.4
 },
 "selwyn-park-beaudesert": {
-"height": 49.7,
-"source": "copernicus",
+"height": 49.5,
+"source": "ga",
 "before": 48.3
 },
 "settlers-hill-baldivis": {
-"height": 18.6,
-"source": "copernicus",
+"height": 18.3,
+"source": "ga",
 "before": 17.8
 },
 "settlers-park-ladysmith": {
@@ -2744,13 +2742,13 @@
 "before": 684.6
 },
 "showground-nowra": {
-"height": 42.3,
-"source": "copernicus",
+"height": 42.4,
+"source": "ga",
 "before": 40.0
 },
 "showground-oval-maryborough": {
-"height": 17.8,
-"source": "copernicus",
+"height": 15.9,
+"source": "ga",
 "before": 18.6
 },
 "showgrounds-toowoomba": {
@@ -2760,9 +2758,8 @@
 },
 "simonds-stadium-geelong": {
 "height": 18.0,
-"source": "copernicus",
-"before": 27.0,
-"looked": "the values on the field without one false peak in its middle"
+"source": "ga",
+"before": 27.0
 },
 "skinner-park-san-fernando": {
 "height": 8.4,
@@ -2770,8 +2767,8 @@
 "before": 5.6
 },
 "slade-park-warwick": {
-"height": 461.5,
-"source": "copernicus",
+"height": 461.1,
+"source": "ga",
 "before": 460.0
 },
 "smallbone-park-rotorua": {
@@ -2796,7 +2793,7 @@
 },
 "sports-reserve-townsville": {
 "height": 12.7,
-"source": "copernicus",
+"source": "ga",
 "before": 16.6
 },
 "st-anns-bay-sports-club": {
@@ -2840,8 +2837,8 @@
 "before": 37.8
 },
 "st-peters-college-adelaide": {
-"height": 37.2,
-"source": "copernicus",
+"height": 37.8,
+"source": "ga",
 "before": 37.9
 },
 "stamford-bridge-london": {
@@ -2897,8 +2894,8 @@
 "looked": "the level just outside the field, on which the survey differs by 18 m"
 },
 "tafe-ground-innisfail": {
-"height": 4.4,
-"source": "copernicus",
+"height": 3.9,
+"source": "ga",
 "before": 4.8
 },
 "takashinga-cricket-club-harare": {
@@ -2907,8 +2904,8 @@
 "before": 1438.0
 },
 "tca-ground-hobart": {
-"height": 67.5,
-"source": "copernicus",
+"height": 67.8,
+"source": "ga",
 "before": 66.1
 },
 "temuka-oval-temuka": {
@@ -2952,8 +2949,8 @@
 "before": 172.8
 },
 "tony-ireland-stadium-townsville": {
-"height": 17.2,
-"source": "copernicus",
+"height": 16.7,
+"source": "ga",
 "before": 19.0
 },
 "town-ararat": {
@@ -2977,8 +2974,8 @@
 "before": 248.4
 },
 "town-camden": {
-"height": 63.6,
-"source": "copernicus",
+"height": 63.4,
+"source": "ga",
 "before": 61.4
 },
 "town-candelo": {
@@ -3028,7 +3025,7 @@
 },
 "town-harvey": {
 "height": 35.1,
-"source": "copernicus",
+"source": "ga",
 "before": 40.6
 },
 "town-moora": {
@@ -3042,28 +3039,28 @@
 "before": 210.1
 },
 "town-penrith": {
-"height": 27.1,
-"source": "copernicus",
+"height": 27.5,
+"source": "ga",
 "before": 24.9
 },
 "town-portland": {
-"height": 5.4,
-"source": "copernicus",
+"height": 5.8,
+"source": "ga",
 "before": 6.2
 },
 "town-richmond-new-south-wales": {
-"height": 19.7,
-"source": "copernicus",
+"height": 19.5,
+"source": "ga",
 "before": 19.8
 },
 "town-stanmore": {
-"height": 29.7,
-"source": "copernicus",
+"height": 27.8,
+"source": "ga",
 "before": 29.8
 },
 "town-wellington-nsw": {
-"height": 303.2,
-"source": "copernicus",
+"height": 302.8,
+"source": "ga",
 "before": 307.9
 },
 "town-whyalla": {
@@ -3158,8 +3155,8 @@
 "before": 3.7
 },
 "university-oval-sydney": {
-"height": 21.0,
-"source": "copernicus",
+"height": 20.3,
+"source": "ga",
 "before": 31.1
 },
 "university-stadium-thiruvananthapuram": {
@@ -3183,13 +3180,13 @@
 "before": 15.2
 },
 "vansittart-park-mount-gambier": {
-"height": 39.7,
-"source": "copernicus",
+"height": 40.6,
+"source": "ga",
 "before": 40.8
 },
 "victoria-barracks-sydney": {
-"height": 57.1,
-"source": "copernicus",
+"height": 56.6,
+"source": "ga",
 "before": 63.0
 },
 "victoria-ground-cheltenham": {
@@ -3203,8 +3200,8 @@
 "before": 376.1
 },
 "victoria-park-echuca": {
-"height": 94.3,
-"source": "copernicus",
+"height": 94.1,
+"source": "ga",
 "before": 92.9
 },
 "victoria-park-whanganui": {
@@ -3289,7 +3286,7 @@
 },
 "west-oval-geelong": {
 "height": 32.0,
-"source": "copernicus",
+"source": "ga",
 "before": 31.9
 },
 "west-rand-consolidated-mines-krugersdorp": {
@@ -3313,8 +3310,8 @@
 "before": 196.2
 },
 "williamstown-cricket-ground": {
-"height": 5.4,
-"source": "copernicus",
+"height": 6.0,
+"source": "ga",
 "before": 12.8
 },
 "willowmoore-park-benoni": {
@@ -3408,10 +3405,9 @@
 "before": 1.9
 },
 "docklands-stadium-melbourne": {
-"height": 5.8,
-"source": "copernicus",
-"before": 21.4,
-"looked": "the level just outside the stadium; the surveys read its roof and stands"
+"height": 7.4,
+"source": "ga",
+"before": 21.4
 },
 "greenfield-stadium-thiruvananthapuram": {
 "height": 36.6,
@@ -3450,10 +3446,9 @@
 "before": 1593.8
 },
 "stadium-australia-sydney": {
-"height": 15.8,
-"source": "copernicus",
-"before": 30.4,
-"looked": "the level just outside the stadium; the surveys give false values inside it"
+"height": 8.9,
+"source": "ga",
+"before": 30.4
 },
 "wellington-regional-stadium-wellington": {
 "height": 2.9,
@@ -3461,18 +3456,18 @@
 "before": 6.9
 },
 "racecourse-grafton": {
-"height": 6.0,
-"source": "copernicus",
+"height": 5.6,
+"source": "ga",
 "before": 8.7
 },
 "racecourse-wollongong": {
-"height": 23.4,
-"source": "copernicus",
+"height": 18.6,
+"source": "ga",
 "before": 26.7
 },
 "racecourse-maryborough": {
-"height": 13.0,
-"source": "copernicus",
+"height": 10.7,
+"source": "ga",
 "before": 12.3
 },
 "marton-park-marton": {

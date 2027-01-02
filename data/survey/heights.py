@@ -2,6 +2,7 @@
 The source goes by country, after a test on 37 New Zealand grounds with laser heights: Copernicus is 0.3 m out as a rule and 1.8 m at most, the open tiles 4.9 m as a rule and 17.3 m at most.
   England      the open terrain tiles, which hold the Environment Agency's laser heights there
   New Zealand  laser heights (laser_nz.json, made by laser_nz.py), but Marton, where no laser survey was found: Copernicus
+  Australia    Geoscience Australia's 5 m laser model where it covers the ground (laser_au.json, made by laser_au.py)
   elsewhere    Copernicus DEM GLO-30 (30 m, measured from space 2010 to 2015; stands and trees count as ground, so a stadium is looked at)
 LOOKED holds what was decided by eye. usage: heights.py   writes heights.json, which air.py and terrain.py read, and prints what to look at. Needs rasterio."""
 import csv, json, math, os
@@ -17,15 +18,10 @@ LOOKED = {
     'new-wanderers-stadium-johannesburg': (1617.2, 'the values within 40 m; the rest are stands'),
     'loftus-versfeld-pretoria': (1349.6, 'the values within 40 m; the rest are stands'),
     'albert-park-durban': (7.0, 'the values on the open field; the rest are trees'),
-    'blacktown-international-sportspark-sydney': (35.0, 'the values round the edge of the field; those in its middle are noise'),
     'cardiff-arms-park-cardiff': (6.0, 'the values on the open field; the rest are stands'),
     'national-bank-sports-complex-karachi': (2.9, 'the values within 40 m; the rest are houses'),
-    'simonds-stadium-geelong': (18.0, 'the values on the field without one false peak in its middle'),
     'jawaharlal-nehru-stadium-kochi': (4.0, 'the level just outside the stadium; the east half of the field reads falsely low'),
     'moses-mabhida-stadium-durban': (4.0, 'the values on the field without those below the sea'),
-    'merrylands-oval-sydney': (12.8, 'the open tiles; half of the Copernicus values here are missing'),
-    'docklands-stadium-melbourne': (5.8, 'the level just outside the stadium; the surveys read its roof and stands'),
-    'stadium-australia-sydney': (15.8, 'the level just outside the stadium; the surveys give false values inside it'),
     'sylhet-academy-ground-sylhet': (29.4, 'the level just outside the field, on which the survey differs by 18 m'),
     'town-yallourn': (None, 'The town and its oval were dug away for an open coal mine, so the height of the ground is not known.'),
     'sturge-park-plymouth-montserrat': (None, 'The volcano buried the ground in 1997, so its height in the days of play is not known.')}
@@ -66,7 +62,7 @@ if __name__ == '__main__':
     os.makedirs(COP, exist_ok=True); G = list(csv.DictReader(open(os.path.join(ROOT, 'site/data/grounds.csv'), encoding='utf-8')))
     with ProcessPoolExecutor(20) as ex: list(ex.map(fetch, G, chunksize=4))
     with ThreadPoolExecutor(12) as ex: tiles = dict(zip([g['id'] for g in G], ex.map(lambda g: (values(*place(g), P60), float(height(*place(g)))), G)))
-    laser = json.load(open(os.path.join(HERE, 'laser_nz.json'))); H = {}; look = 0
+    laser = json.load(open(os.path.join(HERE, 'laser_nz.json'))) | {i: [h, 'ga'] for i, (share, h) in json.load(open(os.path.join(HERE, 'laser_au.json'))).items() if h is not None}; H = {}; look = 0
     for g in G:
         i, land = g['id'], g['country']; t, pin = tiles[i]; c = cop(i); q = np.percentile(c, [0, 25, 50, 75, 100]); near = float(np.median(cop(i, 40)))
         if i in laser: v, src = laser[i][0], laser[i][1]

@@ -1,7 +1,8 @@
-"""Turn drawings.py into site/data/surveys/<id>.json. Height, slope, measures, wind and air already in a file are kept."""
+"""Turn grounds/<id>.py into site/data/surveys/<id>.json. Height, slope and measures already in a file are kept; build.py puts in wind and air.
+usage: draw.py [ids]"""
 import json, math, os, sys
 import numpy as np
-from drawings import G, LEVEL
+from drawings import drawn, read
 from aerial import where
 from geo import HERE, SURVEYS, bearing, to_ll, to_m
 from shapely.geometry import LineString, Polygon
@@ -47,7 +48,7 @@ def enclosed(s):
     return n > 180
 
 def build(i):
-    g = G[i]; pin = where(i); half = g['half']; path = os.path.join(SURVEYS, i + '.json')
+    g = read(i); pin = where(i); half = g['half']; path = os.path.join(SURVEYS, i + '.json')
     old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
     s = {'id': i, 'centre': [round(v, 6) for v in pin], 'field': g['field'], 'field_note': g.get('field_note', ''), 'pitch': None, 'boundary': None}
     if 'ring' in g:
@@ -65,11 +66,11 @@ def build(i):
         p = points(x['shape'], half, pin)
         if len(p) > 2 and not x['line'] and s['boundary']: p = outside(p, s['boundary']['ring'], pin)
         geo = {'type': 'Point', 'coordinates': p[0]} if len(p) == 1 else {'type': 'LineString', 'coordinates': p} if x['line'] else {'type': 'Polygon', 'coordinates': [p + [p[0]]]}
-        s['features'].append({'id': f'f{k}', 'kind': x['kind'], 'shape': geo, 'height': x['height'], 'height_basis': x['hb'] if x['height'] else '', 'basis': 'aerial', 'name': x['name'], 'name_source': x['src']})
-    s['drawn_level'] = LEVEL.get(i, 19); s['sea'] = SEA[i]; s['enclosed'] = enclosed(s)
+        s['features'].append({'id': f'f{k}', 'kind': x['kind'], 'shape': geo, 'height': x['height'], 'height_basis': x['hb'] if x['height'] else '', 'basis': 'aerial', 'name': x['name'], 'name_source': x['src'], **({'height_source': x['hs']} if x['hs'] else {})})
+    s['drawn_level'] = g.get('level', 19); s['sea'] = SEA[i]; s['enclosed'] = enclosed(s)
     for k in ('height', 'slope', 'slope_note', 'wind', 'air'): s[k] = old.get(k)
     json.dump(s, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 if __name__ == '__main__':
-    for i in sys.argv[1:] or G: build(i)
-    print(len(sys.argv[1:] or G), 'drawn')
+    for i in sys.argv[1:] or drawn(): build(i)
+    print(len(sys.argv[1:] or drawn()), 'drawn')

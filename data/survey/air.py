@@ -1,5 +1,5 @@
-"""site/data/air.csv: height and time zone of every ground, and the usual temperatures of those whose weather has been fetched.
-The wind of the surveyed grounds goes into their survey files, and the wind of match days into site/data/days/.
+"""The weather lane's own: data/weather/<id>.json (usual wind and air, climate) for every ground whose records have been fetched, and site/data/days/<id>.csv (match days).
+build.py then puts them into air.csv and into the surveys.
 Raw answers: ATLAS_WEATHER, one file a request, named <ground>_<from>_<to>.json. usage: air.py [years, default 2020-2024]
 
 Open-Meteo gives a whole answer at one fixed offset from Greenwich, so a summer hour in England is an hour out as it comes.
@@ -8,8 +8,8 @@ Every hour is put here to the clock at the ground, by the summer-time rules of 2
 import collections, csv, datetime as dt, glob, json, math, os, sys
 from zoneinfo import ZoneInfo
 import numpy as np
-from timezonefinder import TimezoneFinder
-from geo import HERE, ROOT, SURVEYS, load
+from geo import HERE, ROOT
+from build import WEATHER, build, dump
 RAW = os.environ.get('ATLAS_WEATHER', '/home/user/w/wx'); DATA = os.path.join(ROOT, 'site/data'); HOURS = range(9, 20); GRID = 9
 rd = lambda f: list(csv.DictReader(open(os.path.join(DATA, f), newline='', encoding='utf-8')))
 
@@ -80,33 +80,29 @@ def games():
     return g + [(f"{t['tour_id']}-T{t['no']}", t['ground_id'], t['start_date'], t['end_date'] or t['start_date']) for t in rd('tests.csv')]
 
 if __name__ == '__main__':
-    years = sys.argv[1] if len(sys.argv) > 1 else '2020-2024'; a, b = years.split('-'); T = TimezoneFinder(); rows = []; HIGH = json.load(open(os.path.join(HERE, 'heights.json'))); W = {}; zones = {}
-    for g in rd('grounds.csv'):
-        lon, lat = float(g['lon']), float(g['lat']); z = zones[g['id']] = T.timezone_at(lng=lon, lat=lat); n = HIGH[g['id']].get('note', '')
-        f = os.path.join(RAW, f"{g['id']}_{a}-01-01_{b}-12-31.json"); y = ''
-        if os.path.exists(f): raw = json.load(open(f)); H = hours(raw, z); W[g['id']] = usual_wind(H), usual_air(H); y = years; c = climate(raw, z)
-        else: c = [''] * 36
-        rows.append([g['id'], '' if n else round(HIGH[g['id']]['height']), z, y] + c + [n])
-    w = csv.writer(open(os.path.join(DATA, 'air.csv'), 'w', newline='', encoding='utf-8'), lineterminator='\n')
-    w.writerow(['ground_id', 'height', 'tz', 'years'] + [f'{k}_{m}' for k in ('tmax', 'tmin', 'dew') for m in range(1, 13)] + ['height_note']); w.writerows(rows)
-    os.makedirs(os.path.join(DATA, 'days'), exist_ok=True); G = games(); n = miss = 0
-    for x in sorted(os.listdir(SURVEYS)):
-        i = x[:-5]; s = load(i); s['wind'], s['air'] = ({'years': years, 'grid_km': GRID, 'months': k} for k in W[i]) if i in W else (None, None)
-        json.dump(s, open(os.path.join(SURVEYS, x), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    years = sys.argv[1] if len(sys.argv) > 1 else '2020-2024'; a, b = years.split('-'); Z = json.load(open(os.path.join(HERE, 'zones.json'))); n = miss = k = 0
+    os.makedirs(WEATHER, exist_ok=True); os.makedirs(os.path.join(DATA, 'days'), exist_ok=True); by = collections.defaultdict(list)
+    for x in sorted(games()): by[x[1]].append(x)
+    for i, z in Z.items():
+        f = os.path.join(RAW, f'{i}_{a}-01-01_{b}-12-31.json')
+        if os.path.exists(f):
+            raw = json.load(open(f)); H = hours(raw, z); c = climate(raw, z); k += 1
+            dump(os.path.join(WEATHER, i + '.json'), {'years': years, 'wind': {'years': years, 'grid_km': GRID, 'months': usual_wind(H)}, 'air': {'years': years, 'grid_km': GRID, 'months': usual_air(H)},
+                 'climate': {q: {str(m + 1): c[12 * p + m] for m in range(12)} for p, q in enumerate(('tmax', 'tmin', 'dew'))}})
         H = {}
         for f in glob.glob(os.path.join(RAW, i + '_*.json')):
-            if not f.endswith('-12-31.json') or '-01-01_' not in f: H.update(hours(json.load(open(f)), zones[i]))
+            if not f.endswith('-12-31.json') or '-01-01_' not in f: H.update(hours(json.load(open(f)), z))
+        if not H: continue
         out = []
-        for m, g, p, q in sorted(G):
-            if g != i: continue
+        for m, _, p, q in by[i]:
             d = dt.date.fromisoformat(p)
             while d <= dt.date.fromisoformat(q):
                 if d.year >= 1940:
                     v = [H.get((d, h)) for h in HOURS]
-                    if all(k and None not in k for k in v): out.append([m, d] + [r for k in v for r in (round(k[1]) % 360, k[0])] + [r for k in v for r in (round(k[2], 1), round(k[4]), round(k[5]))]); n += 1
+                    if all(x and None not in x for x in v): out.append([m, d] + [r for x in v for r in (round(x[1]) % 360, x[0])] + [r for x in v for r in (round(x[2], 1), round(x[4]), round(x[5]))]); n += 1
                     else: miss += 1
                 d += dt.timedelta(1)
         if out:
             w = csv.writer(open(os.path.join(DATA, 'days', i + '.csv'), 'w', newline='', encoding='utf-8'), lineterminator='\n')
             w.writerow(['match_id', 'date'] + [f'{k}{h:02d}' for h in HOURS for k in 'ds'] + [f'{k}{h:02d}' for h in HOURS for k in 'thc']); w.writerows(out)
-    print(len(rows), 'grounds;', len(W), 'with climate;', n, 'match days written,', miss, 'still to fetch')
+    print(k, 'grounds with usual weather;', n, 'match days written;', miss, 'days of games begun but not complete'); build()

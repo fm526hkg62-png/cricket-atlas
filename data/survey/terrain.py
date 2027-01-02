@@ -1,18 +1,19 @@
 """Heights and slopes from the open terrain tiles (Mapzen terrain tiles on AWS, zoom 15).
-usage: terrain.py            heights and slopes into every survey file
-       terrain.py table      the test figures for every survey, printed
+usage: terrain.py [ids]      heights and slopes into the survey files
+       terrain.py table [ids]   the test figures, printed only
        terrain.py shade <id> <out.png>   the heights round a ground as a shaded picture, to see how fine the data is"""
 import csv, math, os, subprocess, sys, json
 import numpy as np
 from PIL import Image
 from shapely.geometry import Point, Polygon
+import drawings
 from geo import CACHE, HERE, ROOT, SURVEYS, load, tile, to_ll, to_m, bearing
 Z = 15; D = os.path.join(CACHE, 'terrain'); os.makedirs(D, exist_ok=True); MEM = {}
-# Slope is written as measured only in these countries, where the source is a fine survey
-MEASURED = {'England': .1}   # and a New Zealand ground with laser heights (laser.py), looked at in its shaded picture: the terraces at Pukekura Park stand out one by one
-# ... and only where the shaded picture (terrain.py shade) shows things finer than 30 m that the aerial picture shows too:
-# the path and the castle mound at Arundel, the canal at Lord's, the streets at Scarborough, the roads at Canterbury.
-FINE = {'arundel-castle-arundel', 'lords-london', 'north-marine-road-ground-scarborough', 'st-lawrence-ground-canterbury', 'bramall-lane-sheffield'}
+# A slope is written only from laser heights: England's in the open tiles, New Zealand's (laser.py), Australia's where its laser model covers the ground (laser_au.py),
+# and only where the shaded picture (terrain.py shade) was looked at and shows what the aerial shows too, such as the castle mound at Arundel or the streets at
+# Scarborough. The surveyor then writes fine=True in the ground's file.
+LAND = {r['id']: r['country'] for r in csv.DictReader(open(os.path.join(ROOT, 'site/data/grounds.csv'), encoding='utf-8'))}
+HIGH = json.load(open(os.path.join(HERE, 'heights.json')))
 
 def get(x, y):
     if (x, y) not in MEM:
@@ -37,10 +38,11 @@ def reach(ring, c, b):
     return max(o)
 
 def ground(i):
-    """the heights to use at a ground: New Zealand's laser survey where laser.py knows it, else the open tiles"""
-    import laser
-    if i not in laser.SURVEY: return height
-    a = laser.cut(i, laser.HALF); return lambda lon, lat: laser.at(a, i, lon, lat)
+    """(the heights to use at a ground, the laser survey they come from or None)"""
+    import laser, laser_au
+    if i in laser.SURVEY: a = laser.cut(i, laser.HALF); return (lambda lon, lat: laser.at(a, i, lon, lat)), laser.SURVEY[i][1]
+    if LAND[i] == 'Australia' and laser_au.covered(i): v = laser_au.cut(i); return (lambda lon, lat: laser_au.at(v, i, lon, lat)), laser_au.SOURCE
+    return height, 'terrain' if LAND[i] == 'England' else None
 
 def fit(s, height=height):
     c = s['centre']; ring = s['boundary'] and s['boundary']['ring']
@@ -56,31 +58,31 @@ def detail(c):
     g = np.array([[height(*to_ll(e * 5, m * 5, c)) for e in range(-60, 61)] for m in range(60, -61, -1)]); d = g - gaussian_filter(g, 3)
     return round(float(np.percentile(abs(d), 90)), 2)
 
-def country():
-    return {r['id']: r['country'] for r in csv.DictReader(open(os.path.join(ROOT, 'site/data/grounds.csv'), encoding='utf-8'))}
+def country(): return LAND
 
-def survey(i, land):
-    from laser import SURVEY as LASER
-    s = load(i); c = s['centre']; high = ground(i); laser = high is not height; k, rough = fit(s, high); fall = math.hypot(k[0], k[1]); to = bearing(-k[0], -k[1])
-    s['height'] = json.load(open(os.path.join(HERE, 'heights.json')))[i]['height']; s['slope'] = None
+def survey(i):
+    s = load(i); c = s['centre']; g = drawings.read(i); high, source = ground(i); k, rough = fit(s, high); fall = math.hypot(k[0], k[1]); to = bearing(-k[0], -k[1])
+    s['height'] = g['height'][0] if 'height' in g else HIGH[i]['height']; s['slope'] = None
     if s['field'] == 'lost': s['slope_note'] = 'The field is built over, so its slope can no longer be measured.'
-    elif land == 'New Zealand' and not laser: s['slope_note'] = 'The open height survey here is drawn from map contours and cannot show a slope within the field.'
-    elif not laser and (land not in MEASURED or i not in FINE) or rough > .25: s['slope_note'] = 'The terrain survey here is too coarse to show a slope within the field.'
+    elif LAND[i] == 'New Zealand' and not source: s['slope_note'] = 'The open height survey here is drawn from map contours and cannot show a slope within the field.'
+    elif not source or not g.get('fine') or rough > .25: s['slope_note'] = 'The terrain survey here is too coarse to show a slope within the field.'
     else:
-        q = MEASURED.get(land, .1); rnd = lambda v: round(round(abs(v) / q) * q, 1); ring = s['boundary']['ring']
+        rnd = lambda v: round(abs(v), 1); ring = s['boundary']['ring']
         o = {'fall_per_100m': round(fall * 100, 2), 'towards': round(to, 0), 'drop_across_field': rnd(fall * (reach(ring, c, to) + reach(ring, c, (to + 180) % 360))), 'drop_end_to_end': None, 'drop_side_to_side': None}
         if s['pitch']:
             pc = s['pitch']['centre']; b = s['pitch']['bearing']
             for name, x in (('drop_end_to_end', b), ('drop_side_to_side', b + 90)):
-                g = k[0] * math.sin(math.radians(x)) + k[1] * math.cos(math.radians(x)); o[name] = rnd(g * (reach(ring, pc, x) + reach(ring, pc, (x + 180) % 360)))
-        s['slope'] = {**o, 'basis': 'measured', 'source': LASER[i][1] if laser else 'terrain', 'roughness': round(rough, 2)}; s['slope_note'] = ''
-    return s, (i, land, detail(c), round(fall * 100, 2), round(to), round(rough, 2), s['height'])
+                q = k[0] * math.sin(math.radians(x)) + k[1] * math.cos(math.radians(x)); o[name] = rnd(q * (reach(ring, pc, x) + reach(ring, pc, (x + 180) % 360)))
+        s['slope'] = {**o, 'basis': 'measured', 'source': source, 'roughness': round(rough, 2)}; s['slope_note'] = ''
+    return s, (i, LAND[i], f'falls {fall * 100:.2f} m in 100 towards {to:.0f}, roughness {rough:.2f}', 'laser heights' if source else 'no laser heights',
+               'LOOK: a steep field or a wrong pin' if source and fall > .03 else '', '' if not source or g.get('fine') or s['field'] == 'lost' else 'look at the shaded picture, then write fine=True or leave it')
 
 if __name__ == '__main__':
-    L = country(); ids = [x[:-5] for x in sorted(os.listdir(SURVEYS))]
-    if sys.argv[1:2] == ['shade']:
-        i = sys.argv[2]; c = load(i)['centre']; n = 200; g = np.array([[height(*to_ll(e * 2, m * 2, c)) for e in range(-n, n)] for m in range(n, -n, -1)])
-        gy, gx = np.gradient(g, 2); sh = 1 / np.sqrt(1 + (3 * gx) ** 2 + (3 * gy) ** 2) * (1 + 3 * gx * .5 + 3 * -gy * .5); Image.fromarray((sh.clip(0, 2) * 127).astype('uint8')).resize((800, 800)).save(sys.argv[3]); sys.exit()
-    for i in ids:
-        s, row = survey(i, L[i]); print(*row, s['slope'] or s['slope_note'], sep='  ')
+    ids = [a for a in sys.argv[1:] if a not in ('table', 'shade')]
+    if 'shade' in sys.argv:
+        i, out = ids; c = load(i)['centre'] if os.path.exists(os.path.join(SURVEYS, i + '.json')) else [float(v) for v in next((r['lon'], r['lat']) for r in csv.DictReader(open(os.path.join(ROOT, 'site/data/grounds.csv'), encoding='utf-8')) if r['id'] == i)]
+        high, source = ground(i); n = 70 if source and source != 'terrain' else 200; g = np.array([[high(*to_ll(e * 2, m * 2, c)) for e in range(-n, n)] for m in range(n, -n, -1)])
+        gy, gx = np.gradient(g, 2); sh = 1 / np.sqrt(1 + (3 * gx) ** 2 + (3 * gy) ** 2) * (1 + 3 * gx * .5 + 3 * -gy * .5); Image.fromarray((np.nan_to_num(sh).clip(0, 2) * 127).astype('uint8')).resize((800, 800)).save(out); print(out, f'{4 * n} m across,', source or 'NO laser heights here'); sys.exit()
+    for i in ids or [x[:-5] for x in sorted(os.listdir(SURVEYS))]:
+        s, row = survey(i); print(*row, s['slope'] or s['slope_note'], sep=' | ')
         if 'table' not in sys.argv: json.dump(s, open(os.path.join(SURVEYS, i + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

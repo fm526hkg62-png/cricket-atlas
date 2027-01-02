@@ -1,5 +1,5 @@
-"""Work out the measures of every survey from its ring and pitch. Run after draw.py, and before every push."""
-import json, os
+"""Work out the measures of every survey from its ring and pitch. usage: measure.py [ids]"""
+import json, os, sys
 from shapely.geometry import Polygon
 from geo import SURVEYS, load, to_m
 from terrain import reach
@@ -17,6 +17,6 @@ def measures(s):
     return o
 
 if __name__ == '__main__':
-    for x in sorted(os.listdir(SURVEYS)):
-        s = load(x[:-5]); s['measures'] = measures(s); print(x[:-5], s['measures'])
+    for x in [i + '.json' for i in sys.argv[1:]] or sorted(os.listdir(SURVEYS)):
+        s = load(x[:-5]); s['measures'] = json.loads(json.dumps(measures(s))); print(x[:-5], s['measures'])
         json.dump(s, open(os.path.join(SURVEYS, x), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
