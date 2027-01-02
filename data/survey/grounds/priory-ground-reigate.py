@@ -3,7 +3,7 @@ GROUND = dict(half=130, field='present',
   note='The mown strips and worn run-ups of the square can be seen, with covers lying across its southern end. ' + MID, ends=[],
   features=[
     f('pavilion', m((-3,-64),(16,-60),(21,-82),(0,-86)), 9, 'Reigate Priory Cricket Club pavilion', OSM + "'Reigate Priory Cricket Club Pavilion'"),
-    f('building', m((60,-12),(78,-16),(76,-26),(62,-30)), 9, 'The old pavilion', OS10 + "'Pav'"),
+    f('building', m((73,-15),(80,-18),(77,-24),(73,-22)), 4),
     f('building', m((72,-28),(100,-46),(97,-52),(70,-35)), 5),
     f('other', m((-102,58),(-66,45),(-68,22),(-104,35))),
     f('trees', m((28,-34),(36,-34),(40,-52),(30,-54)), 9),

@@ -1,0 +1,22 @@
+GROUND = dict(half=130, field='present', ring_note='The line follows the edge of the grass in front of the seats.',
+  fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
+  square=m((-43,0),(26,24),(34,3),(-28,-23)), bearing=158.5, within=4,
+  note="The edges of the square can be seen in the grass, though single strips hardly show; the line follows them and the mower's stripes beside them. " + MID,
+  ends=[('Marcus Trescothick Pavilion End', 158.5), ('River End', 338.5)], ends_source=W + 'County_Ground,_Taunton',
+  ends_note='The source puts the River End at the north, where the River Tone passes, and the other end at the south.',
+  ring=m((-20,68),(0,66),(18,62),(34,53),(48,40),(58,24),(64,6),(65,-12),(60,-30),(51,-43),(34,-52),(12,-61),(0,-67),(-22,-66),(-38,-59),(-50,-47),(-59,-31),(-67,-12),(-71,5),(-69,20),(-61,36),(-49,50),(-35,60)),
+  features=[
+    f('pavilion', m((2,-70),(10,-82),(38,-74),(62,-60),(55,-44),(33,-55),(12,-64)), 18, 'Somerset Pavilion', OSM + "'Somerset Pavilion'"),
+    f('pavilion', m((-14,74),(-12,98),(25,98),(27,68)), 9, 'Colin Atkinson Pavilion', OSM + "'Colin Atkinson Pavilion'"),
+    f('pavilion', m((63,22),(74,20),(84,15),(82,-20),(66,-24),(66,0)), 9, 'Ondaatje Pavilion', OSM + "'Ondaatje Pavilion'"),
+    f('stand', m((-54,54),(-18,80),(-14,87),(-20,88),(-56,62)), 9, 'Sir Ian Botham Stand', W + 'County_Ground,_Taunton'),
+    f('stand', m((-62,58),(-54,48),(-69,28),(-82,38)), 9, 'Marcus Trescothick Stand', W + 'County_Ground,_Taunton'),
+    f('stand', m((-88,30),(-73,26),(-74,3),(-70,-14),(-61,-34),(-70,-45),(-78,-25),(-86,0)), 9, 'Somerset Stand', W + 'County_Ground,_Taunton'),
+    f('building', m((-104,25),(-90,30),(-87,0),(-80,-25),(-66,-62),(-85,-72),(-97,-40),(-104,0)), 18, 'Pegasus Court', W + 'County_Ground,_Taunton'),
+    f('building', m((65,34),(82,44),(94,30),(77,18)), 6),
+    f('building', m((82,15),(112,42),(128,18),(100,0)), 9),
+    f('church', m((-44,-113),(2,-108),(4,-125),(-40,-135)), 18, 'St James Church', ESRI + "'St James Church'"),
+    f('water', m((-190,-170),(-160,-60),(-120,10),(-70,60),(-20,105),(40,145),(120,195),(205,258)), name='River Tone', src=OS10 + "'RIVER TONE'", line=True),
+    f('road', m((-180,215),(-60,150),(40,110),(150,95),(258,85)), name='Priory Bridge Road', src=ESRI + "'Priory Bridge Road'", line=True),
+    f('road', m((30,-140),(100,-88),(160,-52),(258,-28)), name='Priory Avenue', src=ESRI + "'Priory Avenue'", line=True),
+    f('road', m((-175,-195),(-60,-165),(30,-140),(75,-155)), name='St James Street', src=ESRI + "'St James Street'", line=True)])

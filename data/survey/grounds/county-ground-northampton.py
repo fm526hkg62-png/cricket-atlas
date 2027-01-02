@@ -11,7 +11,7 @@ GROUND = dict(half=130, field='present', ring_note='The line follows the edge of
     f('building', m((-80,28),(-72,28),(-66,-20),(-56,-44),(-72,-44),(-70,-10)), 4),
     f('building', m((-64,-52),(-50,-46),(-28,-60),(-28,-78),(-62,-72)), 9),
     f('building', m((-28,-62),(8,-62),(36,-62),(36,-70),(16,-80),(-28,-78)), 9),
-    f('building', m((-92,76),(-76,94),(-70,88),(-80,68)), 5),
+    f('building', m((-92,76),(-83,93),(-74,110),(-71,109),(-72,104),(-77,93),(-71,88),(-81,69)), 5),
     f('floodlight', m((63,-42)), 30),
     f('other', m((58,98),(80,122),(112,90),(88,70))),
     f('road', m((-258,70),(-130,125),(0,155),(120,182),(150,187)), name='Abington Avenue', src=ESRI + "'Abington Avenue'", line=True),
@@ -19,4 +19,4 @@ GROUND = dict(half=130, field='present', ring_note='The line follows the edge of
     f('road', m((-145,-235),(-30,-150),(50,-95),(130,-45)), name='Wantage Road', src=ESRI + "'Wantage Road'", line=True),
     f('road', m((50,-258),(110,-140),(150,0),(185,110),(205,190)), name='Wellingborough Road', src=ESRI + "'Wellingborough Road'", line=True),
     f('church', m((92,210),(125,222),(135,190),(98,180)), 18, 'Park Avenue Methodist Church', ESRI + "'Park Avenue Methodist Church'"),
-    f('other', m((185,-135)), name='Abington Park bandstand', src=OS10 + "'Bandstand'")])
+    f('other', m((191,-173)), name='Abington Park bandstand', src=OS10 + "'Bandstand'")])

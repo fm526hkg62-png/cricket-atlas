@@ -1,0 +1,18 @@
+GROUND = dict(half=130, field='lost', field_note='Workshops and their yards cover the ground today.',
+  pitch_note='The ground is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-38,68),(-8,72),(2,76),(17,22),(2,20),(-5,32),(-27,34)), 6),
+    f('building', m((-43,26),(-12,34),(0,22),(-5,6),(-38,2)), 6),
+    f('building', m((20,18),(102,42),(106,16),(75,7),(52,0),(37,-4),(22,6)), 6),
+    f('building', m((-36,-6),(0,4),(8,18),(20,12),(26,-14),(-32,-35)), 6),
+    f('building', m((-24,-50),(0,-44),(30,-46),(40,-78),(38,-100),(20,-98),(10,-58),(-22,-68)), 6),
+    f('building', m((86,-12),(112,-6),(118,-32),(94,-38)), 6),
+    f('building', m((40,-28),(64,-24),(69,-40),(46,-48)), 6),
+    f('building', m((58,-66),(70,-64),(76,-88),(62,-92)), 6),
+    f('building', m((-15,95),(97,129),(101,121),(-12,87)), 6),
+    f('building', m((-38,115),(-24,118),(-22,98),(-35,98)), 6),
+    f('road', m((-95,195),(-65,60),(-42,-42),(-28,-115),(-32,-150)), name='Higher Hillgate', src=ESRI + "'Higher Hillgate'", line=True),
+    f('road', m((-42,-42),(40,-18),(120,8)), name='Carrington Field Street', src=ESRI + "'Carrington Field Street'", line=True),
+    f('road', m((-62,72),(-13,83),(37,97),(83,112),(130,125),(190,142)), name='Charles Street', src=ESRI + "'Charles Street'", line=True),
+    f('road', m((-258,215),(-170,55),(-90,-55)), name='Wellington Road South', src=ESRI + "'Wellington Road South'", line=True),
+    f('road', m((-90,-55),(-28,-138),(70,-258)), name='Buxton Road', src=ESRI + "'Buxton Road'", line=True)])

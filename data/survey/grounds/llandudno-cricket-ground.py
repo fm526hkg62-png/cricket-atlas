@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='present', ring_note='The line follows the painted boundary, which fades in the south-east; a low hedge stands outside it there.',
+  square=m((-26,3),(7,22),(23,5),(-7,-21)), bearing=142.6, within=2,
+  note='The worn strips of the square can be seen, and a strip of matting beside them. ' + MID, ends=[],
+  ring=m((0,60),(12,57),(24,49),(34,39),(43,27),(51,14),(56,0),(57,-15),(53,-29),(45,-41),(33,-50),(18,-56),(2,-58),(-14,-55),(-28,-47),(-39,-36),(-48,-23),(-55,-10),(-60,3),(-62,16),(-59,28),(-50,39),(-37,49),(-20,57)),
+  features=[
+    f('pavilion', m((-74,-40),(-65,-34),(-51,-51),(-62,-59)), 6, 'The pavilion', OS10 + "'Pavilion'"),
+    f('hedge', m((8,75),(25,72),(42,62),(56,47),(68,28),(74,5),(73,-12),(62,-30),(45,-44),(20,-61),(0,-67),(-15,-68)), 2, line=True),
+    f('hedge', m((-7,73),(-30,60),(-50,46),(-60,35)), 2, line=True),
+    f('building', m((-8,106),(0,110),(14,92),(3,83)), 5),
+    f('other', m((-12,128),(35,140),(52,118),(14,92))),
+    f('other', m((-62,108),(-42,126),(-18,104),(-38,88))),
+    f('building', m((46,94),(55,98),(66,86),(56,80)), 4),
+    f('building', m((-122,-78),(-90,-55),(-76,-76),(-106,-100)), 9),
+    f('building', m((-82,-102),(-66,-90),(-48,-114),(-64,-126)), 9),
+    f('road', m((85,165),(80,90),(100,15),(135,-75),(200,-165)), name="St Andrew's Avenue", src=ESRI + "'St Andrews Avenue'", line=True),
+    f('road', m((65,125),(0,172),(-60,170),(-130,115),(-155,60),(-130,-20),(-100,-60)), name='The Oval', src=ESRI + "'The Oval'", line=True)])
