@@ -115,7 +115,7 @@ jsca-international-stadium-complex-ranchi,675,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,
 himachal-pradesh-cricket-association-stadium-dharamshala,1156,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 malahide-cricket-club-ground-dublin,13,Europe/Dublin,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 sylhet-international-cricket-stadium-sylhet,31,Asia/Dhaka,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
-perth-stadium-perth,8,Australia/Perth,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
+perth-stadium-perth,,Australia/Perth,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"The height surveys here were made before the stadium was finished, so the height of its field is not known.",
 manuka-oval-canberra,571,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 rajiv-gandhi-international-cricket-stadium-dehradun,634,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 bay-oval-mount-maunganui,3,Pacific/Auckland,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,linz
