@@ -1,0 +1,146 @@
+{
+ "description": {
+  "text": "Eden Gardens is said to take its name from the public garden beside the Hooghly, called after the Eden sisters in 1841, and its trees and ponds still lie along the western side of the stadium. The High Court is just to the north. MCC began three games here in the last days of 1933, and the ground's first Test began on 5 January 1934. To the south the open grass of the Maidan runs down past Fort William, and the walk in across it is much the best way to arrive.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eden_Gardens",
+   "https://en.wikipedia.org/wiki/Maidan_(Kolkata)",
+   "https://en.wikipedia.org/wiki/Calcutta_High_Court",
+   "Esri World Topo Map: 'Eden Garden'",
+   "Esri World Topo Map: 'High Court'",
+   "Esri World Topo Map: 'Fort William'",
+   "Esri World Topo Map: 'Maidan'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the public garden and the Eden family",
+    "https://en.wikipedia.org/wiki/Eden_Gardens"
+   ],
+   [
+    "the Hooghly",
+    "https://en.wikipedia.org/wiki/Eden_Gardens"
+   ],
+   [
+    "the High Court",
+    "Esri World Topo Map: 'High Court'"
+   ],
+   [
+    "the Maidan",
+    "Esri World Topo Map: 'Maidan'"
+   ],
+   [
+    "Fort William",
+    "Esri World Topo Map: 'Fort William'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The High Court",
+   "ll": "22.568270,88.343570",
+   "feature": null,
+   "text": "Red brick, rows of Gothic arches and a tall central tower, loosely modelled on the medieval Cloth Hall at Ypres in Belgium. The tower shows over the top of the stands.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Calcutta_High_Court",
+    "https://www.espncricinfo.com/story/unimposing-eden-146186",
+    "Esri World Topo Map: 'High Court'"
+   ],
+   "photo": {
+    "title": "Calcutta High Court.jpg",
+    "caption": "The High Court in November 2007"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Maidan",
+   "ll": "22.562800,88.344000",
+   "feature": null,
+   "text": "Club grounds and well-worn pitches fill this end of the Maidan, the great green space of the city. The Calcutta Cricket Club was founded on it in 1792.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Maidan_(Kolkata)",
+    "Esri World Topo Map: 'Maidan'"
+   ],
+   "photo": {
+    "title": "Cricket at maidan.jpg",
+    "caption": "Cricket on the Maidan in July 2017"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Mohun Bagan's ground",
+   "ll": "22.562000,88.342400",
+   "feature": null,
+   "text": "A football ground just across the road, home to a club that has played on the Maidan since 1900. It has stands on three sides, and the fourth is an old rampart.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Mohun_Bagan_Ground"
+   ],
+   "photo": {
+    "title": "Mohun Bagan Ground and gallery 01.jpg",
+    "caption": "Mohun Bagan's ground in September 2018"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The garden and its ponds",
+   "ll": "22.564745,88.341367",
+   "feature": "f5",
+   "text": "A long green pond in the old public garden that gave the ground its name. The garden is most often said to have been called after Emily and Fanny Eden, whose brother governed India from 1836.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Eden_Gardens",
+    "Esri World Topo Map: 'Eden Garden'"
+   ],
+   "photo": {
+    "title": "Eden Gardens Pagoda, Calcutta by Francis Frith.jpg",
+    "caption": "The Burmese pagoda in the gardens, photographed by Francis Frith's firm"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The Hooghly",
+   "ll": "22.567513,88.340169",
+   "feature": "f6",
+   "text": "A broad brown arm of the Ganges, open to the tide. On some tides a steep wave called a bore, often more than seven feet high, runs up from the sea and on past the city.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Hooghly_River"
+   ],
+   "photo": {
+    "title": "Hooghly river in Babughat IMG 20140905 142018.jpg",
+    "caption": "The river at Babughat in September 2014"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The top layer of the whole square was relaid in 2016, for the first time in twelve years: about ten inches were dug out, and the grass was brought from Odisha. ESPNcricinfo described it in 2025 as a pitch of black soil.",
+   "year": 2016,
+   "sources": [
+    "https://www.millenniumpost.in/relaid-eden-164875",
+    "https://www.espncricinfo.com/ci/content/story/1510630.html"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "ESPNcricinfo wrote in November 2025 that it was in Kolkata that fast bowlers had taken their highest share of the wickets over the last fifteen years: 61 in every hundred in Tests with the red ball.",
+   "year": 2025,
+   "sources": [
+    "https://www.espncricinfo.com/ci/content/story/1510630.html"
+   ]
+  }
+ ]
+}

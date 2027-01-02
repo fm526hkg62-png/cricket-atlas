@@ -1,6 +1,7 @@
 // The flat map of one tour: base maps, camera, numbered pins, and the curved legs drawn on a canvas over the map.
 import { LEVELS, PLACES_FADE, PLACES_FROM, hasAerial, hasPlaces } from './imagery.js';
-import { mercator } from './trip.js';
+import { mercator, townOf } from './trip.js';
+import { MODES } from './travel.js';
 
 const calm = matchMedia('(prefers-reduced-motion:reduce)');
 const FAINT = 0.25, NEAR = 5; // legs more than five stops back fade to a quarter
@@ -62,6 +63,13 @@ export function openRoute(aTrip, free) {
   map.setProjection({ type: 'mercator' });
   map.jumpTo({ pitch: 0, bearing: 0, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
   tone(true);
+  setTrip(trip);
+}
+
+// The pins and legs of the trip. The journey of a tour can arrive while its map is already open.
+export function setTrip(aTrip) {
+  if (!trip) return;
+  trip = aTrip;
   makePins();
   const lengths = trip.legs.filter(l => l.miles).map(l => Math.hypot(l.to[0] - l.from[0], l.to[1] - l.from[1])).sort((a, b) => a - b);
   roomy = lengths.length ? lengths[lengths.length >> 1] : 0;
@@ -104,13 +112,14 @@ function clear() { const f = freeRect(); return f.lid ? { ...f, top: Math.max(f.
 
 const middle = l => [l.from[0] / 4 + l.bend[0] / 2 + l.to[0] / 4, l.from[1] / 4 + l.bend[1] / 2 + l.to[1] / 4];
 
-export const wholeView = () => fit(boxOf([...trip.stops.map(s => mercator(s.ground)), ...trip.legs.map(middle)]), 8);
+const pointsOf = l => l.run ? l.run.flatMap(p => p.points) : [middle(l)];
+export const wholeView = () => fit(boxOf([...trip.stops.map(s => mercator(s.ground)), ...trip.legs.flatMap(pointsOf)]), 8);
 
 // During the film a crowded tour is seen from closer, around the leg just travelled.
 export function stopView(i) {
   const whole = wholeView(), closer = roomy ? Math.max(0, Math.min(2, Math.log2(120 / (roomy * scaleOf(whole.zoom))))) : 0;
   if (closer < 0.25) return whole;
-  const box = boxOf(trip.stops.slice(Math.max(0, i - 1), i + 1).map(s => mercator(s.ground)));
+  const box = boxOf([...trip.stops.slice(Math.max(0, i - 1), i + 1).map(s => mercator(s.ground)), ...i && trip.legs[i - 1].run ? pointsOf(trip.legs[i - 1]) : []]);
   const f = freeRect(), most = whole.zoom + closer, near = fit(box, most, whole.zoom, f);
   return f.lid && trip.stops.slice(Math.max(0, i - 1), i + 1).some(s => { const [x, y] = seat(near, mercator(s.ground)); return across([x - 90, y - 30, x + 90, y + 30], f.lid); }) ? fit(box, most, whole.zoom) : near;
 }
@@ -126,9 +135,6 @@ export const ease = t => t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2;
 /* ---------- Pins ---------- */
 
 const pen = document.createElement('canvas').getContext('2d');
-// A town goes by its first name, "Launceston" for "Launceston, Tasmania", unless that is only a part of the town.
-const PARTS = new Set(['Queens Domain', 'Civil Lines', 'Salt Lake', 'Lucas Street']);
-const short = town => { const [a, b] = town.replace(/ \(.*?\)/, '').split(', '); return PARTS.has(a) ? b : a; };
 const LONGEST = 190; // a longer name is cut short, as in .town
 const width = text => { pen.font = '600 13px Archivo, system-ui, sans-serif'; return pen.measureText(text).width + 12; };
 
@@ -145,7 +151,7 @@ function makePins() {
       b.append(chip);
     }
     // Two grounds in one town go by their own names; a renamed one by its first name alone where both are too long.
-    name.className = 'town'; name.textContent = towns.filter(x => x === g.town).length > 1 ? (width(g.name) <= LONGEST ? g.name : g.name_original || g.name) : short(g.town);
+    name.className = 'town'; name.textContent = towns.filter(x => x === g.town).length > 1 ? (width(g.name) <= LONGEST ? g.name : g.name_original || g.name) : townOf(g);
     b.append(name);
     b.setAttribute('aria-label', `${g.name}, ${g.town}: ${list.map(i => trip.stops[i].test ? `${trip.stops[i].item.no ? 'Test ' + trip.stops[i].item.no : 'Test'}` : `stop ${i + 1}`).join(', ')}`);
     return { b, name, list, chips: [...b.querySelectorAll('.chip')], at: mercator(g), wide: Math.min(LONGEST, width(name.textContent)), x: 0, y: 0, dx: 0, dy: 0, tests: list.some(i => trip.stops[i].test) };
@@ -367,7 +373,8 @@ function paintAll() {
       ctx.beginPath(); ctx.arc(spot[0], spot[1], 14 + 30 * ease(age), 0, 7); ctx.stroke();
       ctx.globalAlpha = seen;
     }
-    ball(spot, head);
+    const leg = trip.legs[Math.floor(head)], t = head % 1;
+    if (leg?.run && t > 0.001 && t < 0.999) sign(ctx, spot, spotOn(leg, t).p.mode, heading(leg, t, o)); else ball(spot, head);
   }
   if (more) repaint();
 }
@@ -380,10 +387,12 @@ function place(head, o) {
   return pointOn(trip.legs[i], head - i, o);
 }
 
-const pointOn = ({ from, bend, to }, t, o) => [o.x + along(from[0], bend[0], to[0], t) * o.s, o.y + along(from[1], bend[1], to[1], t) * o.s];
+const pointOn = (leg, t, o) => leg.run ? onPath(leg, t, o) : onCurve(leg, t, o);
+const onCurve = ({ from, bend, to }, t, o) => [o.x + along(from[0], bend[0], to[0], t) * o.s, o.y + along(from[1], bend[1], to[1], t) * o.s];
 const arrowSize = ({ from, to }, o) => Math.max(SMALL, Math.min(8, Math.hypot(to[0] - from[0], to[1] - from[1]) * o.s * 0.22));
 
 function drawLeg(leg, part, o, colour, alpha) {
+  if (leg.run) return drawPath(leg, part, o, colour, alpha);
   const { from, bend, to } = leg;
   const at = p => [o.x + p[0] * o.s, o.y + p[1] * o.s], a = at(from), b = at(bend), c = at(to);
   // The first part of a quadratic curve is itself a quadratic curve.
@@ -394,11 +403,84 @@ function drawLeg(leg, part, o, colour, alpha) {
   const { size, arrow: t } = leg;
   if (part < t) return;
   // The arrow points the way the curve runs where it stands.
-  const [x, y] = pointOn(leg, t, o), slope = k => (1 - t) * (b[k] - a[k]) + t * (c[k] - b[k]), turn = Math.atan2(slope(1), slope(0));
+  const slope = k => (1 - t) * (b[k] - a[k]) + t * (c[k] - b[k]);
+  arrow(pointOn(leg, t, o), Math.atan2(slope(1), slope(0)), size, colour);
+}
+
+function arrow([x, y], turn, size, colour) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(turn);
   ctx.beginPath(); ctx.moveTo(size, 0); ctx.lineTo(-size * 0.7, size * 0.8); ctx.lineTo(-size * 0.3, 0); ctx.lineTo(-size * 0.7, -size * 0.8); ctx.closePath();
   ctx.lineJoin = 'round'; ctx.strokeStyle = '#07120e'; ctx.lineWidth = 3; ctx.stroke(); ctx.fillStyle = colour; ctx.fill();
   ctx.restore();
+}
+
+/* ---------- Legs of a journey: along the railway, the road or the sea lane ---------- */
+
+const ASIDE = 2.6; // pixels to the left of the path, so that there and back are two lines
+
+// The part of the leg being travelled at t, and the point and direction there.
+function spotOn(leg, t) {
+  const p = leg.run.find(x => t <= x.end) ?? leg.run.at(-1), far = Math.max(0, Math.min(1, (t - p.start) / (p.end - p.start || 1))) * p.cum.at(-1);
+  let i = p.cum.findIndex(x => x >= far); if (i < 1) i = 1;
+  const a = p.points[i - 1], b = p.points[i], u = (far - p.cum[i - 1]) / (p.cum[i] - p.cum[i - 1] || 1);
+  return { p, i, at: [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u] };
+}
+
+// The way the path runs over some pixels either side of a point, so that one bend in the line does not turn the arrow.
+function heading(leg, t, o, reach = 9) {
+  const long = leg.run.reduce((n, p) => n + p.cum.at(-1), 0) * o.s, d = Math.min(0.2, reach / Math.max(1, long)), a = spotOn(leg, Math.max(0, t - d)).at, b = spotOn(leg, Math.min(1, t + d)).at;
+  return Math.atan2(b[1] - a[1], b[0] - a[0]);
+}
+
+function onPath(leg, t, o) {
+  const { at } = spotOn(leg, t), turn = heading(leg, t, o), off = ASIDE * Math.min(1, t * 20, (1 - t) * 20);
+  return [o.x + at[0] * o.s + Math.sin(turn) * off, o.y + at[1] * o.s - Math.cos(turn) * off];
+}
+
+// One part of a leg as points on the screen, up to a share of its length, drawn a little to the left of the path.
+function trace(p, share, o) {
+  const far = p.cum.at(-1) * share, pts = [];
+  for (let i = 0; i < p.points.length; i++) {
+    let q = p.points[i]; const over = p.cum[i] > far;
+    if (over) { const a = p.points[i - 1], u = (far - p.cum[i - 1]) / (p.cum[i] - p.cum[i - 1]); q = [a[0] + (q[0] - a[0]) * u, a[1] + (q[1] - a[1]) * u]; }
+    const s = [o.x + q[0] * o.s, o.y + q[1] * o.s], last = pts.at(-1);
+    if (!last || over || i === p.points.length - 1 || Math.hypot(s[0] - last[0], s[1] - last[1]) > 2.5) pts.push(s);
+    if (over) break;
+  }
+  const n = pts.length; if (n < 2) return pts;
+  return pts.map((q, i) => { const a = pts[Math.max(0, i - 1)], b = pts[Math.min(n - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, off = i && (i < n - 1 || share < 1) ? ASIDE : 0; return [q[0] + (b[1] - a[1]) / l * off, q[1] - (b[0] - a[0]) / l * off]; });
+}
+
+// [width, dash, share of the colour's strength] of each stroke over the dark casing: a railway with its sleepers, a ship's long dashes, a road's dots, a flight's thin line.
+export const STROKES = { rail: { dark: [6.4], light: [[1.8], [7, [1.7, 6.3]]] }, sea: { dark: [6], light: [[3, [12, 7]]] }, road: { dark: [6.6, [0.1, 7.4]], light: [[3.7, [0.1, 7.4]]] }, air: { dark: [4.6], light: [[1.7]] } };
+
+export function stroke(c, pts, mode, colour, alpha) {
+  const line = ([width, dash = []]) => { c.lineWidth = width; c.lineCap = dash[0] === 0.1 ? 'round' : 'butt'; c.setLineDash(dash); c.beginPath(); pts.forEach((q, i) => i ? c.lineTo(...q) : c.moveTo(...q)); c.stroke(); };
+  const { dark, light } = STROKES[mode] ?? STROKES.road;
+  c.lineJoin = 'round'; c.globalAlpha = alpha * 0.8; c.strokeStyle = '#07120e'; line(dark);
+  c.globalAlpha = alpha; c.strokeStyle = colour; light.forEach(line);
+  c.setLineDash([]); c.lineCap = 'round';
+}
+
+function drawPath(leg, part, o, colour, alpha) {
+  for (const p of leg.run) {
+    const share = Math.min(1, (part - p.start) / (p.end - p.start || 1));
+    if (share > 0) stroke(ctx, trace(p, share, o), p.mode, colour, alpha);
+  }
+  ctx.globalAlpha = alpha;
+  if (part >= leg.arrow) arrow(pointOn(leg, leg.arrow, o), heading(leg, leg.arrow, o), leg.size, colour);
+}
+
+// The sign of a way of travel on a dark disc. A ship, a train and a coach face the way they go; an aeroplane turns with its course.
+const signs = {};
+export function sign(c, [x, y], mode, turn, size = 13) {
+  signs[mode] ??= new Path2D(MODES[mode].sign);
+  c.save(); c.translate(x, y);
+  c.fillStyle = '#07120e'; c.beginPath(); c.arc(0, 0, size + 1.5, 0, 7); c.fill();
+  c.fillStyle = '#f4efe2'; c.beginPath(); c.arc(0, 0, size, 0, 7); c.fill();
+  if (mode === 'air') c.rotate(turn); else if (Math.cos(turn) < 0) c.scale(-1, 1);
+  const k = size / 16; c.scale(k, k); c.translate(-12, -12);
+  c.fillStyle = '#07120e'; c.fill(signs[mode], 'evenodd'); c.restore();
 }
 
 // The dot that travels the route is a cricket ball.

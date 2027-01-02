@@ -1,0 +1,15 @@
+GROUND = dict(half=110, level=18, field='present', ring_note='The grass fills a four-sided plot between earth paths and trees. No edge of a cricket field can be told from it, so no boundary is drawn.',
+  pitch_note='A narrow dark strip about 20 metres long lies near the middle of the field, but the aerial picture does not show whether it is a pitch, and no source found says how the pitch lay.',
+  features=[
+    f('building', m((62,55),(68,60),(80,50),(73,45)), 5),
+    f('trees', m((3,98),(20,95),(20,78),(3,80)), 18),
+    f('trees', m((25,88),(60,90),(85,80)), 18, line=True),
+    f('trees', m((85,62),(82,38),(80,5),(85,-25)), 18, line=True),
+    f('hedge', m((-35,-84),(0,-80),(40,-74),(85,-63)), 2, line=True),
+    f('trees', m((-88,-78),(-60,-76),(-36,-88),(-45,-103),(-85,-98)), 18),
+    f('building', m((45,125),(58,140),(75,135),(78,115),(60,100),(42,98)), 9),
+    f('building', m((200,145),(225,148),(252,105),(205,118)), 9, name='Cradock Primary School', src=OSM + "'Cradock Primary School'"),
+    f('road', m((-62,300),(-85,150),(-95,60),(-88,-20),(-80,-110),(-70,-200)), name='Deary Avenue', src=ESRI + "'Deary Ave'", line=True),
+    f('road', m((-120,-120),(-80,-110),(30,-90),(140,-70),(200,-65)), name='Queen Street', src=ESRI + "'Queen St'", line=True),
+    f('other', m((-180,180)), name='Cradock Cemetery', src=ESRI + "'Cradock Cemetery'"),
+    f('other', m((-230,-10)), name='Cradock Sports Complex', src=ESRI + "'Cradock Sports Complex'")])

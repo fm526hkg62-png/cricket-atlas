@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='present',
+  pitch_note='The cricket pitch of 1992 was put in the middle of the running track for the game and nothing of it can be seen, so no pitch line is drawn.',
+  features=[
+    f('stand', m((-77,10),(-51,15),(-31,-56),(-57,-62)), 20, 'Tyne and Wear Stand', W + 'Gateshead_International_Stadium'),
+    f('stand', m((45,50),(80,58),(96,-25),(67,-34)), 20, 'East Stand', W + 'Gateshead_International_Stadium'),
+    f('stand', m((-13,90),(8,90),(28,82),(45,60),(38,58),(24,73),(5,82),(-13,82)), 6, 'North Terrace', W + 'Gateshead_International_Stadium'),
+    f('stand', m((-62,55),(-50,72),(-32,83),(-30,76),(-45,65),(-55,52)), 6, 'North Terrace', W + 'Gateshead_International_Stadium'),
+    f('stand', m((-17,-106),(10,-116),(40,-110),(65,-92),(80,-48),(66,-50),(55,-82),(35,-98),(10,-104),(-12,-98)), 6, 'South Terrace', W + 'Gateshead_International_Stadium'),
+    f('building', m((-120,-50),(-95,-12),(-70,-28),(-75,-45),(-92,-64)), 9, 'The indoor sports hall', W + 'Gateshead_International_Stadium'),
+    f('building', m((-60,-72),(-42,-60),(-28,-92),(-36,-100),(-55,-88)), 9),
+    f('building', m((-100,0),(-85,10),(-76,-8),(-78,-18)), 9),
+    f('other', m((-25,118),(30,200),(80,170),(40,92))),
+    f('trees', m((40,85),(60,130),(85,150),(105,130),(85,60),(50,60)), 18),
+    f('building', m((5,-180),(25,-150),(100,-195),(95,-225)), 9, 'Gateshead College Academy for Sport', ESRI + "'Gateshead College Academy for Sport'"),
+    f('road', m((-5,215),(-50,120),(-100,15),(-140,-50),(-185,-125)), name='Neilson Road', src=ESRI + "'Neilson Road'", line=True),
+    f('road', m((-258,-45),(-190,-80),(-100,-130),(0,-195),(90,-255)), name='Park Road', src=ESRI + "'Park Road'", line=True)])

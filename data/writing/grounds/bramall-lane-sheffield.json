@@ -1,0 +1,141 @@
+{
+ "description": {
+  "text": "This was a treeless city ground between Bramall Lane and Shoreham Street, among the works of Sheffield, where smoky air sometimes held up the cricket. The Australians came in June 1882, and won the ground's only Test here in July 1902; in a photograph of that match the terraces are packed with caps and straw hats. Yorkshire played for the last time in August 1973. The South Stand of Sheffield United's football ground was built across the square, and of the old neighbours St Mary's Church, consecrated in 1830, is still just up the road.",
+  "sources": [
+   "https://www.espncricinfo.com/story/a-farewell-to-a-cricket-ground-140272",
+   "https://hiddensheffield.substack.com/p/the-strange-death-of-cricket-in-sheffield-34b",
+   "https://en.wikipedia.org/wiki/Bramall_Lane",
+   "https://en.wikipedia.org/wiki/St_Mary's_Church,_Bramall_Lane",
+   "https://www.cricinfo.com/cricket-grounds/bramall-lane-sheffield-57296/photos",
+   "Esri World Topo Map: 'Bramall Lane'",
+   "Esri World Topo Map: 'Shoreham Street'",
+   "Esri World Topo Map: 'St Mary's Church'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Bramall Lane and Shoreham Street",
+    "Esri World Topo Map: 'Bramall Lane', 'Shoreham Street'"
+   ],
+   [
+    "the South Stand",
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   [
+    "St Mary's Church",
+    "Esri World Topo Map: 'St Mary's Church'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The Kop",
+   "ll": "53.370400,-1.469650",
+   "feature": "f3",
+   "text": "This football end is built into a hillside and has had a roof since 1935. The roof was damaged by German bombs in the raids on Sheffield in 1940.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   "photo": {
+    "title": "BramallLaneKop.jpg",
+    "caption": "The Kop in April 2011"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The old cricket field",
+   "ll": "53.369330,-1.470370",
+   "feature": "f6",
+   "text": "Cars are parked where the outfield was. Yorkshire played 391 first-class matches at Bramall Lane, the last of them against Lancashire in August 1973.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   "photo": {
+    "title": "Bramall Lane - geograph.org.uk - 993721.jpg",
+    "caption": "Cricket at Bramall Lane in 1965"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The South Stand",
+   "ll": "53.369800,-1.470580",
+   "feature": "f1",
+   "text": "The stand that ended the cricket. It opened in August 1975 across the old cricket square, and closed in the football pitch on its fourth side for the first time.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   "photo": {
+    "title": "South.stand.at.bramall.lane1.jpg",
+    "caption": "The South Stand in August 2003"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The cricket pavilion",
+   "ll": "53.369100,-1.470600",
+   "feature": null,
+   "text": "A pavilion of 1900 stood at the end away from the football. It outlived the cricket by eight years and was pulled down in 1981.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bramall_Lane"
+   ],
+   "gone": true
+  },
+  {
+   "kind": "neighbour",
+   "name": "Portland Works",
+   "ll": "53.369960,-1.474100",
+   "feature": null,
+   "text": "A cutlery works of 1877 with a tall chimney, where stainless steel knives were first made in 1914. Smoke from works like it could bring bad light on a sunny day.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Portland_Works",
+    "https://hiddensheffield.substack.com/p/the-strange-death-of-cricket-in-sheffield-34b"
+   ],
+   "photo": {
+    "title": "Sheffield - Portland Works - geograph.org.uk - 2993376.jpg",
+    "caption": "Portland Works"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "St Mary's Church",
+   "ll": "53.372434,-1.471659",
+   "feature": "f7",
+   "text": "A church of 1830, with a tower 140 feet high. A bomb hit it in the Second World War, and when it was repaired part of the nave became a community centre.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Mary's_Church,_Bramall_Lane",
+    "Esri World Topo Map: 'St Mary's Church'"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "\"One of my favourite grounds\", W. G. Grace called it in his book of 1899. It had got into a bad state some years before, he said, but was being brought back to its old excellence.",
+   "year": 1899,
+   "sources": [
+    "https://archive.org/stream/wgcricketingremi00grac/wgcricketingremi00grac_djvu.txt"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "J. M. Kilburn, looking back in The Cricketer in August 1973, wrote that the first morning of a county match here welcomed the fast bowlers. Then the batsmen had a good day and a half, and towards the end of some matches came a turn for spin.",
+   "year": 1973,
+   "sources": [
+    "https://www.espncricinfo.com/story/a-farewell-to-a-cricket-ground-140272"
+   ]
+  }
+ ]
+}

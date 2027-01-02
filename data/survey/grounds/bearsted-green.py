@@ -1,0 +1,21 @@
+GROUND = dict(half=130, field='present', ring_note='In the north the line follows the edge of the paler, closer grass; on the other sides the trees and the lanes that close the green in. No rope is out.',
+  fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
+  square=m((-5,-24),(14,-12),(31,-36),(12,-49)), bearing=145.0, within=2,
+  note='The worn strips of the square can be seen. ' + MID,
+  ends=[],
+  ring=m((-36,12),(-12,16),(-2,21),(10,24),(25,24),(37,18),(45,8),(50,-4),(54,-16),(57,-30),(56,-46),(51,-58),(41,-69),(28,-78),(15,-85),(4,-83),(-7,-72),(-17,-61),(-27,-49),(-36,-36),(-42,-24),(-45,-12),(-44,0)),
+  features=[
+    f('building', m((59,-12),(64,-18),(61,-28),(56,-22)), 4),
+    f('building', m((-76,97),(-50,128),(-38,118),(-64,88)), 9, 'White Horse Inn', OS6 + "'White Horse Inn'"),
+    f('trees', m((36,42),(50,42),(50,25),(62,-8),(50,-5),(38,22)), 18),
+    f('trees', m((-62,18),(-50,20),(-48,5),(-58,2)), 18),
+    f('trees', m((-57,45),(-45,46),(-44,32),(-56,30)), 18),
+    f('trees', m((-40,98),(-30,98),(-30,80),(-39,79)), 18),
+    f('trees', m((-110,0),(-65,0),(-45,-35),(-15,-85),(-60,-100),(-90,-50)), 18),
+    f('building', m((50,35),(70,35),(85,10),(60,5)), 9),
+    f('building', m((10,90),(40,100),(95,55),(80,38),(40,62)), 9),
+    f('road', m((-255,232),(-160,205),(-60,145),(-25,112),(20,70),(80,25),(150,-20),(258,-80)), name='The Street', src=ESRI + "'The Street'", line=True),
+    f('road', m((110,-5),(60,-52),(25,-85),(-2,-105),(-10,-140)), name='Church Lane', src=ESRI + "'Church Lane'", line=True),
+    f('road', m((-45,105),(-55,70),(-100,38),(-160,8),(-210,-45)), name='Yeoman Lane', src=ESRI + "'Yeoman Lane'", line=True),
+    f('road', m((-130,12),(-65,8),(-40,-35),(-15,-75),(2,-98)), name='The Green', src=ESRI + "'The Green'", line=True),
+    f('railway', m((-150,255),(-50,215),(70,175),(160,145),(258,112)), line=True)])

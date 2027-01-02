@@ -1,0 +1,169 @@
+{
+ "description": {
+  "text": "The WACA was laid out on old swamp land at the eastern end of Perth, with the Swan River bending round it a few hundred yards away. Queens Gardens is across the road, green and full of trees, and the trotting track of Gloucester Park is next door. MCC first played here in October 1907, and eleven of England's tours of Australia have begun on this field, though Perth had no Test until December 1970. The afternoon sea breeze, the Fremantle Doctor, is welcomed by everyone but the batsmen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/WACA_Ground",
+   "https://en.wikipedia.org/wiki/Queens_Gardens,_Perth",
+   "https://en.wikipedia.org/wiki/Gloucester_Park,_Perth",
+   "https://en.wikipedia.org/wiki/Fremantle_Doctor",
+   "Esri World Topo Map: 'WACA Ground'",
+   "Esri World Topo Map: 'Queens Gardens'",
+   "Esri World Topo Map: 'Gloucester Park Raceway'",
+   "Esri World Topo Map: 'East Perth'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Swan River",
+    "https://en.wikipedia.org/wiki/East_Perth,_Western_Australia"
+   ],
+   [
+    "Queens Gardens",
+    "Esri World Topo Map: 'Queens Gardens'"
+   ],
+   [
+    "Gloucester Park",
+    "Esri World Topo Map: 'Gloucester Park Raceway'"
+   ],
+   [
+    "the Fremantle Doctor",
+    "https://en.wikipedia.org/wiki/Fremantle_Doctor"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Gloucester Park",
+   "ll": "-31.957956,115.881616",
+   "feature": "f10",
+   "text": "A trotting track, opened in 1929 on land that once belonged to the cricket association. Kerry Packer's World Series cricketers played inside it from 1977, on pitches brought in ready made, because they were not allowed next door.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Gloucester_Park,_Perth",
+    "https://en.wikipedia.org/wiki/WACA_Ground",
+    "Esri World Topo Map: 'Gloucester Park Raceway'"
+   ],
+   "photo": {
+    "title": "Gloucester Park entrance gates, Perth, December 2022 01.jpg",
+    "caption": "The gates of Gloucester Park in December 2022"
+   }
+  },
+  {
+   "kind": "scoreboard",
+   "name": "The old scoreboard",
+   "ll": "-31.960060,115.880790",
+   "feature": null,
+   "text": "A storm wrecked the scoreboard here in 1948. This one took its place in 1954, a gift from the cricketers of the North West Murchison, and it is still in use.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/WACA_Ground"
+   ],
+   "photo": {
+    "title": "WACA Scoreboard.JPG",
+    "caption": "The scoreboard during an England tour match in December 2006"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The Lillee-Marsh Stand",
+   "ll": "-31.960630,115.879650",
+   "feature": "f1",
+   "text": "Named in 1988 after Western Australia's Dennis Lillee and Rod Marsh. \"Caught Marsh, bowled Lillee\" went into the book 95 times in Tests, a record for any bowler and wicketkeeper.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/WACA_Ground",
+    "https://en.wikipedia.org/wiki/Rod_Marsh"
+   ],
+   "photo": {
+    "title": "Lillee Marsh stand.JPG",
+    "caption": "The Lillee-Marsh Stand on 16 December 2005, during a Test against South Africa"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Pavilion Swimming Pool",
+   "ll": "-31.959260,115.878710",
+   "feature": "f8",
+   "text": "A public pool with water slides lies just beyond the boundary, part of the rebuilding of the 2020s. Speedway riders once raced round the edge of this same field, from 1928 to 1935.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/WACA_Ground",
+    "OpenStreetMap: 'The Pavilion Swimming Pool'"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "Queens Gardens",
+   "ll": "-31.959038,115.876644",
+   "feature": "f9",
+   "text": "Clay for the bricks of Perth's Town Hall was dug here, and the old pits were turned into ponds for a garden that opened in 1898. A bronze Peter Pan, a copy of the one in Kensington Gardens, has stood in it since 1929.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Queens_Gardens,_Perth",
+    "Esri World Topo Map: 'Queens Gardens'"
+   ],
+   "photo": {
+    "title": "Clouds, Light towers and the gardens.jpg",
+    "caption": "Queens Gardens in January 2021, with the ground's light towers behind"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "wind",
+   "text": "The Fremantle Doctor, a sea breeze from the south-west, blows on most summer afternoons and is strongest in December and January. It helps a swing bowler running into it, while a fast bowler takes the other end with the wind behind.",
+   "sources": [
+    "https://www.espncricinfo.com/story/a-guide-to-the-waca-272358",
+    "https://en.wikipedia.org/wiki/Fremantle_Doctor"
+   ],
+   "sea_breeze": {
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The clay of the square comes from the banks of the Harvey River at Waroona, and Roy Abbott, the curator, was already making his pitches of it in the 1960s. ESPNcricinfo wrote in 2012 that it was running out.",
+   "year": 2012,
+   "sources": [
+    "https://www.culburraclay.com.au/home-2/",
+    "https://www.espn.com.au/cricket/story/_/id/22344073/all-happens-waca"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "A news agency reported in August 2006 that the pitch had been criticised in recent seasons for losing its bounce and pace. Cameron Sutherland, the curator, said that the clay in it had dropped by probably 20 per cent since its heyday, with sand in its place.",
+   "year": 2006,
+   "sources": [
+    "https://www.espncricinfo.com/story/has-the-waca-pitch-lost-its-shine-256252"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "Ian Peebles wrote in 1960 that Perth had \"on occasions, the fastest wicket in Australia\". In 2024 Cricket Australia's website looked back at the surface that had made this \"the formula one circuit of cricket pitches, with its steepling bounce and soaring carry\".",
+   "year": 2024,
+   "sources": [
+    "https://www.espncricinfo.com/story/1960-peebles-on-australian-cricket-grounds-67716",
+    "https://www.cricket.com.au/news/4171270"
+   ]
+  }
+ ]
+}

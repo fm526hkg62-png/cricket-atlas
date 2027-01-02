@@ -1,0 +1,17 @@
+GROUND = dict(half=110, field='present',
+  square=px((690,880),(900,755),(980,880),(770,1005)), bearing=148.0, within=2,
+  note='The mown strips of the square can be seen. ' + MID,
+  ends=[("Pavilion End", 148), ("Norham Gardens End", 328)], ends_source=W + 'University_Parks',
+  ends_note='The pavilion stands to the south-east and Norham Gardens lies to the north-west.',
+  features=[
+    f('pavilion', px((1045,1345),(1230,1230),(1265,1230),(1295,1290),(1070,1420),(1040,1380)), 9, 'The pavilion', OS10 + "'Pavilion'"),
+    f('building', px((920,1410),(1040,1360),(1080,1430),(980,1480)), 5),
+    f('trees', m((60,-28),(68,-28),(76,-36),(86,-38),(92,-48),(80,-56),(66,-54),(58,-44)), 18),
+    f('trees', m((14,92),(22,98),(38,98),(48,82),(50,68),(44,62),(22,70),(14,84)), 18),
+    f('trees', m((-94,-34),(-86,-28),(-79,-32),(-78,-60),(-86,-60),(-93,-50)), 18),
+    f('trees', m((-70,-38),(-64,-35),(-58,-44),(-56,-62),(-66,-64),(-70,-52)), 18),
+    f('trees', m((-110,46),(-90,48),(-66,62),(-40,80),(-20,94),(-8,106)), 18, line=True),
+    f('building', m((100,-42),(108,-36),(112,-43),(104,-48)), 5),
+    f('road', m((28,140),(44,108),(60,78),(84,36),(104,0),(130,-45)), name='Thorn Walk', src=ESRI + "'Thorn Walk'", line=True),
+    f('road', m((-250,-15),(-150,30),(-60,85),(30,150)), name='North Walk', src=ESRI + "'North Walk'", line=True),
+    f('road', m((-240,115),(-160,140),(-60,205),(0,250)), name='Norham Gardens', src=ESRI + "'Norham Gardens'", line=True)])

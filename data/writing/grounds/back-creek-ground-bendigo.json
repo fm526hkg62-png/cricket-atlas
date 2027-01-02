@@ -1,0 +1,83 @@
+{
+ "description": {
+  "text": "There were tree stumps here when the Bendigo club asked for six acres in 1861, in the years of the gold rush. The stumps came out, a two-rail fence went up, and a pavilion followed in 1864. James Lillywhite's side began a game here on 20 March 1877, the day after the very first Test ended in Melbourne, and six more games against English teams had been started by the last day of 1887. It is the Harry Trott Oval now, in Kennington Oval Reserve, with gum trees down one side and the same club still at home.",
+  "sources": [
+   "https://www.bendigounited.com.au/history",
+   "Esri World Topo Map: 'Kennington Oval Reserve'",
+   "Esri World Topo Map: 'Back Creek'",
+   "OpenStreetMap: 'Harry Trott Oval'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the first pavilion, 1864",
+    "https://www.bendigounited.com.au/history"
+   ],
+   [
+    "the Harry Trott Oval",
+    "OpenStreetMap: 'Harry Trott Oval'"
+   ],
+   [
+    "Kennington Oval Reserve",
+    "Esri World Topo Map: 'Kennington Oval Reserve'"
+   ],
+   [
+    "the Bendigo club",
+    "https://www.bendigounited.com.au/history"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The gum trees",
+   "ll": "-36.763824,144.296025",
+   "feature": "f2",
+   "text": "Gum trees crowd the fence on this side, and some of them lean in almost to the boundary.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Harry Trott Oval",
+   "ll": "-36.763900,144.295500",
+   "feature": null,
+   "text": "Harry Trott, once captain of Australia, turned up unasked at a practice of the Bendigo club in 1902 and wanted to join in. The field is named after him.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Harry_Trott",
+    "OpenStreetMap: 'Harry Trott Oval'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees of Mundy Street",
+   "ll": "-36.763600,144.292900",
+   "feature": null,
+   "text": "Dense dark trees line both sides of Mundy Street where it comes up to this side of the ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Mundy St'"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "Back Creek",
+   "ll": "-36.763440,144.290574",
+   "feature": null,
+   "text": "The creek that shares its name with the old ground. It runs down between the two halves of Havlin Street, East and West.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Back Creek'",
+    "Esri World Topo Map: 'Havlin St E'",
+    "Esri World Topo Map: 'Havlin St W'"
+   ]
+  }
+ ],
+ "notes": []
+}

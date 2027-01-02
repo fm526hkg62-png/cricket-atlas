@@ -1,0 +1,151 @@
+{
+ "description": {
+  "text": "The houses of North Marine Road back on to this ground, and the North Sea is only a few hundred yards down the hill. People sit on long wooden benches beside the pavilion of 1895. The Australians first came in August 1880, when they met eighteen men of Scarborough, and 28 tours of England have played their last game here, most of them at the festival at the end of the summer. The festival is a holiday in itself, coats included.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough",
+   "https://en.wikipedia.org/wiki/Scarborough_Festival",
+   "https://commons.wikimedia.org/wiki/File:North_Marine_Road2.jpg",
+   "Esri World Topo Map: 'North Marine Road'",
+   "Esri World Topo Map: 'Trafalgar Square'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "North Marine Road",
+    "Esri World Topo Map: 'North Marine Road'"
+   ],
+   [
+    "the pavilion of 1895",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough"
+   ],
+   [
+    "the wooden benches",
+    "photograph: https://commons.wikimedia.org/wiki/File:North_Marine_Road2.jpg"
+   ],
+   [
+    "the festival",
+    "https://en.wikipedia.org/wiki/Scarborough_Festival"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "54.289070,-0.405150",
+   "feature": "f1",
+   "text": "A red-brick pavilion, raised above the field, built in 1895 for £2,150. Many a touring side played the last game of its summer in front of it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough"
+   ],
+   "photo": {
+    "title": "North Marine Road cricket ground, Scarborough. - geograph.org.uk - 522584.jpg",
+    "caption": "The pavilion in July 2007"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The North Sea",
+   "ll": "54.290481,-0.402194",
+   "feature": "f9",
+   "text": "North Bay is just down the hill from the ground. The castle on the headland at the far end of it goes back to the middle of the twelfth century.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Scarborough_Castle",
+    "Esri World Topo Map: 'Royal Albert Drive'"
+   ],
+   "photo": {
+    "title": "North Bay, Scarborough - geograph.org.uk - 787174.jpg",
+    "caption": "North Bay at low tide, with the castle on its headland"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The houses of North Marine Road",
+   "ll": "54.288673,-0.404085",
+   "feature": "f7",
+   "text": "The backs of these houses close in one side of the field. The ground was known as Queen's before it took the name of the road, and it was the first home of Scarborough's football club.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough",
+    "Esri World Topo Map: 'North Marine Road'",
+    "https://en.wikipedia.org/wiki/Scarborough_F.C."
+   ],
+   "photo": {
+    "title": "Scarborough, cricket fans and chimney pots - geograph.org.uk - 3498687.jpg",
+    "caption": "Cricket followers and chimney pots in June 2013"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The wooden benches",
+   "ll": "54.288591,-0.404307",
+   "feature": "f3",
+   "text": "Row upon row of wooden benches. When Yorkshire met Derbyshire here in 1947, 22,946 people squeezed into the ground, which is still the record.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough"
+   ],
+   "photo": {
+    "title": "North Marine Road2.jpg",
+    "caption": "The wooden benches, with the pavilion beyond"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Trafalgar Square",
+   "ll": "54.287550,-0.404800",
+   "feature": "f8",
+   "text": "C. I. Thornton, the great Victorian hitter, once drove a ball over the houses at this end into the square. Somebody took it for the square in London, and he is said to have answered: \"At The Oval, and the ball went via Westminster.\"",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Charles_Thornton_(cricketer)",
+    "https://www.espncricinfo.com/story/the-spirit-of-scarborough-247620",
+    "Esri World Topo Map: 'Trafalgar Square'"
+   ],
+   "photo": {
+    "title": "North Marine Road trafalgar square end.JPG",
+    "caption": "The Trafalgar Square End in September 2008"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "Peasholm Park",
+   "ll": "54.290489,-0.409731",
+   "feature": "f10",
+   "text": "The Peasholm Park End takes its name from these trees. On the lake among them model warships, most of them with a man inside, have fought sea battles in summer for over 80 years.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Peasholm_Park",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough",
+    "OpenStreetMap: 'Peasholm Park'"
+   ],
+   "photo": {
+    "title": "Naval Warfare Battle, Peasholm Park - geograph.org.uk - 1986084.jpg",
+    "caption": "A sea battle on the lake in July 2010"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The square is of Ongar loam. Each of the six county pitches is a slab of it eight feet wide and twelve inches deep.",
+   "year": 2019,
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/scarborough-cricket-club"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Palam Air Force Station",
+   "at": [
+    77.123,
+    28.5726
+   ],
+   "feature": null,
+   "text": "The field is inside an air force station and closed to the public. In November 2017 a Ranji Trophy match here was stopped all the same, when a man drove his car across the pitch, twice.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/story/searching-for-civilians-in-palam-622515",
+    "https://www.espncricinfo.com/print/story/1125322",
+    "Esri World Topo Map: 'Palam AFS Sports Complex'",
+    "https://en.wikipedia.org/wiki/Palam_A_Stadium"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Palam B Ground",
+   "at": [
+    77.1239,
+    28.5716
+   ],
+   "feature": "f11",
+   "text": "Another field lies so close that the two almost touch. Palam B was laid out in 1996 and is a home of the Services side.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Palam_B_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The airport runway",
+   "at": [
+    77.1169,
+    28.56993
+   ],
+   "feature": null,
+   "text": "The eastern end of a runway of Indira Gandhi International Airport. On some mornings the airliners fly low over the pavilion roof.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/story/searching-for-civilians-in-palam-622515"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "palam-a-stadium-delhi-3.jpg",
+    "caption": "Delhi airport seen from a runway in June 2018",
+    "author": "IM3847",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Delhi_Airport_from_Runway_1.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Dwarka Road",
+   "at": [
+    77.12163,
+    28.57148
+   ],
+   "feature": "f10",
+   "text": "A busy road runs past, close enough for the horns to be heard. People without a pass have climbed its fence to see the cricket.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/story/searching-for-civilians-in-palam-622515",
+    "Esri World Topo Map: 'Dwarka Road'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

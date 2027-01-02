@@ -1,0 +1,3484 @@
+{
+"melbourne-cricket-ground-melbourne": {
+"height": 7.7,
+"source": "ga",
+"before": 7.7
+},
+"the-oval-london": {
+"height": 4.1,
+"source": "terrain",
+"before": 4.3
+},
+"sydney-cricket-ground-sydney": {
+"height": 37.8,
+"source": "ga",
+"before": 44.2
+},
+"old-trafford-cricket-ground-manchester": {
+"height": 27.6,
+"source": "terrain",
+"before": 27.8
+},
+"lords-london": {
+"height": 39.8,
+"source": "terrain",
+"before": 39.8
+},
+"adelaide-oval-adelaide": {
+"height": 25.3,
+"source": "ga",
+"before": 25.3
+},
+"st-georges-park-gqeberha": {
+"height": 70.1,
+"source": "copernicus",
+"before": 72.5
+},
+"newlands-cricket-ground-cape-town": {
+"height": 22.0,
+"source": "copernicus",
+"before": 27.2
+},
+"old-wanderers-johannesburg": {
+"height": 1732.5,
+"source": "copernicus",
+"before": 1736.2
+},
+"trent-bridge-nottingham": {
+"height": 24.2,
+"source": "terrain",
+"before": 24.3
+},
+"headingley-cricket-ground-leeds": {
+"height": 75.0,
+"source": "terrain",
+"before": 75.1
+},
+"edgbaston-cricket-ground-birmingham": {
+"height": 109.9,
+"source": "terrain",
+"before": 110.1
+},
+"bramall-lane-sheffield": {
+"height": 65.6,
+"source": "terrain",
+"before": 65.6
+},
+"lords-no-1-ground-durban": {
+"height": 6.4,
+"source": "copernicus",
+"before": 10.0
+},
+"kingsmead-cricket-ground-durban": {
+"height": 2.9,
+"source": "copernicus",
+"before": 5.3
+},
+"brisbane-exhibition-ground-brisbane": {
+"height": 7.6,
+"source": "ga",
+"before": 11.2
+},
+"lancaster-park-christchurch": {
+"height": 3.5,
+"source": "Canterbury - Christchurch LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0",
+"before": 13.7
+},
+"kensington-oval-bridgetown": {
+"height": 2.1,
+"source": "copernicus",
+"before": 3.9
+},
+"basin-reserve-wellington": {
+"height": 6.5,
+"source": "Wellington City LiDAR 1m DEM (2019-2020), Land Information New Zealand, CC BY 4.0",
+"before": 18.2
+},
+"queens-park-oval-port-of-spain": {
+"height": 10.3,
+"source": "copernicus",
+"before": 16.6
+},
+"eden-park-auckland": {
+"height": 33.8,
+"source": "Auckland Part 1 LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0",
+"before": 40.1
+},
+"bourda-georgetown": {
+"height": 0.5,
+"source": "copernicus",
+"before": 3.3
+},
+"sabina-park-kingston": {
+"height": 28.4,
+"source": "copernicus",
+"before": 35.6
+},
+"the-gabba-brisbane": {
+"height": 5.4,
+"source": "ga",
+"before": 6.4
+},
+"bombay-gymkhana-ground-mumbai": {
+"height": 6.5,
+"source": "copernicus",
+"before": 6.0
+},
+"eden-gardens-kolkata": {
+"height": 4.9,
+"source": "copernicus",
+"before": 5.5
+},
+"m-a-chidambaram-stadium-chennai": {
+"height": 2.0,
+"source": "copernicus",
+"before": 5.3
+},
+"arun-jaitley-stadium-new-delhi": {
+"height": 209.4,
+"source": "copernicus",
+"before": 208.9
+},
+"brabourne-stadium-mumbai": {
+"height": 4.9,
+"source": "copernicus",
+"before": 9.6
+},
+"ellis-park-stadium-johannesburg": {
+"height": 1705.2,
+"source": "copernicus",
+"before": 1711.9,
+"looked": "the values within 40 m; the rest are stands"
+},
+"green-park-stadium-kanpur": {
+"height": 117.0,
+"source": "copernicus",
+"before": 121.2
+},
+"university-ground-lucknow": {
+"height": 112.0,
+"source": "copernicus",
+"before": 115.7
+},
+"bangabandhu-national-stadium-dhaka": {
+"height": 7.4,
+"source": "copernicus",
+"before": 11.5
+},
+"bahawal-stadium-bahawalpur": {
+"height": 114.6,
+"source": "copernicus",
+"before": 117.7
+},
+"bagh-e-jinnah-lahore": {
+"height": 212.8,
+"source": "copernicus",
+"before": 206.8
+},
+"peshawar-club-ground-peshawar": {
+"height": 358.6,
+"source": "copernicus",
+"before": 356.0
+},
+"national-stadium-karachi": {
+"height": 40.6,
+"source": "copernicus",
+"before": 55.2
+},
+"carisbrook-dunedin": {
+"height": 1.2,
+"source": "Otago - Dunedin and Mosgiel LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0",
+"before": 18.5
+},
+"lal-bahadur-shastri-stadium-hyderabad": {
+"height": 515.2,
+"source": "copernicus",
+"before": 526.7
+},
+"jawaharlal-nehru-stadium-chennai": {
+"height": 3.3,
+"source": "copernicus",
+"before": 10.9
+},
+"new-wanderers-stadium-johannesburg": {
+"height": 1617.2,
+"source": "copernicus",
+"before": 1624.2,
+"looked": "the values within 40 m; the rest are stands"
+},
+"gaddafi-stadium-lahore": {
+"height": 213.8,
+"source": "copernicus",
+"before": 211.9
+},
+"pindi-club-ground-rawalpindi": {
+"height": 510.8,
+"source": "copernicus",
+"before": 507.0
+},
+"vidarbha-cricket-association-ground-nagpur": {
+"height": 316.5,
+"source": "copernicus",
+"before": 322.0
+},
+"waca-ground-perth": {
+"height": 1.7,
+"source": "ga",
+"before": 16.2
+},
+"niaz-stadium-hyderabad": {
+"height": 18.6,
+"source": "copernicus",
+"before": 18.5
+},
+"m-chinnaswamy-stadium-bangalore": {
+"height": 927.8,
+"source": "copernicus",
+"before": 923.7
+},
+"wankhede-stadium-mumbai": {
+"height": 5.4,
+"source": "copernicus",
+"before": 12.1
+},
+"iqbal-stadium-faisalabad": {
+"height": 183.4,
+"source": "copernicus",
+"before": 181.9
+},
+"mclean-park-napier": {
+"height": 2.7,
+"source": "New Zealand LiDAR 1m DEM, Land Information New Zealand, CC BY 4.0",
+"before": 7.7
+},
+"ibn-e-qasim-bagh-stadium-multan": {
+"height": 141.1,
+"source": "copernicus",
+"before": 144.1
+},
+"antigua-recreation-ground-st-johns": {
+"height": 17.7,
+"source": "copernicus",
+"before": 20.3
+},
+"paikiasothy-saravanamuttu-stadium-colombo": {
+"height": 2.5,
+"source": "copernicus",
+"before": 9.2
+},
+"asgiriya-stadium-kandy": {
+"height": 526.9,
+"source": "copernicus",
+"before": 523.3
+},
+"gandhi-stadium-jalandhar": {
+"height": 239.5,
+"source": "copernicus",
+"before": 234.1
+},
+"narendra-modi-stadium-ahmedabad": {
+"height": 53.2,
+"source": "copernicus",
+"before": 62.7
+},
+"singhalese-sports-club-cricket-ground-colombo": {
+"height": 6.4,
+"source": "copernicus",
+"before": 10.0
+},
+"colombo-cricket-club-ground-colombo": {
+"height": 7.7,
+"source": "copernicus",
+"before": 13.5
+},
+"jinnah-stadium-sialkot": {
+"height": 252.6,
+"source": "copernicus",
+"before": 249.8
+},
+"barabati-stadium-cuttack": {
+"height": 24.4,
+"source": "copernicus",
+"before": 24.9
+},
+"sawai-mansingh-stadium-jaipur": {
+"height": 429.9,
+"source": "copernicus",
+"before": 426.1
+},
+"bellerive-oval-hobart": {
+"height": 10.3,
+"source": "ga",
+"before": 15.9
+},
+"sector-16-stadium-chandigarh": {
+"height": 340.3,
+"source": "copernicus",
+"before": 337.6
+},
+"seddon-park-hamilton": {
+"height": 38.9,
+"source": "Waikato - Hamilton LiDAR 1m DEM (2019), Land Information New Zealand, CC BY 4.0",
+"before": 40.0
+},
+"jinnah-stadium-gujranwala": {
+"height": 226.6,
+"source": "copernicus",
+"before": 228.7
+},
+"r-premadasa-stadium-colombo": {
+"height": 3.1,
+"source": "copernicus",
+"before": 2.0
+},
+"de-soysa-stadium-moratuwa": {
+"height": 6.8,
+"source": "copernicus",
+"before": 12.3
+},
+"harare-sports-club-ground-harare": {
+"height": 1492.2,
+"source": "copernicus",
+"before": 1496.7
+},
+"bulawayo-athletic-club-ground-bulawayo": {
+"height": 1344.8,
+"source": "copernicus",
+"before": 1345.4
+},
+"southend-club-cricket-stadium-karachi": {
+"height": 3.5,
+"source": "copernicus",
+"before": 4.9
+},
+"rawalpindi-cricket-stadium-rawalpindi": {
+"height": 515.0,
+"source": "copernicus",
+"before": 499.5
+},
+"k-d-singh-babu-stadium-lucknow": {
+"height": 109.1,
+"source": "copernicus",
+"before": 107.0
+},
+"queens-sports-club-ground-bulawayo": {
+"height": 1336.7,
+"source": "copernicus",
+"before": 1342.3
+},
+"inderjit-singh-bindra-stadium-mohali": {
+"height": 311.2,
+"source": "copernicus",
+"before": 316.5
+},
+"arbab-niaz-stadium-peshawar": {
+"height": 317.9,
+"source": "copernicus",
+"before": 320.7
+},
+"centurion-park-centurion": {
+"height": 1415.6,
+"source": "copernicus",
+"before": 1415.4
+},
+"sheikhupura-stadium-sheikhupura": {
+"height": 208.9,
+"source": "copernicus",
+"before": 212.1
+},
+"arnos-vale-stadium-kingstown": {
+"height": 2.7,
+"source": "copernicus",
+"before": 3.7
+},
+"galle-international-stadium-galle": {
+"height": 2.3,
+"source": "copernicus",
+"before": 5.5
+},
+"mangaung-oval-bloemfontein": {
+"height": 1390.9,
+"source": "copernicus",
+"before": 1402.4
+},
+"multan-cricket-stadium-multan": {
+"height": 124.1,
+"source": "copernicus",
+"before": 124.1
+},
+"m-a-aziz-stadium-chittagong": {
+"height": 17.8,
+"source": "copernicus",
+"before": 19.2
+},
+"sharjah-cricket-stadium-sharjah": {
+"height": 7.0,
+"source": "copernicus",
+"before": 10.8
+},
+"national-cricket-stadium-st-georges": {
+"height": 3.5,
+"source": "copernicus",
+"before": 8.6
+},
+"buffalo-park-east-london": {
+"height": 22.8,
+"source": "copernicus",
+"before": 39.5
+},
+"senwes-park-potchefstroom": {
+"height": 1331.5,
+"source": "copernicus",
+"before": 1334.8
+},
+"riverside-ground-chester-le-street": {
+"height": 9.3,
+"source": "terrain",
+"before": 9.4
+},
+"darren-sammy-cricket-ground-rodney-bay": {
+"height": 7.3,
+"source": "copernicus",
+"before": 11.2
+},
+"marrara-stadium-darwin": {
+"height": 27.0,
+"source": "ga",
+"before": 27.3
+},
+"cazalys-stadium-cairns": {
+"height": 2.6,
+"source": "ga",
+"before": 9.1
+},
+"zohur-ahmed-chowdhury-stadium-chittagong": {
+"height": 5.6,
+"source": "copernicus",
+"before": 6.2
+},
+"shaheed-chandu-stadium-bogra": {
+"height": 18.3,
+"source": "copernicus",
+"before": 24.4
+},
+"khan-shaheb-osman-ali-stadium-fatullah": {
+"height": 3.4,
+"source": "copernicus",
+"before": 6.3
+},
+"warner-park-stadium-basseterre": {
+"height": 11.2,
+"source": "copernicus",
+"before": 9.5
+},
+"sher-e-bangla-national-cricket-stadium-mirpur": {
+"height": 12.2,
+"source": "copernicus",
+"before": 12.4
+},
+"university-of-otago-oval-dunedin": {
+"height": 2.5,
+"source": "Otago - Dunedin and Mosgiel LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0",
+"before": 16.6
+},
+"providence-stadium-providence": {
+"height": 2.4,
+"source": "copernicus",
+"before": 0.5
+},
+"sir-vivian-richards-stadium-st-johns": {
+"height": 6.9,
+"source": "copernicus",
+"before": 7.2
+},
+"vidarbha-cricket-association-stadium-nagpur": {
+"height": 289.8,
+"source": "copernicus",
+"before": 290.5
+},
+"sophia-gardens-cardiff": {
+"height": 7.4,
+"source": "copernicus",
+"before": 10.2
+},
+"rajiv-gandhi-international-cricket-stadium-hyderabad": {
+"height": 494.6,
+"source": "copernicus",
+"before": 499.5
+},
+"dubai-international-cricket-stadium-dubai": {
+"height": 30.6,
+"source": "copernicus",
+"before": 27.9
+},
+"sheikh-zayed-cricket-stadium-abu-dhabi": {
+"height": 3.7,
+"source": "copernicus",
+"before": 3.0
+},
+"pallekele-international-cricket-stadium-pallekele": {
+"height": 441.0,
+"source": "copernicus",
+"before": 452.1
+},
+"rose-bowl-southampton": {
+"height": 45.5,
+"source": "terrain",
+"before": 45.6
+},
+"windsor-park-roseau": {
+"height": 12.0,
+"source": "copernicus",
+"before": 15.5
+},
+"sheikh-abu-naser-stadium-khulna": {
+"height": 3.7,
+"source": "copernicus",
+"before": 4.7
+},
+"hagley-oval-christchurch": {
+"height": 6.7,
+"source": "Canterbury - Christchurch LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0",
+"before": 11.5
+},
+"holkar-stadium-indore": {
+"height": 554.0,
+"source": "copernicus",
+"before": 550.3
+},
+"saurashtra-cricket-association-stadium-rajkot": {
+"height": 110.2,
+"source": "copernicus",
+"before": 111.1
+},
+"dr-y-s-rajasekhara-reddy-international-cricket-stadium-visakhapatnam": {
+"height": 54.0,
+"source": "copernicus",
+"before": 58.0
+},
+"maharashtra-cricket-association-stadium-pune": {
+"height": 588.8,
+"source": "copernicus",
+"before": 589.9
+},
+"jsca-international-stadium-complex-ranchi": {
+"height": 674.7,
+"source": "copernicus",
+"before": 674.8
+},
+"himachal-pradesh-cricket-association-stadium-dharamshala": {
+"height": 1155.9,
+"source": "copernicus",
+"before": 1163.8
+},
+"malahide-cricket-club-ground-dublin": {
+"height": 12.7,
+"source": "copernicus",
+"before": 16.3
+},
+"sylhet-international-cricket-stadium-sylhet": {
+"height": 31.2,
+"source": "copernicus",
+"before": 36.3
+},
+"perth-stadium-perth": {
+"height": null,
+"source": "copernicus",
+"before": 7.5,
+"note": "The height surveys here were made before the stadium was finished, so the height of its field is not known."
+},
+"manuka-oval-canberra": {
+"height": 570.6,
+"source": "copernicus",
+"before": 574.5
+},
+"rajiv-gandhi-international-cricket-stadium-dehradun": {
+"height": 633.9,
+"source": "copernicus",
+"before": 636.2
+},
+"bay-oval-mount-maunganui": {
+"height": 3.2,
+"source": "Bay of Plenty - Tauranga LiDAR 1m DEM (2022), Land Information New Zealand, CC BY 4.0",
+"before": 1.3
+},
+"brsabv-ekana-cricket-stadium-lucknow": {
+"height": 108.3,
+"source": "copernicus",
+"before": 112.9
+},
+"tolerance-oval-abu-dhabi": {
+"height": 4.6,
+"source": "copernicus",
+"before": 3.1
+},
+"stormont-belfast": {
+"height": 27.5,
+"source": "copernicus",
+"before": 26.4
+},
+"assam-cricket-association-stadium-guwahati": {
+"height": 51.8,
+"source": "copernicus",
+"before": 51.9
+},
+"maharaja-yadavindra-singh-international-cricket-stadium-new-chandigarh": {
+"height": 341.0,
+"source": "copernicus",
+"before": 339.8
+},
+"brian-lara-cricket-academy-san-fernando": {
+"height": 12.5,
+"source": "copernicus",
+"before": 26.9
+},
+"great-barrier-reef-arena-mackay": {
+"height": 4.2,
+"source": "ga",
+"before": -0.4
+},
+"abbeydale-park-sheffield": {
+"height": 134.3,
+"source": "terrain",
+"before": 134.1
+},
+"acklam-park-middlesbrough": {
+"height": 14.8,
+"source": "terrain",
+"before": 15.0
+},
+"adcock-stadium-gqeberha": {
+"height": 27.3,
+"source": "copernicus",
+"before": 30.3
+},
+"aigburth-liverpool": {
+"height": 22.2,
+"source": "terrain",
+"before": 22.4
+},
+"ajitsinhji-ground-jamnagar": {
+"height": 14.5,
+"source": "copernicus",
+"before": 20.0
+},
+"albert-cricket-ground-melbourne": {
+"height": 8.1,
+"source": "ga",
+"before": 13.1
+},
+"albert-ground-sydney": {
+"height": 30.7,
+"source": "ga",
+"before": 38.2
+},
+"albert-park-cootamundra": {
+"height": 330.7,
+"source": "copernicus",
+"before": 334.2
+},
+"albert-park-durban": {
+"height": 7.0,
+"source": "copernicus",
+"before": 17.6,
+"looked": "the values on the open field; the rest are trees"
+},
+"albert-park-gympie": {
+"height": 55.4,
+"source": "ga",
+"before": 52.3
+},
+"albion-ground-maitland": {
+"height": 7.1,
+"source": "copernicus",
+"before": 13.2
+},
+"albury-sports-ground": {
+"height": 153.0,
+"source": "ga",
+"before": 147.9
+},
+"alexandra-athletic-ground-crewe": {
+"height": 57.3,
+"source": "terrain",
+"before": 57.4
+},
+"alexandra-memorial-ground-umzinto": {
+"height": 202.9,
+"source": "copernicus",
+"before": 203.0
+},
+"alexandra-sports-club-harare": {
+"height": 1478.3,
+"source": "copernicus",
+"before": 1480.2
+},
+"allan-border-field-brisbane": {
+"height": 3.9,
+"source": "ga",
+"before": 11.9
+},
+"amar-singh-club-ground-srinagar": {
+"height": 1585.1,
+"source": "copernicus",
+"before": 1598.1
+},
+"antelope-ground-southampton": {
+"height": 14.5,
+"source": "terrain",
+"before": 14.5
+},
+"aorangi-oval-timaru": {
+"height": 60.7,
+"source": "Canterbury LiDAR 1m DEM (2010), Land Information New Zealand, CC BY 4.0",
+"before": 60.7
+},
+"archdeacon-meadow-gloucester": {
+"height": 10.6,
+"source": "terrain",
+"before": 10.4
+},
+"army-ground-catterick": {
+"height": 145.0,
+"source": "terrain",
+"before": 145.1
+},
+"arundel-castle-arundel": {
+"height": 40.2,
+"source": "terrain",
+"before": 40.3
+},
+"ashbrooke-sunderland": {
+"height": 29.4,
+"source": "terrain",
+"before": 29.4
+},
+"aston-lower-grounds-birmingham": {
+"height": 98.0,
+"source": "terrain",
+"before": 97.9
+},
+"asylum-ground-yarra-bend": {
+"height": 28.2,
+"source": "ga",
+"before": 34.1
+},
+"athletic-club-ground-kimberley": {
+"height": 1224.5,
+"source": "copernicus",
+"before": 1230.8
+},
+"athletic-oval-toowoomba": {
+"height": 657.2,
+"source": "copernicus",
+"before": 661.6
+},
+"aylestone-road-leicester": {
+"height": 56.7,
+"source": "terrain",
+"before": 56.6
+},
+"ayub-national-stadium-quetta": {
+"height": 1661.5,
+"source": "copernicus",
+"before": 1656.8
+},
+"back-creek-ground-bendigo": {
+"height": 225.2,
+"source": "copernicus",
+"before": 227.8
+},
+"bairnsdale-city-oval": {
+"height": 13.2,
+"source": "ga",
+"before": 14.7
+},
+"bandodkar-ground-panaji": {
+"height": 2.3,
+"source": "copernicus",
+"before": 2.4
+},
+"bandra-kurla-complex-mumbai": {
+"height": 3.7,
+"source": "copernicus",
+"before": 6.7
+},
+"bankstown-oval-sydney": {
+"height": 14.6,
+"source": "ga",
+"before": 13.8
+},
+"barkatullah-khan-stadium-jodhpur": {
+"height": 242.3,
+"source": "copernicus",
+"before": 241.8
+},
+"barlow-park-cairns": {
+"height": 3.0,
+"source": "ga",
+"before": 0.2
+},
+"bashundhara-sports-city-dhaka": {
+"height": 3.0,
+"source": "copernicus",
+"before": 4.3
+},
+"bassett-park-roma": {
+"height": 304.5,
+"source": "copernicus",
+"before": 307.8
+},
+"bat-and-ball-ground-gravesend": {
+"height": 20.8,
+"source": "terrain",
+"before": 20.5
+},
+"bath-road-newcastle-upon-tyne": {
+"height": 51.5,
+"source": "terrain",
+"before": 51.5
+},
+"bathurst-sports-ground": {
+"height": 652.6,
+"source": "copernicus",
+"before": 660.4
+},
+"bay-oval-no-2-mount-maunganui": {
+"height": 6.5,
+"source": "Bay of Plenty - Tauranga LiDAR 1m DEM (2022), Land Information New Zealand, CC BY 4.0",
+"before": 1.5
+},
+"bbc-ground-motspur-park": {
+"height": 17.6,
+"source": "terrain",
+"before": 17.5
+},
+"bearsted-green": {
+"height": 49.2,
+"source": "terrain",
+"before": 49.4
+},
+"benares-palace-ground-varanasi": {
+"height": 76.2,
+"source": "copernicus",
+"before": 77.0
+},
+"benjamins-park-portsmouth-dominica": {
+"height": 2.1,
+"source": "copernicus",
+"before": 6.7
+},
+"bent-gate-haslingden": {
+"height": 199.9,
+"source": "terrain",
+"before": 199.9
+},
+"berea-park-pretoria": {
+"height": 1333.1,
+"source": "copernicus",
+"before": 1346.1
+},
+"berri-oval": {
+"height": 17.7,
+"source": "copernicus",
+"before": 19.8
+},
+"bert-sutcliffe-oval-lincoln": {
+"height": 14.2,
+"source": "Canterbury - Selwyn LiDAR 1m DEM (2023), Land Information New Zealand, CC BY 4.0",
+"before": 10.2
+},
+"bksp-no-1-ground-savar": {
+"height": 9.4,
+"source": "copernicus",
+"before": 12.1
+},
+"bksp-no-3-ground-savar": {
+"height": 8.5,
+"source": "copernicus",
+"before": 15.5
+},
+"bksp-no-4-ground-savar": {
+"height": 8.6,
+"source": "copernicus",
+"before": 17.9
+},
+"blacktown-international-sportspark-sydney": {
+"height": 34.0,
+"source": "ga",
+"before": 34.8
+},
+"bodes-ground-wollongong": {
+"height": 2.9,
+"source": "ga",
+"before": 4.9
+},
+"bohranwala-ground-faisalabad": {
+"height": 184.4,
+"source": "copernicus",
+"before": 184.6
+},
+"boland-park-paarl": {
+"height": 145.0,
+"source": "copernicus",
+"before": 144.1
+},
+"boland-park-worcester": {
+"height": 229.3,
+"source": "copernicus",
+"before": 231.0
+},
+"botanical-cricket-ground-graaff-reinet": {
+"height": 744.7,
+"source": "copernicus",
+"before": 748.1
+},
+"botanical-gardens-roseau": {
+"height": 24.8,
+"source": "copernicus",
+"before": 28.1
+},
+"bowral-recreation-ground": {
+"height": 680.2,
+"source": "copernicus",
+"before": 680.0
+},
+"brackenfell-sports-fields-cape-town": {
+"height": 98.5,
+"source": "copernicus",
+"before": 102.7
+},
+"bradman-oval-bowral": {
+"height": 677.0,
+"source": "copernicus",
+"before": 679.7
+},
+"brelsford-park-coffs-harbour": {
+"height": 5.1,
+"source": "ga",
+"before": 7.6
+},
+"brighton-beach-oval": {
+"height": 7.3,
+"source": "ga",
+"before": 7.3
+},
+"brighton-grammar-school-ground": {
+"height": 8.3,
+"source": "ga",
+"before": 13.4
+},
+"broughton-cricket-club-ground-salford": {
+"height": 29.9,
+"source": "terrain",
+"before": 29.9
+},
+"brumby-hall-scunthorpe": {
+"height": 45.3,
+"source": "terrain",
+"before": 45.4
+},
+"brunton-memorial-ground-radlett": {
+"height": 82.2,
+"source": "terrain",
+"before": 82.4
+},
+"burwood-park-northam": {
+"height": 150.7,
+"source": "copernicus",
+"before": 149.1
+},
+"busbridge-hall-godalming": {
+"height": 98.0,
+"source": "terrain",
+"before": 98.1
+},
+"butcher-meadow-rochdale": {
+"height": 118.1,
+"source": "terrain",
+"before": 118.1
+},
+"cahill-oval-belmont": {
+"height": 4.4,
+"source": "ga",
+"before": 7.1
+},
+"callie-de-wet-robertson": {
+"height": 186.1,
+"source": "copernicus",
+"before": 188.7
+},
+"cardiff-arms-park-cardiff": {
+"height": 6.0,
+"source": "copernicus",
+"before": 11.4,
+"looked": "the values on the open field; the rest are stands"
+},
+"caringbah-oval-sydney": {
+"height": 41.0,
+"source": "ga",
+"before": 37.2
+},
+"carrara-oval-gold-coast": {
+"height": 4.0,
+"source": "ga",
+"before": 0.5
+},
+"castle-park-colchester": {
+"height": 4.8,
+"source": "terrain",
+"before": 5.1
+},
+"centenary-oval-port-lincoln": {
+"height": 12.2,
+"source": "copernicus",
+"before": 13.1
+},
+"centennial-oval-albany": {
+"height": 17.2,
+"source": "copernicus",
+"before": 17.8
+},
+"central-college-ground-bengaluru": {
+"height": 918.2,
+"source": "copernicus",
+"before": 929.8
+},
+"central-gymkhana-ground-indore": {
+"height": 560.2,
+"source": "copernicus",
+"before": 562.3
+},
+"central-hindu-college-ground-varanasi": {
+"height": 78.5,
+"source": "copernicus",
+"before": 82.6
+},
+"central-park-stawell": {
+"height": 230.5,
+"source": "copernicus",
+"before": 230.0
+},
+"central-recreation-ground-hastings": {
+"height": 4.7,
+"source": "terrain",
+"before": 4.5
+},
+"chalkwell-park-westcliff": {
+"height": 37.9,
+"source": "terrain",
+"before": 37.9
+},
+"chalvey-road-slough": {
+"height": 20.6,
+"source": "terrain",
+"before": 20.6
+},
+"chatsworth-stadium-durban": {
+"height": 204.2,
+"source": "copernicus",
+"before": 208.5
+},
+"chedwin-park-spanish-town": {
+"height": 24.2,
+"source": "copernicus",
+"before": 24.2
+},
+"cheriton-road-folkestone": {
+"height": 35.2,
+"source": "terrain",
+"before": 35.2
+},
+"chester-road-sunderland": {
+"height": 48.6,
+"source": "terrain",
+"before": 48.1
+},
+"chiswick-park-chiswick": {
+"height": 5.6,
+"source": "terrain",
+"before": 5.5
+},
+"christ-church-ground-oxford": {
+"height": 58.4,
+"source": "terrain",
+"before": 58.4
+},
+"christ-college-brecon": {
+"height": 129.8,
+"source": "copernicus",
+"before": 131.9
+},
+"city-lords-grahamstown": {
+"height": 557.4,
+"source": "copernicus",
+"before": 561.1
+},
+"city-oval-ballarat": {
+"height": 451.9,
+"source": "copernicus",
+"before": 462.8
+},
+"city-oval-horsham": {
+"height": 127.4,
+"source": "copernicus",
+"before": 128.9
+},
+"city-oval-pietermaritzburg": {
+"height": 626.4,
+"source": "copernicus",
+"before": 635.1
+},
+"civil-service-ground-chiswick": {
+"height": 4.3,
+"source": "terrain",
+"before": 4.5
+},
+"clare-oval": {
+"height": 389.3,
+"source": "copernicus",
+"before": 395.3
+},
+"clarence-park-weston-super-mare": {
+"height": 8.9,
+"source": "terrain",
+"before": 9.0
+},
+"cleethorpes-cricket-ground": {
+"height": 3.6,
+"source": "terrain",
+"before": 3.5
+},
+"cleveland-showgrounds": {
+"height": 10.4,
+"source": "ga",
+"before": 9.6
+},
+"close-ground-clifton-bristol": {
+"height": 65.8,
+"source": "terrain",
+"before": 65.9
+},
+"cobham-oval-whangarei": {
+"height": 5.0,
+"source": "Northland LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0",
+"before": 15.6
+},
+"colin-maiden-park-auckland": {
+"height": 36.5,
+"source": "Auckland Part 1 LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0",
+"before": 38.7
+},
+"college-ground-cheltenham": {
+"height": 70.2,
+"source": "terrain",
+"before": 70.2
+},
+"colts-cricket-club-ground-colombo": {
+"height": 5.4,
+"source": "copernicus",
+"before": 3.6
+},
+"columbus-oval-middelburg": {
+"height": 1472.9,
+"source": "copernicus",
+"before": 1479.4
+},
+"commerce-college-ground-ahmedabad": {
+"height": 50.3,
+"source": "copernicus",
+"before": 42.8
+},
+"cooks-gardens-whanganui": {
+"height": 10.7,
+"source": "Manawatū-Whanganui - Whanganui Urban LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0",
+"before": 20.0
+},
+"coolidge-cricket-ground-antigua": {
+"height": 21.5,
+"source": "copernicus",
+"before": 19.3
+},
+"cooma-showground": {
+"height": 794.2,
+"source": "copernicus",
+"before": 796.7
+},
+"corio-oval-geelong": {
+"height": 6.2,
+"source": "ga",
+"before": 11.0
+},
+"corrigin-oval": {
+"height": 296.9,
+"source": "copernicus",
+"before": 305.4
+},
+"country-club-harare": {
+"height": 1496.0,
+"source": "copernicus",
+"before": 1498.9
+},
+"county-ground-beckenham": {
+"height": 30.0,
+"source": "terrain",
+"before": 30.0
+},
+"county-ground-bristol": {
+"height": 56.0,
+"source": "terrain",
+"before": 56.0
+},
+"county-ground-chelmsford": {
+"height": 23.8,
+"source": "terrain",
+"before": 23.8
+},
+"county-ground-derby": {
+"height": 45.5,
+"source": "terrain",
+"before": 45.6
+},
+"county-ground-exeter": {
+"height": 65.7,
+"source": "terrain",
+"before": 65.8
+},
+"county-ground-hove": {
+"height": 25.7,
+"source": "terrain",
+"before": 25.6
+},
+"county-ground-lakenham": {
+"height": 37.9,
+"source": "terrain",
+"before": 37.9
+},
+"county-ground-leyton": {
+"height": 13.2,
+"source": "terrain",
+"before": 13.2
+},
+"county-ground-northampton": {
+"height": 97.1,
+"source": "terrain",
+"before": 97.1
+},
+"county-ground-southampton": {
+"height": 25.4,
+"source": "terrain",
+"before": 25.2
+},
+"county-ground-stoke-on-trent": {
+"height": 117.8,
+"source": "terrain",
+"before": 117.7
+},
+"county-ground-swindon": {
+"height": 100.6,
+"source": "terrain",
+"before": 100.6
+},
+"county-ground-taunton": {
+"height": 14.6,
+"source": "terrain",
+"before": 14.7
+},
+"county-ground-trowbridge": {
+"height": 48.0,
+"source": "terrain",
+"before": 48.0
+},
+"crusaders-ground-durban": {
+"height": 13.3,
+"source": "copernicus",
+"before": 16.1
+},
+"crystal-palace-park-london": {
+"height": 62.5,
+"source": "terrain",
+"before": 62.4
+},
+"daly-college-ground-indore": {
+"height": 564.3,
+"source": "copernicus",
+"before": 571.2
+},
+"dan-qeqe-stadium-zwide": {
+"height": 26.4,
+"source": "copernicus",
+"before": 26.8
+},
+"danescourt-wolverhampton": {
+"height": 145.4,
+"source": "terrain",
+"before": 145.5
+},
+"de-beers-stadium-kimberley": {
+"height": 1211.0,
+"source": "copernicus",
+"before": 1217.7
+},
+"dean-park-bournemouth": {
+"height": 39.0,
+"source": "terrain",
+"before": 39.1
+},
+"deane-park-shepparton": {
+"height": 113.2,
+"source": "copernicus",
+"before": 114.0
+},
+"denis-compton-oval-shenley": {
+"height": 96.0,
+"source": "terrain",
+"before": 96.0
+},
+"desmond-haynes-oval-bridgetown": {
+"height": 15.8,
+"source": "copernicus",
+"before": 22.0
+},
+"devonport-oval-devonport": {
+"height": 5.7,
+"source": "ga",
+"before": 7.9
+},
+"dhruve-pandove-stadium-patiala": {
+"height": 250.3,
+"source": "copernicus",
+"before": 251.5
+},
+"diamond-oval-kimberley": {
+"height": 1210.3,
+"source": "copernicus",
+"before": 1217.0
+},
+"dick-fourie-stadium-vereeniging": {
+"height": 1432.5,
+"source": "copernicus",
+"before": 1437.8
+},
+"driffield-town-cricket-club-driffield": {
+"height": 19.2,
+"source": "terrain",
+"before": 19.2
+},
+"drummoyne-oval-sydney": {
+"height": 3.9,
+"source": "ga",
+"before": 2.0
+},
+"dy-patil-stadium-navi-mumbai": {
+"height": 11.2,
+"source": "copernicus",
+"before": 8.9
+},
+"eagle-farm-racecourse-brisbane": {
+"height": 12.6,
+"source": "ga",
+"before": 14.7
+},
+"ealing-cricket-club-ground": {
+"height": 64.7,
+"source": "terrain",
+"before": 64.8
+},
+"east-melbourne-cricket-ground": {
+"height": 6.8,
+"source": "ga",
+"before": 17.4
+},
+"east-rand-proprietary-mines-ground-boksburg": {
+"height": 1617.3,
+"source": "copernicus",
+"before": 1617.9
+},
+"east-road-longsight": {
+"height": 57.3,
+"source": "terrain",
+"before": 57.4
+},
+"eastern-oval-ballarat": {
+"height": 421.3,
+"source": "copernicus",
+"before": 424.8
+},
+"eclectics-cricket-club-ground-kimberley": {
+"height": 1223.0,
+"source": "copernicus",
+"before": 1228.5
+},
+"eden-park-outer-oval-auckland": {
+"height": 33.6,
+"source": "Auckland Part 1 LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0",
+"before": 40.0
+},
+"edenside-carlisle": {
+"height": 12.4,
+"source": "terrain",
+"before": 12.4
+},
+"elders-and-fyffes-new-malden": {
+"height": 15.3,
+"source": "terrain",
+"before": 15.2
+},
+"ems-stadium-kozhikode": {
+"height": 4.1,
+"source": "copernicus",
+"before": 8.6
+},
+"endeavour-park-townsville": {
+"height": 5.1,
+"source": "ga",
+"before": 8.0
+},
+"everest-cricket-club-ground-georgetown": {
+"height": 0.2,
+"source": "copernicus",
+"before": 3.0
+},
+"exies-oval-griffith": {
+"height": 128.9,
+"source": "copernicus",
+"before": 128.1
+},
+"feethams-darlington": {
+"height": 36.2,
+"source": "terrain",
+"before": 36.2
+},
+"fenners-cambridge": {
+"height": 12.8,
+"source": "terrain",
+"before": 12.9
+},
+"field-view-wandsworth": {
+"height": 15.8,
+"source": "terrain",
+"before": 15.7
+},
+"fitzherbert-park-palmerston-north": {
+"height": 29.7,
+"source": "Manawatū-Whanganui - Palmerston North LiDAR 1m DEM (2018), Land Information New Zealand, CC BY 4.0",
+"before": 32.1
+},
+"fitzroy-cricket-ground": {
+"height": 26.8,
+"source": "copernicus",
+"before": 34.4
+},
+"fort-hare-alice": {
+"height": 521.0,
+"source": "copernicus",
+"before": 523.6
+},
+"frank-worrell-ground-kingston": {
+"height": 160.3,
+"source": "copernicus",
+"before": 163.4
+},
+"frank-worrell-ground-st-augustine": {
+"height": 12.6,
+"source": "copernicus",
+"before": 10.4
+},
+"fraser-park-timaru": {
+"height": 44.9,
+"source": "Canterbury LiDAR 1m DEM (2010), Land Information New Zealand, CC BY 4.0",
+"before": 40.9
+},
+"fremantle-oval": {
+"height": 4.4,
+"source": "ga",
+"before": 12.2
+},
+"ftz-sports-complex-katunayake": {
+"height": 7.6,
+"source": "copernicus",
+"before": 15.4
+},
+"gandhi-sports-complex-ground-amritsar": {
+"height": 231.4,
+"source": "copernicus",
+"before": 232.0
+},
+"gardens-oval-benalla": {
+"height": 169.5,
+"source": "copernicus",
+"before": 173.7
+},
+"garrison-ground-colchester": {
+"height": 33.8,
+"source": "terrain",
+"before": 33.9
+},
+"garrison-ground-gillingham": {
+"height": 40.8,
+"source": "terrain",
+"before": 40.7
+},
+"garrison-ground-jabalpur": {
+"height": 407.8,
+"source": "copernicus",
+"before": 403.4
+},
+"gateshead-international-stadium": {
+"height": 28.0,
+"source": "terrain",
+"before": 28.2
+},
+"gatton-main-oval-lawes": {
+"height": 102.4,
+"source": "ga",
+"before": 99.0
+},
+"george-jackman-oval-southport": {
+"height": 4.6,
+"source": "ga",
+"before": 5.5
+},
+"geraldton-recreation-ground": {
+"height": 3.7,
+"source": "copernicus",
+"before": 6.4
+},
+"gilbert-park-california": {
+"height": 8.8,
+"source": "copernicus",
+"before": 10.5
+},
+"glenelg-oval-adelaide": {
+"height": 6.2,
+"source": "ga",
+"before": 6.3
+},
+"gold-park-toowoomba": {
+"height": 654.5,
+"source": "copernicus",
+"before": 652.9
+},
+"goldington-bury-bedford": {
+"height": 23.8,
+"source": "terrain",
+"before": 23.8
+},
+"goulburn-sportsground": {
+"height": 658.6,
+"source": "ga",
+"before": 655.4
+},
+"government-house-pretoria": {
+"height": 1402.4,
+"source": "copernicus",
+"before": 1408.0
+},
+"grace-road-leicester": {
+"height": 68.3,
+"source": "terrain",
+"before": 68.4
+},
+"great-western-railway-ground-swindon": {
+"height": 100.2,
+"source": "terrain",
+"before": 100.2
+},
+"guaracara-park-pointe-a-pierre": {
+"height": 5.0,
+"source": "copernicus",
+"before": 7.2
+},
+"guru-nanak-college-ground-chennai": {
+"height": 9.0,
+"source": "copernicus",
+"before": 8.8
+},
+"gymkhana-ground-secunderabad": {
+"height": 521.5,
+"source": "copernicus",
+"before": 527.9
+},
+"hambantota-stadium-hambantota": {
+"height": 80.8,
+"source": "copernicus",
+"before": 82.1
+},
+"hampshire-hogs-ground-warnford": {
+"height": 76.4,
+"source": "terrain",
+"before": 76.4
+},
+"harare-south-country-club-harare": {
+"height": 1409.0,
+"source": "copernicus",
+"before": 1417.7
+},
+"hard-ings-road-keighley": {
+"height": 90.1,
+"source": "terrain",
+"before": 90.0
+},
+"harmony-gold-mine-virginia": {
+"height": 1323.4,
+"source": "copernicus",
+"before": 1324.8
+},
+"harry-barker-reserve-gisborne": {
+"height": 5.5,
+"source": "Gisborne LiDAR 1m DEM (2018-2020), Land Information New Zealand, CC BY 4.0",
+"before": 10.5
+},
+"henzell-park-caloundra": {
+"height": 4.8,
+"source": "ga",
+"before": 5.7
+},
+"heritage-oval-toowoomba": {
+"height": 658.5,
+"source": "copernicus",
+"before": 658.4
+},
+"highclere-castle-ground": {
+"height": 168.0,
+"source": "terrain",
+"before": 167.6
+},
+"higher-common-ground-tunbridge-wells": {
+"height": 120.0,
+"source": "terrain",
+"before": 119.9
+},
+"higher-hillgate-stockport": {
+"height": 78.1,
+"source": "terrain",
+"before": 78.1
+},
+"holyport-maidenhead": {
+"height": 26.7,
+"source": "terrain",
+"before": 26.6
+},
+"horntye-park-hastings": {
+"height": 73.9,
+"source": "terrain",
+"before": 73.9
+},
+"howe-park-singleton": {
+"height": 38.9,
+"source": "copernicus",
+"before": 41.0
+},
+"hurst-park-east-molesey": {
+"height": 7.2,
+"source": "terrain",
+"before": 7.3
+},
+"hutt-recreation-ground-lower-hutt": {
+"height": 3.6,
+"source": "Wellington - Hutt City LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0",
+"before": 14.5
+},
+"ian-healy-oval-brisbane": {
+"height": 5.9,
+"source": "ga",
+"before": 9.4
+},
+"icc-academy-ground-dubai": {
+"height": 22.3,
+"source": "copernicus",
+"before": 19.1
+},
+"ind-coope-ground-burton": {
+"height": 47.5,
+"source": "terrain",
+"before": 47.0
+},
+"indian-gymkhana-osterley": {
+"height": 25.9,
+"source": "terrain",
+"before": 26.0
+},
+"indira-gandhi-stadium-solapur": {
+"height": 469.8,
+"source": "copernicus",
+"before": 480.8
+},
+"indira-gandhi-stadium-vijayawada": {
+"height": 18.0,
+"source": "copernicus",
+"before": 20.7
+},
+"indira-priyadarshini-stadium-visakhapatnam": {
+"height": 2.5,
+"source": "copernicus",
+"before": 13.0
+},
+"islamabad-club-cricket-oval-islamabad": {
+"height": 534.8,
+"source": "copernicus",
+"before": 530.7
+},
+"ivydene-worcester-park": {
+"height": 20.1,
+"source": "terrain",
+"before": 20.1
+},
+"jadavpur-university-ground-kolkata": {
+"height": 3.4,
+"source": "copernicus",
+"before": 3.9
+},
+"jahanzeb-polo-ground-multan": {
+"height": 122.9,
+"source": "copernicus",
+"before": 118.0
+},
+"james-oval-perth": {
+"height": 5.1,
+"source": "ga",
+"before": 5.0
+},
+"jan-smuts-ground-east-london": {
+"height": 60.5,
+"source": "copernicus",
+"before": 69.1
+},
+"jan-smuts-stadium-pietermaritzburg": {
+"height": 654.6,
+"source": "copernicus",
+"before": 664.1
+},
+"jarrett-park-montego-bay": {
+"height": 18.1,
+"source": "copernicus",
+"before": 22.8
+},
+"jawaharlal-nehru-stadium-kochi": {
+"height": 4.0,
+"source": "copernicus",
+"before": 3.2,
+"looked": "the level just outside the stadium; the east half of the field reads falsely low"
+},
+"jawaharlal-nehru-stadium-new-delhi": {
+"height": 207.5,
+"source": "copernicus",
+"before": 219.7
+},
+"jubilee-oval-northam": {
+"height": 149.9,
+"source": "copernicus",
+"before": 153.0
+},
+"junction-oval-melbourne": {
+"height": 8.1,
+"source": "ga",
+"before": 23.1
+},
+"jw-hobbs-ground-norbury": {
+"height": 41.2,
+"source": "terrain",
+"before": 41.3
+},
+"kadirana-cricket-ground-gampaha": {
+"height": 8.0,
+"source": "copernicus",
+"before": 11.8
+},
+"kalgoorlie-oval": {
+"height": 378.0,
+"source": "copernicus",
+"before": 382.8
+},
+"karachi-gymkhana-ground-karachi": {
+"height": 4.6,
+"source": "copernicus",
+"before": 5.9
+},
+"karen-rolton-oval-adelaide": {
+"height": 27.0,
+"source": "ga",
+"before": 27.0
+},
+"keenan-stadium-jamshedpur": {
+"height": 149.7,
+"source": "copernicus",
+"before": 149.4
+},
+"kensington-oval-adelaide": {
+"height": 86.7,
+"source": "ga",
+"before": 86.8
+},
+"kitcheners-field-berkhamsted": {
+"height": 107.8,
+"source": "terrain",
+"before": 107.5
+},
+"kokstad-oval": {
+"height": 1283.0,
+"source": "copernicus",
+"before": 1282.0
+},
+"krl-stadium-rawalpindi": {
+"height": 509.8,
+"source": "copernicus",
+"before": 512.4
+},
+"kwekwe-sports-club-kwekwe": {
+"height": 1219.3,
+"source": "copernicus",
+"before": 1223.3
+},
+"landau-recreation-club-witbank": {
+"height": 1546.9,
+"source": "copernicus",
+"before": 1553.2
+},
+"langa-cricket-ground-cape-town": {
+"height": 7.8,
+"source": "copernicus",
+"before": 12.3
+},
+"latrobe-recreation-ground": {
+"height": 11.7,
+"source": "ga",
+"before": 15.9
+},
+"lavington-sports-ground-albury": {
+"height": 205.1,
+"source": "copernicus",
+"before": 207.8
+},
+"lenasia-stadium-johannesburg": {
+"height": 1572.6,
+"source": "copernicus",
+"before": 1577.6
+},
+"leongatha-recreation-reserve": {
+"height": 76.7,
+"source": "copernicus",
+"before": 78.9
+},
+"leyland-motors-ground-kingston": {
+"height": 8.4,
+"source": "terrain",
+"before": 8.5
+},
+"lichfield-road-stone": {
+"height": 89.8,
+"source": "terrain",
+"before": 89.7
+},
+"lilac-hill-park-perth": {
+"height": 3.2,
+"source": "ga",
+"before": 3.1
+},
+"lincoln-green-canterbury": {
+"height": 15.2,
+"source": "Canterbury - Selwyn LiDAR 1m DEM (2023), Land Information New Zealand, CC BY 4.0",
+"before": 10.4
+},
+"lindum-sports-club-lincoln": {
+"height": 58.7,
+"source": "terrain",
+"before": 58.7
+},
+"linthorpe-road-west-middlesbrough": {
+"height": 7.6,
+"source": "terrain",
+"before": 7.5
+},
+"lithgow-cricket-ground": {
+"height": 904.2,
+"source": "copernicus",
+"before": 912.4
+},
+"llandudno-cricket-ground": {
+"height": 2.5,
+"source": "copernicus",
+"before": 3.7
+},
+"loftus-versfeld-pretoria": {
+"height": 1349.6,
+"source": "copernicus",
+"before": 1369.5,
+"looked": "the values within 40 m; the rest are stands"
+},
+"london-road-sleaford": {
+"height": 16.1,
+"source": "terrain",
+"before": 16.2
+},
+"lower-domain-ground-hobart": {
+"height": 12.5,
+"source": "ga",
+"before": 13.9
+},
+"lowveld-country-club-nelspruit": {
+"height": 905.5,
+"source": "copernicus",
+"before": 912.8
+},
+"loxton-oval": {
+"height": 35.8,
+"source": "copernicus",
+"before": 43.0
+},
+"lucas-lane-hitchin": {
+"height": 87.7,
+"source": "terrain",
+"before": 88.0
+},
+"lymington-road-hampstead": {
+"height": 56.7,
+"source": "terrain",
+"before": 56.5
+},
+"madan-mohan-malaviya-stadium-prayagraj": {
+"height": 95.7,
+"source": "copernicus",
+"before": 96.8
+},
+"madhavrao-scindia-ground-rajkot": {
+"height": 132.6,
+"source": "copernicus",
+"before": 135.4
+},
+"magdalen-ground-oxford": {
+"height": 62.6,
+"source": "terrain",
+"before": 62.6
+},
+"maharaja-college-ground-jaipur": {
+"height": 436.7,
+"source": "copernicus",
+"before": 439.3
+},
+"maharaja-pratapsingh-gymkhana-ground-vadodara": {
+"height": 32.7,
+"source": "copernicus",
+"before": 36.2
+},
+"maharajas-college-ground-mysore": {
+"height": 766.2,
+"source": "copernicus",
+"before": 773.4
+},
+"malvern-cricket-ground": {
+"height": 63.9,
+"source": "ga",
+"before": 68.7
+},
+"manly-oval": {
+"height": 5.7,
+"source": "ga",
+"before": 5.7
+},
+"manor-fields-bletchley": {
+"height": 66.9,
+"source": "terrain",
+"before": 66.9
+},
+"manor-ground-bexhill": {
+"height": 12.2,
+"source": "terrain",
+"before": 12.1
+},
+"matjiesfontein-cricket-ground": {
+"height": 893.7,
+"source": "copernicus",
+"before": 896.2
+},
+"maulana-azad-stadium-jammu": {
+"height": 303.1,
+"source": "copernicus",
+"before": 297.9
+},
+"mayo-college-ground-ajmer": {
+"height": 479.0,
+"source": "copernicus",
+"before": 479.1
+},
+"mcdonald-park-mount-gambier": {
+"height": 40.2,
+"source": "ga",
+"before": 40.4
+},
+"mckittrick-park-grafton": {
+"height": 3.6,
+"source": "ga",
+"before": 5.5
+},
+"mcquades-paddock-windsor": {
+"height": 9.2,
+"source": "ga",
+"before": 11.4
+},
+"melbourne-park-kingston": {
+"height": 19.1,
+"source": "copernicus",
+"before": 24.9
+},
+"melville-oval-hamilton": {
+"height": 185.3,
+"source": "copernicus",
+"before": 188.4
+},
+"memorial-oval-euroa": {
+"height": 173.8,
+"source": "copernicus",
+"before": 177.6
+},
+"memorial-park-port-pirie": {
+"height": 2.7,
+"source": "copernicus",
+"before": 9.2
+},
+"merchant-taylors-school-northwood": {
+"height": 55.7,
+"source": "terrain",
+"before": 55.7
+},
+"merrylands-oval-sydney": {
+"height": 9.4,
+"source": "ga",
+"before": 12.3
+},
+"merton-college-ground-oxford": {
+"height": 59.3,
+"source": "terrain",
+"before": 59.5
+},
+"michelin-ground-stoke-on-trent": {
+"height": 103.6,
+"source": "terrain",
+"before": 103.5
+},
+"mildura-city-oval": {
+"height": 44.5,
+"source": "copernicus",
+"before": 45.1
+},
+"mill-cricket-ground-bedford": {
+"height": 740.9,
+"source": "copernicus",
+"before": 745.8
+},
+"mindoo-phillip-park-castries": {
+"height": 9.7,
+"source": "copernicus",
+"before": 10.1
+},
+"molyneux-park-alexandra": {
+"height": 149.9,
+"source": "Otago - Central Otago LiDAR 1m DEM (2022-2023), Land Information New Zealand, CC BY 4.0",
+"before": 150.5
+},
+"moran-oval-armidale": {
+"height": 1004.6,
+"source": "copernicus",
+"before": 1006.5
+},
+"mote-park-maidstone": {
+"height": 37.6,
+"source": "terrain",
+"before": 37.6
+},
+"motera-b-ground-ahmedabad": {
+"height": 56.5,
+"source": "copernicus",
+"before": 55.1
+},
+"moti-bagh-stadium-vadodara": {
+"height": 32.3,
+"source": "copernicus",
+"before": 34.3
+},
+"municipal-gardens-ground-hyderabad": {
+"height": 19.1,
+"source": "copernicus",
+"before": 26.1
+},
+"murgon-showground": {
+"height": 311.6,
+"source": "copernicus",
+"before": 313.8
+},
+"mutare-sports-club-mutare": {
+"height": 1092.2,
+"source": "copernicus",
+"before": 1093.2
+},
+"nahar-singh-stadium-faridabad": {
+"height": 202.2,
+"source": "copernicus",
+"before": 204.4
+},
+"nambour-showground": {
+"height": 12.1,
+"source": "ga",
+"before": 13.9
+},
+"narrandera-park": {
+"height": 158.4,
+"source": "ga",
+"before": 157.7
+},
+"narrogin-racecourse": {
+"height": 346.9,
+"source": "copernicus",
+"before": 349.2
+},
+"national-bank-sports-complex-karachi": {
+"height": 2.9,
+"source": "copernicus",
+"before": 2.8,
+"looked": "the values within 40 m; the rest are houses"
+},
+"nda-ground-dehra-dun": {
+"height": 625.2,
+"source": "copernicus",
+"before": 632.3
+},
+"nda-ground-khadakvasla": {
+"height": 588.4,
+"source": "copernicus",
+"before": 588.2
+},
+"nehru-stadium-guwahati": {
+"height": 51.5,
+"source": "copernicus",
+"before": 51.8
+},
+"nehru-stadium-indore": {
+"height": 558.0,
+"source": "copernicus",
+"before": 560.7
+},
+"nehru-stadium-pune": {
+"height": 573.1,
+"source": "copernicus",
+"before": 567.7
+},
+"nelson-park-napier": {
+"height": 2.8,
+"source": "New Zealand LiDAR 1m DEM, Land Information New Zealand, CC BY 4.0",
+"before": 11.3
+},
+"new-college-ground-oxford": {
+"height": 57.2,
+"source": "terrain",
+"before": 57.3
+},
+"new-road-worcester": {
+"height": 13.0,
+"source": "terrain",
+"before": 13.1
+},
+"nf-oppenheimer-ground-randjesfontein": {
+"height": 1574.0,
+"source": "copernicus",
+"before": 1581.0
+},
+"no-1-oval-dubbo": {
+"height": 264.1,
+"source": "copernicus",
+"before": 267.4
+},
+"no-1-oval-tamworth": {
+"height": 377.3,
+"source": "copernicus",
+"before": 382.4
+},
+"no-1-sports-ground-newcastle": {
+"height": 2.3,
+"source": "ga",
+"before": 8.0
+},
+"nondescripts-cricket-club-ground-colombo": {
+"height": 6.6,
+"source": "copernicus",
+"before": 4.9
+},
+"north-ipswich-reserve": {
+"height": 19.3,
+"source": "ga",
+"before": 23.3
+},
+"north-marine-road-ground-scarborough": {
+"height": 30.8,
+"source": "terrain",
+"before": 30.9
+},
+"north-road-sporting-complex-albany": {
+"height": 17.6,
+"source": "copernicus",
+"before": 21.3
+},
+"north-sydney-oval-sydney": {
+"height": 83.9,
+"source": "ga",
+"before": 89.8
+},
+"nsca-ground-jorhat": {
+"height": 88.5,
+"source": "copernicus",
+"before": 95.7
+},
+"ntca-ground-launceston": {
+"height": 4.5,
+"source": "ga",
+"before": 5.2
+},
+"oakes-oval-lismore": {
+"height": 8.6,
+"source": "ga",
+"before": 12.6
+},
+"officers-club-ground-aldershot": {
+"height": 83.1,
+"source": "terrain",
+"before": 83.1
+},
+"officers-club-ground-pretoria": {
+"height": 1383.9,
+"source": "copernicus",
+"before": 1391.2
+},
+"old-buckenham-hall-attleborough": {
+"height": 48.4,
+"source": "terrain",
+"before": 48.4
+},
+"old-county-ground-brentwood": {
+"height": 105.6,
+"source": "terrain",
+"before": 105.7
+},
+"old-georgians-sports-club-harare": {
+"height": 1512.2,
+"source": "copernicus",
+"before": 1518.0
+},
+"old-hararians-sports-club-harare": {
+"height": 1468.3,
+"source": "copernicus",
+"before": 1470.8
+},
+"old-malton-road-malton": {
+"height": 21.1,
+"source": "terrain",
+"before": 21.1
+},
+"oldfields-uttoxeter": {
+"height": 98.9,
+"source": "terrain",
+"before": 98.9
+},
+"orleans-club-ground-twickenham": {
+"height": 6.0,
+"source": "terrain",
+"before": 6.0
+},
+"orleton-park-wellington": {
+"height": 100.3,
+"source": "terrain",
+"before": 100.4
+},
+"osborne-avenue-jesmond": {
+"height": 49.1,
+"source": "terrain",
+"before": 49.2
+},
+"owen-delany-park-taupo": {
+"height": 401.9,
+"source": "New Zealand LiDAR 1m DEM, Land Information New Zealand, CC BY 4.0",
+"before": 404.7
+},
+"palam-a-stadium-delhi": {
+"height": 232.4,
+"source": "copernicus",
+"before": 231.6
+},
+"pam-brink-stadium-springs": {
+"height": 1632.6,
+"source": "copernicus",
+"before": 1641.5
+},
+"paradise-oval-newcastle-natal": {
+"height": 1191.8,
+"source": "copernicus",
+"before": 1197.0
+},
+"park-avenue-bradford": {
+"height": 153.8,
+"source": "terrain",
+"before": 153.3
+},
+"park-drive-hartlepool": {
+"height": 21.8,
+"source": "terrain",
+"before": 21.9
+},
+"parramatta-park-cairns": {
+"height": 2.1,
+"source": "ga",
+"before": 3.2
+},
+"pelsham-peasmarsh": {
+"height": 45.6,
+"source": "terrain",
+"before": 45.6
+},
+"pen-basson-field-wellington": {
+"height": 129.0,
+"source": "copernicus",
+"before": 131.0
+},
+"penrhyn-avenue-colwyn-bay": {
+"height": 2.5,
+"source": "copernicus",
+"before": 6.0
+},
+"peter-burge-oval-brisbane": {
+"height": 3.5,
+"source": "ga",
+"before": 2.0
+},
+"phillip-oval-canberra": {
+"height": 582.5,
+"source": "copernicus",
+"before": 586.1
+},
+"piggott-park-farnworth": {
+"height": 108.4,
+"source": "terrain",
+"before": 108.3
+},
+"pirates-cricket-club-ground-kimberley": {
+"height": 1236.9,
+"source": "copernicus",
+"before": 1242.1
+},
+"pithwala-stadium-surat": {
+"height": 3.9,
+"source": "copernicus",
+"before": 3.1
+},
+"place-of-water-alice": {
+"height": 529.7,
+"source": "copernicus",
+"before": 533.8
+},
+"playground-whitehaven": {
+"height": 7.1,
+"source": "terrain",
+"before": 7.0
+},
+"police-park-ground-colombo": {
+"height": 3.5,
+"source": "copernicus",
+"before": 4.2
+},
+"police-recreation-ground-st-johns": {
+"height": 15.2,
+"source": "copernicus",
+"before": 16.6
+},
+"police-sports-ground-kirkee": {
+"height": 557.1,
+"source": "copernicus",
+"before": 555.1
+},
+"poona-club-ground-pune": {
+"height": 563.8,
+"source": "copernicus",
+"before": 557.9
+},
+"pound-lane-marlow": {
+"height": 28.2,
+"source": "terrain",
+"before": 28.4
+},
+"pratten-park-ashfield": {
+"height": 25.3,
+"source": "ga",
+"before": 25.6
+},
+"prince-of-wales-stadium-cheltenham": {
+"height": 50.1,
+"source": "terrain",
+"before": 50.2
+},
+"princes-park-maryborough": {
+"height": 231.1,
+"source": "copernicus",
+"before": 242.3
+},
+"princes-park-melbourne": {
+"height": 43.3,
+"source": "copernicus",
+"before": 46.7
+},
+"priory-ground-reigate": {
+"height": 78.7,
+"source": "terrain",
+"before": 78.8
+},
+"priory-park-chichester": {
+"height": 14.4,
+"source": "terrain",
+"before": 14.4
+},
+"private-banks-ground-catford": {
+"height": 15.3,
+"source": "terrain",
+"before": 15.3
+},
+"progress-park-st-andrews-grenada": {
+"height": 6.7,
+"source": "copernicus",
+"before": 16.1
+},
+"pukekura-park-new-plymouth": {
+"height": 28.7,
+"source": "Taranaki LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0",
+"before": 35.9
+},
+"punjab-university-ground-lahore": {
+"height": 208.8,
+"source": "copernicus",
+"before": 198.3
+},
+"punt-road-oval": {
+"height": 7.1,
+"source": "ga",
+"before": 11.0
+},
+"pvg-raju-complex-vizianagaram": {
+"height": 53.9,
+"source": "copernicus",
+"before": 63.1
+},
+"quaid-e-azam-stadium-sahiwal": {
+"height": 169.8,
+"source": "copernicus",
+"before": 173.8
+},
+"queen-elizabeth-oval-bendigo": {
+"height": 228.9,
+"source": "copernicus",
+"before": 229.9
+},
+"queen-elizabeth-park-masterton": {
+"height": 106.5,
+"source": "Wellington LiDAR 1m DEM (2013-2014), Land Information New Zealand, CC BY 4.0",
+"before": 108.9
+},
+"queens-college-ground-cambridge": {
+"height": 10.5,
+"source": "terrain",
+"before": 10.4
+},
+"queens-park-chesterfield": {
+"height": 80.6,
+"source": "terrain",
+"before": 80.7
+},
+"queens-park-invercargill": {
+"height": 6.5,
+"source": "New Zealand LiDAR 1m DEM, Land Information New Zealand, CC BY 4.0",
+"before": 9.3
+},
+"queenstown-events-centre-queenstown": {
+"height": 356.0,
+"source": "Otago - Queenstown LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0",
+"before": 352.4
+},
+"racecourse-durham": {
+"height": 34.2,
+"source": "terrain",
+"before": 34.4
+},
+"racecourse-ground-northampton": {
+"height": 94.2,
+"source": "terrain",
+"before": 94.2
+},
+"radella-cricket-ground": {
+"height": 1325.6,
+"source": "copernicus",
+"before": 1326.5
+},
+"rajkumar-college-ground-rajkot": {
+"height": 131.5,
+"source": "copernicus",
+"before": 136.9
+},
+"ramblers-ground-bloemfontein": {
+"height": 1398.0,
+"source": "copernicus",
+"before": 1405.9
+},
+"recreation-ground-bath": {
+"height": 18.2,
+"source": "terrain",
+"before": 18.1
+},
+"recreation-ground-dunolly": {
+"height": 199.6,
+"source": "copernicus",
+"before": 201.0
+},
+"recreation-ground-holbeck": {
+"height": 44.1,
+"source": "terrain",
+"before": 44.2
+},
+"recreation-ground-oudtshoorn": {
+"height": 310.2,
+"source": "copernicus",
+"before": 313.1
+},
+"recreation-ground-torquay": {
+"height": 3.3,
+"source": "terrain",
+"before": 3.3
+},
+"recreation-reserve-bunbury": {
+"height": 5.9,
+"source": "ga",
+"before": 9.0
+},
+"rectory-field-blackheath": {
+"height": 45.7,
+"source": "terrain",
+"before": 45.8
+},
+"reid-oval-warrnambool": {
+"height": 37.1,
+"source": "ga",
+"before": 37.4
+},
+"reliance-stadium-vadodara": {
+"height": 35.2,
+"source": "copernicus",
+"before": 38.1
+},
+"renmark-oval": {
+"height": 18.8,
+"source": "copernicus",
+"before": 19.9
+},
+"richardson-park-perth": {
+"height": 4.2,
+"source": "ga",
+"before": 7.4
+},
+"richmond-drive-skegness": {
+"height": 2.7,
+"source": "terrain",
+"before": 2.7
+},
+"rm-hooper-oval-hastings": {
+"height": 83.4,
+"source": "ga",
+"before": 89.4
+},
+"robertson-oval-wagga-wagga": {
+"height": 179.3,
+"source": "ga",
+"before": 180.8
+},
+"rockhampton-cricket-ground": {
+"height": 6.5,
+"source": "ga",
+"before": 20.0
+},
+"roop-singh-stadium-gwalior": {
+"height": 211.6,
+"source": "copernicus",
+"before": 213.7
+},
+"ropery-lane-chester-le-street": {
+"height": 20.1,
+"source": "terrain",
+"before": 20.0
+},
+"rose-brothers-ground-gainsborough": {
+"height": 4.4,
+"source": "terrain",
+"before": 4.4
+},
+"rose-hall-canje": {
+"height": 0.5,
+"source": "copernicus",
+"before": -0.1
+},
+"roseworth-terrace-gosforth": {
+"height": 64.2,
+"source": "terrain",
+"before": 64.2
+},
+"rupertswood-cricket-ground": {
+"height": 201.1,
+"source": "copernicus",
+"before": 205.8
+},
+"rushton-park-mandurah": {
+"height": 8.6,
+"source": "ga",
+"before": 7.0
+},
+"rutland-recreation-ground-ilkeston": {
+"height": 76.5,
+"source": "terrain",
+"before": 76.4
+},
+"rydal-school-colwyn-bay": {
+"height": 31.5,
+"source": "copernicus",
+"before": 32.9
+},
+"sakariya-ground-modasa": {
+"height": 144.3,
+"source": "copernicus",
+"before": 148.1
+},
+"sale-oval-sale": {
+"height": 8.6,
+"source": "ga",
+"before": 9.0
+},
+"salem-oval-montserrat": {
+"height": 111.0,
+"source": "copernicus",
+"before": 109.2
+},
+"salk-oval-palm-beach": {
+"height": 1.8,
+"source": "ga",
+"before": 10.8
+},
+"salter-oval-bundaberg": {
+"height": 14.3,
+"source": "ga",
+"before": 14.1
+},
+"sandringham-ground-queenstown": {
+"height": 1077.1,
+"source": "copernicus",
+"before": 1077.9
+},
+"sandwell-park-west-bromwich": {
+"height": 168.1,
+"source": "terrain",
+"before": 168.1
+},
+"sardar-vallabhbhai-patel-stadium-ahmedabad": {
+"height": 46.9,
+"source": "copernicus",
+"before": 57.3
+},
+"sargodha-cricket-stadium": {
+"height": 187.7,
+"source": "copernicus",
+"before": 185.6
+},
+"savile-ground-dewsbury": {
+"height": 44.8,
+"source": "terrain",
+"before": 44.7
+},
+"savile-park-castleford": {
+"height": 27.4,
+"source": "terrain",
+"before": 27.4
+},
+"saxton-oval-nelson": {
+"height": 8.9,
+"source": "Nelson LiDAR 1m DEM (2025), Land Information New Zealand, CC BY 4.0",
+"before": 12.4
+},
+"selwyn-park-beaudesert": {
+"height": 49.5,
+"source": "ga",
+"before": 48.3
+},
+"settlers-hill-baldivis": {
+"height": 18.3,
+"source": "ga",
+"before": 17.8
+},
+"settlers-park-ladysmith": {
+"height": 1000.1,
+"source": "copernicus",
+"before": 1003.3
+},
+"shaw-park-scarborough-tobago": {
+"height": 15.8,
+"source": "copernicus",
+"before": 18.6
+},
+"sheffield-park-uckfield": {
+"height": 30.3,
+"source": "terrain",
+"before": 30.5
+},
+"shepley-oval-dandenong": {
+"height": 21.6,
+"source": "copernicus",
+"before": 26.3
+},
+"shivaji-stadium-kolhapur": {
+"height": 557.5,
+"source": "copernicus",
+"before": 567.3
+},
+"showground-moss-vale": {
+"height": 683.3,
+"source": "copernicus",
+"before": 684.6
+},
+"showground-nowra": {
+"height": 42.4,
+"source": "ga",
+"before": 40.0
+},
+"showground-oval-maryborough": {
+"height": 15.9,
+"source": "ga",
+"before": 18.6
+},
+"showgrounds-toowoomba": {
+"height": 614.0,
+"source": "copernicus",
+"before": 615.3
+},
+"simonds-stadium-geelong": {
+"height": 18.0,
+"source": "ga",
+"before": 27.0
+},
+"skinner-park-san-fernando": {
+"height": 8.4,
+"source": "copernicus",
+"before": 5.6
+},
+"slade-park-warwick": {
+"height": 461.1,
+"source": "ga",
+"before": 460.0
+},
+"smallbone-park-rotorua": {
+"height": 289.6,
+"source": "Bay of Plenty LiDAR 1m DEM (2018-2019), Land Information New Zealand, CC BY 4.0",
+"before": 298.5
+},
+"sonning-lane-reading": {
+"height": 59.3,
+"source": "terrain",
+"before": 58.9
+},
+"southchurch-park-southend": {
+"height": 2.7,
+"source": "terrain",
+"before": 2.7
+},
+"soweto-cricket-oval-soweto": {
+"height": 1599.7,
+"source": "copernicus",
+"before": 1605.8
+},
+"sports-reserve-townsville": {
+"height": 12.7,
+"source": "ga",
+"before": 16.6
+},
+"st-anns-bay-sports-club": {
+"height": 1.7,
+"source": "copernicus",
+"before": 2.0
+},
+"st-anns-ground-barnes": {
+"height": 5.2,
+"source": "terrain",
+"before": 5.2
+},
+"st-cyprians-school-ground-eastbourne": {
+"height": 27.6,
+"source": "terrain",
+"before": 27.6
+},
+"st-georges-road-harrogate": {
+"height": 142.8,
+"source": "terrain",
+"before": 142.9
+},
+"st-helens-swansea": {
+"height": 6.3,
+"source": "copernicus",
+"before": 9.2
+},
+"st-james-end-northampton": {
+"height": 58.1,
+"source": "terrain",
+"before": 57.9
+},
+"st-johns-ground-huddersfield": {
+"height": 94.4,
+"source": "terrain",
+"before": 94.5
+},
+"st-lawrence-ground-canterbury": {
+"height": 37.9,
+"source": "terrain",
+"before": 37.8
+},
+"st-peters-college-adelaide": {
+"height": 37.8,
+"source": "ga",
+"before": 37.9
+},
+"stamford-bridge-london": {
+"height": 3.4,
+"source": "terrain",
+"before": 3.6
+},
+"standard-cricket-club-ground-cradock": {
+"height": 876.5,
+"source": "copernicus",
+"before": 871.8
+},
+"stanley-park-blackpool": {
+"height": 10.6,
+"source": "terrain",
+"before": 10.7
+},
+"stellenbosch-university-ground": {
+"height": 118.4,
+"source": "copernicus",
+"before": 119.6
+},
+"strand-ground": {
+"height": 14.0,
+"source": "copernicus",
+"before": 17.9
+},
+"strathvaal-cricket-club-stilfontein": {
+"height": 1357.2,
+"source": "copernicus",
+"before": 1360.1
+},
+"sturge-park-plymouth-montserrat": {
+"height": null,
+"source": "copernicus",
+"before": 10.9,
+"note": "The volcano buried the ground in 1997, so its height in the days of play is not known."
+},
+"sukkur-stadium-sukkur": {
+"height": 68.2,
+"source": "copernicus",
+"before": 75.8
+},
+"sunrise-sports-club-harare": {
+"height": 1451.3,
+"source": "copernicus",
+"before": 1456.9
+},
+"sylhet-academy-ground-sylhet": {
+"height": 29.4,
+"source": "copernicus",
+"before": 34.1,
+"looked": "the level just outside the field, on which the survey differs by 18 m"
+},
+"tafe-ground-innisfail": {
+"height": 3.9,
+"source": "ga",
+"before": 4.8
+},
+"takashinga-cricket-club-harare": {
+"height": 1434.4,
+"source": "copernicus",
+"before": 1438.0
+},
+"tca-ground-hobart": {
+"height": 67.8,
+"source": "ga",
+"before": 66.1
+},
+"temuka-oval-temuka": {
+"height": 17.9,
+"source": "Canterbury - Timaru Rivers LiDAR 1m DEM (2014), Land Information New Zealand, CC BY 4.0",
+"before": 10.4
+},
+"the-circle-hull": {
+"height": 1.5,
+"source": "terrain",
+"before": 1.5
+},
+"the-coppice-oldham": {
+"height": 203.6,
+"source": "terrain",
+"before": 203.6
+},
+"the-gnoll-neath": {
+"height": 12.0,
+"source": "copernicus",
+"before": 14.0
+},
+"the-parks-oxford": {
+"height": 62.1,
+"source": "terrain",
+"before": 62.2
+},
+"the-saffrons-eastbourne": {
+"height": 13.0,
+"source": "terrain",
+"before": 13.0
+},
+"three-ws-oval-cave-hill": {
+"height": 59.9,
+"source": "copernicus",
+"before": 63.0
+},
+"tipton-road-dudley": {
+"height": 172.0,
+"source": "terrain",
+"before": 172.8
+},
+"tony-ireland-stadium-townsville": {
+"height": 16.7,
+"source": "ga",
+"before": 19.0
+},
+"town-ararat": {
+"height": 323.5,
+"source": "copernicus",
+"before": 326.0
+},
+"town-bethlehem": {
+"height": 1617.9,
+"source": "copernicus",
+"before": 1623.1
+},
+"town-bourke": {
+"height": 105.1,
+"source": "copernicus",
+"before": 107.0
+},
+"town-brookton": {
+"height": 247.6,
+"source": "copernicus",
+"before": 248.4
+},
+"town-camden": {
+"height": 63.4,
+"source": "ga",
+"before": 61.4
+},
+"town-candelo": {
+"height": 99.4,
+"source": "copernicus",
+"before": 105.4
+},
+"town-cricket-club-ground-hull": {
+"height": 2.5,
+"source": "terrain",
+"before": 2.5
+},
+"town-cunderdin": {
+"height": 217.2,
+"source": "copernicus",
+"before": 224.2
+},
+"town-eshowe": {
+"height": 527.9,
+"source": "copernicus",
+"before": 533.7
+},
+"town-fochville": {
+"height": 1545.6,
+"source": "copernicus",
+"before": 1550.0
+},
+"town-gawler": {
+"height": 45.4,
+"source": "copernicus",
+"before": 50.0
+},
+"town-glen-innes": {
+"height": 1087.6,
+"source": "copernicus",
+"before": 1087.0
+},
+"town-ground-kettering": {
+"height": 63.8,
+"source": "terrain",
+"before": 63.8
+},
+"town-ground-peterborough": {
+"height": 9.4,
+"source": "terrain",
+"before": 9.4
+},
+"town-harvey": {
+"height": 35.1,
+"source": "ga",
+"before": 40.6
+},
+"town-moora": {
+"height": 204.3,
+"source": "copernicus",
+"before": 208.0
+},
+"town-narrabri": {
+"height": 211.2,
+"source": "copernicus",
+"before": 210.1
+},
+"town-penrith": {
+"height": 27.5,
+"source": "ga",
+"before": 24.9
+},
+"town-portland": {
+"height": 5.8,
+"source": "ga",
+"before": 6.2
+},
+"town-richmond-new-south-wales": {
+"height": 19.5,
+"source": "ga",
+"before": 19.8
+},
+"town-stanmore": {
+"height": 27.8,
+"source": "ga",
+"before": 29.8
+},
+"town-wellington-nsw": {
+"height": 302.8,
+"source": "ga",
+"before": 307.9
+},
+"town-whyalla": {
+"height": 17.5,
+"source": "copernicus",
+"before": 20.0
+},
+"town-wongan-hills": {
+"height": 274.7,
+"source": "copernicus",
+"before": 277.8
+},
+"town-yallourn": {
+"height": null,
+"source": "copernicus",
+"before": -20.7,
+"note": "The town and its oval were dug away for an open coal mine, so the height of the ground is not known."
+},
+"townfield-lane-oxton": {
+"height": 52.2,
+"source": "terrain",
+"before": 52.4
+},
+"traeger-park-alice-springs": {
+"height": 573.4,
+"source": "copernicus",
+"before": 581.0
+},
+"trafalgar-park-nelson": {
+"height": 2.4,
+"source": "Nelson LiDAR 1m DEM (2025), Land Information New Zealand, CC BY 4.0",
+"before": 3.3
+},
+"trafalgar-road-ground-southport": {
+"height": 10.6,
+"source": "terrain",
+"before": 10.8
+},
+"traralgon-showgrounds": {
+"height": 38.7,
+"source": "copernicus",
+"before": 38.1
+},
+"trelawny-stadium-trelawny": {
+"height": 33.4,
+"source": "copernicus",
+"before": 36.9
+},
+"tremorvah-truro": {
+"height": 50.8,
+"source": "terrain",
+"before": 51.1
+},
+"trentham-road-longton": {
+"height": 132.4,
+"source": "terrain",
+"before": 132.5
+},
+"tuks-oval-pretoria": {
+"height": 1353.4,
+"source": "copernicus",
+"before": 1359.0
+},
+"turf-moor-cricket-ground-burnley": {
+"height": 119.5,
+"source": "terrain",
+"before": 119.3
+},
+"turney-road-dulwich": {
+"height": 27.7,
+"source": "terrain",
+"before": 27.7
+},
+"ubl-sports-complex-karachi": {
+"height": 28.4,
+"source": "copernicus",
+"before": 23.1
+},
+"uitvlugt-community-centre-ground-uitvlugt": {
+"height": 0.9,
+"source": "copernicus",
+"before": 1.4
+},
+"union-castle-ground-lee-green": {
+"height": 17.3,
+"source": "terrain",
+"before": 17.2
+},
+"united-services-ground-portsmouth": {
+"height": 3.6,
+"source": "terrain",
+"before": 3.7
+},
+"university-oval-sydney": {
+"height": 20.3,
+"source": "ga",
+"before": 31.1
+},
+"university-stadium-thiruvananthapuram": {
+"height": 37.0,
+"source": "copernicus",
+"before": 39.9
+},
+"uxbridge-cricket-club-ground-uxbridge": {
+"height": 58.4,
+"source": "terrain",
+"before": 58.5
+},
+"uyanwatte-stadium-matara": {
+"height": 2.7,
+"source": "copernicus",
+"before": 4.8
+},
+"valentines-park-ilford": {
+"height": 15.2,
+"source": "terrain",
+"before": 15.2
+},
+"vansittart-park-mount-gambier": {
+"height": 40.6,
+"source": "ga",
+"before": 40.8
+},
+"victoria-barracks-sydney": {
+"height": 56.6,
+"source": "ga",
+"before": 63.0
+},
+"victoria-ground-cheltenham": {
+"height": 67.9,
+"source": "terrain",
+"before": 67.9
+},
+"victoria-ground-king-williams-town": {
+"height": 366.6,
+"source": "copernicus",
+"before": 376.1
+},
+"victoria-park-echuca": {
+"height": 94.1,
+"source": "ga",
+"before": 92.9
+},
+"victoria-park-whanganui": {
+"height": 44.5,
+"source": "Manawatū-Whanganui - Whanganui Urban LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0",
+"before": 40.6
+},
+"victoria-park-yass": {
+"height": 499.3,
+"source": "copernicus",
+"before": 502.2
+},
+"village-green-christchurch": {
+"height": 3.0,
+"source": "Canterbury - Christchurch LiDAR 1m DEM (2020-2021), Land Information New Zealand, CC BY 4.0",
+"before": 8.3
+},
+"w-h-lavertons-ground-westbury": {
+"height": 98.5,
+"source": "terrain",
+"before": 98.7
+},
+"wade-park-orange": {
+"height": 867.6,
+"source": "copernicus",
+"before": 871.4
+},
+"wagon-works-ground-gloucester": {
+"height": 19.1,
+"source": "terrain",
+"before": 19.1
+},
+"waitaki-boys-high-school-oamaru": {
+"height": 10.8,
+"source": "Otago LiDAR 1m DEM (2016), Land Information New Zealand, CC BY 4.0",
+"before": 11.1
+},
+"walker-ground-southgate": {
+"height": 68.8,
+"source": "terrain",
+"before": 68.9
+},
+"wally-wilson-oval-cape-town": {
+"height": 22.5,
+"source": "copernicus",
+"before": 27.6
+},
+"wangaratta-showgrounds": {
+"height": 145.8,
+"source": "copernicus",
+"before": 142.2
+},
+"wardown-park-luton": {
+"height": 111.5,
+"source": "terrain",
+"before": 111.6
+},
+"wattle-flat-castlemaine": {
+"height": 316.8,
+"source": "copernicus",
+"before": 323.2
+},
+"welagedara-stadium-kurunegala": {
+"height": 120.5,
+"source": "copernicus",
+"before": 127.9
+},
+"wembley-park-cricket-ground": {
+"height": 32.7,
+"source": "terrain",
+"before": 32.9
+},
+"west-bridgford-nottingham": {
+"height": 24.0,
+"source": "terrain",
+"before": 24.1
+},
+"west-cliff-preston": {
+"height": 6.0,
+"source": "terrain",
+"before": 6.0
+},
+"west-oval-geelong": {
+"height": 32.0,
+"source": "ga",
+"before": 31.9
+},
+"west-rand-consolidated-mines-krugersdorp": {
+"height": 1683.8,
+"source": "copernicus",
+"before": 1689.6
+},
+"western-oval-broken-hill": {
+"height": 317.5,
+"source": "copernicus",
+"before": 321.0
+},
+"whangarei-high-school-ground": {
+"height": 8.7,
+"source": "Northland LiDAR 1m DEM (2024), Land Information New Zealand, CC BY 4.0",
+"before": 20.1
+},
+"white-swan-ground-yeadon": {
+"height": 196.2,
+"source": "terrain",
+"before": 196.2
+},
+"williamstown-cricket-ground": {
+"height": 6.0,
+"source": "ga",
+"before": 12.8
+},
+"willowmoore-park-benoni": {
+"height": 1641.1,
+"source": "copernicus",
+"before": 1650.9
+},
+"wilton-park-beaconsfield": {
+"height": 111.7,
+"source": "terrain",
+"before": 111.7
+},
+"windward-park-lucas-street": {
+"height": 42.7,
+"source": "copernicus",
+"before": 44.1
+},
+"witrand-cricket-field-potchefstroom": {
+"height": 1369.2,
+"source": "copernicus",
+"before": 1375.7
+},
+"wolseley-park-gunnedah": {
+"height": 263.6,
+"source": "copernicus",
+"before": 267.0
+},
+"wonthella-oval-geraldton": {
+"height": 15.4,
+"source": "copernicus",
+"before": 18.1
+},
+"woodbridge-road-guildford": {
+"height": 33.4,
+"source": "terrain",
+"before": 33.4
+},
+"woodhouse-hill-ground-leeds": {
+"height": 45.4,
+"source": "terrain",
+"before": 40.4
+},
+"woodward-park-parkes": {
+"height": 332.4,
+"source": "copernicus",
+"before": 332.2
+},
+"wormsley-park-stokenchurch": {
+"height": 146.7,
+"source": "terrain",
+"before": 146.8
+},
+"wudinna-oval": {
+"height": 89.8,
+"source": "copernicus",
+"before": 92.4
+},
+"yea-recreation-reserve": {
+"height": 166.8,
+"source": "copernicus",
+"before": 170.0
+},
+"yeshwant-club-ground-indore": {
+"height": 554.2,
+"source": "copernicus",
+"before": 553.6
+},
+"ynysangharad-park-pontypridd": {
+"height": 54.7,
+"source": "copernicus",
+"before": 56.0
+},
+"zafar-ali-stadium-sahiwal": {
+"height": 170.0,
+"source": "copernicus",
+"before": 170.8
+},
+"albion-sports-complex-albion": {
+"height": 0.8,
+"source": "copernicus",
+"before": 4.3
+},
+"bugti-stadium-quetta": {
+"height": 1662.3,
+"source": "copernicus",
+"before": 1669.0
+},
+"central-broward-park-lauderhill": {
+"height": 1.9,
+"source": "copernicus",
+"before": 1.9
+},
+"docklands-stadium-melbourne": {
+"height": 7.4,
+"source": "ga",
+"before": 21.4
+},
+"greenfield-stadium-thiruvananthapuram": {
+"height": 36.6,
+"source": "copernicus",
+"before": 43.9
+},
+"madhavrao-scindia-cricket-stadium-gwalior": {
+"height": 215.0,
+"source": "copernicus",
+"before": 214.2
+},
+"moses-mabhida-stadium-durban": {
+"height": 4.0,
+"source": "copernicus",
+"before": 14.0,
+"looked": "the values on the field without those below the sea"
+},
+"nehru-stadium-margao": {
+"height": 11.2,
+"source": "copernicus",
+"before": 9.7
+},
+"rangiri-dambulla-international-stadium-dambulla": {
+"height": 165.6,
+"source": "copernicus",
+"before": 168.8
+},
+"shaheed-veer-narayan-singh-stadium-raipur": {
+"height": 297.2,
+"source": "copernicus",
+"before": 298.9
+},
+"sher-i-kashmir-stadium-srinagar": {
+"height": 1584.8,
+"source": "copernicus",
+"before": 1593.8
+},
+"stadium-australia-sydney": {
+"height": 8.9,
+"source": "ga",
+"before": 30.4
+},
+"wellington-regional-stadium-wellington": {
+"height": 2.9,
+"source": "Wellington City LiDAR 1m DEM (2019-2020), Land Information New Zealand, CC BY 4.0",
+"before": 6.9
+},
+"racecourse-grafton": {
+"height": 5.6,
+"source": "ga",
+"before": 8.7
+},
+"racecourse-wollongong": {
+"height": 18.6,
+"source": "ga",
+"before": 26.7
+},
+"racecourse-maryborough": {
+"height": 10.7,
+"source": "ga",
+"before": 12.3
+},
+"marton-park-marton": {
+"height": 152.7,
+"source": "copernicus",
+"before": 157.8
+},
+"montgomery-cricket-club-ground-sahiwal": {
+"height": 169.8,
+"source": "copernicus",
+"before": 171.5
+}
+}

@@ -1,0 +1,114 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees inside the boundary",
+   "at": [
+    30.381428,
+    -29.610076
+   ],
+   "feature": "f3",
+   "text": "The playing field takes in trees on this side. A ball that hits the tree counts four, and to score six a batter must clear it without touching a leaf.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/pietermaritzburg.html",
+    "https://en.wikipedia.org/wiki/City_Oval"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Alexandra Park",
+   "at": [
+    30.3825,
+    -29.6124
+   ],
+   "feature": null,
+   "text": "The park, opened in 1863, took its name from the Danish princess who married the Prince of Wales. A bandstand in honour of the regiments at Fort Napier went up in 1892, and military and civic bands played here.",
+   "basis": "map",
+   "sources": [
+    "https://m.tonight.co.za/ios/behindthenews/then-and-now-alexandra-park-pietermaritzburg-a4bdbab9-3715-4e54-9458-0247756e44b8",
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/pietermaritzburg.html",
+    "Esri World Topo Map: 'Alexandra Park'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "city-oval-pietermaritzburg-2.jpg",
+    "caption": "The bandstand in Alexandra Park, from a book of 1898",
+    "author": "Unknown photographer",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PMB_1898_Band_Stand.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The Jubilee Pavilion",
+   "at": [
+    30.37997,
+    -29.61037
+   ],
+   "feature": "f1",
+   "text": "The foundation stone was laid on 22 June 1897, the day of Queen Victoria's Diamond Jubilee. The pavilion was finished on 24 May of the next year, which was her birthday.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:00000-Alexandra_Park_Pavilion-Pietermaritzburg-s.jpg",
+    "https://m.tonight.co.za/ios/behindthenews/then-and-now-alexandra-park-pietermaritzburg-a4bdbab9-3715-4e54-9458-0247756e44b8",
+    "https://en.wikipedia.org/wiki/City_Oval"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "city-oval-pietermaritzburg-3.jpg",
+    "caption": "The pavilion in 1988",
+    "author": "Janek Szymanowski",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:00000-Alexandra_Park_Pavilion-Pietermaritzburg-s.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "The Msunduzi",
+   "at": [
+    30.379098,
+    -29.60997
+   ],
+   "feature": "f11",
+   "text": "A brown river that loops round the ground on its way through the park. The Dusi, a canoe race of about 75 miles to Durban, has started on it since 1951.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Msunduzi_River",
+    "https://en.wikipedia.org/wiki/Dusi_Canoe_Marathon",
+    "Esri World Topo Map: 'Msunduze'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "city-oval-pietermaritzburg-4.jpg",
+    "caption": "The Msunduzi in Pietermaritzburg, at the College Road bridge",
+    "author": "user:kierano",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Duzi1.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "Matting was in use when cricket settled here in 1892. The first turf pitch was laid in 1935, for the visit of Vic Richardson's Australians.",
+   "year": 1935,
+   "sources": [
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/pietermaritzburg.html"
+   ]
+  }
+ ]
+}
