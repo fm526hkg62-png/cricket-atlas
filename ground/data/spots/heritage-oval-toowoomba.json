@@ -1,0 +1,91 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The edge of the range",
+   "at": [
+    151.9755,
+    -27.535
+   ],
+   "feature": null,
+   "text": "The ground falls steeply beyond the last houses of Harlaxton, and from the edge the view goes out over the lower country towards Brisbane.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harlaxton,_Queensland",
+    "https://en.wikipedia.org/wiki/Toowoomba",
+    "https://commons.wikimedia.org/wiki/File:View_eastwards_from_Gilmore_Court_Harlaxton.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "heritage-oval-toowoomba-1.jpg",
+    "caption": "The view east from Harlaxton in November 2014",
+    "author": "Shiftchange",
+    "licence": "CC0 (public domain)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:View_eastwards_from_Gilmore_Court_Harlaxton.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "hills",
+   "name": "The steps in the bank",
+   "at": [
+    151.963959,
+    -27.542206
+   ],
+   "feature": "f4",
+   "text": "The ground is higher on this side, and the bank has been cut into long steps.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The trees on North Street",
+   "at": [
+    151.96311,
+    -27.543118
+   ],
+   "feature": "f5",
+   "text": "Trees shade the side of the field that runs along North Street.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'North St'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Harlaxton House",
+   "at": [
+    151.959956,
+    -27.529836
+   ],
+   "feature": null,
+   "text": "Built in 1869 for Francis Thomas Gregory, who had explored Western Australia. Lord Lamington, Governor of Queensland from 1896 to 1901, used it as his summer house.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harlaxton,_Queensland",
+    "https://commons.wikimedia.org/wiki/File:Harlaxton_House.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "heritage-oval-toowoomba-4.jpg",
+    "caption": "Harlaxton House in November 2014",
+    "author": "Shiftchange",
+    "licence": "CC0 (public domain)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Harlaxton_House.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

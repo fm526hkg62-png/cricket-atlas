@@ -1,0 +1,66 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Ross River Meatworks Chimney",
+   "at": [
+    146.8042,
+    -19.305
+   ],
+   "feature": null,
+   "text": "Queensland's first purpose-built works for freezing meat opened here in 1892. The chimney, of 130 feet, is the chief thing left of it.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ross_River_Meatworks_Chimney",
+    "https://commons.wikimedia.org/wiki/File:Ross_River_Meatworks_Chimney_(2009).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "endeavour-park-townsville-1.jpg",
+    "caption": "The chimney in 2009",
+    "author": "Heritage branch staff",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ross_River_Meatworks_Chimney_(2009).jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The tour of 1985",
+   "at": [
+    146.8042,
+    -19.3106
+   ],
+   "feature": null,
+   "text": "The New Zealanders' first match was here. In the Tests that followed Richard Hadlee took 33 wickets in three matches, fifteen of them at Brisbane.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_1985–86",
+    "Atlas records: matches.csv, tests.csv"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The trees on Murray Lyons Crescent",
+   "at": [
+    146.803228,
+    -19.31096
+   ],
+   "feature": "f4",
+   "text": "A few trees beside the road give the only shade on this side of the field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Murray Lyons Cres'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

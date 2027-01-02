@@ -1,0 +1,99 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "Football day",
+   "at": [
+    138.74045,
+    -34.59924
+   ],
+   "feature": null,
+   "text": "Football fills the oval in winter, with a track of pale dirt round the grass and the town's gum trees beyond.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:GCFC_Gawler_Oval.jpg",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-gawler-1.jpg",
+    "caption": "The oval from the air in June 2026",
+    "author": "GCTiger1889",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:GCFC_Gawler_Oval.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees by the river",
+   "at": [
+    138.740129,
+    -34.60013
+   ],
+   "feature": "f8",
+   "text": "Gum trees and a path fill the low ground between the oval and the South Para River.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Gawler",
+    "https://commons.wikimedia.org/wiki/File:South_para_river_railway_bridge_12june2012_pb188_(7506440434).jpg"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "railway",
+   "name": "The bridge over the South Para",
+   "at": [
+    138.73794,
+    -34.59802
+   ],
+   "feature": null,
+   "text": "The railway on towards Angaston crosses the South Para on this iron bridge.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Gawler-Angaston Railway'",
+    "https://commons.wikimedia.org/wiki/File:South_para_river_railway_bridge_12june2012_pb188_(7506440434).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-gawler-3.jpg",
+    "caption": "The bridge in 2012",
+    "author": "Gawler History",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:South_para_river_railway_bridge_12june2012_pb188_(7506440434).jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The Exhibition Building",
+   "at": [
+    138.7393,
+    -34.5984
+   ],
+   "feature": null,
+   "text": "Built by the town for the Gawler Agricultural Society and opened by the Governor, Sir William Jervois, on 9 November 1882.",
+   "basis": "source",
+   "sources": [
+    "https://gawlerhistory.com/index.php/Gawler_Oval_-_Nixon_Terrace",
+    "https://commons.wikimedia.org/wiki/File:Sec_24_Nixon_Terrace_(7506381434).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-gawler-4.jpg",
+    "caption": "The stone front of the building in 2012",
+    "author": "Gawler History",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sec_24_Nixon_Terrace_(7506381434).jpg"
+   }
+  }
+ ],
+ "notes": []
+}

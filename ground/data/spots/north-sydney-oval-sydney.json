@@ -8,7 +8,7 @@
     151.209632,
     -33.83135
    ],
-   "feature": "f8",
+   "feature": "f9",
    "text": "The fig at the northern end spreads right over the edge of the field. A double row of them along Miller Street was felled in 1936, when a brick wall was built round the ground.",
    "basis": "aerial",
    "sources": [
@@ -62,7 +62,7 @@
     151.212188,
     -33.830601
    ],
-   "feature": "f14",
+   "feature": "f15",
    "text": "The park has a second field, in use since 1894. The Cunningham Pavilion was put up beside it in 1930.",
    "basis": "map",
    "sources": [
@@ -77,11 +77,11 @@
    "kind": "scoreboard",
    "name": "The Ken Irvine Scoreboard",
    "at": [
-    151.208972,
-    -33.832555
+    151.208866,
+    -33.832543
    ],
-   "feature": null,
-   "text": "A small brick house with a clock on top, beside the sightscreen. It is called after Ken Irvine, a winger who scored 171 tries for North Sydney.",
+   "feature": "f6",
+   "text": "A brick house with a green roof and a clock on top, beside the sightscreen. It is called after Ken Irvine, a winger who scored 171 tries for North Sydney.",
    "basis": "photo",
    "sources": [
     "https://en.wikipedia.org/wiki/North_Sydney_Oval",
