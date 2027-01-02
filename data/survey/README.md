@@ -12,4 +12,6 @@ Names: a pavilion, stand, scoreboard or church needs a name and its source (`nam
 6. `relief.py` makes the contour lines of the ten pilot grounds outside England and New Zealand from Copernicus heights (needs contourpy; `relief.py look <folder>` draws them over the aerial, to be looked at before they are used).
 7. `overlay.py` draws a survey over the clean picture, to be looked at. `check.py` checks every file against the contract.
 
+Clocks that stand half an hour off universal time (India, Sri Lanka, Adelaide and the rest of South Australia): the weather records are those of whole universal hours, so what the service labels 9:00 at Kolkata is 9:30. `air.py` takes the mean of the two records on either side of the local hour, for the wind the mean of the two vectors.
+
 Needs numpy, scipy, shapely, pillow and timezonefinder.
