@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='present',
+  pitch_note='The sports ground has several squares today, set at different angles, and it is not recorded on which of them the touring sides played, so no pitch line is drawn.',
+  features=[
+    f('building', m((112,5),(128,13),(132,-10),(122,-45),(108,-88),(95,-85),(104,-40)), 6),
+    f('building', m((-60,-66),(-5,-122),(-70,-200),(-135,-150)), 9),
+    f('building', m((-5,-122),(8,-135),(-10,-170),(-75,-222),(-95,-205),(-70,-200)), 9),
+    f('other', m((18,178),(138,150),(118,68),(0,98))),
+    f('other', m((55,-68),(128,-138),(82,-180),(5,-112))),
+    f('trees', m((-135,15),(-95,-10),(-92,-35),(-120,-40),(-145,-25)), 18),
+    f('trees', m((-90,-40),(-50,-72),(0,-118)), 8, line=True),
+    f('trees', m((60,205),(130,175),(225,150),(215,100),(200,20),(235,80),(240,170),(150,200),(70,225)), 18),
+    f('trees', m((160,-40),(180,-100),(140,-190),(90,-205),(120,-235),(190,-170),(205,-60)), 18),
+    f('road', m((-150,258),(-70,225),(20,198),(110,175),(200,155),(245,148),(225,60),(195,-10),(192,-60),(180,-130),(140,-210)), name='Riverside Drive', src=ESRI + "'Riverside Drive'", line=True),
+    f('road', m((-260,48),(-200,0),(-145,-45)), name='Staveley Gardens', src=ESRI + "'Staveley Gardens'", line=True),
+    f('water', m((258,100),(245,0),(215,-110),(170,-230)), name='River Thames', src=W + 'Dukes_Meadows', line=True),
+    f('railway', m((-258,-95),(-190,-150),(-130,-205),(-75,-258)), line=True)])
