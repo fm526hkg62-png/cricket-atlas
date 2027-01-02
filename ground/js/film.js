@@ -104,8 +104,10 @@ function pace() {
 // The key to the lines, and the chips that replay the voyages. With a journey on file the note gives the miles both ways, since the Stats page counts straight lines for every tour.
 function legend() {
   const { byPath, legs, out, home } = film.trip, used = new Set(legs.flatMap(l => l.run?.map(r => r.mode) ?? []));
+  // The way is usual for the time, but a road on the map is not of the time. A line of two points is a short hop drawn straight, along no road.
+  const roads = legs.some(l => l.basis === 'usual' && l.run?.some(r => r.mode === 'road' && r.points.length > 2));
   const miles = n => Math.round(n).toLocaleString('en-GB');
-  $('straight').firstElementChild.textContent = byPath ? `In all, ${miles(film.trip.total.miles)} miles by the routes drawn (${miles(film.trip.crow)} in straight lines).` : 'Legs and miles are straight lines, not the journeys taken.';
+  $('straight').firstElementChild.textContent = byPath ? `In all, ${miles(film.trip.total.miles)} miles by the routes drawn (${miles(film.trip.crow)} in straight lines).${roads ? ' Roads are drawn along today’s main roads.' : ''}` : 'Legs and miles are straight lines, not the journeys taken.';
   $('straight').classList.toggle('both', Boolean(byPath)); $('modes').hidden = !byPath;
   $('modes').replaceChildren(...Object.keys(MODES).filter(m => used.has(m)).map(m => { const i = make('span', '', `mode ${m}`); i.innerHTML = `${signOf(m)}<i></i>`; i.append(MODES[m].name); return i; }),
     ...[out, home].filter(Boolean).map(v => button(v === out ? 'Voyage out' : 'Voyage home', 'sailchip', () => sailAgain(v === out ? 'out' : 'home'))));
