@@ -133,7 +133,17 @@
    "sources": [
     "https://www.espncricinfo.com/story/a-guide-to-the-waca-272358",
     "https://en.wikipedia.org/wiki/Fremantle_Doctor"
-   ]
+   ],
+   "sea_breeze": {
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   }
   }
  ]
 }

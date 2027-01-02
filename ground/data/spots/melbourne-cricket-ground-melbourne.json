@@ -134,5 +134,21 @@
    "photo": null
   }
  ],
- "notes": []
+ "notes": [
+  {
+   "about": "wind",
+   "text": "In summer the wind in Melbourne is more often from the south, particularly in the afternoon. That is the sea breeze, which brings relief on many hot days.",
+   "sources": [
+    "https://www.emelbourne.net.au/biogs/EM00360b.htm"
+   ],
+   "sea_breeze": {
+    "months": [
+     12,
+     1,
+     2,
+     3
+    ]
+   }
+  }
+ ]
 }

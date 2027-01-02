@@ -229,7 +229,7 @@ function lightPanel() {
   if (s.survey.field !== 'lost') reading(box, 'Shadow', null, shadow, s.geo.things.length ? heightsSay() : '');
   if (low) reading(box, 'Low sun', null, low, 'Worked out');
   reading(box, 'Pitch', null, ...pitchWords());
-  return [row, label, game, wind, s.ui.swing?.box ?? '', box, ...notes('wind', 'light'), keyBox(), credit()];
+  return [row, label, game, wind, s.ui.swing?.box ?? '', ...notes('wind'), box, ...notes('light'), keyBox(), credit()];
 }
 
 function reading(box, title, id, text = '', basis = '') {
@@ -294,8 +294,11 @@ function swing() {
   for (let h = 9; h <= 19; h++) { const x = w.at(h), a = own ? ['t', 'h'].map(k => figure(own[k + pad(h)])) : usual?.[h] ?? [null, null]; if (x && h * 60 <= +s.ui.slider.max) day[h] = { from: x[0], speed: x[1], temp: a[0], damp: a[1] }; }
   if (!Object.keys(day).length) return null;
   const p = s.pitch, ends = p ? [p.bearing, p.bearing + 180].map(b => ({ name: endAt(b), towards: wrap(p.ends?.find(e => apart(e.towards, b) < 45)?.towards ?? b) })) : [];
-  return swingPanel({ ends, day, height: s.survey.height, sea: s.survey.sea, bearing: p?.bearing ?? null, why: s.key.find(k => k.about === 'into-wind'), enclosed: s.survey.enclosed === true, go: m => { stopDay(); s.time = Math.max(START, Math.min(+s.ui.slider.max, m)); sunNow(); told.changed(false); } });
+  return swingPanel({ ends, day, usual: !own, height: s.survey.height, sea: s.survey.sea && { ...s.survey.sea, named: seaBreeze(month) }, bearing: p?.bearing ?? null, why: s.key.find(k => k.about === 'into-wind'), enclosed: s.survey.enclosed === true, go: m => { stopDay(); s.time = Math.max(START, Math.min(+s.ui.slider.max, m)); sunNow(); told.changed(false); } });
 }
+
+// Is a sea breeze on record at this ground in this month?
+const seaBreeze = month => s.notes.some(n => n.sea_breeze?.months?.includes(month));
 
 // The wind of the chosen day by the hour: that day's own where it is on file, the usual one for the month where it is not.
 function windNow() {
