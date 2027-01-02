@@ -1,15 +1,1 @@
-GROUND = dict(half=130, field='present',
-  square=m((-15,-6),(-3,14),(20,0),(6,-20)), bearing=145.0, within=4,
-  note='There are two squares on the ground, one near the pin and one beside the pavilion to the north-east, and both point the same way, as the edges of the squares and the sightscreens show. It is not recorded which of them was used against the West Indians; the line is drawn on the one at the pin.',
-  ends=[],
-  features=[
-    f('building', m((21,96),(32,138),(47,138),(40,98),(30,92)), 9),
-    f('sightscreen', m((-53,33),(-48,38),(-46,36),(-51,31)), 4),
-    f('sightscreen', m((17,-63),(22,-59),(23,-62),(18,-66)), 4),
-    f('trees', m((15,94),(38,96),(40,78),(28,72),(14,77)), 18),
-    f('trees', m((-28,125),(0,130),(4,80),(-20,66),(-32,95)), 18),
-    f('trees', m((-80,120),(-62,120),(-65,60),(-70,0),(-72,-60),(-50,-92),(-20,-104),(-40,-130),(-85,-110),(-85,0)), 18),
-    f('trees', m((-15,-92),(20,-75),(60,-45),(95,-5),(130,15),(132,5),(70,-50),(20,-90),(-12,-105)), 18),
-    f('other', m((-35,205),(50,148),(75,205),(-15,250))),
-    f('road', m((-62,258),(-70,120),(-80,0),(-88,-120),(-85,-175),(-90,-250)), name='Sonning Lane', src=ESRI + "'Sonning Lane'", line=True),
-    f('road', m((-195,-255),(-80,-178),(20,-105),(140,-15),(258,72)), name='Bath Road', src=ESRI + "'Bath Road'", line=True)])
+GROUND = dict(skip='The pin is probably on the second field of the club; the survey waits until the pin has been looked at again.')
