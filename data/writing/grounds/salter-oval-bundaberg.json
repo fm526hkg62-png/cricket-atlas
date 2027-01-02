@@ -1,0 +1,78 @@
+{
+ "description": {
+  "text": "Bundaberg is often called Sugar City, and a century ago wagons of cane came in from Millbank, just to the west of this field. It was the West End Recreation Reserve until 1945, and has been Salter Oval since. Queensland Country met the South Africans here in 1952 and England teams in 1978 and 1986, the second of them on the first day of its tour. In between, in 1981, the New Zealanders won by 95 runs. Other pitches lie in the grass next door, and the town's rum is best left until stumps.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salter_Oval",
+   "https://en.wikipedia.org/wiki/Bundaberg",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://commons.wikimedia.org/wiki/File:Cane_carting_from_Millbank_Bundaberg_ca._1905.tiff",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Salter Oval",
+    "https://en.wikipedia.org/wiki/Salter_Oval"
+   ],
+   [
+    "Millbank",
+    "https://commons.wikimedia.org/wiki/File:Cane_carting_from_Millbank_Bundaberg_ca._1905.tiff"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The grandstand and the pavilion",
+   "ll": "-24.875200,152.329800",
+   "feature": null,
+   "text": "A covered stand with six hundred seats and a pavilion of two storeys share this side of the ground.",
+   "basis": "source",
+   "sources": [
+    "https://sportvenues.q2032.au/venues/salter-oval",
+    "aerial"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Millbank",
+   "ll": "-24.872000,152.322000",
+   "feature": null,
+   "text": "Cane from the farms at Millbank went to the mill by wagon. Sugar made Bundaberg rich in the 1880s, and rum followed from it.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bundaberg",
+    "photo"
+   ],
+   "photo": {
+    "title": "Cane carting from Millbank Bundaberg ca. 1905.tiff",
+    "caption": "Loads of cane at Millbank, about 1905"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on Takalvan Street",
+   "ll": "-24.875562,152.331234",
+   "feature": "f10",
+   "text": "A line of trees runs along the road outside the boundary.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Takalvan St'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Bundaberg West State School",
+   "ll": "-24.875097,152.333754",
+   "feature": null,
+   "text": "Opened on 25 January 1926, when the oval over the road was the West End Recreation Reserve.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bundaberg_West,_Queensland",
+    "https://en.wikipedia.org/wiki/Salter_Oval",
+    "OpenStreetMap: 'Bundaberg West State School'"
+   ]
+  }
+ ],
+ "notes": []
+}

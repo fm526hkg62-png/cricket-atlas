@@ -1,0 +1,102 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "Newcastle Harbour",
+   "at": [
+    151.78811,
+    -32.92112
+   ],
+   "feature": null,
+   "text": "The Hunter River comes out to the sea here. No harbour in the world sends away more coal.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Newcastle,_New_South_Wales",
+    "OpenStreetMap: 'Newcastle Harbour'",
+    "https://commons.wikimedia.org/wiki/File:Newcastle_from_the_air_-_panoramio.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "no-1-sports-ground-newcastle-1.jpg",
+    "caption": "The city, the harbour and the long beach to the north, from the air",
+    "author": "Alistair Cunningham",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Newcastle_from_the_air_-_panoramio.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees on Union Street",
+   "at": [
+    151.764222,
+    -32.932108
+   ],
+   "feature": "f8",
+   "text": "Large trees grow along the pavement and throw their shade over the grass outside the boundary.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Union St'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The living map of 1951",
+   "at": [
+    151.7633,
+    -32.9315
+   ],
+   "feature": null,
+   "text": "On 25 April 1951 six thousand schoolchildren stood on this field in the shape of Australia.",
+   "basis": "source",
+   "sources": [
+    "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The old racecourse",
+   "at": [
+    151.7615,
+    -32.9319
+   ],
+   "feature": null,
+   "text": "The Newcastle Racing Club leased this land from the Australian Agricultural Company in 1865. Its racecourse stayed until the early 1900s.",
+   "basis": "source",
+   "sources": [
+    "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "No. 2 Sportsground",
+   "at": [
+    151.761622,
+    -32.930487
+   ],
+   "feature": "f19",
+   "text": "Newcastle's second sports ground is the neighbour here. Both are in National Park, which covers about fifty acres.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'No. 2 Sportsground'",
+    "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/",
+    "https://en.wikipedia.org/wiki/Newcastle_Number_1_Sports_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,190 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The memorial gates",
+   "at": [
+    142.774723,
+    -37.057777
+   ],
+   "feature": null,
+   "text": "Kay and Company cast these in their Stawell foundry for the fifty-seven men of the town who volunteered for the Boer War. The Premier of Victoria unveiled them in 1903.",
+   "basis": "photo",
+   "sources": [
+    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
+    "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_Memorial_Gates_001.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "central-park-stawell-1.jpg",
+    "caption": "The gates on Main Street in April 2015",
+    "author": "Mattinbgn ( talk · contribs )",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_Memorial_Gates_001.JPG"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Jack Donaldson memorial",
+   "at": [
+    142.774813,
+    -37.05789
+   ],
+   "feature": null,
+   "text": "A granite memorial to Jack Donaldson, a professional sprinter who held world records from 100 to 400 yards. He was favourite for the Gift in 1906, lost a yard for a false start and was narrowly beaten.",
+   "basis": "photo",
+   "sources": [
+    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
+    "https://en.wikipedia.org/wiki/Jack_Donaldson_(athlete)",
+    "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_Jack_Donaldson_Memorial.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "central-park-stawell-2.jpg",
+    "caption": "The memorial in April 2015",
+    "author": "Mattinbgn ( talk · contribs )",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_Jack_Donaldson_Memorial.JPG"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The grandstand of 1899",
+   "at": [
+    142.774841,
+    -37.058058
+   ],
+   "feature": "f1",
+   "text": "A Stawell builder, A. H. Barnes, put it up in three months for £593. It was restored in 1990, with the rows of timber seats kept.",
+   "basis": "photo",
+   "sources": [
+    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
+    "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_No_1._Grandstand_001.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "central-park-stawell-3.jpg",
+    "caption": "The grandstand in April 2015",
+    "author": "Mattinbgn ( talk · contribs )",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_No_1._Grandstand_001.JPG"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "Cato Park Lake",
+   "at": [
+    142.777151,
+    -37.059366
+   ],
+   "feature": "f13",
+   "text": "A small lake with willows on its banks, in the park of the same name.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Cato Park Lake'",
+    "https://commons.wikimedia.org/wiki/File:Cato_Park_Stawell_Victoria_Australia.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "central-park-stawell-4.jpg",
+    "caption": "Cato Park in autumn",
+    "author": "Rick31512",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cato_Park_Stawell_Victoria_Australia.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "now",
+   "name": "The track of the Stawell Gift",
+   "at": [
+    142.7745,
+    -37.0587
+   ],
+   "feature": null,
+   "text": "The Gift has been run since 1878 and came to this field in 1898. The final is over 120 metres of grass, slightly uphill, with the faster runners starting farther back.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stawell_Gift",
+    "https://vhd.heritagecouncil.vic.gov.au/places/112358/download-report",
+    "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_002.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "central-park-stawell-5.jpg",
+    "caption": "The lanes still marked on the grass in April 2015",
+    "author": "Mattinbgn ( talk · contribs )",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_002.JPG"
+   }
+  },
+  {
+   "n": 6,
+   "kind": "railway",
+   "name": "Stawell railway station",
+   "at": [
+    142.773418,
+    -37.059339
+   ],
+   "feature": "f11",
+   "text": "The line from Ararat runs along this side of the park, and the station is across the road from the boundary.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Stawell'",
+    "Esri World Topo Map: 'Stawell Ararat'",
+    "https://commons.wikimedia.org/wiki/File:Stawell_Railway_Station_2025.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "central-park-stawell-6.jpg",
+    "caption": "The station from its northern side in December 2025",
+    "author": "Tomoyn",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stawell_Railway_Station_2025.jpg"
+   }
+  },
+  {
+   "n": 7,
+   "kind": "scoreboard",
+   "name": "The scoreboard",
+   "at": [
+    142.7734,
+    -37.058585
+   ],
+   "feature": null,
+   "text": "The board is made for running as well as cricket, with columns for the handicap and the place of each runner.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_Scoreboard.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "central-park-stawell-7.jpg",
+    "caption": "The scoreboard in April 2015, two days after the Easter races",
+    "author": "Mattinbgn ( talk · contribs )",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stawell_Central_Park_Scoreboard.JPG"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "slope",
+   "text": "The Stawell Gift is run on this grass over 120 metres, and the track is described as rising on a slight gradient.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stawell_Gift"
+   ]
+  }
+ ]
+}

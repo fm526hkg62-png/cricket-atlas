@@ -21,12 +21,12 @@
   ]
  },
  "sydney-cricket-ground-sydney": {
-  "text": "Old green-roofed pavilions still stand along one side of the SCG, among much larger modern stands. Moore Park and Centennial Park spread green around it, with Moreton Bay fig trees planted in the nineteenth century. A seat on the old side comes with shade, and a little of 1900 as well.",
+  "text": "Two old pavilions with green iron roofs, the Members' and the Ladies', look out over the grass from between the big white stands of the Sydney Cricket Ground. Soldiers of the garrison opened the field in February 1854, and the park around it has Moreton Bay figs planted by a mayor of the city. Lord Harris's side came in January 1879. In all 107 tours have played here, and 31 of them ended here, with the clock on the Members' roof to tell them how long was left.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'Moore Park'",
+   "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground,_during_the_2017-18_Ashes-2.jpg",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "old-trafford-cricket-ground-manchester": {
@@ -150,12 +150,14 @@
   ]
  },
  "brisbane-exhibition-ground-brisbane": {
-  "text": "This is the main ring of Brisbane's showgrounds, with a small domed clock on the roof of its old grandstand and a railway curving past one side. Hospital towers stand over the trees nearby. Cricket has long since moved across the river, and every August the ring fills up for the annual show.",
+  "text": "Cattle have first call on this ring, where Brisbane holds its show every August. The John MacDonald Stand and the Ernest Baynes Stand look across it, and a railway station waits just behind them for show days. In 1928 the showmen tried for the big cricket too. The first England Test in Queensland began here on 30 November, with Don Bradman in his first Test, and England won by 675 runs. The West Indians played another in January 1931, and no touring side has been back since.",
   "sources": [
    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Exhibition_railway_station,_Brisbane",
+   "OpenStreetMap: 'John McDonald Stand'",
+   "OpenStreetMap: 'Ernest Baynes Stand'",
+   "OpenStreetMap: 'Exhibition'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "lancaster-park-christchurch": {
@@ -1447,11 +1449,14 @@
   ]
  },
  "athletic-oval-toowoomba": {
-  "text": "Toowoomba is a cool, leafy city on the very edge of the high ground west of Brisbane, where the land drops away to the coast. This old ground is in its northern streets, with rows of trees along the boundary. Touring sides came up here seven times between 1894 and 1963.",
+  "text": "Athletic Oval is in the northern streets of Toowoomba, a city on the crest of the Great Dividing Range and about 700 metres above the sea. Trees stand all along the Jellicoe Street side, and Toowoomba State High School has been the neighbour since the early 1960s. Seven touring teams played here between December 1894 and December 1963. Andrew Stoddart's were first, against eighteen men of Toowoomba, whose last wicket fell to the last ball of the day. The air is cool up here, and a pullover goes in the bag.",
   "sources": [
    "https://en.wikipedia.org/wiki/Toowoomba",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Toowoomba_State_High_School",
+   "https://historyoutthere.com/2025/11/28/toowoombas-historic-matches-against-england-a-cricket-legacy/",
+   "Esri World Topo Map: 'Jellicoe St'",
+   "OpenStreetMap: 'Toowoomba State High School'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "aylestone-road-leicester": {
@@ -1917,12 +1922,12 @@
   ]
  },
  "centenary-oval-port-lincoln": {
-  "text": "The harbour at Port Lincoln is only a couple of streets from this oval, with fishing boats, islands and a wide blue bay. White grain silos show over the trees at one end. The tuna fleet makes its home here, at the tip of a long dry peninsula, and supper is easily arranged.",
+  "text": "The water of Boston Bay is only a few streets from Centenary Oval, and the town's boats go out from it for tuna. The oval opened in 1936 and was given a turf pitch two years later, the only one on the Eyre Peninsula at the time. Don Bradman came to play in October 1939, and a local man, Tom Mahoney, bowled him for one. Six touring teams were given a match here between 1953 and 1990, and two of them, MCC in 1974 and the Indians in 1977, began their tours with it. Fresh fish is easily found afterwards.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Centenary_Oval",
    "https://en.wikipedia.org/wiki/Port_Lincoln",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'Port Lincoln Recreation'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "centennial-oval-albany": {
@@ -1960,15 +1965,14 @@
   ]
  },
  "central-park-stawell": {
-  "text": "A timber grandstand of 1899, with a deep red roof, looks across the oval among tall gums and old gardens. Stawell grew up on gold, with the Grampians some fifteen miles south-west. The Stawell Gift is run here every Easter, so fielders stand on a sprinters' track.",
+  "text": "Fielders at Central Park stand on a sprinters' track, for the Stawell Gift is run across this grass every Easter. The land was set aside for cricket in the 1860s, close to the gold diggings. A timber grandstand went up in time for the races of 1899, a year after Andrew Stoddart's team had played here. Archie MacLaren's men came in January 1902. The next touring side, the Pakistanis, arrived eighty years later, almost to the day, and the railway station across the road was still there to meet them.",
   "sources": [
-   "https://vhd.heritagecouncil.vic.gov.au/places/112358",
    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
-   "https://en.wikipedia.org/wiki/Stawell,_Victoria",
+   "https://vhd.heritagecouncil.vic.gov.au/places/112358/download-report",
    "https://en.wikipedia.org/wiki/Stawell_Gift",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Stawell,_Victoria",
+   "OpenStreetMap: 'Stawell'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "central-recreation-ground-hastings": {
@@ -2456,12 +2460,12 @@
   ]
  },
  "deane-park-shepparton": {
-  "text": "Peaches, pears and apricots grow for miles round Shepparton, and a great many of them are put into tins here. The oval is among shady streets near the middle of the town, and there has been cricket on it since 1875. The Goulburn River winds through the flat land to the west, and lunch ends with fruit.",
+  "text": "Shepparton packs its fruit into tins a few streets from Deakin Reserve, where cricket has been played since 1875. In 1887 the newspaper grumbled that the tree stumps had been cleared from the pitch but not from the outfield. The ground took the name of Alfred Deakin, who brought irrigation to the valley, in 1947, the year its old grandstand burned down. Another was ready for 12 December 1962, when MCC played a Victorian Country XII here. The Pakistanis came ten years later, and nobody tripped over a stump.",
   "sources": [
    "https://en.wikipedia.org/wiki/Deakin_Reserve",
-   "https://en.wikipedia.org/wiki/Shepparton",
-   "map",
-   "aerial"
+   "https://www.sheppnews.com.au/pics-from-the-past/pics-from-the-past-deakin-reserve/",
+   "https://en.wikipedia.org/wiki/SPC_Australia",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "denis-compton-oval-shenley": {
@@ -3093,11 +3097,15 @@
   ]
  },
  "ian-healy-oval-brisbane": {
-  "text": "A line of big dark trees stands along the eastern side of this field, which is the smaller neighbour of the Allan Border Field. There is a trotting track to the south, and the Brisbane River is not far beyond it. Queensland's cricketers have their nets here, and hard work is always pleasant to watch.",
+  "text": "Ian Healy Oval is in Mercer Park at Wavell Heights, about six and a half miles north of the middle of Brisbane, and Kedron Brook runs along the edge of the park. It is named after the wicketkeeper who joined the Northern Suburbs club in 1982, and who retired with more dismissals in Tests than any keeper before him. England's touring party and the England Lions played each other on it over four days from 30 November 2021, in the week before the first Ashes Test. The match was drawn, so nobody had to explain a defeat.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Allan_Border_Field",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Ian_Healy_Oval",
+   "https://en.wikipedia.org/wiki/Ian_Healy",
+   "https://en.wikipedia.org/wiki/Wavell_Heights",
+   "https://en.wikipedia.org/wiki/Northern_Suburbs_District_Cricket_Club",
+   "Esri World Topo Map: 'Mercer Park'",
+   "Esri World Topo Map: 'Kedron Brook'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "icc-academy-ground-dubai": {
@@ -3982,19 +3990,24 @@
   ]
  },
  "no-1-oval-tamworth": {
-  "text": "The Peel River runs along behind a line of tall trees on one side of this oval, and the main street of Tamworth is on the other. Dry hills rise just east of the town. It is the home of Australian country music, and the pavilion has heard a good deal of it.",
+  "text": "The Peel River runs just behind No 1 Oval, under a long line of trees, with the shops of Tamworth on the other side of Kable Avenue. In 1888, the year that Arthur Shrewsbury's team beat twenty-two men of the town, Tamworth became the first place in Australia to light its streets by electricity. Ivo Bligh's side had come in December 1882, for a match that was abandoned. MCC were next, in February 1963, and needed no extra light to win by ten wickets.",
   "sources": [
    "https://en.wikipedia.org/wiki/Tamworth,_New_South_Wales",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Peel'",
+   "Esri World Topo Map: 'Kable Ave'",
+   "https://en.wikipedia.org/wiki/Peel_River_(New_South_Wales)",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "no-1-sports-ground-newcastle": {
-  "text": "Dark trees line the edge of this oval in National Park, with rows of small red-roofed houses across the road. Newcastle is a working port at the mouth of the Hunter River, and the harbour is a short walk to the north. The surf beaches are close enough for a swim after stumps.",
+  "text": "Horses raced on this land for some forty years before the city engineer, J. F. Shine, designed a cricket field for it in 1921, as large as the Sydney Cricket Ground. It opened in September 1922, and old trees now shade the grass along Parry Street and Union Street. Touring teams played 31 games on it between December 1928 and October 1997, most of them against Northern New South Wales. The coal harbour is to the north and the surf to the south-east, near enough for a swim after stumps.",
   "sources": [
+   "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/",
    "https://en.wikipedia.org/wiki/Newcastle_Number_1_Sports_Ground",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Parry St'",
+   "Esri World Topo Map: 'Union St'",
+   "https://en.wikipedia.org/wiki/Newcastle,_New_South_Wales",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "nondescripts-cricket-club-ground-colombo": {
@@ -4034,12 +4047,13 @@
   ]
  },
  "north-sydney-oval-sydney": {
-  "text": "Old stands with green iron roofs and curly cream ironwork curve round this small ground, just across the bridge from the city. The oval is at one end of a park full of large dark trees, which show over the roofs. With a wooden bench and some shade, it is a hard ground to leave before stumps.",
+  "text": "A great Moreton Bay fig leans over the boundary of North Sydney Oval, among stands with green roofs. The first pitch was laid in St Leonards Park on 6 December 1867. The Bob Stand is older than the others, for it was built for the Sydney Cricket Ground in 1895 and carried over the harbour in the 1980s. West Indies opened a tour here in October 1951. In the shade of the fig a slow morning is no hardship.",
   "sources": [
    "https://en.wikipedia.org/wiki/North_Sydney_Oval",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/St_Leonards_Park",
+   "https://www.northsydney.nsw.gov.au/downloads/file/355/north-sydney-oval-pom",
+   "https://commons.wikimedia.org/wiki/File:2017%E2%80%9318_W_Ashes_A_v_E_Test_17-11-09_pre-match_(01).jpg",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "nsca-ground-jorhat": {
@@ -4847,11 +4861,13 @@
   ]
  },
  "salter-oval-bundaberg": {
-  "text": "Bundaberg is a sugar town, on flat land beside the Burnett River and a few miles in from the Coral Sea. This round green ground is on the western side, with other cricket fields right next to it and streets of neat white houses beyond. The town is best known for its rum.",
+  "text": "Bundaberg is often called Sugar City, and a century ago wagons of cane came in from Millbank, just to the west of this field. It was the West End Recreation Reserve until 1945, and has been Salter Oval since. Queensland Country met the South Africans here in 1952 and England teams in 1978 and 1986, the second of them on the first day of its tour. In between, in 1981, the New Zealanders won by 95 runs. Other pitches lie in the grass next door, and the town's rum is best left until stumps.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Salter_Oval",
    "https://en.wikipedia.org/wiki/Bundaberg",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://commons.wikimedia.org/wiki/File:Cane_carting_from_Millbank_Bundaberg_ca._1905.tiff",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "sandringham-ground-queenstown": {
@@ -5032,11 +5048,13 @@
   ]
  },
  "slade-park-warwick": {
-  "text": "This round oval takes up one whole block in the quiet streets of Warwick, with a few great trees at the corners. The town is on high, cool farmland, with the Condamine River looping round it and flooding from time to time. Three touring sides stopped here between 1928 and 1970.",
+  "text": "Slade Park fills a whole block of Warwick's street grid, with a few large trees at its corners. The town is a market for the farms of the Darling Downs, and the Condamine River comes out of its banks here now and then. MCC came in December 1928, in the week after the first Test in Brisbane, and beat Queensland Country by an innings. The Indians of 1947 and MCC again in 1970 were the other two visitors. The field tilts a little, so a push towards the low side is worth running.",
   "sources": [
    "https://en.wikipedia.org/wiki/Warwick,_Queensland",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Wood St'",
+   "Esri World Topo Map: 'Canning St'",
+   "Atlas survey: slope",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "smallbone-park-rotorua": {
@@ -5962,11 +5980,13 @@
   ]
  },
  "western-oval-broken-hill": {
-  "text": "Bare red earth begins right behind this oval, on the western side of the mining town of Broken Hill. There is desert in every direction, and the streets nearby are named after minerals, Cobalt and Wolfram and Talc. Touring teams came here three times between 1895 and 1911, and a mining town is never short of a drink.",
+  "text": "Red earth starts again just outside Western Oval, on the edge of a mining city more than 300 miles by road from the coast at Adelaide. Silver, lead and zinc made Broken Hill, and the spoil heaps of the Line of Lode rise over its streets. Andrew Stoddart's team came in January 1895, a little over eleven years after the first claim was staked. Archie MacLaren's men followed in 1902, and the South Africans in March 1911, for the last match of their tour. There is no cricket pitch on the field today.",
   "sources": [
    "https://en.wikipedia.org/wiki/Broken_Hill",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Broken_Hill_ore_deposit",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://commons.wikimedia.org/wiki/File:BrokenHillMullockHeap.JPG",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "whangarei-high-school-ground": {

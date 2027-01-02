@@ -1,0 +1,74 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "Boston Bay",
+   "at": [
+    135.857647,
+    -34.718811
+   ],
+   "feature": "f11",
+   "text": "Matthew Flinders sailed the Investigator into this harbour on 25 February 1802 and named it after Lincoln, in his home county. The boats that fish for southern bluefin tuna go out from here now.",
+   "basis": "aerial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Port_Lincoln",
+    "https://commons.wikimedia.org/wiki/File:Waterfront,_Port_Lincoln,_2017_(01).jpg",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "centenary-oval-port-lincoln-1.jpg",
+    "caption": "The shore at Port Lincoln in April 2017",
+    "author": "Bahnfrend",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Waterfront,_Port_Lincoln,_2017_(01).jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "Bradman's one run",
+   "at": [
+    135.85555,
+    -34.72095
+   ],
+   "feature": null,
+   "text": "Don Bradman batted here in October 1939 and was bowled for one by Tom Mahoney of Port Lincoln. The turf pitch had been laid the year before.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Centenary_Oval",
+    "https://commons.wikimedia.org/wiki/File:Centenary_Oval_in_Port_Lincoln,_South_Australia.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "centenary-oval-port-lincoln-2.jpg",
+    "caption": "The oval in 2003",
+    "author": "Michael Coghlan",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Centenary_Oval_in_Port_Lincoln,_South_Australia.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The trees by Hallett Place",
+   "at": [
+    135.856104,
+    -34.72095
+   ],
+   "feature": "f7",
+   "text": "A few trees grow between the boundary and Hallett Place, the road along this side of the oval.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Hallett Pl'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

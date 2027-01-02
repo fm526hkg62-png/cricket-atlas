@@ -1,0 +1,85 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "The eighteen of 1894",
+   "at": [
+    151.965242,
+    -27.546481
+   ],
+   "feature": null,
+   "text": "England let Toowoomba have eighteen men in December 1894. They passed the English total and were all out to the last ball of the second day, so the match was drawn.",
+   "basis": "source",
+   "sources": [
+    "https://historyoutthere.com/2025/11/28/toowoombas-historic-matches-against-england-a-cricket-legacy/",
+    "Atlas records: matches.csv"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Toowoomba State High School",
+   "at": [
+    151.965849,
+    -27.545488
+   ],
+   "feature": "f10",
+   "text": "The school was founded in 1919 and moved to this side of the city over two years, 1961 and 1962. MCC were here in November 1962, as it settled in.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toowoomba_State_High_School",
+    "OpenStreetMap: 'Toowoomba State High School'",
+    "Atlas records: matches.csv"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "hills",
+   "name": "Mount Lofty",
+   "at": [
+    151.970674,
+    -27.544057
+   ],
+   "feature": null,
+   "text": "Toowoomba climbs to the edge of the range here, and beyond it the ground drops towards the coast.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toowoomba",
+    "https://commons.wikimedia.org/wiki/File:NEToowoomba.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "athletic-oval-toowoomba-3.jpg",
+    "caption": "The city seen from Mount Lofty",
+    "author": "Thefives",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NEToowoomba.JPG"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "The trees on Jellicoe Street",
+   "at": [
+    151.96507,
+    -27.547244
+   ],
+   "feature": "f5",
+   "text": "A thick row of trees grows along the road, just outside the boundary.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Jellicoe St'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

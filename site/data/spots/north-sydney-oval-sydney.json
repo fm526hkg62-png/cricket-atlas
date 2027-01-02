@@ -1,0 +1,142 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The Moreton Bay fig",
+   "at": [
+    151.209632,
+    -33.83135
+   ],
+   "feature": "f8",
+   "text": "The fig at the northern end spreads right over the edge of the field. A double row of them along Miller Street was felled in 1936, when a brick wall was built round the ground.",
+   "basis": "aerial",
+   "sources": [
+    "https://www.northsydney.nsw.gov.au/downloads/file/355/north-sydney-oval-pom",
+    "https://en.wikipedia.org/wiki/St_Leonards_Park",
+    "https://commons.wikimedia.org/wiki/File:2017%E2%80%9318_W_Ashes_A_v_E_Test_17-11-09_pre-match_(01).jpg",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-sydney-oval-sydney-1.jpg",
+    "caption": "The fig, to the right, as the teams walk out for the women's Test of November 2017",
+    "author": "Bahnfrend",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2017%E2%80%9318_W_Ashes_A_v_E_Test_17-11-09_pre-match_(01).jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "stand",
+   "name": "The Bob Stand",
+   "at": [
+    151.210097,
+    -33.831599
+   ],
+   "feature": "f5",
+   "text": "Built at the Sydney Cricket Ground in 1895. In the Depression it cost a shilling to sit in it, and a shilling was a bob. It was moved here in the 1980s, and has a clock on its roof.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_Sydney_Oval",
+    "https://en.wikipedia.org/wiki/St_Leonards_Park",
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+    "https://commons.wikimedia.org/wiki/File:2017%E2%80%9318_W_Ashes_A_v_E_Test_17-11-11_general_(01).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-sydney-oval-sydney-2.jpg",
+    "caption": "The Bob Stand on the third day of the women's Test of 2017",
+    "author": "Bahnfrend",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2017%E2%80%9318_W_Ashes_A_v_E_Test_17-11-11_general_(01).jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Bon Andrews Oval",
+   "at": [
+    151.212188,
+    -33.830601
+   ],
+   "feature": "f14",
+   "text": "The park has a second field, in use since 1894. The Cunningham Pavilion was put up beside it in 1930.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Leonards_Park",
+    "OpenStreetMap: 'Bon Andrews Oval'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "scoreboard",
+   "name": "The Ken Irvine Scoreboard",
+   "at": [
+    151.208972,
+    -33.832555
+   ],
+   "feature": null,
+   "text": "A small brick house with a clock on top, beside the sightscreen. It is called after Ken Irvine, a winger who scored 171 tries for North Sydney.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_Sydney_Oval",
+    "https://en.wikipedia.org/wiki/Ken_Irvine",
+    "https://commons.wikimedia.org/wiki/File:2017%E2%80%9318_W_Ashes_A_v_E_Test_17-11-11_general_(02).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-sydney-oval-sydney-4.jpg",
+    "caption": "The scoreboard, a sightscreen and the Macartney Stand in November 2017",
+    "author": "Bahnfrend",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2017%E2%80%9318_W_Ashes_A_v_E_Test_17-11-11_general_(02).jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "stand",
+   "name": "The Duncan Thompson Stand",
+   "at": [
+    151.208932,
+    -33.831186
+   ],
+   "feature": "f1",
+   "text": "Opened at the end of the 1920s, when it was the largest suburban grandstand in New South Wales. It has the name of a North Sydney rugby league player.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Leonards_Park",
+    "https://www.northsydney.nsw.gov.au/north-sydney-oval/history-upgrades-1",
+    "https://en.wikipedia.org/wiki/North_Sydney_Oval"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The council prepares a drop-in pitch away from the ground and brings it into place for cricket. A drop-in was first tried here in 1998.",
+   "year": 1998,
+   "sources": [
+    "https://www.northsydney.nsw.gov.au/north-sydney-oval/history-upgrades-1"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "In 1931 the surface was complained of as being \"like concrete\". The council ploughed up the field and raised the middle by two feet, but the ground was still sometimes called Concrete Park in the 1980s.",
+   "year": 1931,
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_Sydney_Oval",
+    "https://www.northsydney.nsw.gov.au/downloads/file/355/north-sydney-oval-pom"
+   ]
+  }
+ ]
+}
