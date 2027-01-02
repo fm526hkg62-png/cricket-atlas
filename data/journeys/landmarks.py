@@ -14,7 +14,8 @@ def unwrap(p):
     for x, y in p[1:]: o.append([round(x + round((o[-1][0] - x) / 360) * 360, 4), round(y, 4)])
     return o
 def sail(ports): return unwrap(curve(unwrap(ocean.way(ports)), 90))
-def place(n): return list(ocean.at(n)) if any(n in l[:2] for l in ocean.LANES) else list(ocean.ABROAD.get(n) or T[n])
+def place(n):
+    n = {'Barbados': 'Bridgetown'}.get(n, n); return list(ocean.at(n)) if any(n in l[:2] for l in ocean.LANES) else list(ocean.ABROAD.get(n) or T[n])
 def voyage(ship, ports, depart='', arrive='', calls=(), text='', src=(), parts=None):
     """parts: [(mode, ship, [ports or towns], railway map, 'usual')] where the passage changes ship or goes by train; without a railway map (the last two items may be left out) the line goes straight from town to town; 'usual' marks a stretch no record describes"""
     shown = lambda n: {'Gqeberha': 'Port Elizabeth'}.get(n, n.split(',')[0])
