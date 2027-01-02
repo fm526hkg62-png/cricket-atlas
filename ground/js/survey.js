@@ -271,8 +271,8 @@ export const at = (deg, metres) => now.flat.from(step(deg, metres));
 
 function place() {
   const box = map.getContainer(), W = box.clientWidth, H = box.clientHeight, c = map.project(now.mid), edge = { l: 30, r: W - 30, t: 30, b: H - 44 }, rim = [];
-  const e = map.project(now.flat.from([now.radius, 0])), small = Math.hypot(e.x - c.x, e.y - c.y) < 95;
-  if (small !== now.small) { holder.classList.toggle('small', small); now.small = small; }
+  const e = map.project(now.flat.from([now.radius, 0])), wide = Math.hypot(e.x - c.x, e.y - c.y), small = wide < 60 ? 2 : wide < 95 ? 1 : 0;
+  if (small !== now.small) { holder.classList.toggle('small', small > 0); holder.classList.toggle('far', small > 1); now.small = small; }
   for (const m of marks) {
     let { x, y } = map.project(m.at);
     m.out = Boolean(m.rim) && (x < edge.l || x > edge.r || y < edge.t || y > edge.b || !Number.isFinite(x + y));

@@ -97,7 +97,7 @@
 .marks .end{padding:2px 7px;border-radius:4px;background:#0a1712c4;text-shadow:none;font-stretch:88%}
 .marks .length{padding:2px 6px;border-radius:4px;background:#0a1712d9;text-shadow:none;font-variant-numeric:tabular-nums}
 .marks .ghostname{color:var(--willow);padding:2px 6px;border-radius:4px;background:#0a1712d9;text-shadow:none}
-.marks.small .near{display:none}
+.marks.small .near{display:none}[data-view=pitch] .marks.small:not(.far) .end{display:block;font-size:12px;padding:1px 5px}
 .marks .sunmark{color:#ffd978;font-size:12px}
 .marks .sun{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#fff6d0 0 34%,#ffc531 62%);box-shadow:0 0 0 2px #5a3a06b0,0 0 22px 8px #ffc53180}
 .marks .spot{pointer-events:auto;width:44px;height:44px;padding:0;border:0;background:none;font:700 14px/1 Archivo,system-ui,sans-serif;color:#14221b;touch-action:manipulation;-webkit-tap-highlight-color:transparent;z-index:0}
