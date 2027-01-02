@@ -141,7 +141,14 @@
    "sources": [
     "https://www.emelbourne.net.au/biogs/EM00360b.htm"
    ],
-   "sea_breeze": true
+   "sea_breeze": {
+    "months": [
+     12,
+     1,
+     2,
+     3
+    ]
+   }
   }
  ]
 }
