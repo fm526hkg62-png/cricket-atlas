@@ -12,7 +12,7 @@ import { away, button, el, sources } from './dom.js';
 import { creditHeights, heightCredit, loadAir, spaceborne } from './climate.js';
 import { clock, dayAt } from './sun.js';
 import { mph as strength, swingPanel } from './swing.js';
-import { counted, scorebooks, written } from './pitch.js';
+import { scorebooks, written } from './pitch.js';
 
 const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)');
 const file = path => new URL(`../data/${path}`, import.meta.url);
@@ -403,7 +403,7 @@ function pitchPanel() {
   const box = el('dl', '', 'readings lead');
   s.ui = { now: {} };
   reading(box, 'Line', null, ...pitchWords());
-  return [box, ...written(s.notes, s.unread, counted(s.g, s.wickets)), ...scorebooks(s.g, s.wickets), keyBox('pitch')];
+  return [box, ...written(s.notes, s.unread), ...scorebooks(s.g, s.wickets), keyBox('pitch')];
 }
 
 /* ---------- Shape ---------- */

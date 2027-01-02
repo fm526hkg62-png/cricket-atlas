@@ -11,10 +11,10 @@ const KINDS = [
 
 /* ---------- What is written ---------- */
 
-export function written(notes, unread, counted) {
+export function written(notes, unread) {
   const list = ['soil', 'reputation'].flatMap(kind => notes.filter(n => n.about === 'pitch' && n.kind === kind));
   const out = [el('h3', 'What is written', 'part')];
-  if (!list.length) return [...out, el('p', unread ? 'The notes on this pitch could not be loaded.' : counted ? 'Nothing is on record about the soil of this square or its reputation.' : 'Nothing is on record about how this pitch plays.', 'said')];
+  if (!list.length) return [...out, el('p', unread ? 'The notes on this pitch could not be loaded.' : 'The atlas has found nothing written about the soil of this square or how it plays.', 'said')];
   const box = el('dl', '', 'readings written');
   list.forEach((n, i) => {
     const dd = el('dd'), small = el('small', `On record, ${n.year ? `${n.year}, ` : ''}`);
@@ -43,10 +43,8 @@ const years = (...kinds) => { const a = kinds.map(x => x.first.slice(0, 4)).sort
 const between = x => { const [a, b] = years(x); return a === b ? `from ${a}` : `between ${a} and ${b}`; };
 const named = land => /^(West Indies|United )/.test(land) ? `the ${land}` : land;
 
-export const counted = (g, file) => KINDS.some(k => fair(file?.grounds[g.id]?.[k.id]));
-
 function tooFew({ one, many }, x) {
-  if (!x?.matches) return `No ${one} here is on record ball by ball.`;
+  if (!x?.matches) return `The ball-by-ball scorebooks hold no ${one} played here.`;
   const games = `${x.matches} ${x.matches === 1 ? one : many}`;
   if (x.matches < MATCHES) return `Only ${games} here ${x.matches === 1 ? 'is' : 'are'} on record ball by ball, ${between(x)}, too few for a fair count.`;
   if (x.wickets < WICKETS) return `Only ${x.wickets} wickets to bowlers are on record here, in ${games} ${between(x)}, too few for a fair count.`;
@@ -82,7 +80,7 @@ export function scorebooks(g, file) {
   const out = [el('h3', 'What the scorebooks say', 'part')];
   if (!file) return [...out, el('p', 'The counts could not be loaded.', 'said')];
   const here = file.grounds[g.id] ?? {}, shown = KINDS.map(k => here[k.id]).filter(fair);
-  if (KINDS.every(k => !here[k.id]?.matches)) return [...out, el('p', 'No Test or first-class match here is on record ball by ball, so there is nothing to count.', 'said'), credit()];
+  if (KINDS.every(k => !here[k.id]?.matches)) return [...out, el('p', 'The ball-by-ball scorebooks hold no Test or first-class match played here, so there is nothing to count.', 'said'), credit()];
   if (shown.length) out.push(el('p', `Counted from ball-by-ball scorebooks, ${[...new Set(years(...shown))].join(' to ')}. It says what happened, not why.`, 'label'));
   for (const k of KINDS) out.push(...(fair(here[k.id]) ? share(k, g, here[k.id], file) : [el('p', tooFew(k, here[k.id]), 'said')]));
   return [...out, credit(shown.length)];
