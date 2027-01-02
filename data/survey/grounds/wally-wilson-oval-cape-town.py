@@ -1,6 +1,6 @@
 GROUND = dict(half=110, field='present', ring_note='The line follows the edge of the mown grass. Trees hide it on the north-west and south.',
   square=m((-10,2),(14,-2),(8,-28),(-16,-20)), bearing=15, within=5,
-  note='The worn outline of the square can be seen, and the line of its sides is taken for the pitch. ' + MID, ends=[],
+  note='The worn outline of the square can be seen, as long as it is wide. A sightscreen beyond the northern edge, in line with two of its sides, shows which way the pitch lies. ' + MID, ends=[],
   ring=m((0.0,49.0),(8.4,48.6),(16.7,46.8),(25.0,44.7),(33.0,42.0),(40.5,38.3),(46.6,32.4),(51.0,25.2),(54.1,17.3),(57.9,9.8),(61.5,2.1),(64.7,-5.8),(67.2,-13.8),(67.5,-22.2),(64.7,-30.2),(60.5,-37.6),(54.7,-43.8),(48.5,-49.5),(42.8,-55.8),(36.9,-61.9),(31.3,-68.3),(24.7,-73.6),(17.7,-78.4),(9.5,-80.2),(1.1,-79.3),(-7.0,-77.2),(-15.1,-74.5),(-22.9,-71.3),(-29.9,-66.8),(-35.6,-60.5),(-40.4,-53.5),(-45.3,-46.6),(-51.1,-40.5),(-57.1,-34.5),(-63.0,-28.4),(-66.9,-21.0),(-69.3,-12.9),(-69.7,-4.3),(-67.8,3.9),(-64.1,11.6),(-58.2,17.7),(-51.6,23.1),(-44.5,27.7),(-38.4,33.5),(-31.6,38.6),(-24.6,43.4),(-16.6,46.3),(-8.4,48.3)),
   features=[
     f('building', m((20,-80),(36,-97),(68,-72),(85,-58),(110,-32),(97,-18),(72,-38),(62,-35),(58,-40),(35,-57)), 9),

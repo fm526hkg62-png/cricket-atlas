@@ -5,7 +5,7 @@ GROUND = dict(half=110, level=18, field='present', ring_note='The grass fills a 
     f('trees', m((3,98),(20,95),(20,78),(3,80)), 18),
     f('trees', m((25,88),(60,90),(85,80)), 18, line=True),
     f('trees', m((85,62),(82,38),(80,5),(85,-25)), 18, line=True),
-    f('trees', m((-35,-84),(0,-80),(40,-74),(85,-63)), 2, line=True),
+    f('hedge', m((-35,-84),(0,-80),(40,-74),(85,-63)), 2, line=True),
     f('trees', m((-88,-78),(-60,-76),(-36,-88),(-45,-103),(-85,-98)), 18),
     f('building', m((45,125),(58,140),(75,135),(78,115),(60,100),(42,98)), 9),
     f('building', m((200,145),(225,148),(252,105),(205,118)), 9, name='Cradock Primary School', src=OSM + "'Cradock Primary School'"),

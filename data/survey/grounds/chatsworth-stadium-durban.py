@@ -1,3 +1,4 @@
+# Today's map labels this oval 'Chatsworth Oval' (Esri World Topo Map) and gives the name Chatsworth Stadium to the football ground 250 m to the south-west. The atlas's name stands.
 GROUND = dict(half=110, field='present', ring_note='The line follows the fence and, on the west, the edge of the mown grass. On the day of the picture a boundary rope lay some way inside it.',
   square=m((-1,26),(13,26),(11,1),(-2,1)), bearing=6, within=4,
   note='The worn ends of two or three pitches can be seen side by side. ' + MID, ends=[],
@@ -11,5 +12,5 @@ GROUND = dict(half=110, field='present', ring_note='The line follows the fence a
     f('trees', m((-85,0),(-82,42),(-75,62),(-48,90)), 8, line=True),
     f('trees', m((84,5),(82,-18),(75,-45)), 8, line=True),
     f('road', m((-300,158),(0,148),(300,142)), name='Higginson Highway', src=ESRI + "'Higginson Hwy'", line=True),
-    f('other', m((-185,-175)), name='Chatsworth Stadium', src=ESRI + "'Chatsworth Stadium'"),
+    f('other', m((-185,-175)), name=''),
     f('road', m((-30,-280),(60,-170),(165,-50),(230,-15),(300,-18)), name='Chatsworth Circle', src=ESRI + "'Chatsworth Cir'", line=True)])

@@ -1,5 +1,5 @@
-GROUND = dict(half=110, level=18, field='altered', field_note='The field is laid out for football and rugby today, inside an oval rail.',
-  ring_note='The rail that can be seen is the one round the football field. No edge of a cricket field can be made out, so no boundary is drawn.',
+GROUND = dict(half=110, level=18, field='altered', field_note='A rectangle lay under a pale green sheet or net when the aerial picture was taken, inside an oval rail. No sign of cricket can be seen.',
+  ring_note='The rail that can be seen is the one round this rectangle. No edge of a cricket field can be made out, so no boundary is drawn.',
   pitch_note='No cricket square can be seen on the field, and no source found says how the pitch lay.',
   features=[
     f('building', m((-68,64),(-50,58),(-70,7),(-87,10)), 9),
