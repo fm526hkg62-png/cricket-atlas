@@ -1,0 +1,59 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "The square",
+   "at": [
+    30.961998,
+    -18.006902
+   ],
+   "feature": "f1",
+   "text": "Denmark were bowled out for 167 by the Netherlands on this square in 2000, in a tournament for the emerging countries of cricket.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Harare_South_Country_Club"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees",
+   "at": [
+    30.961437,
+    -18.007193
+   ],
+   "feature": "f7",
+   "text": "A little shade beside the field. Brian McMillan made 235 for the South Africans in October 1995, which is the highest innings played here.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Harare_South_Country_Club"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The road south",
+   "at": [
+    30.960395,
+    -18.006719
+   ],
+   "feature": "f8",
+   "text": "The A4 goes on from here to Masvingo and to Beitbridge, on the border with South Africa.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'A4'",
+    "https://en.wikipedia.org/wiki/Transport_in_Zimbabwe"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

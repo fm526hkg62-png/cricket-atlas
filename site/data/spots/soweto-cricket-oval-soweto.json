@@ -1,0 +1,59 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "at": [
+    27.867361,
+    -26.26435
+   ],
+   "feature": "f2",
+   "text": "The music of Hugh Masekela has been heard here too, at the festival that keeps the trumpeter's name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Soweto_Cricket_Oval"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees",
+   "at": [
+    27.867737,
+    -26.264573
+   ],
+   "feature": "f4",
+   "text": "The line of trees beside the field. It was called the Elkah Oval when the Englishmen came, and the South African cricket authorities had been taking the game to the townships for eight years.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/story/the-first-fc-game-in-soweto-31-oct-1995-67652"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "Vundla Drive",
+   "at": [
+    27.870364,
+    -26.263971
+   ],
+   "feature": "f11",
+   "text": "One of the streets of Soweto, a name made in 1963 out of South Western Townships. A public competition had been held to find one.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Vundla Dr'",
+    "https://en.wikipedia.org/wiki/Soweto"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

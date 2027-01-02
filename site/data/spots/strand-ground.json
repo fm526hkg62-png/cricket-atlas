@@ -1,0 +1,66 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Charles Morkel Stadium",
+   "at": [
+    18.838768,
+    -34.104416
+   ],
+   "feature": "f10",
+   "text": "The home of the Helderberg Rugby Club. J. Morkel made 34 against MCC in 1938, the top score for the country districts.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Charles Morkel Stadium'",
+    "https://en.wikipedia.org/wiki/Strand,_Western_Cape",
+    "https://i.imgci.com/db/ARCHIVE/1930S/1938-39/ENG_IN_RSA/MCC_WPR-CTRY-DIST_08-09NOV1938.html"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The beach",
+   "at": [
+    18.8263,
+    -34.1177
+   ],
+   "feature": null,
+   "text": "The town is named for the long sands of its beach. The railway came to them in December 1905.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Strand_Beach.JPG",
+    "https://en.wikipedia.org/wiki/Strand,_Western_Cape"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "strand-ground-2.jpg",
+    "caption": "The beach from the air, 2014",
+    "author": "Aerial Picture and Video",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Strand_Beach.JPG"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Hoërskool Strand",
+   "at": [
+    18.840185,
+    -34.101601
+   ],
+   "feature": "f1",
+   "text": "The high school beside the field. Its red roofs are easy to find from the air.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Hoërskool Strand'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,74 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The mine at East Rand",
+   "at": [
+    28.23007,
+    -26.21724
+   ],
+   "feature": null,
+   "text": "The winding gear of a shaft, as it was in January 1963. Two years later a team of scientists working in this mine were the first to detect a neutrino, one of the smallest particles there are, in nature.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:1963-1-13_ERPM_mijn_-_liftschacht.jpg",
+    "https://en.wikipedia.org/wiki/Boksburg",
+    "OpenStreetMap: 'East Rand'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "east-rand-proprietary-mines-ground-boksburg-1.jpg",
+    "caption": "The headgear of an E.R.P.M. shaft, January 1963",
+    "author": "Guus Gorter",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1963-1-13_ERPM_mijn_-_liftschacht.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "Boksburg Lake",
+   "at": [
+    28.24732,
+    -26.2208
+   ],
+   "feature": null,
+   "text": "The mining commissioner, Montague White, had this dam built, and it stayed dry for so long that people called it White's Folly. A flash flood filled it in 1889.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:JOBURG_(1893)_Boksburg_Dam.jpg",
+    "https://en.wikipedia.org/wiki/Boksburg",
+    "OpenStreetMap: 'Boksburg Lake'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "east-rand-proprietary-mines-ground-boksburg-2.jpg",
+    "caption": "Boats on the dam, 1893",
+    "author": "J. Davis",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JOBURG_(1893)_Boksburg_Dam.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The ring of trees",
+   "at": [
+    28.228575,
+    -26.223422
+   ],
+   "feature": "f6",
+   "text": "The trees were planted right round the field, and the land on the other side of them is rough and empty.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

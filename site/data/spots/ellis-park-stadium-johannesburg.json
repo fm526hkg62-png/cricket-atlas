@@ -1,0 +1,84 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "The swimming pool",
+   "at": [
+    28.062474,
+    -26.197352
+   ],
+   "feature": "f6",
+   "text": "An outdoor pool of Olympic size. Ellis, whose name the whole place has, was the city councillor who found the land for the rugby union.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Ellis_Park_Stadium"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The rugby pitch",
+   "at": [
+    28.061233,
+    -26.197499
+   ],
+   "feature": "f1",
+   "text": "South Africa won the rugby World Cup on this pitch in June 1995. In the cricket seasons the wicket was put down on the same turf.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ellis_Park_Stadium",
+    "https://en.wikipedia.org/wiki/1995_Rugby_World_Cup_Final"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "railway",
+   "name": "Ellis Park Station",
+   "at": [
+    28.058972,
+    -26.198854
+   ],
+   "feature": "f8",
+   "text": "The station for the ground, on the line that runs east from the middle of Johannesburg.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Metrorail-Ellis Park'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "stand",
+   "name": "The old stands",
+   "at": [
+    28.060073,
+    -26.197504
+   ],
+   "feature": "f3",
+   "text": "The picture shows them full for the rugby in August 1938. Bob Blair of New Zealand walked out to bat here on 26 December 1953, days after his fiancée was killed in the Tangiwai railway disaster, and the whole crowd stood for him.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Ellis_park_south_africa_v_lions_1938.jpg",
+    "https://en.wikipedia.org/wiki/Tangiwai_disaster",
+    "https://en.wikipedia.org/wiki/Ellis_Park_Stadium"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "ellis-park-stadium-johannesburg-4.jpg",
+    "caption": "Ellis Park in August 1938",
+    "author": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ellis_park_south_africa_v_lions_1938.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,90 @@
+{
+ "description": {
+  "text": "A brass band plays in the stands at St George's Park on the big days. The cricketers of Port Elizabeth, as the city was then, were given two acres here in 1859. It was a stony, uneven piece of veld at the top of a steep slope, and it took willing hands to put it right. South Africa played their first Test on it in March 1889, and lost by eight wickets to an English team led by C. Aubrey Smith, later an actor in Hollywood. The old trees of the park are all round the field now.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_George's_Park_Cricket_Ground",
+   "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/portelizabeth.html",
+   "https://en.wikipedia.org/wiki/C._Aubrey_Smith",
+   "Esri World Topo Map: 'St George's Park'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "St George's Park",
+    "Esri World Topo Map: 'St George's Park'"
+   ],
+   [
+    "Port Elizabeth",
+    "https://en.wikipedia.org/wiki/Gqeberha"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The Horse Memorial",
+   "ll": "-33.962150,25.608850",
+   "feature": null,
+   "text": "A soldier kneels to give his horse a bucket of water. Most of the horses for the war of 1899 to 1902 were landed at this port, and more than 300,000 of those in British service died. Thirsty animals could drink from the trough.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Horse_Memorial"
+   ],
+   "photo": {
+    "title": "Horse Memorial-001.jpg",
+    "caption": "The Horse Memorial, 2009"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Prince Alfred's Guard Memorial",
+   "ll": "-33.963910,25.606210",
+   "feature": null,
+   "text": "The regiment's fallen are named on the corners of this monument in the park. It was unveiled in November 1907, and stands on top of an old reservoir.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Prince_Alfred's_Guard_Memorial"
+   ],
+   "photo": {
+    "title": "Prince Alfred's Guard Memorial.jpg",
+    "caption": "The memorial in the park, 2012"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Port Elizabeth Cenotaph",
+   "ll": "-33.965256,25.611448",
+   "feature": "f12",
+   "text": "A memorial to the dead, at the edge of the park where the road bends round the cricket ground.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Port Elizabeth Cenotaph'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees of the park",
+   "ll": "-33.965490,25.609977",
+   "feature": "f11",
+   "text": "St George's Park had its cricketers before it had much shade. An early writer in the Herald told the players to pitch their wickets where they could.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/portelizabeth.html"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "The Daily Dispatch reported in July 2026 that two drop-in pitches had been made, in trays of more than 36 tonnes each. They were filled with the ground's own soil, so that they should play no differently.",
+   "sources": [
+    "https://www.dailydispatch.co.za/sport/2026-07-23-st-georges-park-prepares-for-drop-in-pitch-era/"
+   ],
+   "kind": "soil",
+   "year": 2026
+  }
+ ]
+}

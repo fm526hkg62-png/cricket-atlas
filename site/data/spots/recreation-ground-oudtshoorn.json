@@ -1,0 +1,103 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The Cango Caves",
+   "at": [
+    22.21438,
+    -33.39228
+   ],
+   "feature": null,
+   "text": "The people of the town took the team to the caves in the Swartberg for a farewell picnic in 1889. They went in by candlelight, some of them in pyjamas, and the ladies were sent in first.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Cango_Caves-001.JPG",
+    "https://archive.acscricket.com/cricket/1889/33/",
+    "https://en.wikipedia.org/wiki/Cango_Caves"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "recreation-ground-oudtshoorn-1.jpg",
+    "caption": "Van Zyl's Hall in the Cango Caves, 2010",
+    "author": "Rute Martins of Leoa's Photography ( www.leoa.co.za )",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cango_Caves-001.JPG"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The C. P. Nel Museum",
+   "at": [
+    22.20194,
+    -33.59194
+   ],
+   "feature": null,
+   "text": "The town's museum, with a synagogue inside it. About a hundred Jewish families came here from Lithuania in the days of the feather trade, and Oudtshoorn was called the Jerusalem of Africa.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:CP_Nel_Museum.JPG",
+    "https://en.wikipedia.org/wiki/Oudtshoorn",
+    "https://commons.wikimedia.org/wiki/File:CP_Nel_Museum_Synagogue.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "recreation-ground-oudtshoorn-2.jpg",
+    "caption": "The C. P. Nel Museum, 2013",
+    "author": "Zaian",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CP_Nel_Museum.JPG"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "The Grobbelaars River",
+   "at": [
+    22.198686,
+    -33.593462
+   ],
+   "feature": "f12",
+   "text": "The feather barons built most of their big houses on the other bank of this river. In the 1870s ostrich plumes were worth nearly as much as diamonds, pound for pound, and the money came back for a second time before 1914.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Oudtshoorn"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "The trees along the river",
+   "at": [
+    22.198977,
+    -33.5933
+   ],
+   "feature": "f7",
+   "text": "A line of shade between the field and the water. It was 110 degrees in the shade in the week before the Englishmen played here in 1889.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://archive.acscricket.com/cricket/1889/33/"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "A letter from Warton's tour, printed in \"Cricket\" in 1889, describes the ground as \"light brick-coloured clay, sprinkled with white sand\". The wicket was matting, and \"played beautifully\".",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1889/33/"
+   ],
+   "kind": "soil",
+   "year": 1889
+  }
+ ]
+}

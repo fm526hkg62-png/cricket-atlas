@@ -1,0 +1,61 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "The trees by the Mooi River",
+   "at": [
+    27.103222,
+    -26.694922
+   ],
+   "feature": "f8",
+   "text": "The river is behind these trees. One account of the name Potchefstroom takes it from a potsherd, as the soil of this valley cracks like a broken pot in a drought.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Potchefstroom"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "sightscreen",
+   "name": "The JB Marks End",
+   "at": [
+    27.100903,
+    -26.696317
+   ],
+   "feature": "f6",
+   "text": "John Beaver Marks, a trade unionist, led the African National Congress in the Transvaal until Nelson Mandela took his place. The district that Potchefstroom belongs to is named after him.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/J._B._Marks",
+    "https://en.wikipedia.org/wiki/Potchefstroom"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The playing fields",
+   "at": [
+    27.100169,
+    -26.693817
+   ],
+   "feature": "f9",
+   "text": "Loop Street divides the cricket ground from the other fields. Australian rules football has had its South African headquarters in Potchefstroom, and the national team has played on this oval.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Loop St'",
+    "https://en.wikipedia.org/wiki/JB_Marks_Oval",
+    "https://en.wikipedia.org/wiki/Australian_rules_football_in_South_Africa"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

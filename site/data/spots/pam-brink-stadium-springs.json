@@ -1,0 +1,59 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "The swimming pool",
+   "at": [
+    28.428729,
+    -26.249814
+   ],
+   "feature": "f10",
+   "text": "Penny Heyns, who was born in this town, won both the breaststroke races at the Atlanta Olympics in 1996. She is the only woman who has done it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Springs,_South_Africa",
+    "https://en.wikipedia.org/wiki/Penny_Heyns"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Olympia Park",
+   "at": [
+    28.429688,
+    -26.249143
+   ],
+   "feature": "f13",
+   "text": "The public park over the road, with lawns and avenues of trees.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Olympia Park'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The main stand",
+   "at": [
+    28.427205,
+    -26.251668
+   ],
+   "feature": "f1",
+   "text": "The curved stand still looks out over the empty field. In 2023 there was a rumour that the place would be pulled down for a private cemetery, and people began a campaign to save it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/PAM_Brink_Stadium"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

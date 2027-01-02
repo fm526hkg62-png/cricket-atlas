@@ -1,0 +1,63 @@
+{
+ "description": {
+  "text": "Strand means beach, and people from inland have come down here for their holidays since the eighteenth century. Hammond's MCC team began their South African tour in this town on 8 November 1938. They made 589 for eight, with 193 from Eddie Paynter and a hundred from Hammond, and won by an innings and 342 runs on the second day. The main sports fields are the likeliest place for the game. The Helderberg stands behind the town, and False Bay is in front.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Strand,_Western_Cape",
+   "https://i.imgci.com/db/ARCHIVE/1930S/1938-39/ENG_IN_RSA/MCC_WPR-CTRY-DIST_08-09NOV1938.html",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Helderberg",
+    "https://en.wikipedia.org/wiki/Strand,_Western_Cape"
+   ],
+   [
+    "False Bay",
+    "https://en.wikipedia.org/wiki/Strand,_Western_Cape"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Hoërskool Strand",
+   "ll": "-34.101594,18.840253",
+   "feature": "f1",
+   "text": "The high school beside the field. Its red roofs are easy to find from the air.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Hoërskool Strand'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Charles Morkel Stadium",
+   "ll": "-34.104416,18.838768",
+   "feature": "f10",
+   "text": "The home of the Helderberg Rugby Club. J. Morkel made 34 against MCC in 1938, the top score for the country districts.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Charles Morkel Stadium'",
+    "https://en.wikipedia.org/wiki/Strand,_Western_Cape",
+    "https://i.imgci.com/db/ARCHIVE/1930S/1938-39/ENG_IN_RSA/MCC_WPR-CTRY-DIST_08-09NOV1938.html"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "The beach",
+   "ll": "-34.117700,18.826300",
+   "feature": null,
+   "text": "The town is named for the long sands of its beach. The railway came to them in December 1905.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Strand,_Western_Cape"
+   ],
+   "photo": {
+    "title": "Strand Beach.JPG",
+    "caption": "The beach from the air, 2014"
+   }
+  }
+ ],
+ "notes": []
+}

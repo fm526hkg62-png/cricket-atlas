@@ -1,0 +1,60 @@
+{
+ "description": {
+  "text": "Springs was the largest gold-producing place in the world in the 1930s, and this was its rugby stadium. Eastern Transvaal beat the All Blacks here on the day it was opened in July 1949, and the British Lions in 1962. Cricket was only a guest. The Indians won by an innings in October 1992, in the second game of India's first tour of the country, and England played in 1995. The stadium has been shut for years, and grass has grown over the whole of the oval.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PAM_Brink_Stadium",
+   "https://en.wikipedia.org/wiki/Springs,_South_Africa",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the stadium",
+    "https://en.wikipedia.org/wiki/PAM_Brink_Stadium"
+   ],
+   [
+    "Springs",
+    "https://en.wikipedia.org/wiki/Springs,_South_Africa"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The main stand",
+   "ll": "-26.251671,28.427245",
+   "feature": "f1",
+   "text": "The curved stand still looks out over the empty field. In 2023 there was a rumour that the place would be pulled down for a private cemetery, and people began a campaign to save it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/PAM_Brink_Stadium"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Olympia Park",
+   "ll": "-26.249143,28.429688",
+   "feature": "f13",
+   "text": "The public park over the road, with lawns and avenues of trees.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Olympia Park'"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "The swimming pool",
+   "ll": "-26.249848,28.428687",
+   "feature": "f10",
+   "text": "Penny Heyns, who was born in this town, won both the breaststroke races at the Atlanta Olympics in 1996. She is the only woman who has done it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Springs,_South_Africa",
+    "https://en.wikipedia.org/wiki/Penny_Heyns"
+   ]
+  }
+ ],
+ "notes": []
+}

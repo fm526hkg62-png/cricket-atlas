@@ -1,0 +1,63 @@
+{
+ "description": {
+  "text": "Krugersdorp grew up over a gold reef in 1887, and had its name from Paul Kruger, the president of the republic. The West Rand Consolidated mine kept a cricket ground for its people, where the New Zealanders beat Transvaal Country Districts by an innings in November 1961. The likeliest place for it is this levelled patch of rough grass beside the Burgershoop cemetery, close to the old workings. There is no sign of cricket on it today.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Krugersdorp",
+   "Esri World Topo Map: 'Burgershoop Cemetery'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Burgershoop cemetery",
+    "Esri World Topo Map: 'Burgershoop Cemetery'"
+   ],
+   [
+    "Krugersdorp",
+    "https://en.wikipedia.org/wiki/Krugersdorp"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Burgershoop Cemetery",
+   "ll": "-26.102619,27.760286",
+   "feature": "f8",
+   "text": "The graveyard next to the field. One of the British concentration camps of the war of 1899 to 1902 was here at Krugersdorp, with the women and children of Boer farms in it.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Burgershoop Cemetery'",
+    "https://en.wikipedia.org/wiki/Krugersdorp"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "Johanna Botha Park",
+   "ll": "-26.101049,27.755618",
+   "feature": "f9",
+   "text": "A public park on the other side of the field from the graves.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Johanna Botha Park'"
+   ]
+  },
+  {
+   "kind": "hills",
+   "name": "The Paardekraal Monument",
+   "ll": "-26.093600,27.778760",
+   "feature": null,
+   "text": "More than 5,000 Boers met here in December 1880, and each laid down a stone as his vow to fight for the republic. The monument covered the stones in 1890. In the next war British soldiers threw them in the Vaal.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Paardekraal_Monument"
+   ],
+   "photo": {
+    "title": "9 2 233 0005-Paardekraal Monument-Krugersdorp-s.jpg",
+    "caption": "The Paardekraal Monument, 1988"
+   }
+  }
+ ],
+ "notes": []
+}

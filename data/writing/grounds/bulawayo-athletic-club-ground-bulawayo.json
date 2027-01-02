@@ -1,0 +1,79 @@
+{
+ "description": {
+  "text": "Red earth shows at the edges of this field in the garden suburbs of Bulawayo, with a golf course beyond the trees. The club was founded in 1894 and its one Test match was played in November 1992, when Zimbabwe had been a Test country for two weeks. New Zealand were the visitors. Rain took ten hours out of the game, as there were not enough covers, and a thousand people came on the first day. The next Tests in the city went to Queens Sports Club.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club",
+   "Esri World Topo Map: 'BAC Sports Club'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the club",
+    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club"
+   ],
+   [
+    "Queens Sports Club",
+    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club"
+   ],
+   [
+    "the golf course",
+    "Esri World Topo Map: 'Bulawayo Golf Club'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The clubhouse",
+   "ll": "-20.164168,28.593531",
+   "feature": "f1",
+   "text": "A fire in August 2007 burned the members' bar and the billiard room, and people blamed the wiring. Walkden Hall, the squash courts and the changing rooms were saved.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees by the golf course",
+   "ll": "-20.164565,28.592871",
+   "feature": "f6",
+   "text": "The Bulawayo Golf Club is behind these trees. The courts for tennis and the bowling greens belong to the athletic club.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Bulawayo Golf Club'",
+    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The hockey players",
+   "ll": "-20.164710,28.594181",
+   "feature": "f4",
+   "text": "Two women of this club, Patricia McKillop and Helen Volk, were in the Zimbabwe hockey team that won the gold medal at the Moscow Olympics in 1980.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Natural History Museum",
+   "ll": "-20.155790,28.596420",
+   "feature": null,
+   "text": "The museum has one of the great collections of African birds, with skins, nests, eggs and skeletons. It began with some minerals, which needed a house when Cecil Rhodes came to Bulawayo in 1901.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Natural_History_Museum_of_Zimbabwe"
+   ],
+   "photo": {
+    "title": "Natural History Museum Zimbabwe Bulawayo.jpg",
+    "caption": "The museum, 2012"
+   }
+  }
+ ],
+ "notes": []
+}

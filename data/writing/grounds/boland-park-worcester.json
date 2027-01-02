@@ -1,0 +1,65 @@
+{
+ "description": {
+  "text": "The Hex River Mountains stand along the north of Worcester, above the vineyards. Travellers to the diamond fields used to come this far from Cape Town in a day, sleep at a hotel in the town, and go on next morning to where the rails ended. MCC stopped here on 6 December 1905, at the beginning of their first tour of South Africa, and beat the local men by an innings. The fields at Boland Park are the likely place. They are rough grass now, next to a running track.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Worcester,_South_Africa",
+   "Esri World Topo Map: 'Boland Park'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Hex River Mountains",
+    "https://en.wikipedia.org/wiki/Worcester,_South_Africa"
+   ],
+   [
+    "Boland Park",
+    "Esri World Topo Map: 'Boland Park'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The running track",
+   "ll": "-33.647185,19.454276",
+   "feature": "f1",
+   "text": "The stadium of today is for athletics. The name of Boland Park is on the whole of the sports ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Boland Park'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on Fisher Street",
+   "ll": "-33.647320,19.456626",
+   "feature": "f8",
+   "text": "A line of trees between the grass and the street. Worcester is wine country, and 33 wineries are at work in the district.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Fisher St'",
+    "https://en.wikipedia.org/wiki/Worcester,_South_Africa"
+   ]
+  },
+  {
+   "kind": "hills",
+   "name": "The desert garden",
+   "ll": "-33.597340,19.450480",
+   "feature": null,
+   "text": "The Karoo Desert garden lies under the Hex River Mountains. It was made for plants of dry country, and these are quiver trees.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Karoo_Desert_National_Botanical_Garden"
+   ],
+   "photo": {
+    "title": "1 Karoo Desert National Botanical Gardens - quiver trees.jpg",
+    "caption": "Quiver trees in the garden, 2017"
+   }
+  }
+ ],
+ "notes": []
+}

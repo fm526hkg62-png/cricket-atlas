@@ -1,0 +1,65 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The Paardekraal Monument",
+   "at": [
+    27.77876,
+    -26.0936
+   ],
+   "feature": null,
+   "text": "More than 5,000 Boers met here in December 1880, and each laid down a stone as his vow to fight for the republic. The monument covered the stones in 1890. In the next war British soldiers threw them in the Vaal.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:9_2_233_0005-Paardekraal_Monument-Krugersdorp-s.jpg",
+    "https://en.wikipedia.org/wiki/Paardekraal_Monument"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "west-rand-consolidated-mines-krugersdorp-1.jpg",
+    "caption": "The Paardekraal Monument, 1988",
+    "author": "Janek Szymanowski",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:9_2_233_0005-Paardekraal_Monument-Krugersdorp-s.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Burgershoop Cemetery",
+   "at": [
+    27.760286,
+    -26.102619
+   ],
+   "feature": "f8",
+   "text": "The graveyard next to the field. One of the British concentration camps of the war of 1899 to 1902 was here at Krugersdorp, with the women and children of Boer farms in it.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Burgershoop Cemetery'",
+    "https://en.wikipedia.org/wiki/Krugersdorp"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "Johanna Botha Park",
+   "at": [
+    27.755618,
+    -26.101049
+   ],
+   "feature": "f9",
+   "text": "A public park on the other side of the field from the graves.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Johanna Botha Park'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

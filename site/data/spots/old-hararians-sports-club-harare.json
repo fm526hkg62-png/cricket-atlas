@@ -1,0 +1,59 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Drummond Chaplin Street",
+   "at": [
+    31.029548,
+    -17.814262
+   ],
+   "feature": "f10",
+   "text": "Sir Drummond Chaplin governed Southern Rhodesia for the Chartered Company from 1914 to 1923.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Drummond Chaplin Street'",
+    "https://en.wikipedia.org/wiki/Drummond_Chaplin"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Colenbrander Road",
+   "at": [
+    31.027397,
+    -17.815725
+   ],
+   "feature": "f9",
+   "text": "Johan Colenbrander was a scout in the Matabele war of 1893. In 1918, when he was over sixty, he was acting in a film about the Zulu War, and died in the making of it.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Colenbrander Road'",
+    "https://en.wikipedia.org/wiki/Johan_Wilhelm_Colenbrander"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The green field",
+   "at": [
+    31.02675,
+    -17.8136
+   ],
+   "feature": null,
+   "text": "A strip of green beside the clubhouse, kept for other games. The club had a second cricket field next to this one, where Rhodesia played Transvaal in March 1950.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Old_Hararians"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

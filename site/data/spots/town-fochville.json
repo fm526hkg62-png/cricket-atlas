@@ -1,0 +1,66 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The Tlokwe ruins",
+   "at": [
+    27.48333,
+    -26.48333
+   ],
+   "feature": null,
+   "text": "Stone walls are left on the hills from towns of the Sotho and Tswana people, who lived up there until the 1820s.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fochville",
+    "https://en.wikipedia.org/wiki/Tlokwe_Ruins"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The Danie Theron Monument",
+   "at": [
+    27.43722,
+    -26.45167
+   ],
+   "feature": null,
+   "text": "Danie Theron, a scout of the Boer army, was killed on this hill in 1900. He was scouting alone and met seven men of Marshall's Horse, and the field guns behind them were turned on the hill.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Danie_Theron_Monument_001.JPG",
+    "https://en.wikipedia.org/wiki/Daniel_Theron",
+    "https://en.wikipedia.org/wiki/Fochville"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-fochville-2.jpg",
+    "caption": "The gateway to the monument, 2014",
+    "author": "PHParsons",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Danie_Theron_Monument_001.JPG"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "hills",
+   "name": "The bank",
+   "at": [
+    27.479858,
+    -26.470651
+   ],
+   "feature": "f5",
+   "text": "A low bank goes round a part of the field. The dry grassland starts on the other side of it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

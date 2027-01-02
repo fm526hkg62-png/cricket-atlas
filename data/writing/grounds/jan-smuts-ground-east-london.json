@@ -1,0 +1,60 @@
+{
+ "description": {
+  "text": "Runners have this field now, on a track laid round the grass where Border played their home cricket for about eighty years. MCC were the first visitors, in January 1906, when it was the Recreation Ground. It was named later after Jan Smuts, the general and prime minister. A South African XI beat the Australians here by 190 runs in December 1966. Cricket moved across the town to Buffalo Park in 1987-88.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jan_Smuts_Ground",
+   "Esri World Topo Map: 'Jan Smuts Athletic Ground'",
+   "https://en.wikipedia.org/wiki/Jan_Smuts",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Jan Smuts",
+    "https://en.wikipedia.org/wiki/Jan_Smuts_Ground"
+   ],
+   [
+    "Buffalo Park",
+    "https://en.wikipedia.org/wiki/Buffalo_Park"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The running track",
+   "ll": "-33.007230,27.905044",
+   "feature": "f1",
+   "text": "The long stand on Recreation Road looks out over the running track. The name of the road is older than the name of the ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Recreation Rd'",
+    "https://en.wikipedia.org/wiki/Jan_Smuts_Ground"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Buffalo City Stadium",
+   "ll": "-33.008114,27.906510",
+   "feature": "f4",
+   "text": "The home of Border rugby. It was called after Basil Kenyon, a South African captain of 1951, and was one of the grounds for the World Cup of 1995.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Buffalo_City_Stadium"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Buffalo Metro Inner City High School",
+   "ll": "-33.006310,27.903781",
+   "feature": "f8",
+   "text": "The school across Graham Road from the trees.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Buffalo Metro Inner City High School'",
+    "Esri World Topo Map: 'Graham Rd'"
+   ]
+  }
+ ],
+ "notes": []
+}

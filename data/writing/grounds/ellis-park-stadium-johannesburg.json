@@ -1,0 +1,71 @@
+{
+ "description": {
+  "text": "Between the old Wanderers ground and the new one, Johannesburg's cricketers borrowed this place from the rugby men. It was a quarry and a rubbish tip until they took it over in 1927. Six Tests were played at Ellis Park between 1948 and 1954. On Boxing Day 1953 the New Zealander Bert Sutcliffe was hit on the head by Neil Adcock, went to hospital, and came back in bandages to make 80 not out. The old stadium was pulled down in 1979 and a bigger one stands here.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ellis_Park_Stadium",
+   "https://en.wikipedia.org/wiki/Bert_Sutcliffe",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Ellis Park",
+    "Esri World Topo Map: 'Metrorail-Ellis Park'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The rugby pitch",
+   "ll": "-26.197500,28.061273",
+   "feature": "f1",
+   "text": "South Africa won the rugby World Cup on this pitch in June 1995. In the cricket seasons the wicket was put down on the same turf.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ellis_Park_Stadium",
+    "https://en.wikipedia.org/wiki/1995_Rugby_World_Cup_Final"
+   ]
+  },
+  {
+   "kind": "stand",
+   "name": "The old stands",
+   "ll": "-26.197500,28.060113",
+   "feature": "f3",
+   "text": "The picture shows them full for the rugby in August 1938. Bob Blair of New Zealand walked out to bat here on 26 December 1953, days after his fiancée was killed in the Tangiwai railway disaster, and the whole crowd stood for him.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Tangiwai_disaster",
+    "https://en.wikipedia.org/wiki/Ellis_Park_Stadium"
+   ],
+   "photo": {
+    "title": "Ellis park south africa v lions 1938.jpg",
+    "caption": "Ellis Park in August 1938"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "Ellis Park Station",
+   "ll": "-26.198854,28.058972",
+   "feature": "f8",
+   "text": "The station for the ground, on the line that runs east from the middle of Johannesburg.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Metrorail-Ellis Park'"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "The swimming pool",
+   "ll": "-26.197392,28.062434",
+   "feature": "f6",
+   "text": "An outdoor pool of Olympic size. Ellis, whose name the whole place has, was the city councillor who found the land for the rugby union.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Ellis_Park_Stadium"
+   ]
+  }
+ ],
+ "notes": []
+}

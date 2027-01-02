@@ -1,0 +1,62 @@
+{
+ "description": {
+  "text": "Coal made Witbank, and the town is called eMalahleni now, the place of coal. The Australians came up from the cities on 1 February 1950 to play a country team at the club of the Landau colliery, and won by an innings. No source says where the miners had their field. The likeliest place is this pale oblong of mown grass in the old mine village, with tall trees round it and bare dug earth on the far side of the road. There is no sign of cricket on it today.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Witbank",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Landau colliery",
+    "Esri World Topo Map: 'Landau Colliery Golf'"
+   ],
+   [
+    "Witbank",
+    "https://en.wikipedia.org/wiki/Witbank"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The sports field",
+   "ll": "-25.942215,29.224760",
+   "feature": "f1",
+   "text": "It is about the size of a football pitch, with a light on a pole at one side.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  },
+  {
+   "kind": "railway",
+   "name": "The coal trains",
+   "ll": "-25.901260,29.135140",
+   "feature": null,
+   "text": "The Landau colliery had its own electric engines, and two of them are in the picture with a load of coal on the line from Clewer. Winston Churchill hid in a mine near Witbank when he escaped from the Boers in 1899.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Witbank",
+    "https://en.wikipedia.org/wiki/Winston_Churchill"
+   ],
+   "photo": {
+    "title": "Anglo Coal-Landau Colliery Class E38's Nbr's 1 & 3. (32225742365).jpg",
+    "caption": "Two of the Landau colliery's engines"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees across the road",
+   "ll": "-25.942883,29.225399",
+   "feature": "f7",
+   "text": "A dark wood between the road and the bare brown earth.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  }
+ ],
+ "notes": []
+}

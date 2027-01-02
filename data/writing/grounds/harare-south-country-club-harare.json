@@ -1,0 +1,55 @@
+{
+ "description": {
+  "text": "Dry bush and red earth reach up to the edges of this small green oval, beside the long straight road that goes south from Harare. The Country Districts met seven touring teams on the ground between 1992 and 2001, and Sri Lanka made 600 for six declared against one of their sides in October 1994, with 202 from Aravinda de Silva. In the last of the games, in June 2001, the Country Districts beat the West Indians by seven wickets.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harare_South_Country_Club",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Harare South Country Club",
+    "https://en.wikipedia.org/wiki/Harare_South_Country_Club"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees",
+   "ll": "-18.007153,30.961471",
+   "feature": "f7",
+   "text": "A little shade beside the field. Brian McMillan made 235 for the South Africans in October 1995, which is the highest innings played here.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Harare_South_Country_Club"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The road south",
+   "ll": "-18.006719,30.960395",
+   "feature": "f8",
+   "text": "The A4 goes on from here to Masvingo and to Beitbridge, on the border with South Africa.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'A4'",
+    "https://en.wikipedia.org/wiki/Transport_in_Zimbabwe"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "The square",
+   "ll": "-18.006882,30.961953",
+   "feature": "f1",
+   "text": "Denmark were bowled out for 167 by the Netherlands on this square in 2000, in a tournament for the emerging countries of cricket.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Harare_South_Country_Club"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,63 @@
+{
+ "description": {
+  "text": "Dry yellow grassland comes right up to this round field on the edge of Fochville. The town was begun in 1920 for the farmers of the district, and was named after Marshal Foch of France. The Sri Lankans played a one-day game against North West here on 11 March 1998, eight days before the first Test, and won by 93 runs. It was at the town's Gert van Rensburg Stadium, and this is the only cricket oval to be seen in the place.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fochville",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Gert van Rensburg Stadium",
+    "https://en.wikipedia.org/wiki/Fochville"
+   ],
+   [
+    "Fochville",
+    "https://en.wikipedia.org/wiki/Fochville"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "hills",
+   "name": "The bank",
+   "ll": "-26.470651,27.479858",
+   "feature": "f5",
+   "text": "A low bank goes round a part of the field. The dry grassland starts on the other side of it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  },
+  {
+   "kind": "hills",
+   "name": "The Tlokwe ruins",
+   "ll": "-26.483330,27.483330",
+   "feature": null,
+   "text": "Stone walls are left on the hills from towns of the Sotho and Tswana people, who lived up there until the 1820s.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fochville",
+    "https://en.wikipedia.org/wiki/Tlokwe_Ruins"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "The Danie Theron Monument",
+   "ll": "-26.451670,27.437220",
+   "feature": null,
+   "text": "Danie Theron, a scout of the Boer army, was killed on this hill in 1900. He was scouting alone and met seven men of Marshall's Horse, and the field guns behind them were turned on the hill.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Daniel_Theron",
+    "https://en.wikipedia.org/wiki/Fochville"
+   ],
+   "photo": {
+    "title": "Danie Theron Monument 001.JPG",
+    "caption": "The gateway to the monument, 2014"
+   }
+  }
+ ],
+ "notes": []
+}

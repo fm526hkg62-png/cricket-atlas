@@ -1,0 +1,43 @@
+{
+ "description": {
+  "text": "Factories and warehouses stand along Lindsay Road beside this stadium, in the working part of Gqeberha. The city was Port Elizabeth when cricketers last came, and some have called it the Windy City. One touring side is on record here. The Sri Lankans met Eastern Province on 13 December 2000, and the match was a tie. The field is marked out for rugby today, with a wall round it and a long stand on one side.",
+  "sources": [
+   "Esri World Topo Map: 'Lindsay Rd'",
+   "https://en.wikipedia.org/wiki/Gqeberha",
+   "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/portelizabeth.html",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Lindsay Road",
+    "Esri World Topo Map: 'Lindsay Rd'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The rugby field",
+   "ll": "-33.922124,25.574239",
+   "feature": "f5",
+   "text": "Rugby posts and white lines have taken the place of the cricket square.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Livingstone Hospital",
+   "ll": "-33.924423,25.571016",
+   "feature": "f12",
+   "text": "The hospital begins on the far side of the next playing field.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Livingstone Hospital'"
+   ]
+  }
+ ],
+ "notes": []
+}

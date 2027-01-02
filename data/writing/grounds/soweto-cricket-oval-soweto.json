@@ -1,0 +1,61 @@
+{
+ "description": {
+  "text": "Thousands of small houses spread out on every side of this oval, at Rocklands in Soweto. President Mandela came on the opening day when Atherton's England team played here in October 1995, in the first first-class match that a township had ever had. A reporter for Reuters set the green field against the dusty streets and open waste ground round it. The crowd clapped the Englishmen politely, and kept their chanting for Hansie Cronje. Touring teams came back until October 2002.",
+  "sources": [
+   "https://www.espncricinfo.com/story/the-first-fc-game-in-soweto-31-oct-1995-67652",
+   "https://en.wikipedia.org/wiki/Soweto_Cricket_Oval",
+   "https://en.wikipedia.org/wiki/Soweto",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Soweto",
+    "https://en.wikipedia.org/wiki/Soweto"
+   ],
+   [
+    "Rocklands",
+    "https://www.espncricinfo.com/story/the-first-fc-game-in-soweto-31-oct-1995-67652"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees",
+   "ll": "-26.264594,27.867701",
+   "feature": "f4",
+   "text": "The line of trees beside the field. It was called the Elkah Oval when the Englishmen came, and the South African cricket authorities had been taking the game to the townships for eight years.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/story/the-first-fc-game-in-soweto-31-oct-1995-67652"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "Vundla Drive",
+   "ll": "-26.263971,27.870364",
+   "feature": "f11",
+   "text": "One of the streets of Soweto, a name made in 1963 out of South Western Townships. A public competition had been held to find one.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Vundla Dr'",
+    "https://en.wikipedia.org/wiki/Soweto"
+   ]
+  },
+  {
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "ll": "-26.264350,27.867361",
+   "feature": "f2",
+   "text": "The music of Hugh Masekela has been heard here too, at the festival that keeps the trumpeter's name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Soweto_Cricket_Oval"
+   ]
+  }
+ ],
+ "notes": []
+}

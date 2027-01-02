@@ -1,0 +1,63 @@
+{
+ "description": {
+  "text": "Gardens and houses come up to two sides of this field in the south-west of Harare, and open brown grassland begins at the others. Aeroplanes used to fly from the old Belvedere Airport close by, and the streets have names such as Dakota Drive and Cessna Road. The Indians played here twice. They won by an innings and 71 runs in October 1998, a few days before the Test match in the city, and by ten wickets in June 2001.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sunrise_Sports_Club",
+   "https://en.wikipedia.org/wiki/Robert_Gabriel_Mugabe_International_Airport",
+   "Esri World Topo Map: 'Dakota Drive'",
+   "Esri World Topo Map: 'Cessna Road'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Sunrise Sports Club",
+    "https://en.wikipedia.org/wiki/Sunrise_Sports_Club"
+   ],
+   [
+    "Belvedere Airport",
+    "https://en.wikipedia.org/wiki/Robert_Gabriel_Mugabe_International_Airport"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees along Sunrise Road",
+   "ll": "-17.843936,31.017589",
+   "feature": "f7",
+   "text": "A screen of trees along the edge of the field. The club and the road have the same name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Sunrise Road'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Dakota Drive",
+   "ll": "-17.841930,31.017042",
+   "feature": "f11",
+   "text": "Anson, Avro and Valiant, which are the names of aeroplanes too, have their roads here with the Dakota.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Dakota Drive'",
+    "Esri World Topo Map: 'Anson Road'",
+    "Esri World Topo Map: 'Avro Road'",
+    "Esri World Topo Map: 'Valiant Road'"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "Belvedere Airport",
+   "ll": "-17.840310,31.006000",
+   "feature": null,
+   "text": "The city's first aerodrome was laid out for training pilots of the Royal Air Force. It was given up because the runway pointed the wrong way, and aeroplanes had to come in through a gap in the Warren Hills.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Robert_Gabriel_Mugabe_International_Airport",
+    "OpenStreetMap: 'Belvedere'"
+   ]
+  }
+ ],
+ "notes": []
+}

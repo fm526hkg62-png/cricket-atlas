@@ -1,0 +1,68 @@
+{
+ "description": {
+  "text": "Lenasia is the suburb south of Soweto where the Indian families of Johannesburg were made to live, and this oval was the home of their cricket. Transvaal played here from 1973 to 1991 in the Howa Bowl, the competition for players who were not allowed into the Currie Cup. Rohan Kanhai made two hundreds on the field. Touring teams came when the two games had become one, with Pakistan the first of them in December 1994 and England in 1999. The streets near by are named after birds.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lenasia_Stadium",
+   "https://en.wikipedia.org/wiki/Lenasia",
+   "https://en.wikipedia.org/wiki/Howa_Bowl",
+   "Esri World Topo Map: 'Hummingbird Ave'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Lenasia",
+    "https://en.wikipedia.org/wiki/Lenasia"
+   ],
+   [
+    "the Howa Bowl",
+    "https://en.wikipedia.org/wiki/Lenasia_Stadium"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "ll": "-26.314448,27.831160",
+   "feature": "f1",
+   "text": "The picture was taken late in the day at a game of the Lenasia Premier League, between the Crescent Hawks and the Cavalier Cats.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Lenasia"
+   ],
+   "photo": {
+    "title": "2011 GM LPL.jpg",
+    "caption": "A league game at Lenasia"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on Hummingbird Avenue",
+   "ll": "-26.314719,27.831631",
+   "feature": "f9",
+   "text": "Penguin Avenue, Sparrow Avenue and Kingfisher Street are just behind it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Hummingbird Ave'",
+    "Esri World Topo Map: 'Penguin Ave'",
+    "Esri World Topo Map: 'Sparrow Ave'",
+    "Esri World Topo Map: 'Kingfisher St'"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "Robin Street",
+   "ll": "-26.316669,27.830719",
+   "feature": "f12",
+   "text": "The name of the suburb is thought to be made of Lenz and Asia. A Captain Lenz once owned the land. Gandhi led protests at the railway station, and lived on a farm outside the place from 1910.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Robin St'",
+    "https://en.wikipedia.org/wiki/Lenasia"
+   ]
+  }
+ ],
+ "notes": []
+}

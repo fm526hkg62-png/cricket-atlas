@@ -1,0 +1,69 @@
+{
+ "description": {
+  "text": "A ring of trees keeps this field apart from the waste land of the old gold mines at Boksburg. The East Rand Proprietary Mines dug for gold here from 1893 until 2008, and one of their shafts was the deepest in the world. MCC came to the mine's own ground in December 1909 and in January 1914, and both games were drawn. Jack Hobbs was with each of the teams. The place is the likely one, a cricket field beside the old workings.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boksburg",
+   "https://en.wikipedia.org/wiki/Jack_Hobbs",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the East Rand Proprietary Mines",
+    "https://en.wikipedia.org/wiki/Boksburg"
+   ],
+   [
+    "Boksburg",
+    "https://en.wikipedia.org/wiki/Boksburg"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The ring of trees",
+   "ll": "-26.223422,28.228575",
+   "feature": "f6",
+   "text": "The trees were planted right round the field, and the land on the other side of them is rough and empty.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The mine at East Rand",
+   "ll": "-26.217240,28.230070",
+   "feature": null,
+   "text": "The winding gear of a shaft, as it was in January 1963. Two years later a team of scientists working in this mine were the first to detect a neutrino, one of the smallest particles there are, in nature.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Boksburg",
+    "OpenStreetMap: 'East Rand'"
+   ],
+   "photo": {
+    "title": "1963-1-13 ERPM mijn - liftschacht.jpg",
+    "caption": "The headgear of an E.R.P.M. shaft, January 1963"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "Boksburg Lake",
+   "ll": "-26.220800,28.247320",
+   "feature": null,
+   "text": "The mining commissioner, Montague White, had this dam built, and it stayed dry for so long that people called it White's Folly. A flash flood filled it in 1889.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Boksburg",
+    "OpenStreetMap: 'Boksburg Lake'"
+   ],
+   "photo": {
+    "title": "JOBURG (1893) Boksburg Dam.jpg",
+    "caption": "Boats on the dam, 1893"
+   }
+  }
+ ],
+ "notes": []
+}

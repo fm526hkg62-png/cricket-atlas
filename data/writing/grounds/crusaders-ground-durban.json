@@ -1,0 +1,46 @@
+{
+ "description": {
+  "text": "A patch of wild coastal bush has been left at one end of this green oval in Durban North, among quiet streets of houses. The land was a sugar estate until 1927, when a company bought it and built an iron bridge over the Umgeni to bring the town across. The Crusaders club dates from 1964, and is used by the old boys of Northwood School. The Indians played two days here in December 2006, the last before the Test match at Kingsmead.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Durban_North",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Crusaders club",
+    "https://en.wikipedia.org/wiki/Durban_North"
+   ],
+   [
+    "Durban North",
+    "https://en.wikipedia.org/wiki/Durban_North"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The bush",
+   "ll": "-29.788782,31.042471",
+   "feature": "f4",
+   "text": "Dense trees up to the very edge of the field at this end. The houses start again on the other side of them.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "The sea",
+   "ll": "-29.789000,31.051000",
+   "feature": null,
+   "text": "The Indian Ocean is just beyond the motorway and the golf course. Rocket Hut Beach, along this shore, is a place for fishermen, and had shark attacks in 1947 and 1954.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Beachwood'",
+    "https://en.wikipedia.org/wiki/Durban_North"
+   ]
+  }
+ ],
+ "notes": []
+}

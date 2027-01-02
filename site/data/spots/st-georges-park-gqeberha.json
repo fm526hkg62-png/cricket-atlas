@@ -1,0 +1,100 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Port Elizabeth Cenotaph",
+   "at": [
+    25.611448,
+    -33.965256
+   ],
+   "feature": "f12",
+   "text": "A memorial to the dead, at the edge of the park where the road bends round the cricket ground.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Port Elizabeth Cenotaph'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Prince Alfred's Guard Memorial",
+   "at": [
+    25.60621,
+    -33.96391
+   ],
+   "feature": null,
+   "text": "The regiment's fallen are named on the corners of this monument in the park. It was unveiled in November 1907, and stands on top of an old reservoir.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Prince_Alfred%27s_Guard_Memorial.jpg",
+    "https://en.wikipedia.org/wiki/Prince_Alfred's_Guard_Memorial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-georges-park-gqeberha-2.jpg",
+    "caption": "The memorial in the park, 2012",
+    "author": "hyper7pro from Secunda, South Africa",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Prince_Alfred%27s_Guard_Memorial.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The Horse Memorial",
+   "at": [
+    25.60885,
+    -33.96215
+   ],
+   "feature": null,
+   "text": "A soldier kneels to give his horse a bucket of water. Most of the horses for the war of 1899 to 1902 were landed at this port, and more than 300,000 of those in British service died. Thirsty animals could drink from the trough.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Horse_Memorial-001.jpg",
+    "https://en.wikipedia.org/wiki/Horse_Memorial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-georges-park-gqeberha-3.jpg",
+    "caption": "The Horse Memorial, 2009",
+    "author": "NJR ZA",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Horse_Memorial-001.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "The trees of the park",
+   "at": [
+    25.609937,
+    -33.96546
+   ],
+   "feature": "f11",
+   "text": "St George's Park had its cricketers before it had much shade. An early writer in the Herald told the players to pitch their wickets where they could.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/portelizabeth.html"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "The Daily Dispatch reported in July 2026 that two drop-in pitches had been made, in trays of more than 36 tonnes each. They were filled with the ground's own soil, so that they should play no differently.",
+   "sources": [
+    "https://www.dailydispatch.co.za/sport/2026-07-23-st-georges-park-prepares-for-drop-in-pitch-era/"
+   ],
+   "kind": "soil",
+   "year": 2026
+  }
+ ]
+}

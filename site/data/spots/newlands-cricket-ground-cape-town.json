@@ -1,0 +1,112 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The Oaks",
+   "at": [
+    18.469555,
+    -33.97404
+   ],
+   "feature": "f8",
+   "text": "Pine trees used to grow along Camp Ground Road. They were taken out and oaks were planted before the Australians came in 1902, and the Oaks Enclosure is still one of the best liked places to sit.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground",
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/capetown.html"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "Newlands Station",
+   "at": [
+    18.467461,
+    -33.974169
+   ],
+   "feature": "f10",
+   "text": "The line from Cape Town to Simon's Town passes close behind the Railway Stand, and this is the station for the cricket.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Newlands_station_sign.jpg",
+    "OpenStreetMap: 'Newlands Station'",
+    "https://en.wikipedia.org/wiki/Newlands_railway_station"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "newlands-cricket-ground-cape-town-2.jpg",
+    "caption": "The platform at Newlands, 2026",
+    "author": "Lefcentreright",
+    "licence": "CC0 (public domain)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Newlands_station_sign.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Newlands Brewery",
+   "at": [
+    18.4661,
+    -33.97304
+   ],
+   "feature": null,
+   "text": "Some of the old buildings of the Mariendal Brewery are still standing. Jacob Letterstedt, a brewer, had bought this land in 1845, and it was his daughter Lydia who let a part of it to the cricketers.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "The spring",
+   "at": [
+    18.46425,
+    -33.97247
+   ],
+   "feature": null,
+   "text": "People come to fill their bottles at the springs of Newlands, which have a name for good water. The first licensed brewery in South Africa was set up in this district in 1694.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Newlands,_Cape_Town",
+    "OpenStreetMap: 'Newlands Spring'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "stand",
+   "name": "Railway Stand",
+   "at": [
+    18.468428,
+    -33.973089
+   ],
+   "feature": "f1",
+   "text": "An open stand of 2,600 seats, finished just in time for the Test against India in January 1997. Wooden benches stood here before it, in two enclosures called the Planes and the Willows.",
+   "basis": "source",
+   "sources": [
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/capetown.html"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "A turf wicket was laid at Newlands in 1927, and the middle was dressed with Bulli soil from Natal in 1928-29. By 1933 the province could tell the national association that turf had \"come to stay\".",
+   "sources": [
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/capetown.html",
+    "https://www.espncricinfo.com/ci/content/story/60245.html"
+   ],
+   "kind": "soil",
+   "year": 1933
+  }
+ ]
+}

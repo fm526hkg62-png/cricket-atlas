@@ -60,23 +60,22 @@
   ]
  },
  "st-georges-park-gqeberha": {
-  "text": "Old trees surround this ground, in the oldest park in the city that used to be called Port Elizabeth. Green gabled roofs look down on the field, and the deep, wild valley of the Baakens River is a short walk to the south. A brass band plays from the stands on big days, whatever the score.",
+  "text": "A brass band plays in the stands at St George's Park on the big days. The cricketers of Port Elizabeth, as the city was then, were given two acres here in 1859. It was a stony, uneven piece of veld at the top of a steep slope, and it took willing hands to put it right. South Africa played their first Test on it in March 1889, and lost by eight wickets to an English team led by C. Aubrey Smith, later an actor in Hollywood. The old trees of the park are all round the field now.",
   "sources": [
    "https://en.wikipedia.org/wiki/St_George's_Park_Cricket_Ground",
-   "https://en.wikipedia.org/wiki/St_George's_Park,_Gqeberha",
-   "map",
-   "aerial",
-   "photo"
+   "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/portelizabeth.html",
+   "https://en.wikipedia.org/wiki/C._Aubrey_Smith",
+   "Esri World Topo Map: 'St George's Park'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "newlands-cricket-ground-cape-town": {
-  "text": "Table Mountain and Devil's Peak fill the western side of the view, bare grey rock above dark green slopes. A brewery and a railway line separate the ground from the mountain, in a suburb known for wet winters. On a slow afternoon there is always the mountain.",
+  "text": "Table Mountain and Devil's Peak stand over Newlands, and the railway and a brewery lie between. The field was made on a wet, wooded corner of Mariendal Farm, which the Western Province Cricket Club took at a rent of £50 a year. It was opened in January 1888 with a game between men born in the mother country and men born in the colony. England came the next year to play the second Test ever held in South Africa. Newlands is the wettest suburb in the country, but the rain belongs to the winter.",
   "sources": [
    "https://en.wikipedia.org/wiki/Newlands_Cricket_Ground",
    "https://en.wikipedia.org/wiki/Newlands,_Cape_Town",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'Newlands'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "old-wanderers-johannesburg": {
@@ -292,12 +291,11 @@
   ]
  },
  "ellis-park-stadium-johannesburg": {
-  "text": "Six Test matches were played at Ellis Park between 1948 and 1954, on land that had once been a quarry and a rubbish tip. It is on the eastern side of central Johannesburg, below a long rocky ridge. Red roofs and orange seats now rise on all sides of a rugby pitch.",
+  "text": "Between the old Wanderers ground and the new one, Johannesburg's cricketers borrowed this place from the rugby men. It was a quarry and a rubbish tip until they took it over in 1927. Six Tests were played at Ellis Park between 1948 and 1954. On Boxing Day 1953 the New Zealander Bert Sutcliffe was hit on the head by Neil Adcock, went to hospital, and came back in bandages to make 80 not out. The old stadium was pulled down in 1979 and a bigger one stands here.",
   "sources": [
    "https://en.wikipedia.org/wiki/Ellis_Park_Stadium",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Bert_Sutcliffe",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "green-park-stadium-kanpur": {
@@ -658,12 +656,12 @@
   ]
  },
  "bulawayo-athletic-club-ground-bulawayo": {
-  "text": "Red earth shows through at the edges of this ground, in a shady part of Bulawayo laid out with gardens and long straight roads. The fairways of the golf course begin just beyond the trees. The club goes back to 1894, and has tennis courts and a bowling green for anybody out early.",
+  "text": "Red earth shows at the edges of this field in the garden suburbs of Bulawayo, with a golf course beyond the trees. The club was founded in 1894 and its one Test match was played in November 1992, when Zimbabwe had been a Test country for two weeks. New Zealand were the visitors. Rain took ten hours out of the game, as there were not enough covers, and a thousand people came on the first day. The next Tests in the city went to Queens Sports Club.",
   "sources": [
    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club",
-   "https://en.wikipedia.org/wiki/Bulawayo",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'BAC Sports Club'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "southend-club-cricket-stadium-karachi": {
@@ -814,22 +812,21 @@
   ]
  },
  "buffalo-park-east-london": {
-  "text": "Thick dark forest covers the side of a river valley along the northern edge of this ground. The Indian Ocean and the long sands of Eastern Beach are ten minutes' walk away. There is little but a grass bank between the players and the trees, and a six into them is the end of that ball.",
+  "text": "Thick dark bush covers the side of the valley behind one boundary at Buffalo Park, and there is little but a long bank of seats between the players and the trees. The Indian Ocean is not far off. East London took its big cricket away from the Jan Smuts Ground to this one in the season of 1987-88. Its single Test match came in October 2002, when South Africa beat Bangladesh by an innings and 107 runs. The one-day teams of most countries have been since.",
   "sources": [
    "https://en.wikipedia.org/wiki/Buffalo_Park",
    "https://en.wikipedia.org/wiki/East_London,_South_Africa",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "senwes-park-potchefstroom": {
-  "text": "Lines of tall trees and open playing fields surround this ground, in the university town of Potchefstroom. The Mooi River, whose name means pretty river, runs through green land on the eastern side. The town is 4,600 feet up, and a run round the boundary is enough to prove it.",
+  "text": "This is a country ground that has had two Tests. Tall trees and the playing fields of Potchefstroom lie round it, and the Mooi River, whose name means pretty river, goes by on one side. The town is 4,400 feet up and is thought to be the oldest that the Voortrekkers founded north of the Vaal. South Africa beat Bangladesh here in October 2002 and again in September 2017. The Australians have begun five of their tours at Potchefstroom, the last of them in October 2026.",
   "sources": [
    "https://en.wikipedia.org/wiki/JB_Marks_Oval",
    "https://en.wikipedia.org/wiki/Potchefstroom",
-   "https://en.wikipedia.org/wiki/Mooi_River_(Vaal)",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Senwes Park'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "riverside-ground-chester-le-street": {
@@ -1238,11 +1235,13 @@
   ]
  },
  "adcock-stadium-gqeberha": {
-  "text": "Factory roofs and warehouses crowd up to these green playing fields in Gqeberha, which most cricketers still know as Port Elizabeth. The shore of Algoa Bay is about two miles to the east, and the city is famous for its wind. The Sri Lankans came to play here in December 2000.",
+  "text": "Factories and warehouses stand along Lindsay Road beside this stadium, in the working part of Gqeberha. The city was Port Elizabeth when cricketers last came, and some have called it the Windy City. One touring side is on record here. The Sri Lankans met Eastern Province on 13 December 2000, and the match was a tie. The field is marked out for rugby today, with a wall round it and a long stand on one side.",
   "sources": [
+   "Esri World Topo Map: 'Lindsay Rd'",
    "https://en.wikipedia.org/wiki/Gqeberha",
-   "map",
-   "aerial"
+   "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/portelizabeth.html",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "aigburth-liverpool": {
@@ -1735,11 +1734,12 @@
   ]
  },
  "boland-park-worcester": {
-  "text": "The Hex River Mountains stand to the north of this patchy green field at Worcester, with other ranges to the south and west. There is a running track next door, and a garden of desert plants two miles away. The pin is on the likeliest ground for the match of 1905 against an English team.",
+  "text": "The Hex River Mountains stand along the north of Worcester, above the vineyards. Travellers to the diamond fields used to come this far from Cape Town in a day, sleep at a hotel in the town, and go on next morning to where the rails ended. MCC stopped here on 6 December 1905, at the beginning of their first tour of South Africa, and beat the local men by an innings. The fields at Boland Park are the likely place. They are rough grass now, next to a running track.",
   "sources": [
    "https://en.wikipedia.org/wiki/Worcester,_South_Africa",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Boland Park'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "botanical-cricket-ground-graaff-reinet": {
@@ -2409,10 +2409,11 @@
   ]
  },
  "crusaders-ground-durban": {
-  "text": "A patch of wild bush grows behind this green oval in Durban North, and red-roofed houses with big gardens stand on the slopes round it. The beach is less than half a mile to the east, on the far side of a golf course. This is the home of the Crusaders club, and the Indians came to play here in December 2006.",
+  "text": "A patch of wild coastal bush has been left at one end of this green oval in Durban North, among quiet streets of houses. The land was a sugar estate until 1927, when a company bought it and built an iron bridge over the Umgeni to bring the town across. The Crusaders club dates from 1964, and is used by the old boys of Northwood School. The Indians played two days here in December 2006, the last before the Test match at Kingsmead.",
   "sources": [
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Durban_North",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "crystal-palace-park-london": {
@@ -2591,12 +2592,12 @@
   ]
  },
  "east-rand-proprietary-mines-ground-boksburg": {
-  "text": "A ring of trees divides this green field from the rough grass of the old mining land at Boksburg, east of Johannesburg. A small lake lies a third of a mile to the west. The gold mine was once the deepest in the world, and the pin is on the likeliest field for the English visits of 1909 and 1914.",
+  "text": "A ring of trees keeps this field apart from the waste land of the old gold mines at Boksburg. The East Rand Proprietary Mines dug for gold here from 1893 until 2008, and one of their shafts was the deepest in the world. MCC came to the mine's own ground in December 1909 and in January 1914, and both games were drawn. Jack Hobbs was with each of the teams. The place is the likely one, a cricket field beside the old workings.",
   "sources": [
    "https://en.wikipedia.org/wiki/Boksburg",
-   "https://en.wikipedia.org/wiki/East_Rand_Mine",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Jack_Hobbs",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "east-road-longsight": {
@@ -2913,11 +2914,13 @@
   ]
  },
  "government-house-pretoria": {
-  "text": "Purple jacaranda trees and wide lawns surround the old Government House, which stands with its orange-red roofs below a rocky ridge in Pretoria. The English team came in 1948 to play the Governor-General's own side, most likely on this open field in front of the house. The president of South Africa has a home on the same estate today.",
+  "text": "Jacarandas and wide lawns lie round the old Government House in Pretoria, with a wooded ridge behind it. It was built for the governor of the Transvaal and finished in 1906. On 2 December 1948 the Governor-General had his own eleven to play MCC for a day, two weeks before the Test series, and the match was drawn. This open field below the house is the likely place. The President of South Africa has a home on the same estate, behind a guarded fence.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Government_House,_Pretoria",
    "https://en.wikipedia.org/wiki/Bryntirion_Estate",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Mahlamba_Ndlopfu",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "grace-road-leicester": {
@@ -2983,11 +2986,11 @@
   ]
  },
  "harare-south-country-club-harare": {
-  "text": "Red earth and dark scrub stretch away from this small green oval, beside the main road that runs south from Harare. The city is about 14 miles off, and there is little here but the clubhouse and a few trees. Touring teams came out seven times between 1992 and 2001, and the Sri Lankans once made 600 for 6.",
+  "text": "Dry bush and red earth reach up to the edges of this small green oval, beside the long straight road that goes south from Harare. The Country Districts met seven touring teams on the ground between 1992 and 2001, and Sri Lanka made 600 for six declared against one of their sides in October 1994, with 202 from Aravinda de Silva. In the last of the games, in June 2001, the Country Districts beat the West Indians by seven wickets.",
   "sources": [
    "https://en.wikipedia.org/wiki/Harare_South_Country_Club",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "hard-ings-road-keighley": {
@@ -3220,12 +3223,12 @@
   ]
  },
  "jan-smuts-ground-east-london": {
-  "text": "A running track now circles the field that carries this ground's name, among the shops and small workshops of East London. The sea is a little more than a mile away, over the rooftops to the south-east. Border played their home cricket here for some eighty years, from 1906, before the runners took over.",
+  "text": "Runners have this field now, on a track laid round the grass where Border played their home cricket for about eighty years. MCC were the first visitors, in January 1906, when it was the Recreation Ground. It was named later after Jan Smuts, the general and prime minister. A South African XI beat the Australians here by 190 runs in December 1966. Cricket moved across the town to Buffalo Park in 1987-88.",
   "sources": [
    "https://en.wikipedia.org/wiki/Jan_Smuts_Ground",
-   "https://en.wikipedia.org/wiki/East_London,_South_Africa",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Jan Smuts Athletic Ground'",
+   "https://en.wikipedia.org/wiki/Jan_Smuts",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "jan-smuts-stadium-pietermaritzburg": {
@@ -3378,11 +3381,11 @@
   ]
  },
  "landau-recreation-club-witbank": {
-  "text": "Coal made Witbank, and this bare, pale field is in an old mine village south of the town, with trees round it and wide opencast workings to the west and south. No source says where the Landau colliery had its cricket field. This is the most likely place for the match of 1950, when the Australians came to play among the mines.",
+  "text": "Coal made Witbank, and the town is called eMalahleni now, the place of coal. The Australians came up from the cities on 1 February 1950 to play a country team at the club of the Landau colliery, and won by an innings. No source says where the miners had their field. The likeliest place is this pale oblong of mown grass in the old mine village, with tall trees round it and bare dug earth on the far side of the road. There is no sign of cricket on it today.",
   "sources": [
    "https://en.wikipedia.org/wiki/Witbank",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "langa-cricket-ground-cape-town": {
@@ -3413,12 +3416,13 @@
   ]
  },
  "lenasia-stadium-johannesburg": {
-  "text": "Red roofs and red earth surround this neat green oval at Lenasia, the suburb south of Soweto where Johannesburg's Indian families were once made to live. The streets close by are named after birds, with a Penguin, a Hummingbird and a Sparrow Avenue. An English team came to play here in December 1999.",
+  "text": "Lenasia is the suburb south of Soweto where the Indian families of Johannesburg were made to live, and this oval was the home of their cricket. Transvaal played here from 1973 to 1991 in the Howa Bowl, the competition for players who were not allowed into the Currie Cup. Rohan Kanhai made two hundreds on the field. Touring teams came when the two games had become one, with Pakistan the first of them in December 1994 and England in 1999. The streets near by are named after birds.",
   "sources": [
    "https://en.wikipedia.org/wiki/Lenasia_Stadium",
    "https://en.wikipedia.org/wiki/Lenasia",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Howa_Bowl",
+   "Esri World Topo Map: 'Hummingbird Ave'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "leongatha-recreation-reserve": {
@@ -3794,11 +3798,11 @@
   ]
  },
  "mill-cricket-ground-bedford": {
-  "text": "A stone water mill of about 1840 stands a few yards from this farm ground near Bedford, with dark wooded hills close behind. The oak trees along the stream were grown from acorns brought from Jedburgh in Scotland. Bangladesh came to play here in October 2002, and the mill serves as a tea room on match days.",
+  "text": "A stone water mill of about 1840 stands below this farm ground near Bedford, and is the tea room on match days. The oaks along the stream were grown from acorns that were brought from Jedburgh in Scotland. The field was opened in 1998 on the farm Spring Grove, with thick forest going up the hill behind it. Bangladesh came in October 2002, a few days before their first Test of the tour, and beat South African Country Districts by 100 runs.",
   "sources": [
    "https://thegreatkaroo.com/listing/spring_grove_mill_bedford",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "mindoo-phillip-park-castries": {
@@ -4156,11 +4160,11 @@
   ]
  },
  "old-hararians-sports-club-harare": {
-  "text": "Trees stand close together all round this wide, sun-browned field, in the quiet suburbs west of the middle of Harare. The club has a second, greener field to the north, with the clubhouse between. The Sri Lankans played here in 1994, and in 2018 it held the 4,000th one-day international, between Papua New Guinea and Hong Kong.",
+  "text": "Trees and garden walls close in this wide, sun-browned field in the suburbs west of the middle of Harare. The Sri Lankans played three days here in October 1994, before the first of their Tests in Zimbabwe. In March 2018 the 4,000th one-day international of all was played on it, between Papua New Guinea and Hong Kong, and a win on the ground that week made Nepal a one-day country.",
   "sources": [
    "https://en.wikipedia.org/wiki/Old_Hararians",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "old-malton-road-malton": {
@@ -4236,12 +4240,12 @@
   ]
  },
  "pam-brink-stadium-springs": {
-  "text": "Dark trees and wide rough grass surround this old stadium at Springs, a town that coal and gold built on the high plain east of Johannesburg. A curved white stand looks out over the field from the western side. In 2023 there was talk of turning it into a cemetery, and people were quick to object.",
+  "text": "Springs was the largest gold-producing place in the world in the 1930s, and this was its rugby stadium. Eastern Transvaal beat the All Blacks here on the day it was opened in July 1949, and the British Lions in 1962. Cricket was only a guest. The Indians won by an innings in October 1992, in the second game of India's first tour of the country, and England played in 1995. The stadium has been shut for years, and grass has grown over the whole of the oval.",
   "sources": [
    "https://en.wikipedia.org/wiki/PAM_Brink_Stadium",
    "https://en.wikipedia.org/wiki/Springs,_South_Africa",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "paradise-oval-newcastle-natal": {
@@ -4353,12 +4357,13 @@
   ]
  },
  "place-of-water-alice": {
-  "text": "The scorecards call this small old oval the Place of Water. It lies among rough grass and scattered trees at Ntselamanzi, with a grassy bank half way round it, and the field itself slopes sharply from one side to the other. The town of Alice and Fort Hare university are each about a mile away. Three touring teams came between 1994 and 2000.",
+  "text": "The scorecards call this field the Place of Water. It is an old oval among rough grass and scattered trees at Ntselamanzi, a village beside the town of Alice, with a low bank round half of it. A man who described England's game here in December 1999, ball by ball, said that the ground had a severe slope, a lot more of one than the outfield at Lord's. Makhaya Ntini opened the bowling to Atherton and Hussain that day, with the crowd clapping him in. The New Zealanders won here by two wickets in 2000.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Alice,_South_Africa",
    "https://i.imgci.com/db/ARCHIVE/1999-2000/ENG_IN_RSA/SCORECARDS/ENG_COMB-EP-BOR-XI_16DEC1999_BBB-COMMS.html",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Ntselamanzi'",
+   "https://en.wikipedia.org/wiki/Alice,_South_Africa",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "playground-whitehaven": {
@@ -4662,12 +4667,13 @@
   ]
  },
  "recreation-ground-oudtshoorn": {
-  "text": "This bright green field lies beside the dry bed of a small river, in the middle of Oudtshoorn. The Swartberg mountains stand to the north of the town, and the Outeniqua range to the south. It grew rich on ostrich feathers when every fashionable hat needed one, and cricket has been the quieter trade.",
+  "text": "The first English cricketers reached Oudtshoorn in January 1889 by driving carts through a river in flood, and found a field without a blade of grass. It was bare clay, sprinkled with white sand, and the glare of it hurt their eyes. The town has grown rich twice on ostrich feathers, and its farmers built themselves palaces. MCC came again in 1906, 1913 and 1922. The field is green now, beside the Grobbelaars River, and South Western Districts have played on it all this time.",
   "sources": [
    "https://en.wikipedia.org/wiki/Recreation_Ground,_Oudtshoorn",
    "https://en.wikipedia.org/wiki/Oudtshoorn",
-   "map",
-   "aerial"
+   "https://archive.acscricket.com/cricket/1889/33/",
+   "Esri World Topo Map: 'Oudtshoorn'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "recreation-ground-torquay": {
@@ -4902,11 +4908,12 @@
   ]
  },
  "sandringham-ground-queenstown": {
-  "text": "Trees and red-roofed bungalows go round this dry, sandy field on the eastern side of Queenstown. The town has rugged mountains round it, and was laid out in 1853 with six streets running from the middle, so that a cannon could fire down each. The pin is on the oval in Sandringham, the most likely place.",
+  "text": "Queenstown was laid out in 1853 as a town that could be defended, with six streets running from a hexagon in the middle, so that a cannon could fire down each of them. MCC won all four of their games here between 1906 and 1957, each time by an innings. The local sides were up against it, and yet the town has sent out good cricketers, Tony Greig among them. This dry oval in the suburb of Sandringham is the likeliest place for the games. There are football goals on it today.",
   "sources": [
    "https://en.wikipedia.org/wiki/Queenstown,_South_Africa",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Tony_Greig",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "sandwell-park-west-bromwich": {
@@ -5118,11 +5125,13 @@
   ]
  },
  "soweto-cricket-oval-soweto": {
-  "text": "Thousands of small houses with red and grey roofs spread out on every side of this green oval, in the middle of Soweto. A long strip of playing fields runs between the streets here, with trees along the edge. An English team played in October 1995, in the only first-class match the ground has had.",
+  "text": "Thousands of small houses spread out on every side of this oval, at Rocklands in Soweto. President Mandela came on the opening day when Atherton's England team played here in October 1995, in the first first-class match that a township had ever had. A reporter for Reuters set the green field against the dusty streets and open waste ground round it. The crowd clapped the Englishmen politely, and kept their chanting for Hansie Cronje. Touring teams came back until October 2002.",
   "sources": [
+   "https://www.espncricinfo.com/story/the-first-fc-game-in-soweto-31-oct-1995-67652",
+   "https://en.wikipedia.org/wiki/Soweto_Cricket_Oval",
    "https://en.wikipedia.org/wiki/Soweto",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "sports-reserve-townsville": {
@@ -5254,11 +5263,11 @@
   ]
  },
  "strand-ground": {
-  "text": "A school with bright red roofs stands beside this green field at Strand, below the Helderberg mountains. The town is named after its long sandy beach, which is a mile and a quarter away on False Bay. The pin is on the main sports fields, the most likely place for the English visit of November 1938.",
+  "text": "Strand means beach, and people from inland have come down here for their holidays since the eighteenth century. Hammond's MCC team began their South African tour in this town on 8 November 1938. They made 589 for eight, with 193 from Eddie Paynter and a hundred from Hammond, and won by an innings and 342 runs on the second day. The main sports fields are the likeliest place for the game. The Helderberg stands behind the town, and False Bay is in front.",
   "sources": [
    "https://en.wikipedia.org/wiki/Strand,_Western_Cape",
-   "map",
-   "aerial"
+   "https://i.imgci.com/db/ARCHIVE/1930S/1938-39/ENG_IN_RSA/MCC_WPR-CTRY-DIST_08-09NOV1938.html",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "strathvaal-cricket-club-stilfontein": {
@@ -5287,11 +5296,13 @@
   ]
  },
  "sunrise-sports-club-harare": {
-  "text": "Houses in green gardens come up to the northern and eastern sides of this field, and to the south is open brown grassland. It is in the south-western suburbs of Harare, where the streets have the names of aeroplanes, Boeing, Dakota and Viking among them. The Indians came in 1998 and again in 2001.",
+  "text": "Gardens and houses come up to two sides of this field in the south-west of Harare, and open brown grassland begins at the others. Aeroplanes used to fly from the old Belvedere Airport close by, and the streets have names such as Dakota Drive and Cessna Road. The Indians played here twice. They won by an innings and 71 runs in October 1998, a few days before the Test match in the city, and by ten wickets in June 2001.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sunrise_Sports_Club",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Robert_Gabriel_Mugabe_International_Airport",
+   "Esri World Topo Map: 'Dakota Drive'",
+   "Esri World Topo Map: 'Cessna Road'",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "sylhet-academy-ground-sylhet": {
@@ -5497,11 +5508,11 @@
   ]
  },
  "town-fochville": {
-  "text": "Dry yellow grassland stretches away on two sides of this round field, on the very edge of Fochville. The town was laid out in 1920 and named after Marshal Foch, a long way from France. The Sri Lankans played at the town's stadium in 1998, and this is the only oval to be seen there.",
+  "text": "Dry yellow grassland comes right up to this round field on the edge of Fochville. The town was begun in 1920 for the farmers of the district, and was named after Marshal Foch of France. The Sri Lankans played a one-day game against North West here on 11 March 1998, eight days before the first Test, and won by 93 runs. It was at the town's Gert van Rensburg Stadium, and this is the only cricket oval to be seen in the place.",
   "sources": [
    "https://en.wikipedia.org/wiki/Fochville",
-   "map",
-   "aerial"
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "town-gawler": {
@@ -6016,11 +6027,12 @@
   ]
  },
  "west-rand-consolidated-mines-krugersdorp": {
-  "text": "Rough green grass and scattered trees surround these fields at Krugersdorp, on the high ridge west of Johannesburg. Gold made the town, which began in 1887, and streets of low tin-roofed houses run along the northern side. The pin is on the likeliest field near the old mine, where the New Zealanders played in 1961.",
+  "text": "Krugersdorp grew up over a gold reef in 1887, and had its name from Paul Kruger, the president of the republic. The West Rand Consolidated mine kept a cricket ground for its people, where the New Zealanders beat Transvaal Country Districts by an innings in November 1961. The likeliest place for it is this levelled patch of rough grass beside the Burgershoop cemetery, close to the old workings. There is no sign of cricket on it today.",
   "sources": [
    "https://en.wikipedia.org/wiki/Krugersdorp",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'Burgershoop Cemetery'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
   ]
  },
  "western-oval-broken-hill": {

@@ -1,0 +1,66 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees round the oval",
+   "at": [
+    26.88831,
+    -31.90497
+   ],
+   "feature": "f4",
+   "text": "These trees stand between the field and the main road to Cathcart. A mall and its car park are on the other side of the road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Cathcart Rd'",
+    "Esri World Topo Map: 'The Mall'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Hexagon",
+   "at": [
+    26.87324,
+    -31.89711
+   ],
+   "feature": null,
+   "text": "The middle of the old town. Gardens and a fountain took the place of the cannon.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Queenstown,_South_Africa"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Queen's College",
+   "at": [
+    26.87686,
+    -31.88922
+   ],
+   "feature": null,
+   "text": "The boys' school where Tony Greig learned his cricket, under a flat-topped mountain. He went to England from here, and became the captain.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Queen%27s_College,_Komani_(Queenstown).jpg",
+    "https://en.wikipedia.org/wiki/Tony_Greig"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "sandringham-ground-queenstown-3.jpg",
+    "caption": "Queen's College in Berry Street, 2012",
+    "author": "Morné van Rooyen",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Queen%27s_College,_Komani_(Queenstown).jpg"
+   }
+  }
+ ],
+ "notes": []
+}

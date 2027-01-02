@@ -1,0 +1,83 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "pavilion",
+   "name": "The clubhouse",
+   "at": [
+    28.593535,
+    -20.164128
+   ],
+   "feature": "f1",
+   "text": "A fire in August 2007 burned the members' bar and the billiard room, and people blamed the wiring. Walkden Hall, the squash courts and the changing rooms were saved.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Natural History Museum",
+   "at": [
+    28.59642,
+    -20.15579
+   ],
+   "feature": null,
+   "text": "The museum has one of the great collections of African birds, with skins, nests, eggs and skeletons. It began with some minerals, which needed a house when Cecil Rhodes came to Bulawayo in 1901.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_Zimbabwe_Bulawayo.jpg",
+    "https://en.wikipedia.org/wiki/Natural_History_Museum_of_Zimbabwe"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bulawayo-athletic-club-ground-bulawayo-2.jpg",
+    "caption": "The museum, 2012",
+    "author": "Sputniktilt",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_Zimbabwe_Bulawayo.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The hockey players",
+   "at": [
+    28.594181,
+    -20.16471
+   ],
+   "feature": "f4",
+   "text": "Two women of this club, Patricia McKillop and Helen Volk, were in the Zimbabwe hockey team that won the gold medal at the Moscow Olympics in 1980.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "The trees by the golf course",
+   "at": [
+    28.592825,
+    -20.164589
+   ],
+   "feature": "f6",
+   "text": "The Bulawayo Golf Club is behind these trees. The courts for tennis and the bowling greens belong to the athletic club.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Bulawayo Golf Club'",
+    "https://en.wikipedia.org/wiki/Bulawayo_Athletic_Club"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

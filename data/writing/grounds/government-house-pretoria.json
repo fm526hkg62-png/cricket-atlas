@@ -1,0 +1,73 @@
+{
+ "description": {
+  "text": "Jacarandas and wide lawns lie round the old Government House in Pretoria, with a wooded ridge behind it. It was built for the governor of the Transvaal and finished in 1906. On 2 December 1948 the Governor-General had his own eleven to play MCC for a day, two weeks before the Test series, and the match was drawn. This open field below the house is the likely place. The President of South Africa has a home on the same estate, behind a guarded fence.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Government_House,_Pretoria",
+   "https://en.wikipedia.org/wiki/Bryntirion_Estate",
+   "https://en.wikipedia.org/wiki/Mahlamba_Ndlopfu",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Government House",
+    "OpenStreetMap: 'Government House Pretoria'"
+   ],
+   [
+    "the same estate",
+    "https://en.wikipedia.org/wiki/Bryntirion_Estate"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Government House",
+   "ll": "-25.738591,28.230478",
+   "feature": "f8",
+   "text": "The house of the Transvaal's governor, built between 1902 and 1906. The Union Buildings, where the government of the country sits, went up a few years after it.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Government House Pretoria'",
+    "https://en.wikipedia.org/wiki/Government_House,_Pretoria",
+    "https://en.wikipedia.org/wiki/Union_Buildings"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The jacarandas",
+   "ll": "-25.738900,28.230650",
+   "feature": null,
+   "text": "Purple blossom comes out on these trees each October. Pretoria has about 70,000 of them, and is called the Jacaranda City.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Pretoria"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The presidential golf course",
+   "ll": "-25.741082,28.234146",
+   "feature": "f10",
+   "text": "A course of nine holes, with a helicopter pad on it, for the use of presidents and their guests.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Bryntirion Golf Course'",
+    "https://en.wikipedia.org/wiki/Bryntirion_Estate"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Mahlamba Ndlopfu",
+   "ll": "-25.737780,28.226670",
+   "feature": null,
+   "text": "The house was built in 1940 for Jan Smuts, and was called Libertas. Nelson Mandela gave it the present name, which means the new dawn in Tsonga.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mahlamba_Ndlopfu"
+   ]
+  }
+ ],
+ "notes": []
+}

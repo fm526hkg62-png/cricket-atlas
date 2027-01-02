@@ -1,0 +1,64 @@
+{
+ "description": {
+  "text": "Queenstown was laid out in 1853 as a town that could be defended, with six streets running from a hexagon in the middle, so that a cannon could fire down each of them. MCC won all four of their games here between 1906 and 1957, each time by an innings. The local sides were up against it, and yet the town has sent out good cricketers, Tony Greig among them. This dry oval in the suburb of Sandringham is the likeliest place for the games. There are football goals on it today.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queenstown,_South_Africa",
+   "https://en.wikipedia.org/wiki/Tony_Greig",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Sandringham",
+    "https://en.wikipedia.org/wiki/Queenstown,_South_Africa"
+   ],
+   [
+    "Queenstown",
+    "https://en.wikipedia.org/wiki/Queenstown,_South_Africa"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees round the oval",
+   "ll": "-31.904997,26.888281",
+   "feature": "f4",
+   "text": "These trees stand between the field and the main road to Cathcart. A mall and its car park are on the other side of the road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Cathcart Rd'",
+    "Esri World Topo Map: 'The Mall'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Queen's College",
+   "ll": "-31.889220,26.876860",
+   "feature": null,
+   "text": "The boys' school where Tony Greig learned his cricket, under a flat-topped mountain. He went to England from here, and became the captain.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Tony_Greig"
+   ],
+   "photo": {
+    "title": "Queen's College, Komani (Queenstown).jpg",
+    "caption": "Queen's College in Berry Street, 2012"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Hexagon",
+   "ll": "-31.897110,26.873240",
+   "feature": null,
+   "text": "The middle of the old town. Gardens and a fountain took the place of the cannon.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Queenstown,_South_Africa"
+   ]
+  }
+ ],
+ "notes": []
+}

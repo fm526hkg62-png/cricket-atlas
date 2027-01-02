@@ -1,0 +1,64 @@
+{
+ "description": {
+  "text": "Thick dark bush covers the side of the valley behind one boundary at Buffalo Park, and there is little but a long bank of seats between the players and the trees. The Indian Ocean is not far off. East London took its big cricket away from the Jan Smuts Ground to this one in the season of 1987-88. Its single Test match came in October 2002, when South Africa beat Bangladesh by an innings and 107 runs. The one-day teams of most countries have been since.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buffalo_Park",
+   "https://en.wikipedia.org/wiki/East_London,_South_Africa",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Buffalo Park",
+    "Esri World Topo Map: 'Buffalo Park Cricket Stadium'"
+   ],
+   [
+    "the Jan Smuts Ground",
+    "https://en.wikipedia.org/wiki/Buffalo_Park"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The bush",
+   "ll": "-33.005876,27.919367",
+   "feature": "f9",
+   "text": "The trees go down from here to the Blind River, which has cut a steep little valley on its way to the sea.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Blind River'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "East Bank Cemetery",
+   "ll": "-33.008708,27.918104",
+   "feature": "f11",
+   "text": "The graves begin across the road from the gate. The east bank of the Buffalo River is the side on which the town's railway was started in 1876.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'East Bank Cemetery'",
+    "https://en.wikipedia.org/wiki/East_London,_South_Africa"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "Eastern Beach",
+   "ll": "-33.007780,27.926390",
+   "feature": null,
+   "text": "Women sell beads, carvings and clay pots along the sea wall. A fish called the coelacanth, which was thought to have died out long ago, was caught off this coast in 1938, and is kept in the East London Museum.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/East_London,_South_Africa"
+   ],
+   "photo": {
+    "title": "East London, Eastern Cape, South Africa (20484568706).jpg",
+    "caption": "The sea front at East London, 2015"
+   }
+  }
+ ],
+ "notes": []
+}

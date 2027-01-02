@@ -1,0 +1,55 @@
+{
+ "description": {
+  "text": "Trees and garden walls close in this wide, sun-browned field in the suburbs west of the middle of Harare. The Sri Lankans played three days here in October 1994, before the first of their Tests in Zimbabwe. In March 2018 the 4,000th one-day international of all was played on it, between Papua New Guinea and Hong Kong, and a win on the ground that week made Nepal a one-day country.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_Hararians",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the club",
+    "https://en.wikipedia.org/wiki/Old_Hararians"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The green field",
+   "ll": "-17.813600,31.026750",
+   "feature": null,
+   "text": "A strip of green beside the clubhouse, kept for other games. The club had a second cricket field next to this one, where Rhodesia played Transvaal in March 1950.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Old_Hararians"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Colenbrander Road",
+   "ll": "-17.815725,31.027397",
+   "feature": "f9",
+   "text": "Johan Colenbrander was a scout in the Matabele war of 1893. In 1918, when he was over sixty, he was acting in a film about the Zulu War, and died in the making of it.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Colenbrander Road'",
+    "https://en.wikipedia.org/wiki/Johan_Wilhelm_Colenbrander"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Drummond Chaplin Street",
+   "ll": "-17.814262,31.029548",
+   "feature": "f10",
+   "text": "Sir Drummond Chaplin governed Southern Rhodesia for the Chartered Company from 1914 to 1923.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Drummond Chaplin Street'",
+    "https://en.wikipedia.org/wiki/Drummond_Chaplin"
+   ]
+  }
+ ],
+ "notes": []
+}

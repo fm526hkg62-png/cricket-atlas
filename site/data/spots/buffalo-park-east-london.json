@@ -1,0 +1,66 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The bush",
+   "at": [
+    27.919373,
+    -33.005836
+   ],
+   "feature": "f9",
+   "text": "The trees go down from here to the Blind River, which has cut a steep little valley on its way to the sea.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Blind River'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "Eastern Beach",
+   "at": [
+    27.92639,
+    -33.00778
+   ],
+   "feature": null,
+   "text": "Women sell beads, carvings and clay pots along the sea wall. A fish called the coelacanth, which was thought to have died out long ago, was caught off this coast in 1938, and is kept in the East London Museum.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:East_London,_Eastern_Cape,_South_Africa_(20484568706).jpg",
+    "https://en.wikipedia.org/wiki/East_London,_South_Africa"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "buffalo-park-east-london-2.jpg",
+    "caption": "The sea front at East London, 2015",
+    "author": "South African Tourism from South Africa",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:East_London,_Eastern_Cape,_South_Africa_(20484568706).jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "East Bank Cemetery",
+   "at": [
+    27.918104,
+    -33.008708
+   ],
+   "feature": "f11",
+   "text": "The graves begin across the road from the gate. The east bank of the Buffalo River is the side on which the town's railway was started in 1876.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'East Bank Cemetery'",
+    "https://en.wikipedia.org/wiki/East_London,_South_Africa"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}
