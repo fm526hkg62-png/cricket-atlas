@@ -1,7 +1,6 @@
 """The way to the nearest sea shore from every ground, for the breeze: writes sea.json {id: {bearing, km}, or null where no sea lies within 40 km}; draw.py puts it in the surveys.
 Natural Earth's 1:10 million ocean says which grounds lie near a sea. Its coast can be 2 km out, so where it runs within 43 km the shore is measured on Esri's World Topo Map:
-the water that is joined to that ocean. Only open water counts, at least 2 km across, with the coves within 1.2 km of it that are more than 400 m wide, so that a river, a dock, a harbour's arm or a lake is not taken for the sea.
-Edenside at Carlisle is written from Natural Earth: the head of the Solway is sand on the topographic map.
+the water that is joined to that ocean. Only the open sea counts: water at least 6 km wide, with the coves within 1.2 km of it that are more than 400 m wide, so that no river, lagoon, harbour or head of an estuary is taken for the sea.
 usage: sea.py [out folder for check pictures] [ids]   needs the ocean file (ATLAS_CACHE/ocean.geojson, fetched once). All 694 were done on 2 January 2027: nobody need run it again unless a pin moves."""
 import csv, json, math, os, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
@@ -11,8 +10,10 @@ from scipy import ndimage as nd
 from shapely.affinity import affine_transform
 from shapely.geometry import Point, shape
 from geo import CACHE, HERE, ROOT, SURVEYS, load, per_degree, tile, to_ll, to_m, bearing, untile
-WIDE = 1000
+WIDE = 3000
 RIVER = ('bangabandhu-national-stadium-dhaka', 'bashundhara-sports-city-dhaka', 'khan-shaheb-osman-ali-stadium-fatullah', 'sher-e-bangla-national-cricket-stadium-mirpur')   # Natural Earth draws the lower Meghna as sea
+# wide waters behind narrows that Natural Earth counts as ocean: Te Waihora (Lake Ellesmere), the south of the Great Sandy Strait, the backwaters of Kochi, Strangford Lough
+INLAND = ((172.5, -43.8), (153.0, -25.7), (76.3, 9.9), (-5.6, 54.5))
 T = os.path.join(CACHE, 'topo'); os.makedirs(T, exist_ok=True); OCEAN = None
 def ocean():
     global OCEAN
@@ -33,16 +34,17 @@ def get(q):
     return np.asarray(Image.open(p).convert('RGB')).astype(int)
 
 def frame(c, d):
-    """zoom and the tiles of the square that reaches 4 km past the ocean's nearest point"""
-    z = 13 if d < 5e3 else 12 if d < 14e3 else 11; mpp = 40075016.686 * math.cos(math.radians(c[1])) / 2 ** z / 256; r = (d + 4e3) / mpp / 256; x, y = tile(c[1], c[0], z)
+    """zoom and the tiles of the square that reaches 7 km past the ocean's nearest point"""
+    z = 13 if d < 5e3 else 12 if d < 14e3 else 11; mpp = 40075016.686 * math.cos(math.radians(c[1])) / 2 ** z / 256; r = (d + 7e3) / mpp / 256; x, y = tile(c[1], c[0], z)
     return z, mpp, x, y, int(x - r), int(x + r), int(y - r), int(y + r)
 
 def shore(i, c, out=None):
     if i in RIVER: return None
-    o = near(c).buffer(-WIDE).buffer(WIDE); d = o.distance(Point(0, 0)) if not o.is_empty else 1e9
+    o = near(c).buffer(-WIDE).buffer(WIDE)
+    o = shapely.union_all([q for q in getattr(o, 'geoms', [o]) if q.area > 1e9 or not any(q.distance(Point(*to_m(p, c))) < 2e3 for p in INLAND)]); d = o.distance(Point(0, 0)) if not o.is_empty else 1e9
     while d <= 43e3:
         v = look(i, c, o, d, out)
-        if 'fault' in v or v['km'] * 1000 <= d + 4e3: return v
+        if 'fault' in v or v['km'] * 1000 <= d + 7e3: return v
         d = v['km'] * 1000     # the nearest shore lies outside the picture's sure reach: a larger picture
 
 def look(i, c, o, d, out):
@@ -63,11 +65,11 @@ def look(i, c, o, d, out):
     k = 2 * round(WIDE / mpp); big = np.pad(w, k, mode='edge'); core = gap(big, WIDE); openw = nd.distance_transform_edt(~core) <= (WIDE + 1200) / mpp if core.any() else core
     narrow = nd.distance_transform_edt(~gap(big, 200)) <= 200 / mpp
     lab, _ = nd.label((openw & big & narrow)[k:-k, k:-k])
-    for deep in (1500, 800, 300, 0):
+    for deep in (2500, 1500, 800, 300, 0):
         m = mask(o.buffer(-deep)) & (lab > 0); hit = np.bincount(lab[m], minlength=2); hit[0] = 0
         if hit.max() > 40: break
     else: return {'fault': 'no water where the ocean should be', 'km': round(d / 1000, 1)}
-    sea = nd.binary_dilation(np.isin(lab, np.nonzero(hit > 40)[0]), iterations=3) & w & mask(o.buffer(12000)); yy, xx = np.nonzero(sea)
+    sea = nd.binary_dilation(np.isin(lab, np.nonzero(hit > 40)[0]), iterations=3) & w & mask(o.buffer(6000)); yy, xx = np.nonzero(sea)
     e = np.hypot(xx - px, yy - py); j = e.argmin(); lat, lon = untile(x0 + xx[j] / 256, y0 + yy[j] / 256, z); e, m = to_m([lon, lat], c); km = math.hypot(e, m) / 1000
     if out:
         g = im.astype('uint8'); g[sea] = g[sea] // 2 + np.array([0, 0, 100], 'uint8'); p = Image.fromarray(g); ImageDraw.Draw(p).line([px, py, xx[j], yy[j]], fill='red', width=5); p.thumbnail((600, 600)); p.save(os.path.join(out, f'sea-{i}.png'))

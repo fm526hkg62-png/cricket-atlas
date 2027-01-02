@@ -54,7 +54,7 @@ The height of every ground is in `heights.json` already. If the value is plainly
 Outside England and New Zealand `relief.py` draws contour lines from Copernicus heights, which count stands and trees as ground. `python3 relief.py look <folder> <ids>` lays them over the aerial: no line may draw a hill that is not there. Look above all at stadiums and at grounds among towers or tall trees. `flat='why'` leaves them out.
 
 ### The sea
-`sea.json` holds the nearest sea shore of every ground within 40 km, measured by `sea.py` on Esri's topographic map. Nothing to do. `km` is to the water itself; an estuary counts as far as 3 km inland of the open coast, a river, a dock or a lake does not.
+`sea.json` holds the nearest shore of the open sea for every ground within 40 km of it, measured by `sea.py` on Esri's topographic map, and null for the others. Nothing to do. One rule for all: the shore must be that of water at least 6 km wide and joined to the ocean. Coves of such water count as far as 1.2 km in, where they are more than 400 m wide. So no river, lagoon, harbour or head of an estuary is ever the sea: none at The Oval or Old Trafford, and at Hull the North Sea and not the Humber. The seven coastal grounds of the pilot keep their audited values, measured in December from seeds set by hand; the rule gives the same to 0.2 km and 11 degrees.
 
 ## Checking and pushing
 `python3 check.py b1-1` (ids or lots; without one, every survey). Wind that is still to come is counted and is no fault.

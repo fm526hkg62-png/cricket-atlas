@@ -1,5 +1,5 @@
 """Makes again, from files that belong to one ground each, every file that several lanes share. Run by push.sh after each rebase; takes a few seconds and fetches nothing.
-  site/data/surveys/<id>.json   its `wind` and `air`, from data/weather/<id>.json
+  site/data/surveys/<id>.json   its `wind` and `air`, from data/weather/<id>.json, and its `sea`, from sea.json
   site/data/shapes.json         every boundary in metres round its pitch, turned so that the pitch line runs up the page
   site/data/air.csv             height (the survey's, else heights.json), time zone (zones.json) and climate (data/weather/<id>.json)
 Nothing in these may be typed or merged by hand. Needs nothing beyond Python."""
@@ -7,6 +7,7 @@ import csv, json, math, os
 import drawings
 from geo import HERE, ROOT, SURVEYS, load, to_m
 DATA = os.path.join(ROOT, 'site/data'); WEATHER = os.path.join(ROOT, 'data/weather')
+SEA = json.load(open(os.path.join(HERE, 'sea.json')))
 def dump(p, d):
     new = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
     if not os.path.exists(p) or open(p, encoding='utf-8').read() != new: open(p, 'w', encoding='utf-8').write(new)
@@ -22,7 +23,7 @@ def shape(s):
 def build():
     shapes = {}; tall = {}; n = 0
     for x in sorted(os.listdir(SURVEYS)):
-        i = x[:-5]; s = load(i); w = weather(i); s['wind'], s['air'] = w.get('wind'), w.get('air'); n += bool(w); dump(os.path.join(SURVEYS, x), s)
+        i = x[:-5]; s = load(i); w = weather(i); s['wind'], s['air'], s['sea'] = w.get('wind'), w.get('air'), SEA[i]; n += bool(w); dump(os.path.join(SURVEYS, x), s)
         if s['boundary']: shapes[i] = shape(s)
         tall[i] = s['height']
     dump(os.path.join(DATA, 'shapes.json'), shapes)
