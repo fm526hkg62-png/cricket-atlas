@@ -10,7 +10,6 @@ GROUND = dict(half=110, field='present', ring_note='The line follows the foot of
     f('railway', m((45,300),(60,200),(95,80),(115,-50),(135,-190),(145,-300)), line=True),
     f('building', m((-65,-122),(-5,-122),(-5,-175),(-15,-205),(-50,-205),(-65,-170)), 20, name='Garware Club House', src=OSM + "'Garware Club House'"),
     f('other', m((38,-90),(98,-95),(97,-187),(38,-187))),
-    f('other', m((68,-145)), name='Mahindra Hockey Stadium', src=ESRI + "'Mahindra Hockey Stadium'"),
     f('other', m((-85,250),(-35,280),(20,260),(50,160),(0,130),(-48,125))),
     f('other', m((-40,190)), name='Mumbai University Sports Ground', src=ESRI + "'Mumbai University Sports Ground'"),
     f('water', m((-245,300),(-225,200),(-205,100),(-200,0),(-200,-100),(-210,-300),(-300,-300),(-300,300))),
