@@ -1,0 +1,98 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Banister Court Stadium",
+   "at": [
+    -1.408691,
+    50.918637
+   ],
+   "feature": "f4",
+   "text": "Greyhounds ran here from August 1928, and speedway began that October. Charles Knott, a fishmonger, came to own it, and his son of the same name bowled off-breaks for Hampshire next door. The stadium closed in 1963, and Charles Knott Gardens is on the site.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Banister_Court_Stadium",
+    "https://en.wikipedia.org/wiki/Charles_Knott",
+    "Esri World Topo Map: 'Charles Knott Gardens'"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -1.4109,
+    50.919
+   ],
+   "feature": null,
+   "text": "The pavilion was a condition of the lease in 1885. Jack Newman, who bowled for Hampshire, liked to point out the dents in its railings, \"all made by chaps edging my faster ball\".",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/County_Ground,_Southampton",
+    "https://www.espncricinfo.com/story/farewell-to-northlands-road-94367"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "church",
+   "name": "Southampton Old Cemetery",
+   "at": [
+    -1.4123,
+    50.9209
+   ],
+   "feature": null,
+   "text": "The town opened this in May 1846 on land taken from the Common by Act of Parliament. J. C. Loudon had planned it, and the council then held a competition and used the plan of a local nurseryman.",
+   "basis": "map",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Southampton_common_February_2012_027.JPG",
+    "https://en.wikipedia.org/wiki/Southampton_Old_Cemetery",
+    "Esri World Topo Map: 'Southampton Old Cemetery'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "county-ground-southampton-3.jpg",
+    "caption": "The gates of the cemetery in February 2012",
+    "author": "Daemonic Kangaroo",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Southampton_common_February_2012_027.JPG"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "now",
+   "name": "Marshall Square",
+   "at": [
+    -1.410352,
+    50.919993
+   ],
+   "feature": "f2",
+   "text": "Hampshire sold the ground to a housebuilder in 1998, and the last first-class match, against Yorkshire, came two summers later. Houses and their gardens cover the field now. One of the streets beside it is called Arlott Court.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/County_Ground,_Southampton",
+    "Esri World Topo Map: 'Marshall Square'",
+    "Esri World Topo Map: 'Arlott Court'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1960,
+   "text": "John Arlott, writing in 1960, called the ground a \"friendly invitation to a run-making party\".",
+   "sources": [
+    "https://www.espncricinfo.com/story/farewell-to-northlands-road-94367"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Jannie Marais House",
+   "at": [
+    18.86997,
+    -33.93815
+   ],
+   "feature": null,
+   "text": "The house of the old Coetzenburg farmstead. Jannie Marais was born on the estate in 1851, made a fortune from diamonds at Kimberley, and came back in 1892 to buy the place from his mother. He left £100,000 to found the university.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Jannie_Marais_House_1.JPG",
+    "https://en.wikipedia.org/wiki/Jannie_Marais"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "stellenbosch-university-ground-1.jpg",
+    "caption": "The house, 2013",
+    "author": "HelenOnline",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jannie_Marais_House_1.JPG"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "stand",
+   "name": "The Danie Craven Stadium",
+   "at": [
+    18.87345,
+    -33.9402
+   ],
+   "feature": null,
+   "text": "A rugby ground built in 1979 and named after Danie Craven, who played at scrum-half for South Africa. Australia met Romania here in the World Cup of 1995.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Danie_Craven_Stadium",
+    "OpenStreetMap: 'Danie Craven Stadium'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "hills",
+   "name": "Stellenbosch Mountain",
+   "at": [
+    18.90078,
+    -33.96978
+   ],
+   "feature": null,
+   "text": "The mountain above the town. The grant of 1682 ran from the river to its foot, and the mountain itself is counted as part of the estate.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Coetzenburg_2.JPG",
+    "https://en.wikipedia.org/wiki/Coetsenburg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "stellenbosch-university-ground-3.jpg",
+    "caption": "The sports grounds and Stellenbosch Mountain, 2013",
+    "author": "HelenOnline",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coetzenburg_2.JPG"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "church",
+   "name": "The Moederkerk",
+   "at": [
+    18.8643,
+    -33.93768
+   ],
+   "feature": null,
+   "text": "The mother church of Stellenbosch, at the end of Church Street. Its congregation first met in October 1686, and in South Africa only the one in Cape Town is older.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Stellenbosch_Dutch_Reformed_Mother_Church_01.jpg",
+    "https://en.wikipedia.org/wiki/Moederkerk,_Stellenbosch"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "stellenbosch-university-ground-4.jpg",
+    "caption": "The church from the street, 2022",
+    "author": "Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated. This image is not in the public domain. A statement such as \"From Wikimedia Commons\" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stellenbosch_Dutch_Reformed_Mother_Church_01.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "The botanical garden",
+   "at": [
+    18.8653,
+    -33.9361
+   ],
+   "feature": null,
+   "text": "No other university in South Africa has a botanical garden as old as this one. Augusta Duthie began to grow plants for her students in 1902, and the garden has been on its present site since 1922.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stellenbosch_University_Botanical_Garden"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 6,
+   "kind": "water",
+   "name": "The Eerste River",
+   "at": [
+    18.8685,
+    -33.9389
+   ],
+   "feature": null,
+   "text": "The name means the First River. Simon van der Stel gave it that name because it was the first new one he came to on his journey across the Cape Flats, and in 1679 he founded the town on its bank.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stellenbosch",
+    "Esri World Topo Map: 'Eerste'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

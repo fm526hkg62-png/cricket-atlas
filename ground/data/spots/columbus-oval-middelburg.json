@@ -1,0 +1,75 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "railway",
+   "name": "Middelburg station",
+   "at": [
+    29.46967,
+    -25.77391
+   ],
+   "feature": null,
+   "text": "A station on the line from Pretoria to Maputo, which was Delagoa Bay in 1906. MCC came from Pretoria for the match, and were playing there again on the day after it ended.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Middelburg,_Mpumalanga",
+    "OpenStreetMap: 'Middelburg'",
+    "Atlas records: matches.csv"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Botshabelo",
+   "at": [
+    29.4097,
+    -25.6997
+   ],
+   "feature": null,
+   "text": "A mission founded in 1865 by Alexander Merensky of Berlin. The name means place of refuge, and its stone fort is still standing. The painter Gerard Sekoto was born here in 1913.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Fort_Merensky,_Middelburg_District.jpg",
+    "https://en.wikipedia.org/wiki/Botshabelo,_Mpumalanga"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "columbus-oval-middelburg-2.jpg",
+    "caption": "Fort Merensky at Botshabelo, 2006",
+    "author": "Andrew Hall",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Merensky,_Middelburg_District.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "church",
+   "name": "Die Witkerk",
+   "at": [
+    29.45702,
+    -25.76211
+   ],
+   "feature": null,
+   "text": "The White Church, as the Dutch Reformed church is known here. It was built in 1890, and was still a new church when MCC came.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:The_Dutch_Reformed_Church_(NG_Kerk).jpg",
+    "https://en.wikipedia.org/wiki/Middelburg,_Mpumalanga",
+    "OpenStreetMap: 'Nederduitse Gerformeerde Kerk Middelburg (Witkerk)'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "columbus-oval-middelburg-3.jpg",
+    "caption": "The Witkerk, 2012",
+    "author": "Portiatn",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Dutch_Reformed_Church_(NG_Kerk).jpg"
+   }
+  }
+ ],
+ "notes": []
+}

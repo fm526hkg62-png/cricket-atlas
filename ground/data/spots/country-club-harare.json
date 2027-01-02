@@ -1,0 +1,93 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Ballantyne Park",
+   "at": [
+    31.09979,
+    -17.77139
+   ],
+   "feature": null,
+   "text": "A park at one of the highest points in Harare, with a nature reserve and a field for cricket and football. It is some 1,600 metres above the sea.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Highlands,_Harare",
+    "OpenStreetMap: 'Ballantyne Park'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "church",
+   "name": "Nazareth House",
+   "at": [
+    31.10493,
+    -17.79162
+   ],
+   "feature": null,
+   "text": "A Roman Catholic house in Highlands, on Enterprise Road. Its church is called after the Immaculate Conception.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Nazareth_House.jpg",
+    "OpenStreetMap: 'Nazareth House'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "country-club-harare-2.jpg",
+    "caption": "The Church of the Immaculate Conception, 2016",
+    "author": "Runopanwarudo",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nazareth_House.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The trees by the course",
+   "at": [
+    31.090468,
+    -17.81231
+   ],
+   "feature": "f7",
+   "text": "A line of trees divides the outfield from the fairways. Beyond them the course runs down both sides of a chain of ponds.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "The lake on the golf course",
+   "at": [
+    31.090257,
+    -17.813281
+   ],
+   "feature": "f10",
+   "text": "The biggest of several pieces of water on the course. It lies just behind a belt of trees.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'The Country Club Golf Course'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "John Ward, reporting for Cricinfo on the West Indians' match in July 2001, called the pitch \"rather slow\". Bowlers who kept the ball up to the bat, he wrote, \"found good seam movement\".",
+   "sources": [
+    "https://www.espncricinfo.com/story/bowlers-day-as-west-indies-clash-with-zcu-president-s-xi-101391"
+   ],
+   "kind": "reputation",
+   "year": 2001
+  }
+ ]
+}

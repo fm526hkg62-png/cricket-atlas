@@ -1,0 +1,59 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "stand",
+   "name": "The banks",
+   "at": [
+    -1.2529,
+    54.5503
+   ],
+   "feature": null,
+   "text": "Open seats on low banks went nearly all the way round when Yorkshire played here, and they were full for the big matches.",
+   "basis": "source",
+   "sources": [
+    "https://yorkshireccc.com/news/throwback-thursday-middlesbrough-part-2"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The rugby field",
+   "at": [
+    -1.253512,
+    54.549127
+   ],
+   "feature": "f12",
+   "text": "Middlesbrough's rugby men played their first games here in 1929, four years before there was any cricket. The cricket club became joint owner of the field in 1932.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Acklam_Park"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The clubhouse",
+   "at": [
+    -1.254389,
+    54.549146
+   ],
+   "feature": "f6",
+   "text": "Three have served the ground: one of the 1930s, a larger one of 1975 that took in the pavilion, and the present clubhouse, opened in 2008 and shared by both games.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Acklam_Park",
+    "https://yorkshireccc.com/news/throwback-thursday-middlesbrough-part-2"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

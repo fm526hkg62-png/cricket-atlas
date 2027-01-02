@@ -1,0 +1,86 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The town of Umzinto",
+   "at": [
+    30.66667,
+    -30.31667
+   ],
+   "feature": null,
+   "text": "The town grew up round a sugar mill, and the first public company in Natal was set up here in 1846. The picture was printed in 1891 and shows a drift, or ford, on the road to the town.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:INGRAM1891_pg122_Crossing_a_drift._Road_to_Umzinto,_Natal.jpg",
+    "https://en.wikipedia.org/wiki/Umzinto"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "alexandra-memorial-ground-umzinto-1.jpg",
+    "caption": "Crossing a drift on the road to Umzinto, 1891",
+    "author": "Robert Harris",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:INGRAM1891_pg122_Crossing_a_drift._Road_to_Umzinto,_Natal.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "Umzinto station",
+   "at": [
+    30.65459,
+    -30.32491
+   ],
+   "feature": null,
+   "text": "Goods changed trains here. The narrow-gauge line to Donnybrook, built in 1908 with second-hand rails, met the wider line from the coast, and after it closed in the 1980s most of its track went to the Welsh Highland Railway.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Umzinto–Donnybrook_narrow-gauge_railway",
+    "https://en.wikipedia.org/wiki/Umzinto",
+    "OpenStreetMap: 'Umzinto'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "The uMzinto River",
+   "at": [
+    30.64826,
+    -30.34105
+   ],
+   "feature": null,
+   "text": "The town has its name from this river. It is said to come from the Zulu umenzi wezinto, the kraal of accomplishment.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Umzinto",
+    "OpenStreetMap: 'uMzinto'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "now",
+   "name": "The field off Aster Road",
+   "at": [
+    30.658427,
+    -30.308934
+   ],
+   "feature": "f4",
+   "text": "A mown field with trees along it. Natal B played Currie Cup matches on the Alexandra Memorial Ground in 1974 and 1977, but nothing found says whether this was the place.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Umzinto",
+    "Esri World Topo Map: 'Aster Rd'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

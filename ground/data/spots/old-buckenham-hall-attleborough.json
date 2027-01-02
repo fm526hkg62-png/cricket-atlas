@@ -1,0 +1,94 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Old Buckenham Hall",
+   "at": [
+    1.03535,
+    52.47058
+   ],
+   "feature": null,
+   "text": "Robinson pulled down the Georgian house of Frederick Duleep Singh and built a huge one in the Jacobean manner. It was a school when fire destroyed it in December 1952. Only an annexe was saved, and somebody lives in that.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The gateway",
+   "at": [
+    1.03803,
+    52.469871
+   ],
+   "feature": null,
+   "text": "The gate piers are of brick, with a stone bird on the tallest, and the drive behind them went through the trees to the Hall.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Gateway_to_Old_Buckenham_Hall_-_geograph.org.uk_-_4668580.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "old-buckenham-hall-attleborough-2.jpg",
+    "caption": "The gateway in September 2015",
+    "author": "Chris",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gateway_to_Old_Buckenham_Hall_-_geograph.org.uk_-_4668580.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    1.03393,
+    52.46931
+   ],
+   "feature": "f1",
+   "text": "This brick one was built in 1988. Robinson's pavilion was of timber with a thatched roof. The school that had the Hall after him took it away to its new fields at Brettenham in Suffolk, and it is there yet.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "The woods round the field",
+   "at": [
+    1.032845,
+    52.467999
+   ],
+   "feature": "f6",
+   "text": "The trees stand close on every side, and two of the plantations have names of their own on the map, the Dell and Nuttery Plantation.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'The Dell'",
+    "Esri World Topo Map: 'Nuttery Plantation'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2011,
+   "text": "A history of cricket in the village, published in 2011, says that the square was made with clay from a lake on the estate, held together by chicken-wire netting, under turf brought from Australia. Robinson wanted one \"as fast as those common in Australia\".",
+   "sources": [
+    "https://oldbuckenham.blogspot.com/2011/02/cricket-in-old-buckenham.html",
+    "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground"
+   ]
+  }
+ ]
+}

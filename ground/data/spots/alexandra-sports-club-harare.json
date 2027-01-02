@@ -1,0 +1,93 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Parirenyatwa Hospital",
+   "at": [
+    31.04294,
+    -17.81184
+   ],
+   "feature": null,
+   "text": "The hospital is named after Samuel Parirenyatwa, the first black Zimbabwean to qualify as a doctor. Until independence in 1980 it was the Andrew Fleming.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parirenyatwa_General_Hospital"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees on Blakiston Street",
+   "at": [
+    31.038991,
+    -17.815209
+   ],
+   "feature": "f3",
+   "text": "Street trees shade this side of the club. Blakiston Street is on one side of the two fields and Prince Edward Street on the other.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Blakiston Street'",
+    "Esri World Topo Map: 'Prince Edward Street'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Josiah Chinamano Avenue",
+   "at": [
+    31.04946,
+    -17.81739
+   ],
+   "feature": null,
+   "text": "This was Montagu Avenue when the city was Salisbury. By repute the first jacaranda in the city was planted here, and the trees were in flower when this picture was taken.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Jacaranda_trees_in_Montagu_Ave,_Harare,_Zimbabwe_in_1975.jpg",
+    "OpenStreetMap: 'Josiah Chinamano Avenue'",
+    "https://mg.co.za/article/2017-12-20-00-a-death-on-josiah-chinamano-avenue/"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "alexandra-sports-club-harare-3.jpg",
+    "caption": "The avenue in 1975",
+    "author": "GrahamBould",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jacaranda_trees_in_Montagu_Ave,_Harare,_Zimbabwe_in_1975.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Prince Edward School",
+   "at": [
+    31.0346,
+    -17.82089
+   ],
+   "feature": null,
+   "text": "A boys' school with cricketers to its name: Eddo Brandes and Graeme Cremer were both pupils. The picture shows its Jubilee ground set up for rugby.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Prince_edward_school.jpg",
+    "https://en.wikipedia.org/wiki/Prince_Edward_School",
+    "OpenStreetMap: 'Prince Edward School'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "alexandra-sports-club-harare-4.jpg",
+    "caption": "The Jubilee ground at Prince Edward School",
+    "author": "Toshibaone",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Prince_edward_school.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

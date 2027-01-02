@@ -1,0 +1,119 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "marquee",
+   "name": "The marquees",
+   "at": [
+    -0.5764,
+    51.24265
+   ],
+   "feature": null,
+   "text": "White marquees go up when the county comes out from London for its week at Guildford. In 1957 the Queen was here too, for the seven hundredth birthday of the town's charter, and met the two sides.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:One-day_cricket_at_Guildford_-_geograph.org.uk_-_4997109.jpg",
+    "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "woodbridge-road-guildford-1.jpg",
+    "caption": "Marquees behind the fielders in June 2016",
+    "author": "Mark Percy",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:One-day_cricket_at_Guildford_-_geograph.org.uk_-_4997109.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -0.577151,
+    51.242075
+   ],
+   "feature": "f1",
+   "text": "Surrey first played here in July 1938, and the pavilion was new that year. It was largely rebuilt eighty years later and opened again in time for the first league match of May 2018.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Guildford_Cricket_Club_-_geograph.org.uk_-_934837.jpg",
+    "https://www.guildford-dragon.com/revamped-cricket-pavilion-at-woodbridge-road-sports-ground-is-officially-open/",
+    "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "woodbridge-road-guildford-2.jpg",
+    "caption": "The pavilion in August 2008, before it was rebuilt",
+    "author": "Colin Smith",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Guildford_Cricket_Club_-_geograph.org.uk_-_934837.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "Dapdune Wharf",
+   "at": [
+    -0.578582,
+    51.24345
+   ],
+   "feature": "f11",
+   "text": "Barges for the River Wey were built at this yard in the early years of the last century. Three of them are left in the world, and two are kept here by the National Trust.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Dapdune_Wharf_-_geograph.org.uk_-_7670174.jpg",
+    "https://en.wikipedia.org/wiki/Dapdune_Wharf"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "woodbridge-road-guildford-3.jpg",
+    "caption": "A boat passing the wharf in December 2023",
+    "author": "Peter Trimming",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dapdune_Wharf_-_geograph.org.uk_-_7670174.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "railway",
+   "name": "The railway",
+   "at": [
+    -0.577413,
+    51.244344
+   ],
+   "feature": "f8",
+   "text": "The line crosses Woodbridge Road on a brick arch and runs along this end of the ground, which is called the Railway End after it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Railway_Bridge_over_Woodbridge_Road_-_geograph.org.uk_-_4480450.jpg",
+    "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "woodbridge-road-guildford-4.jpg",
+    "caption": "The bridge over Woodbridge Road in April 2015",
+    "author": "David Dixon",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Railway_Bridge_over_Woodbridge_Road_-_geograph.org.uk_-_4480450.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2011,
+   "text": "Bill Clutterbuck, the groundsman, said in December 2011 that he dressed the square each autumn with Ongar Surrey loam.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/bill-clutterbuck-the-legend-at-guildford-cricket-club"
+   ]
+  }
+ ]
+}

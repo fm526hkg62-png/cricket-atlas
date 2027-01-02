@@ -1,0 +1,120 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Cheltenham General Hospital",
+   "at": [
+    -2.071938,
+    51.89266
+   ],
+   "feature": "f11",
+   "text": "The town's hospital moved into its new building in Sandford Road in 1849, so it was there, over the road, before the county ever played on the college field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Cheltenham_General_Hospital",
+    "https://en.wikipedia.org/wiki/College_Ground,_Cheltenham"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "marquee",
+   "name": "The festival tents",
+   "at": [
+    -2.07165,
+    51.89098
+   ],
+   "feature": null,
+   "text": "Tents go up round the field for the festival. In July 1952 there was a row of small white ones along this side, and a spectator in a chalk-striped jacket got his head in the way of the picture.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Cheltenham_Cricket_Festival,_1952_-_geograph.org.uk_-_4414319.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "college-ground-cheltenham-2.jpg",
+    "caption": "The festival of July 1952",
+    "author": "David Hawgood",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cheltenham_Cricket_Festival,_1952_-_geograph.org.uk_-_4414319.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The gymnasium",
+   "at": [
+    -2.074395,
+    51.890685
+   ],
+   "feature": "f1",
+   "text": "Built as a gymnasium in 1864, with a spire near each end and a white balcony between them. At the festival it looks straight on to the game and is the pavilion of the ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Cheltenham_College_Pavilion_(42815564385).jpg",
+    "https://www.pitchcare.com/blogs/news/cheltenham-college-gloucestershire-cricket-gets-schooled"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "college-ground-cheltenham-3.jpg",
+    "caption": "The gymnasium on a cricket day in May 2018",
+    "author": "Reading Tom from Reading, UK",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cheltenham_College_Pavilion_(42815564385).jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "church",
+   "name": "Cheltenham College chapel",
+   "at": [
+    -2.075235,
+    51.892383
+   ],
+   "feature": "f4",
+   "text": "The college outgrew the chapel it began with, which is the dining hall now, and built this one on a larger scale beside the Bath Road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Cheltenham_College_Chapel_-_geograph.org.uk_-_3496221.jpg",
+    "https://www.pitchcare.com/blogs/news/cheltenham-college-gloucestershire-cricket-gets-schooled",
+    "Esri World Topo Map: 'Bath Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "college-ground-cheltenham-4.jpg",
+    "caption": "The chapel from the road in November 2011",
+    "author": "Jaggery",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cheltenham_College_Chapel_-_geograph.org.uk_-_3496221.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2017,
+   "text": "Christian Brain, who looks after the college's grounds, said in 2017 that the field lies on a very sandy loam, so that little cricket is lost to water. The square is dressed with Surrey loam.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/cheltenham-college-gloucestershire-cricket-gets-schooled"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1876,
+   "text": "W. G. Grace wrote in 1891 of the pitch on which he made his 318 not out in 1876: \"I do not think I ever played on a better wicket than the one which had been prepared at Cheltenham, and I was not surprised that runs came at a great pace.\"",
+   "sources": [
+    "https://archive.org/stream/cricketwgg00gracuoft/cricketwgg00gracuoft_djvu.txt"
+   ]
+  }
+ ]
+}

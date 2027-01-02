@@ -1,0 +1,101 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "The playing fields",
+   "at": [
+    -0.254,
+    51.478
+   ],
+   "feature": null,
+   "text": "King's House School has run the ground since 2010, and there are goals and all-weather pitches on it beside the cricket squares.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:King%27s_House_Sports_Ground.jpg",
+    "https://en.wikipedia.org/wiki/King%27s_House_Sports_Ground"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "civil-service-ground-chiswick-1.jpg",
+    "caption": "The ground from the riverside road in 2021",
+    "author": "Mx. Granger",
+    "licence": "CC0 (public domain)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:King%27s_House_Sports_Ground.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The bandstand in Dukes Meadows",
+   "at": [
+    -0.252315,
+    51.476499
+   ],
+   "feature": null,
+   "text": "The council bought the riverside from the Duke of Devonshire in 1923 and made a promenade of it, with a bandstand and shelters. It was paid for by digging out the gravel.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Bandstand_and_shelters,_Chiswick_-_geograph.org.uk_-_1813538.jpg",
+    "https://en.wikipedia.org/wiki/Dukes_Meadows"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "civil-service-ground-chiswick-2.jpg",
+    "caption": "The bandstand, with its shelters, in April 2010",
+    "author": "Derek Harper",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bandstand_and_shelters,_Chiswick_-_geograph.org.uk_-_1813538.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "The River Thames",
+   "at": [
+    -0.252097,
+    51.476193
+   ],
+   "feature": "f12",
+   "text": "The Boat Race comes round this bend towards the finish, and the riverside here at Dukes Meadows is a popular place to watch it from.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Chiswick",
+    "Esri World Topo Map: 'River Thames'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "railway",
+   "name": "Barnes Bridge",
+   "at": [
+    -0.2536,
+    51.47292
+   ],
+   "feature": null,
+   "text": "Joseph Locke's first bridge was opened in August 1849, and its iron arches are still beside the newer one that carries the trains. The line comes down to it along the edge of the playing fields.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Barnes_Rail_Bridge_-_geograph.org.uk_-_2133811.jpg",
+    "https://en.wikipedia.org/wiki/Barnes_Railway_Bridge"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "civil-service-ground-chiswick-4.jpg",
+    "caption": "The two bridges from the Chiswick bank in October 2010",
+    "author": "Eirian Evans",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Barnes_Rail_Bridge_-_geograph.org.uk_-_2133811.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

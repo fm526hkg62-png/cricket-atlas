@@ -1,0 +1,74 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "Portman Street",
+   "at": [
+    -1.240651,
+    54.569385
+   ],
+   "feature": "f7",
+   "text": "Brick terraces run across the field now, with bay windows on the pavement and lanes behind.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Athol_Street_-_geograph.org.uk_-_809166.jpg",
+    "Esri World Topo Map: 'Portman Street'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "linthorpe-road-west-middlesbrough-1.jpg",
+    "caption": "Athol Street, one of the terraces close by, in September 2006",
+    "author": "Mike Guess",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Athol_Street_-_geograph.org.uk_-_809166.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "stand",
+   "name": "The football ground",
+   "at": [
+    -1.24,
+    54.569
+   ],
+   "feature": null,
+   "text": "Middlesbrough were elected to the Football League in 1899, and 17,000 people saw them beat Everton here in September 1902. They left at the end of that season and took the grandstand with them.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Linthorpe_Road"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Albert Park",
+   "at": [
+    -1.2405,
+    54.5655
+   ],
+   "feature": null,
+   "text": "Henry Bolckow, the ironmaster who was the town's first mayor, bought this land and gave it to Middlesbrough for a park. Prince Arthur opened it in August 1868, and the football club played its first games in it.",
+   "basis": "map",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Main_entrance_to_Albert_Park,_Middlesbrough_-_geograph.org.uk_-_7004573.jpg",
+    "https://en.wikipedia.org/wiki/Albert_Park,_Middlesbrough",
+    "Esri World Topo Map: 'Albert Park'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "linthorpe-road-west-middlesbrough-3.jpg",
+    "caption": "The gates and lodge of the park in October 2021",
+    "author": "habiloid",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_entrance_to_Albert_Park,_Middlesbrough_-_geograph.org.uk_-_7004573.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

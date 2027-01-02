@@ -1,0 +1,120 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "stand",
+   "name": "The north stand",
+   "at": [
+    31.027873,
+    -29.849352
+   ],
+   "feature": "f1",
+   "text": "This is the Umgeni End, called after the river that meets the sea on that side of Durban. Its full name in Zulu, uMngeni, is generally thought to mean the river of entrance.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingsmead_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Umgeni_River"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "hills",
+   "name": "The grass bank",
+   "at": [
+    31.028598,
+    -29.849689
+   ],
+   "feature": "f2",
+   "text": "There is grass between the boundary and the seats on this side. The picture was taken late on an afternoon in April 2009, with the ground full, the shadows long and the floodlights coming on.",
+   "basis": "photo",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Kingsmead_Panorama.JPG",
+    "https://www.dailymaverick.co.za/article/2023-12-06-of-fathers-sons-and-timeless-tests-wicket-tales-from-kingsmead.md"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "kingsmead-cricket-ground-durban-2.jpg",
+    "caption": "Kingsmead in April 2009",
+    "author": "Marc Forrest",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kingsmead_Panorama.JPG"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The south stand",
+   "at": [
+    31.027833,
+    -29.850742
+   ],
+   "feature": "f3",
+   "text": "The Old Fort Road End, across the road from the fort. Yuvraj Singh hit Stuart Broad for six sixes in an over on this ground in September 2007, in the first World Twenty20.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingsmead_Cricket_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Old Fort and Warrior's Gate",
+   "at": [
+    31.026106,
+    -29.850644
+   ],
+   "feature": "f8",
+   "text": "Captain Thomas Charlton Smith's troops built the fort in 1842, when the British and the Boers were at odds over Natal. The gate in the picture is the way in.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Ou_Fort-ingang,_Durban.jpg",
+    "https://en.wikipedia.org/wiki/Old_Fort_(Durban)",
+    "Esri World Topo Map: 'Old Fort and Warrior's Gate'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "kingsmead-cricket-ground-durban-4.jpg",
+    "caption": "The gate of the Old Fort, 2012",
+    "author": "JMK",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ou_Fort-ingang,_Durban.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "Cricinfo's guide of 2002 called the pitch \"normally a firm true wicket\". Of the belief that it changes as the tide raises the water table, it said that the story \"has never been substantiated\", though many Natal captains held it to be true.",
+   "sources": [
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/durban.html"
+   ],
+   "kind": "reputation",
+   "year": 2002
+  },
+  {
+   "about": "pitch",
+   "text": "Shukri Conrad, South Africa's coach, said in November 2024 that the home side prepare Kingsmead to spin in domestic cricket because of the strength of their bowlers.",
+   "sources": [
+    "https://www.espncricinfo.com/page2/content/story/1461625.html"
+   ],
+   "kind": "reputation",
+   "year": 2024
+  },
+  {
+   "about": "pitch",
+   "text": "Thahir Asmal wrote for SuperSport in December 2022 that for most of its life the pitch had been known as one for the seam bowlers, and that it had come to favour spin.",
+   "sources": [
+    "https://supersport.com/cricket/sa20-202324/news/5d112293-0379-4b96-a289-8abbe08e54d5/sa20-venue-profile-durban"
+   ],
+   "kind": "reputation",
+   "year": 2022
+  }
+ ]
+}

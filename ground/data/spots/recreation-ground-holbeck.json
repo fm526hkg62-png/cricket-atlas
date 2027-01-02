@@ -1,0 +1,86 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Elland Road",
+   "at": [
+    -1.559943,
+    53.781063
+   ],
+   "feature": "f12",
+   "text": "Holbeck's rugby club left the Recreation Ground in 1897 and bought a field from Bentley's Brewery along this road. It was the Old Peacock Ground then and is the football ground of Leeds United now.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Elland_Road",
+    "Esri World Topo Map: 'Elland Road'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "Recreation View",
+   "at": [
+    -1.560752,
+    53.782695
+   ],
+   "feature": "f8",
+   "text": "One of a whole family of brick terraces called after the lost ground. Recreation Street, Place, Grove, Row, Mount, Terrace and Crescent are all close by.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Recreation_View_-_Holbeck_-_geograph.org.uk_-_632031.jpg",
+    "Esri World Topo Map: 'Recreation View'",
+    "Esri World Topo Map: 'Recreation Street'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "recreation-ground-holbeck-2.jpg",
+    "caption": "Recreation View in December 2007",
+    "author": "Betty Longbottom",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Recreation_View_-_Holbeck_-_geograph.org.uk_-_632031.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "Crosby Road",
+   "at": [
+    -1.560888,
+    53.78335
+   ],
+   "feature": "f9",
+   "text": "This runs straight through the middle of the old field, and the Recreation terraces open off it on both sides.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Crosby_Road_-_Holbeck_-_geograph.org.uk_-_632027.jpg",
+    "Esri World Topo Map: 'Crosby Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "recreation-ground-holbeck-3.jpg",
+    "caption": "Crosby Road in December 2007",
+    "author": "Betty Longbottom",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Crosby_Road_-_Holbeck_-_geograph.org.uk_-_632027.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1882,
+   "text": "The magazine Cricket, reporting the Australians' match of September 1882, said: \"The Holbeck ground is not at any time one for great run getting, and Sunday's rain had not improved its condition.\"",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1882/305"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Rondebosch Common",
+   "at": [
+    18.483,
+    -33.95527
+   ],
+   "feature": null,
+   "text": "Soldiers used to camp on the common. Since 1961 it has been a national monument, and rare heathland plants of the Cape Flats grow on it.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rondebosch",
+    "OpenStreetMap: 'Rondebosch Common'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "at": [
+    18.481724,
+    -33.972416
+   ],
+   "feature": "f2",
+   "text": "The Pakistanis won their game here in two days, on 10 and 11 February 2013. The second Test began at Newlands on the 14th.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Atlas records: matches.csv, tests.csv"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The trees between the fields",
+   "at": [
+    18.482013,
+    -33.972605
+   ],
+   "feature": "f6",
+   "text": "Rows of tall trees part this oval from the next field. The club describes the place as eight hectares of park-like surrounds.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.wpcc.co.za/about"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "hills",
+   "name": "Devil's Peak",
+   "at": [
+    18.44039,
+    -33.95461
+   ],
+   "feature": null,
+   "text": "An old story has a Dutchman named Jan van Hunks, a great smoker of pipes, meeting the Devil up here. They had a contest, Van Hunks won it, and the cloud that lies along the mountain is the smoke they made.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Devil's_Peak_(Cape_Town)"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

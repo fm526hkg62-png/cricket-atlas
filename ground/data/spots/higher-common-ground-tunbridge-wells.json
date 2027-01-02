@@ -1,0 +1,102 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Wellington Rocks",
+   "at": [
+    0.254182,
+    51.130325
+   ],
+   "feature": "f3",
+   "text": "These lumps are an outcrop of the hard sandstone that runs across the Weald. They make a free grandstand for anyone who can climb.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Wellington_Rocks_-_geograph.org.uk_-_7969902.jpg",
+    "https://en.wikipedia.org/wiki/Higher_Common_Ground",
+    "https://en.wikipedia.org/wiki/Royal_Tunbridge_Wells"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "higher-common-ground-tunbridge-wells-1.jpg",
+    "caption": "The rocks in June 2023",
+    "author": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wellington_Rocks_-_geograph.org.uk_-_7969902.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    0.252017,
+    51.129078
+   ],
+   "feature": "f1",
+   "text": "There was no pavilion until 1922. That one was burnt by arsonists on an April night in 2006, and the black and white one that took its place, with a balcony, is of 2008.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Pavilion,_Linden_Park_CC_-_geograph.org.uk_-_6513666.jpg",
+    "https://en.wikipedia.org/wiki/Higher_Common_Ground",
+    "https://twcommons.org/?p=584"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "higher-common-ground-tunbridge-wells-2.jpg",
+    "caption": "The pavilion in December 2019",
+    "author": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pavilion,_Linden_Park_CC_-_geograph.org.uk_-_6513666.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The woods on the Common",
+   "at": [
+    0.251384,
+    51.129396
+   ],
+   "feature": "f6",
+   "text": "The trees come down to the boundary on this side and behind the pavilion.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:The_Upper_Cricket_Ground,_Tunbridge_Wells_Common_-_geograph.org.uk_-_1997565.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "higher-common-ground-tunbridge-wells-3.jpg",
+    "caption": "The ground, with the pavilion and the trees behind it, in July 2010",
+    "author": "Kate Jewell",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Upper_Cricket_Ground,_Tunbridge_Wells_Common_-_geograph.org.uk_-_1997565.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1882,
+   "text": "The magazine Cricket, in September 1882, found the wicket very slow at the start of the Australians' match. County cricket left because the pitch was \"regularly trampled by the public and grazing animals\".",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1882/292",
+    "https://bluemantles.com/?p=569"
+   ]
+  },
+  {
+   "about": "wind",
+   "text": "On the Saturday of the Australians' match in 1882 a gale threatened to uproot the canvas fence that had been put up round the ground.",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1882/292"
+   ]
+  }
+ ]
+}

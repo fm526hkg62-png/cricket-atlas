@@ -1,0 +1,105 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "State House",
+   "at": [
+    31.058,
+    -17.81209
+   ],
+   "feature": null,
+   "text": "The official residence of the President of Zimbabwe. It was built in 1910 in the Cape Dutch style, and was called Government House until the country had its independence.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "OpenStreetMap: 'State House'",
+    "https://en.wikipedia.org/wiki/State_House,_Harare"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The jacarandas",
+   "at": [
+    31.051702,
+    -17.814798
+   ],
+   "feature": "f8",
+   "text": "Jacarandas and other big trees stand along Josiah Tongogara Avenue, on this side of the ground. In the picture one of their kind is in flower in the middle of the city.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:2006_Harare_Zimbabwe_279073454.jpg",
+    "aerial",
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "Esri World Topo Map: 'Josiah Tongogara Avenue'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "harare-sports-club-ground-harare-2.jpg",
+    "caption": "A jacaranda in Harare, 2006",
+    "author": "damien_farrell",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2006_Harare_Zimbabwe_279073454.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "Castle Corner",
+   "at": [
+    31.050505,
+    -17.814707
+   ],
+   "feature": "f5",
+   "text": "The stand at the corner by the road, with the livelier of the ground's two bars. It is for people who like some noise with their cricket.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "OpenStreetMap: 'Castle Corner'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The Royal Harare Golf Club",
+   "at": [
+    31.049202,
+    -17.812539
+   ],
+   "feature": "f11",
+   "text": "The course begins behind the pavilion side of the ground, over a belt of trees. The cricket club has its own tennis, squash and rugby as well.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "OpenStreetMap: 'Royal Harare Golf Club'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    31.050836,
+    -17.81334
+   ],
+   "feature": "f3",
+   "text": "The gabled pavilion is the old heart of the club. Its bar is the Centurion, with wooden tables outside, and the family of the writer Liam Brickhill have their usual place at one of them.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "https://www.espncricinfo.com/print/story/1214960"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,99 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -2.120466,
+    53.532397
+   ],
+   "feature": "f2",
+   "text": "The Werneth club's pavilion is long and low, with seats in front of it and a row of sheds and smaller huts beside it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Werneth_Cricket_Club_-_Pavilion_(geograph_3080968).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-coppice-oldham-1.jpg",
+    "caption": "The pavilion in August 2012",
+    "author": "BatAndBall",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Werneth_Cricket_Club_-_Pavilion_(geograph_3080968).jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Werneth Primary School",
+   "at": [
+    -2.122046,
+    53.532719
+   ],
+   "feature": "f4",
+   "text": "The school beside the ground has a tall clock tower of red brick with a pointed top.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Werneth_Primary_School_-_geograph.org.uk_-_7441598.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-coppice-oldham-2.jpg",
+    "caption": "The school and its clock tower in April 2023",
+    "author": "Kevin Waterhouse",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Werneth_Primary_School_-_geograph.org.uk_-_7441598.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "church",
+   "name": "St Thomas's Church",
+   "at": [
+    -2.122876,
+    53.534748
+   ],
+   "feature": "f11",
+   "text": "The church stands at the top of Coppice Street, with the school of the same name next to it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'St Thomas's Church'",
+    "Esri World Topo Map: 'St Thomas's School'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "scoreboard",
+   "name": "The scoreboard",
+   "at": [
+    -2.12111,
+    53.53367
+   ],
+   "feature": null,
+   "text": "A small white house with a red roof, at the foot of the trees on the Wellington Road side.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Werneth_Cricket_Club_-_Scoreboard_-_geograph.org.uk_-_3080995.jpg",
+    "Esri World Topo Map: 'Wellington Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-coppice-oldham-4.jpg",
+    "caption": "The scoreboard in August 2012",
+    "author": "BatAndBall",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Werneth_Cricket_Club_-_Scoreboard_-_geograph.org.uk_-_3080995.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

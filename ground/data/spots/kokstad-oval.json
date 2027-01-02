@@ -1,0 +1,94 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "church",
+   "name": "St Patrick's Cathedral",
+   "at": [
+    29.42153,
+    -30.54593
+   ],
+   "feature": null,
+   "text": "The Roman Catholic cathedral of Kokstad. Soldiers of the Cape Mounted Riflemen built the first small chapel for the parish in 1884. The cornerstone of this church was laid on 27 February 1924, and it was finished within the year.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Catholic_Church,_Kokstad.jpg",
+    "https://en.wikipedia.org/wiki/St._Patrick's_Cathedral,_Kokstad"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "kokstad-oval-1.jpg",
+    "caption": "The cathedral and its palms",
+    "author": "M3tt",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catholic_Church,_Kokstad.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Kokstad Museum",
+   "at": [
+    29.42475,
+    -30.5471
+   ],
+   "feature": null,
+   "text": "The museum of East Griqualand, in Main Street. William Dower, the missionary who came to the Griquas in 1869, wrote down the town's beginnings in The Early Annals of Kokstad, printed in 1902.",
+   "basis": "map",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:East_Griqualand_Museum.jpg",
+    "https://en.wikipedia.org/wiki/Kokstad",
+    "OpenStreetMap: 'Kokstad Museum'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "kokstad-oval-2.jpg",
+    "caption": "The museum in Main Street",
+    "author": "SpringbokSam",
+    "licence": "CC0 (public domain)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:East_Griqualand_Museum.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Kokstad Rugby Club",
+   "at": [
+    29.418319,
+    -30.55244
+   ],
+   "feature": "f11",
+   "text": "The town's rugby club plays across Elliot Street from this field. Barclay Street and Hawthorne Street run along two of the other sides.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Kokstad Rugby Club'",
+    "Esri World Topo Map: 'Barclay St'",
+    "Esri World Topo Map: 'Elliot St'",
+    "Esri World Topo Map: 'Hawthorne St'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "hills",
+   "name": "Mount Currie",
+   "at": [
+    29.41959,
+    -30.47313
+   ],
+   "feature": null,
+   "text": "The mountain behind the town, 2,224 metres high. The Griquas named it after Sir Walter Currie, who had supported their move to this country, and they lived on it before there was a town.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kokstad",
+    "OpenStreetMap: 'Mount Currie'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

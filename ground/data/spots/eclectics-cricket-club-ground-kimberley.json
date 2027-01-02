@@ -1,0 +1,67 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "railway",
+   "name": "The railway line",
+   "at": [
+    24.773824,
+    -28.741382
+   ],
+   "feature": "f8",
+   "text": "The railway from the Cape reached Kimberley in 1885, three years before the first English cricketers came out to South Africa.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Kimberley,_Northern_Cape"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The Karen Muir swimming pool",
+   "at": [
+    24.773024,
+    -28.742551
+   ],
+   "feature": "f1",
+   "text": "Karen Muir was born and brought up in Kimberley. She broke the world record for the 110 yards backstroke at Blackpool in August 1965, when she was twelve, and the town gave its big pool her name.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Karen_Muir_1967.jpg",
+    "https://en.wikipedia.org/wiki/Karen_Muir",
+    "https://www.kimberley.org.za/today-in-kimberleys-history-08-april/"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eclectics-cricket-club-ground-kimberley-2.jpg",
+    "caption": "Karen Muir in 1967",
+    "author": "Eric Koch for Anefo",
+    "licence": "CC BY-SA 3.0 nl",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Karen_Muir_1967.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The parade ground",
+   "at": [
+    24.772456,
+    -28.742786
+   ],
+   "feature": "f5",
+   "text": "The other part of the cricket field. Regiment Way is the road beside it.",
+   "basis": "source",
+   "sources": [
+    "https://www.kimberley.org.za/today-in-kimberleys-history-08-april/",
+    "Esri World Topo Map: 'Regiment Way'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,66 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The chemical works",
+   "at": [
+    -1.5797,
+    54.9611
+   ],
+   "feature": null,
+   "text": "One works opened here in 1827 and another in 1834. Both had gone by the time the Youth Stadium, as it was first called, was opened by Jim Peters, the marathon runner, in August 1955.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gateshead_International_Stadium"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "stand",
+   "name": "The East Stand",
+   "at": [
+    -1.57866,
+    54.961278
+   ],
+   "feature": "f2",
+   "text": "Red seats in the open air, with a floodlight mast at each end, face the main stand over the track.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Gateshead_International_Stadium.jpg",
+    "https://en.wikipedia.org/wiki/Gateshead_International_Stadium"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "gateshead-international-stadium-2.jpg",
+    "caption": "Football inside the running track in August 2025",
+    "author": "John Lord",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gateshead_International_Stadium.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The Tyne and Wear Stand",
+   "at": [
+    -1.580615,
+    54.960951
+   ],
+   "feature": "f1",
+   "text": "The steep main stand was built in 1981 and seats 3,300 people under its roof.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Gateshead_International_Stadium"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

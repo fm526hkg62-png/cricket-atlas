@@ -1,0 +1,100 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The football ground",
+   "at": [
+    0.27618,
+    50.76642
+   ],
+   "feature": null,
+   "text": "Eastbourne's footballers have played here since 1886. A movable fence used to stand between the two games and was put up or taken down as the season required. The cricket field was then shifted a little to make room for a fixed one.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Saffrons_-_Eastbourne_Town_Football_Club_-_geograph.org.uk_-_1379763.jpg",
+    "https://en.wikipedia.org/wiki/The_Saffrons"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-saffrons-eastbourne-1.jpg",
+    "caption": "The football pitch in September 2007",
+    "author": "nick macneill",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saffrons_-_Eastbourne_Town_Football_Club_-_geograph.org.uk_-_1379763.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Eastbourne Town Hall",
+   "at": [
+    0.277804,
+    50.766706
+   ],
+   "feature": "f11",
+   "text": "Lord Edward Cavendish laid the foundation stone on 9 October 1884, the year the Saffrons was first used. The clock tower is close enough for the football club to call this side the Bell End.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Eastbourne_Town_Hall_from_Saffron_Road_-_geograph.org.uk_-_2241629.jpg",
+    "https://en.wikipedia.org/wiki/Eastbourne_Town_Hall",
+    "https://en.wikipedia.org/wiki/The_Saffrons"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-saffrons-eastbourne-2.jpg",
+    "caption": "The town hall from Saffrons Road in January 2011",
+    "author": "Paul Gillett",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eastbourne_Town_Hall_from_Saffron_Road_-_geograph.org.uk_-_2241629.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The entrance lodge",
+   "at": [
+    0.276984,
+    50.766006
+   ],
+   "feature": null,
+   "text": "The turnstiles here were built in 1914, burnt in February 2004 and put back before the next season began. The year stands in large figures over the gate.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Entrance_to_The_Saffrons_-_geograph.org.uk_-_1909030.jpg",
+    "https://en.wikipedia.org/wiki/The_Saffrons"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-saffrons-eastbourne-3.jpg",
+    "caption": "The entrance in June 2010",
+    "author": "Robin Webster",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_to_The_Saffrons_-_geograph.org.uk_-_1909030.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "slope",
+   "text": "The groundstaff speak of a fall of about six feet from one side of the ground to the other.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/south-coast-s-spice-of-life"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2019,
+   "text": "Part of the square was laid again in the autumn of 2018. By July 2019 fifty-five tonnes of Surrey loam had gone on to the ground, and the man in charge found distinctly more bounce in it than the year before.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/south-coast-s-spice-of-life"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Argyle Street",
+   "at": [
+    -0.359327,
+    53.746668
+   ],
+   "feature": "f8",
+   "text": "This was Asylum Lane until the 1860s. It climbs over the railway on a long bridge with brick walls.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Argyle_Street_rail_bridge,_Hull_-_geograph.org.uk_-_3706526.jpg",
+    "https://yorkshireccc.com/news/throwback-thursday-hull",
+    "Esri World Topo Map: 'Argyle Street'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-cricket-club-ground-hull-1.jpg",
+    "caption": "The bridge in October 2013",
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Argyle_Street_rail_bridge,_Hull_-_geograph.org.uk_-_3706526.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The railway yard",
+   "at": [
+    -0.360419,
+    53.745906
+   ],
+   "feature": "f11",
+   "text": "The lines into the depot run through what was the cricket field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Tracks_into_Hull_train_maintenance_depot_-_geograph.org.uk_-_6343979.jpg",
+    "https://yorkshireccc.com/news/throwback-thursday-hull"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-cricket-club-ground-hull-2.jpg",
+    "caption": "Tracks to the depot, seen from the bridge, in December 2019",
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tracks_into_Hull_train_maintenance_depot_-_geograph.org.uk_-_6343979.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -0.3609,
+    53.7468
+   ],
+   "feature": null,
+   "text": "The pavilion was built in 1874. The ground round it was thought too small for first-class cricket, though four such matches were played on it between 1875 and 1879.",
+   "basis": "source",
+   "sources": [
+    "https://yorkshireccc.com/news/throwback-thursday-hull",
+    "https://en.wikipedia.org/wiki/Town_Cricket_Club_Ground"
+   ],
+   "gone": true,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

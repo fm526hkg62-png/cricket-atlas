@@ -1,0 +1,50 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "Grove Park Primary School",
+   "at": [
+    -0.271274,
+    51.48458
+   ],
+   "feature": "f1",
+   "text": "The school stands in the middle of what was the cricket field of Chiswick Park, with flats and houses round it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Grove Park Primary School'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "The railway",
+   "at": [
+    -0.272751,
+    51.483872
+   ],
+   "feature": "f10",
+   "text": "The line through Chiswick opened in 1849, so trains were already going by when the Australians played. Grove Park Terrace still crosses it on the level.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Level_Crossing_on_Grove_Park_Terrace_-_geograph.org.uk_-_1850288.jpg",
+    "https://en.wikipedia.org/wiki/Chiswick_railway_station",
+    "Esri World Topo Map: 'Grove Park Terrace'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "chiswick-park-chiswick-2.jpg",
+    "caption": "The level crossing in May 2010",
+    "author": "Martin Addison",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Level_Crossing_on_Grove_Park_Terrace_-_geograph.org.uk_-_1850288.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

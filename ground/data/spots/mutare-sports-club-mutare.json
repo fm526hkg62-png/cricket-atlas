@@ -1,0 +1,92 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The woodland",
+   "at": [
+    32.671821,
+    -18.983208
+   ],
+   "feature": "f3",
+   "text": "Trees crowd up to the field behind the club's buildings. Nigel Fleming, writing in May 2001, noted that the newest building had been placed where no falling tree could hit it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/link_to_database/ARCHIVE/CRICKET_NEWS/2001/MAY/126559_ZIM_22MAY2001.html"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "Mutare station",
+   "at": [
+    32.66331,
+    -18.98408
+   ],
+   "feature": null,
+   "text": "One of the chief stations on the line from Bulawayo to the port of Beira. The town was moved bodily in 1896 to be near this railway, and the British South Africa Company paid the townspeople for the cost of moving.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mutare",
+    "OpenStreetMap: 'Mutare'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "hills",
+   "name": "Christmas Pass",
+   "at": [
+    32.63443,
+    -18.94614
+   ],
+   "feature": null,
+   "text": "The mountain pass by which the road from Harare comes down into the city. Some of the colonial pioneers camped at the foot of it on Christmas Day 1890.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Mutare_Area,_Zimbabwe.jpg",
+    "https://en.wikipedia.org/wiki/Mutare",
+    "OpenStreetMap: 'Christmas Pass'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "mutare-sports-club-mutare-3.jpg",
+    "caption": "Mutare and its mountains from Christmas Pass",
+    "author": "Seabifar",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mutare_Area,_Zimbabwe.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The middle of Mutare",
+   "at": [
+    32.669,
+    -18.973
+   ],
+   "feature": null,
+   "text": "The main street, with a line of palms down the centre. Trams ran there from 1897 to 1921, from the railway station up to the Umtali Club.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Mutare_aerial.jpg",
+    "https://en.wikipedia.org/wiki/Mutare"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "mutare-sports-club-mutare-4.jpg",
+    "caption": "The main street in late 2001, the year of the second Indian visit",
+    "author": "Seabifar",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mutare_aerial.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

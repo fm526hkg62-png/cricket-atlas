@@ -1,0 +1,76 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The Honoured Dead Memorial",
+   "at": [
+    24.76939,
+    -28.75133
+   ],
+   "feature": null,
+   "text": "Twenty-seven soldiers who died in the siege of Kimberley lie under it. The gun on its steps is Long Cecil, which was made in the workshops of De Beers while the town was cut off.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Honoured_Dead_Memorial,_Kimberley,_Northern_Cape,_South_Africa_(19919048174).jpg",
+    "https://en.wikipedia.org/wiki/Honoured_Dead_Memorial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "pirates-cricket-club-ground-kimberley-1.jpg",
+    "caption": "The Honoured Dead Memorial",
+    "author": "South African Tourism from South Africa",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Honoured_Dead_Memorial,_Kimberley,_Northern_Cape,_South_Africa_(19919048174).jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "pavilion",
+   "name": "The Pirates' pavilion",
+   "at": [
+    24.766804,
+    -28.751817
+   ],
+   "feature": "f1",
+   "text": "The clubhouse of the old Pirates club. The Boys' High School has it as a sports pavilion.",
+   "basis": "source",
+   "sources": [
+    "https://www.kimberley.org.za/?p=5653"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The trees on Dalham Road",
+   "at": [
+    24.76719,
+    -28.750967
+   ],
+   "feature": "f3",
+   "text": "Shade is worth having in Kimberley, which is high, dry and hot in the cricket months. The visitors of 1889 found the cricket grounds of the town all alike, with bare red earth in place of grass.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Dalham Rd'",
+    "https://archive.acscricket.com/cricket/1889/37/"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "A letter from Warton's tour, printed in \"Cricket\" in 1889, describes Kimberley's ground as red, \"deep brick red, patched with white sand\", and \"as hard as asphalte, and as level as a billiard table\". The writer thought that the grounds of the Diamond Fields were all alike.",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1889/37/"
+   ],
+   "kind": "soil",
+   "year": 1889
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "The Tyhume River",
+   "at": [
+    26.852504,
+    -32.780293
+   ],
+   "feature": "f6",
+   "text": "The trees on this side follow the river. It rises in the forests of Hogsback, in the Amatola Mountains, and reaches the Indian Ocean by way of the Keiskamma.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Tyhume_River"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The old fort",
+   "at": [
+    26.84861,
+    -32.78694
+   ],
+   "feature": null,
+   "text": "Fort Hare was built on the east bank of the river for British troops and named after Major-General John Hare. Some of its ruins can still be seen, and the graves of soldiers who died there.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alice,_South_Africa",
+    "https://en.wikipedia.org/wiki/University_of_Fort_Hare"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The University of Fort Hare",
+   "at": [
+    26.8475,
+    -32.7875
+   ],
+   "feature": null,
+   "text": "From 1916 to 1959 students came here from all over sub-Saharan Africa for a university education. Julius Nyerere, Kenneth Kaunda and Seretse Khama were among them, and each went home to lead his country.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:FortHareUniversityStewartHall.JPG",
+    "https://en.wikipedia.org/wiki/University_of_Fort_Hare"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "fort-hare-alice-3.jpg",
+    "caption": "Stewart Hall, 2016",
+    "author": "Vysotsky",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FortHareUniversityStewartHall.JPG"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Lovedale",
+   "at": [
+    26.839,
+    -32.775
+   ],
+   "feature": null,
+   "text": "A mission founded in 1824 by the Glasgow Missionary Society and named after John Love, its secretary. Its school taught black and white pupils together, and taught them long before there was a college at Fort Hare.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lovedale_(South_Africa)",
+    "https://en.wikipedia.org/wiki/Alice,_South_Africa"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "Victoria Hospital",
+   "at": [
+    26.846,
+    -32.777
+   ],
+   "feature": null,
+   "text": "The hospital of Alice, built in 1898 and made over between 2006 and 2011. The town and its district were both named for the family of Queen Victoria: Alice was her second daughter.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alice,_South_Africa"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,113 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "railway",
+   "name": "Kwekwe station",
+   "at": [
+    29.83208,
+    -18.9312
+   ],
+   "feature": null,
+   "text": "The line between Bulawayo and Harare stops here. There was less gold than people had hoped for, and chrome, iron and steel have kept the town growing.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kwekwe",
+    "OpenStreetMap: 'Kwekwe'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The line between the fields",
+   "at": [
+    29.820712,
+    -18.941197
+   ],
+   "feature": "f9",
+   "text": "Trees mark the edge of the cricket field, and another stretch of turf begins directly behind them.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Goldridge College",
+   "at": [
+    29.81947,
+    -18.94267
+   ],
+   "feature": null,
+   "text": "The boarding school next to the club. The suburb round it is called Goldridge too.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kwekwe",
+    "OpenStreetMap: 'Goldridge'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The National Mining Museum",
+   "at": [
+    29.80102,
+    -18.92545
+   ],
+   "feature": null,
+   "text": "The museum stands near the entrance of the old Globe and Phoenix mine. Two prospectors were shown ancient gold workings there in 1894, and paid for the secret with two blankets.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kwekwe",
+    "https://en.wikipedia.org/wiki/Globe_and_Phoenix_Mine",
+    "OpenStreetMap: 'National Mining Museum'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "The town of Kwekwe",
+   "at": [
+    29.8149,
+    -18.9283
+   ],
+   "feature": null,
+   "text": "The name was once spelt Que Que, after the frogs that croaked in the river. The town grew out of the compound of the Globe and Phoenix, which about 1900 was the biggest gold mine in the country.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Kwekwe_22032005.jpg",
+    "https://en.wikipedia.org/wiki/Kwekwe",
+    "https://en.wikipedia.org/wiki/Globe_and_Phoenix_Mine"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "kwekwe-sports-club-kwekwe-5.jpg",
+    "caption": "The main street, March 2005",
+    "author": "Radozw at Serbian Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kwekwe_22032005.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "John Ward wrote for Cricinfo in January 2002 that the pitch at Kwekwe \"was likely to live up to its reputation of taking spin from the first day\".",
+   "sources": [
+    "https://www.espncricinfo.com/story/street-sets-the-pace-in-kwekwe-115503"
+   ],
+   "kind": "reputation",
+   "year": 2002
+  }
+ ]
+}

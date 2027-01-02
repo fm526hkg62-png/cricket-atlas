@@ -1,0 +1,95 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees along Tom Jones Street",
+   "at": [
+    28.318796,
+    -26.194782
+   ],
+   "feature": "f9",
+   "text": "A row of trees shades the bank on the street side. Willows gave the park the first half of its name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Tom Jones St'",
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "stand",
+   "name": "The grandstand",
+   "at": [
+    28.317176,
+    -26.195252
+   ],
+   "feature": "f5",
+   "text": "The long stand on the western side. Luke Alfred, writing in 2016, thought it was probably put up in the 1930s. He also admired the archway of the 1920s with the name of the park over it.",
+   "basis": "source",
+   "sources": [
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "Middle Lake",
+   "at": [
+    28.29822,
+    -26.18045
+   ],
+   "feature": null,
+   "text": "One of a chain of lakes through the middle of Benoni. The ground itself was marsh until it was drained, and the water under it is never far down.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Middle_lake.JPG",
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046",
+    "OpenStreetMap: 'Middle Lake'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "willowmoore-park-benoni-3.jpg",
+    "caption": "Middle Lake",
+    "author": "Peterleroux at English Wikipedia",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Middle_lake.JPG"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Harpur Avenue",
+   "at": [
+    28.318006,
+    -26.193834
+   ],
+   "feature": "f12",
+   "text": "The street beside the park. East Rand, a side from the gold-mining towns along this ridge, held MCC to a draw here in December 1922.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Harpur Ave'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "Luke Alfred wrote for Cricinfo in October 2016 that the water table lies close under the ground, and that this is why the pitches at Benoni have a name for being \"sporty\".",
+   "sources": [
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046"
+   ],
+   "kind": "reputation",
+   "year": 2016
+  }
+ ]
+}
