@@ -8,14 +8,14 @@ import numpy as np
 from scipy.ndimage import gaussian_filter, percentile_filter
 from shapely.geometry import LineString, Point, Polygon
 import drawings
-from geo import CACHE, ROOT, SURVEYS, load, per_degree, to_ll, to_m
+from geo import CACHE, ROOT, SURVEYS, load, per_degree, tag, to_ll, to_m
 OUT = os.path.join(ROOT, 'site/data/relief'); HALF, EDGE, STEP = 1500, 2100, 25
 SMALL = 1200   # a closed line shorter than this is left out: buildings and trees make such rings, and a real knoll so small is not the broad lie of the land
 SKIP = ('England', 'New Zealand')
 
 def grid(i):
     """Copernicus heights every 25 m round the ground, row 0 the southernmost"""
-    p = os.path.join(CACHE, 'cop', i + '-wide.npy')
+    p = os.path.join(CACHE, 'cop', tag(i) + '-wide.npy')
     if os.path.exists(p): return np.load(p)
     import rasterio
     from rasterio.windows import from_bounds

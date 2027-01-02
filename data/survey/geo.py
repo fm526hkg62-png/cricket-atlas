@@ -31,5 +31,9 @@ def to_ll(e, n, o):
 def bearing(e, n):
     return (math.degrees(math.atan2(e, n)) + 360) % 360
 
+MOVED = json.load(open(os.path.join(HERE, 'moved.json'))) if os.path.exists(os.path.join(HERE, 'moved.json')) else {}
+def tag(i):
+    """the name under which a ground's own cuts of a height survey are cached: a new one when its pin has moved (moved.json, written by moved.py), so that no cache serves the old place"""
+    return i + '@' + MOVED[i] if i in MOVED else i
 def load(i):
     return json.load(open(os.path.join(SURVEYS, i + '.json'), encoding='utf-8'))

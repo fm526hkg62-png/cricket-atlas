@@ -718,11 +718,6 @@
 "source": "ga",
 "before": 11.9
 },
-"amar-singh-club-ground-srinagar": {
-"height": 1585.1,
-"source": "copernicus",
-"before": 1598.1
-},
 "antelope-ground-southampton": {
 "height": 14.5,
 "source": "terrain",
@@ -889,9 +884,9 @@
 "before": 10.2
 },
 "bksp-no-1-ground-savar": {
-"height": 9.4,
+"height": 10.5,
 "source": "copernicus",
-"before": 12.1
+"before": 8.0
 },
 "bksp-no-3-ground-savar": {
 "height": 8.5,
@@ -1380,9 +1375,9 @@
 "before": 14.7
 },
 "ealing-cricket-club-ground": {
-"height": 64.7,
+"height": 40.5,
 "source": "terrain",
-"before": 64.8
+"before": 40.6
 },
 "east-melbourne-cricket-ground": {
 "height": 6.8,
@@ -1680,9 +1675,9 @@
 "before": 14.5
 },
 "ian-healy-oval-brisbane": {
-"height": 5.9,
+"height": 11.3,
 "source": "ga",
-"before": 9.4
+"before": 13.6
 },
 "icc-academy-ground-dubai": {
 "height": 22.3,
@@ -2037,9 +2032,9 @@
 "before": 9.2
 },
 "merchant-taylors-school-northwood": {
-"height": 55.7,
+"height": 53.0,
 "source": "terrain",
-"before": 55.7
+"before": 53.0
 },
 "merrylands-oval-sydney": {
 "height": 9.4,
@@ -2117,9 +2112,9 @@
 "before": 204.4
 },
 "nambour-showground": {
-"height": 12.1,
+"height": 9.1,
 "source": "ga",
-"before": 13.9
+"before": 9.1
 },
 "narrandera-park": {
 "height": 158.4,
@@ -2132,10 +2127,9 @@
 "before": 349.2
 },
 "national-bank-sports-complex-karachi": {
-"height": 2.9,
+"height": 11.0,
 "source": "copernicus",
-"before": 2.8,
-"looked": "the values within 40 m; the rest are houses"
+"before": 10.3
 },
 "nda-ground-dehra-dun": {
 "height": 625.2,
@@ -2378,9 +2372,9 @@
 "before": 7.0
 },
 "police-park-ground-colombo": {
-"height": 3.5,
+"height": 8.4,
 "source": "copernicus",
-"before": 4.2
+"before": 11.2
 },
 "police-recreation-ground-st-johns": {
 "height": 15.2,
@@ -2778,9 +2772,9 @@
 "before": 298.5
 },
 "sonning-lane-reading": {
-"height": 59.3,
+"height": 59.4,
 "source": "terrain",
-"before": 58.9
+"before": 59.3
 },
 "southchurch-park-southend": {
 "height": 2.7,
@@ -2995,9 +2989,9 @@
 "before": 224.2
 },
 "town-eshowe": {
-"height": 527.9,
+"height": 509.4,
 "source": "copernicus",
-"before": 533.7
+"before": 512.9
 },
 "town-fochville": {
 "height": 1545.6,
@@ -3176,9 +3170,9 @@
 "before": 4.8
 },
 "valentines-park-ilford": {
-"height": 15.2,
+"height": 13.9,
 "source": "terrain",
-"before": 15.2
+"before": 14.1
 },
 "vansittart-park-mount-gambier": {
 "height": 40.6,
@@ -3256,9 +3250,9 @@
 "before": 142.2
 },
 "wardown-park-luton": {
-"height": 111.5,
+"height": 116.9,
 "source": "terrain",
-"before": 111.6
+"before": 117.1
 },
 "wattle-flat-castlemaine": {
 "height": 316.8,
@@ -3286,9 +3280,9 @@
 "before": 6.0
 },
 "west-oval-geelong": {
-"height": 32.0,
+"height": 21.2,
 "source": "ga",
-"before": 31.9
+"before": 20.8
 },
 "west-rand-consolidated-mines-krugersdorp": {
 "height": 1683.8,
@@ -3321,9 +3315,9 @@
 "before": 1650.9
 },
 "wilton-park-beaconsfield": {
-"height": 111.7,
+"height": 112.6,
 "source": "terrain",
-"before": 111.7
+"before": 112.8
 },
 "windward-park-lucas-street": {
 "height": 42.7,

@@ -3,7 +3,7 @@ It covers the coast, the Murray-Darling flood plains and many towns; where it ha
 usage: laser_au.py [ids]   the square of 150 m each way round every Australian ground, kept in cache/laser-au/, and laser_au.json {id: [share covered, middle height within 60 m]}"""
 import csv, json, math, os, sys, time, urllib.request
 import numpy as np
-from geo import CACHE, HERE, ROOT, per_degree
+from geo import CACHE, HERE, ROOT, per_degree, tag
 B = 'https://services.ga.gov.au/gis/services/DEM_LiDAR_5m_2025/MapServer/WCSServer'; D = os.path.join(CACHE, 'laser-au'); OUT = os.path.join(HERE, 'laser_au.json'); HALF = 150; N = 60
 SOURCE = 'Digital Elevation Model of Australia derived from LiDAR, 5 m grid, Geoscience Australia, CC BY 4.0'
 PIN = {r['id']: (float(r['lon']), float(r['lat'])) for r in csv.DictReader(open(os.path.join(ROOT, 'site/data/grounds.csv'), encoding='utf-8')) if r['country'] == 'Australia'}
@@ -13,7 +13,7 @@ def covered(i): return KNOWN.get(i, [0])[0] > .9
 
 def cut(i):
     """heights on a square of 60 by 60 cells of 5 m round the pin, row 0 the northernmost; blank where the survey has nothing. Needs rasterio"""
-    p = os.path.join(D, i + '.npy')
+    p = os.path.join(D, tag(i) + '.npy')
     if not os.path.exists(p):
         os.makedirs(D, exist_ok=True); lon, lat = PIN[i]; a, b = per_degree(lat); y, x = HALF / a, HALF / b
         u = f'{B}?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=1&CRS=EPSG:4283&BBOX={lon - x},{lat - y},{lon + x},{lat + y}&WIDTH={N}&HEIGHT={N}&FORMAT=GeoTIFF'

@@ -10,7 +10,7 @@ from rasterio.windows import from_bounds
 from pyproj import Transformer
 from shapely.geometry import Point, Polygon
 from aerial import CACHE, where
-from geo import load, to_ll, to_m
+from geo import load, tag, to_ll, to_m
 B = 'https://nz-elevation.s3-ap-southeast-2.amazonaws.com/'
 SURVEY = {i: (v[2], v[1]) for i, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'laser_nz.json'))).items()}   # made by laser_nz.py
 HALF = 150
@@ -24,7 +24,7 @@ def sheet(i):
     return next(n for n, b in boxes if b[0] <= lon <= b[2] and b[1] <= lat <= b[3])[:-5]
 
 def cut(i, half, kind='dem'):
-    path = os.path.join(CACHE, f'laser-{i}-{kind}.npy')
+    path = os.path.join(CACHE, f'laser-{tag(i)}-{kind}.npy')
     if os.path.exists(path): return np.load(path)
     e, n = T.transform(*where(i))
     with rasterio.open(f"{B}{SURVEY[i][0]}{kind}_1m/2193/{sheet(i)}.tiff") as d:

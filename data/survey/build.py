@@ -8,9 +8,12 @@ import drawings
 from geo import HERE, ROOT, SURVEYS, load, to_m
 DATA = os.path.join(ROOT, 'site/data'); WEATHER = os.path.join(ROOT, 'data/weather')
 NO_EDGE = 'No boundary can be drawn here, so the fall of the field is not given.'   # where laser heights exist and only the edge of the field is missing
-def edge(s, h):
-    """put that sentence right in a survey written before it, or whose boundary has come or gone"""
-    if s['field'] != 'lost' and not s['boundary'] and not s['slope'] and source(h) != 'copernicus': s['slope_note'] = NO_EDGE
+GONE = 'The field is gone, so its slope can no longer be measured.'
+def edge(s, h, g):
+    """the sentence for a fall that is not given, where it does not depend on a look at the heights"""
+    if g.get('slope_why'): s['slope'], s['slope_note'] = None, g['slope_why']
+    elif s['field'] == 'lost': s['slope'], s['slope_note'] = None, GONE
+    elif not s['boundary'] and not s['slope'] and source(h) != 'copernicus': s['slope_note'] = NO_EDGE
 def source(h): return h['source'] if h['source'] in ('terrain', 'copernicus', 'ga') else 'linz'
 SEA = json.load(open(os.path.join(HERE, 'sea.json')))
 def dump(p, d):
@@ -28,7 +31,7 @@ def shape(s):
 def build():
     shapes = {}; tall = {}; n = 0; H = json.load(open(os.path.join(HERE, 'heights.json')))
     for x in sorted(os.listdir(SURVEYS)):
-        i = x[:-5]; s = load(i); w = weather(i); s['wind'], s['air'], s['sea'] = w.get('wind'), w.get('air'), SEA[i]; edge(s, H[i]); n += bool(w); dump(os.path.join(SURVEYS, x), s)
+        i = x[:-5]; s = load(i); w = weather(i); s['wind'], s['air'], s['sea'] = w.get('wind'), w.get('air'), SEA[i]; edge(s, H[i], drawings.read(i)); n += bool(w); dump(os.path.join(SURVEYS, x), s)
         if s['boundary']: shapes[i] = shape(s)
         tall[i] = s['height']
     dump(os.path.join(DATA, 'shapes.json'), shapes)

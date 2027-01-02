@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image
 from shapely.geometry import Point, Polygon
 import drawings
-from build import NO_EDGE
+from build import GONE, NO_EDGE
 from geo import CACHE, HERE, ROOT, SURVEYS, load, tile, to_ll, to_m, bearing
 Z = 15; D = os.path.join(CACHE, 'terrain'); os.makedirs(D, exist_ok=True); MEM = {}
 # A slope is written only from laser heights: England's in the open tiles, New Zealand's (laser.py), Australia's where its laser model covers the ground (laser_au.py),
@@ -70,7 +70,8 @@ def country(): return LAND
 def survey(i):
     s = load(i); c = s['centre']; g = drawings.read(i); high, source = ground(i); k, rough = fit(s, high); fall = math.hypot(k[0], k[1]); to = bearing(-k[0], -k[1])
     s['height'] = g['height'][0] if 'height' in g else HIGH[i]['height']; s['slope'] = None
-    if s['field'] == 'lost': s['slope_note'] = 'The field is built over, so its slope can no longer be measured.'
+    if g.get('slope_why'): s['slope_note'] = g['slope_why']
+    elif s['field'] == 'lost': s['slope_note'] = GONE
     elif LAND[i] == 'New Zealand' and not source: s['slope_note'] = 'The open height survey here is drawn from map contours and cannot show a slope within the field.'
     elif source and not s['boundary']: s['slope_note'] = NO_EDGE
     elif not source or not g.get('fine') or rough > .25: s['slope_note'] = 'The terrain survey here is too coarse to show a slope within the field.'

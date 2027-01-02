@@ -53,7 +53,6 @@
 "bearing": 34,
 "km": 11.3
 },
-"amar-singh-club-ground-srinagar": null,
 "antelope-ground-southampton": {
 "bearing": 146,
 "km": 11.1
@@ -651,8 +650,8 @@
 "km": 13.2
 },
 "ian-healy-oval-brisbane": {
-"bearing": 33,
-"km": 11.2
+"bearing": 45,
+"km": 8.8
 },
 "ibn-e-qasim-bagh-stadium-multan": null,
 "icc-academy-ground-dubai": {
@@ -901,15 +900,15 @@
 "mutare-sports-club-mutare": null,
 "nahar-singh-stadium-faridabad": null,
 "nambour-showground": {
-"bearing": 92,
-"km": 13.9
+"bearing": 100,
+"km": 12.5
 },
 "narendra-modi-stadium-ahmedabad": null,
 "narrandera-park": null,
 "narrogin-racecourse": null,
 "national-bank-sports-complex-karachi": {
-"bearing": 202,
-"km": 2.2
+"bearing": 210,
+"km": 1.3
 },
 "national-cricket-stadium-st-georges": {
 "bearing": 251,
@@ -1042,8 +1041,8 @@
 "km": 0.6
 },
 "police-park-ground-colombo": {
-"bearing": 259,
-"km": 2.2
+"bearing": 253,
+"km": 1.1
 },
 "police-recreation-ground-st-johns": {
 "bearing": 288,
@@ -1447,8 +1446,8 @@
 },
 "town-cunderdin": null,
 "town-eshowe": {
-"bearing": 130,
-"km": 27.8
+"bearing": 135,
+"km": 27.7
 },
 "town-fochville": null,
 "town-gawler": {
@@ -1541,7 +1540,7 @@
 },
 "valentines-park-ilford": {
 "bearing": 100,
-"km": 37.8
+"km": 38.2
 },
 "vansittart-park-mount-gambier": {
 "bearing": 170,
@@ -1604,8 +1603,8 @@
 "km": 16.4
 },
 "west-oval-geelong": {
-"bearing": 79,
-"km": 6.4
+"bearing": 81,
+"km": 5.6
 },
 "west-rand-consolidated-mines-krugersdorp": null,
 "western-oval-broken-hill": null,

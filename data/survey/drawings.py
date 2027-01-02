@@ -7,8 +7,10 @@ Otherwise GROUND holds: half, field ('present', 'altered', 'lost') and field_not
 basis and source where the line does not come from the aerial, or pitch_note where there is none; features, each made by f(...); and where they are needed
   level=18         the level of the aerial picture it was drawn on, when that is not 19
   fine=True        the shaded laser heights were looked at and show what the aerial shows too: only then is a slope written
+  slope_why="The height survey is older than today's field, so its fall is not given."   no fall, and this sentence in place of the standard one, where that would be untrue
   flat='why'       the land is level and no contour lines are drawn (outside England, New Zealand and Australia's laser model)
   height=(5.8, 'why')   the height taken by eye, when the one in heights.json is wrong; (None, 'the sentence for the page') leaves it blank
+  pin=(lon, lat)   the pin the readings were measured from: draw.py writes it, nobody types it
   banks=[('east', 5, 117), ...]   the sides of a New Zealand ground whose banks laser.py measures, from bearing to bearing"""
 import os
 def px(*p): return ('px', p)
@@ -29,6 +31,10 @@ def drawn():
     return [i for i in sorted(x[:-3] for x in os.listdir(DIR) if x.endswith('.py')) if 'skip' not in read(i)]
 def skipped():
     return [i for i in sorted(x[:-3] for x in os.listdir(DIR) if x.endswith('.py')) if 'skip' in read(i)]
+
+def stamp(i, pin):
+    p = os.path.join(DIR, i + '.py'); t = open(p, encoding='utf-8').read(); k = t.index('GROUND = dict(') + len('GROUND = dict(')
+    open(p, 'w', encoding='utf-8').write(t[:k] + f'pin=({pin[0]}, {pin[1]}), ' + t[k:])
 
 def read(i):
     """what was read off the pictures of one ground; an empty dict for a ground without a file"""

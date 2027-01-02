@@ -47,10 +47,16 @@ def enclosed(s):
         n += any(p.intersects(LineString([(r * u, r * v), ((r + 60) * u, (r + 60) * v)])) for p in high)
     return n > 180
 
+def drawn_from(i, g, now):
+    """the pin the readings were measured from. It is written into the ground's file the first time, so that the drawing stays where it is when the pin is moved later"""
+    if 'pin' not in g: stamp(i, now); return now
+    if (d := math.hypot(*to_m(now, g['pin']))) > 1: print(f'{i}: the pin has moved {d:.0f} m since this was read, and the drawing keeps to the old one. Is the field still the right one? If not, read it again and take the line pin= out')
+    return g['pin']
+
 def build(i):
-    g = read(i); pin = where(i); half = g['half']; path = os.path.join(SURVEYS, i + '.json')
+    g = read(i); now = where(i); pin = drawn_from(i, g, now); half = g['half']; path = os.path.join(SURVEYS, i + '.json')
     old = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
-    s = {'id': i, 'centre': [round(v, 6) for v in pin], 'field': g['field'], 'field_note': g.get('field_note', ''), 'pitch': None, 'boundary': None}
+    s = {'id': i, 'centre': [round(v, 6) for v in now], 'field': g['field'], 'field_note': g.get('field_note', ''), 'pitch': None, 'boundary': None}
     if 'ring' in g:
         ring = smooth(points(g['ring'], half, pin), pin)
         s['boundary'] = {'ring': ring, 'basis': 'aerial', 'source': 'aerial', 'note': g.get('ring_note', '')}

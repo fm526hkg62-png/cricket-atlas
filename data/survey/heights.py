@@ -4,11 +4,11 @@ The source goes by country, after a test on 37 New Zealand grounds with laser he
   New Zealand  laser heights (laser_nz.json, made by laser_nz.py), but Marton, where no laser survey was found: Copernicus
   Australia    Geoscience Australia's 5 m laser model where it covers the ground (laser_au.json, made by laser_au.py)
   elsewhere    Copernicus DEM GLO-30 (30 m, measured from space 2010 to 2015; stands and trees count as ground, so a stadium is looked at)
-LOOKED holds what was decided by eye. usage: heights.py   writes heights.json, which air.py and terrain.py read, and prints what to look at. Needs rasterio."""
-import csv, json, math, os
+LOOKED holds what was decided by eye. usage: heights.py [ids]   writes heights.json (with ids: only these entries, the others stay as they were passed), which air.py and terrain.py read, and prints what to look at. Needs rasterio."""
+import csv, json, math, os, sys
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 import numpy as np
-from geo import CACHE, HERE, ROOT, SURVEYS, load, per_degree
+from geo import CACHE, HERE, ROOT, SURVEYS, load, per_degree, tag
 from terrain import Z, get, height
 P60 = np.array([(e, n) for e in range(-60, 61, 4) for n in range(-60, 61, 4) if math.hypot(e, n) <= 60])
 COP = os.path.join(CACHE, 'cop'); R = 200
@@ -19,7 +19,6 @@ LOOKED = {
     'loftus-versfeld-pretoria': (1349.6, 'the values within 40 m; the rest are stands'),
     'albert-park-durban': (7.0, 'the values on the open field; the rest are trees'),
     'cardiff-arms-park-cardiff': (6.0, 'the values on the open field; the rest are stands'),
-    'national-bank-sports-complex-karachi': (2.9, 'the values within 40 m; the rest are houses'),
     'jawaharlal-nehru-stadium-kochi': (4.0, 'the level just outside the stadium; the east half of the field reads falsely low'),
     'moses-mabhida-stadium-durban': (4.0, 'the values on the field without those below the sea'),
     'sylhet-academy-ground-sylhet': (29.4, 'the level just outside the field, on which the survey differs by 18 m'),
@@ -48,7 +47,7 @@ def fetch(g):
     """cut the square round the ground out of the Copernicus sheet, 200 m each way, once"""
     import rasterio
     from rasterio.windows import from_bounds
-    p = os.path.join(COP, g['id'] + '.npy')
+    p = os.path.join(COP, tag(g['id']) + '.npy')
     if os.path.exists(p): return
     lon, lat = place(g); la, lo = math.floor(lat), math.floor(lon); a, b = per_degree(lat)
     n = f"Copernicus_DSM_COG_10_{'N' if la >= 0 else 'S'}{abs(la):02d}_00_{'E' if lo >= 0 else 'W'}{abs(lo):03d}_00_DEM"
@@ -57,11 +56,11 @@ def fetch(g):
 
 def cop(i, r=60):
     """the Copernicus values within r metres"""
-    v = np.load(os.path.join(COP, i + '.npy')); k, m = v.shape; y, x = np.mgrid[0:k, 0:m]
+    v = np.load(os.path.join(COP, tag(i) + '.npy')); k, m = v.shape; y, x = np.mgrid[0:k, 0:m]
     return v[np.hypot((x - (m - 1) / 2) * 2 * R / m, (y - (k - 1) / 2) * 2 * R / k) <= r]
 
 if __name__ == '__main__':
-    os.makedirs(COP, exist_ok=True); G = list(csv.DictReader(open(os.path.join(ROOT, 'site/data/grounds.csv'), encoding='utf-8')))
+    os.makedirs(COP, exist_ok=True); G = list(csv.DictReader(open(os.path.join(ROOT, 'site/data/grounds.csv'), encoding='utf-8'))); F = os.path.join(HERE, 'heights.json'); OLD = json.load(open(F)) if sys.argv[1:] else {}; ALL = [g['id'] for g in G]; G = [g for g in G if not sys.argv[1:] or g['id'] in sys.argv]
     with ProcessPoolExecutor(20) as ex: list(ex.map(fetch, G, chunksize=4))
     with ThreadPoolExecutor(12) as ex: tiles = dict(zip([g['id'] for g in G], ex.map(lambda g: (values(*place(g), P60), float(height(*place(g)))), G)))
     laser = json.load(open(os.path.join(HERE, 'laser_nz.json'))) | {i: [h, 'ga'] for i, (share, h) in json.load(open(os.path.join(HERE, 'laser_au.json'))).items() if h is not None}; H = {}; look = 0
@@ -74,6 +73,6 @@ if __name__ == '__main__':
         H[i] = {'height': round(v, 1), 'source': src, 'before': round(pin, 1)}
         if i in LOOKED: H[i] = {**H[i], 'height': LOOKED[i][0], 'note' if LOOKED[i][0] is None else 'looked': LOOKED[i][1]}
         elif doubt and i not in FAIR: look += 1; print(i, land, '| Copernicus', *q.round(1), '40 m', round(near, 1), '| tiles', round(float(np.median(t)), 1), 'pin', round(pin, 1))
-    json.dump(H, open(os.path.join(HERE, 'heights.json'), 'w'), indent=0, ensure_ascii=False)
+    H = {i: H.get(i) or OLD[i] for i in ALL}; json.dump(H, open(F, 'w'), indent=0, ensure_ascii=False)
     K = [(i, h) for i, h in H.items() if h['height'] is not None]; print('by source', {s: sum((h['source'] if h['source'] in ('terrain', 'copernicus') else 'laser') == s for _, h in K) for s in ('terrain', 'laser', 'copernicus')}, 'crossed 500 m', [(i, h['before'], h['height']) for i, h in K if (h['before'] >= 500) != (h['height'] >= 500)])
     print('still to look at', look, '; changed by more than 3 m', sum(h['height'] is not None and abs(h['height'] - h['before']) > 3 for h in H.values()), 'of', len(H))
