@@ -31,7 +31,8 @@ export function addFilm(theMap, events) {
   $('base').addEventListener('click', e => { const b = e.target.closest('button'); if (b) chooseBase(b.dataset.base); });
   addProfile(i => { if (film.whole || film.sail || i !== film.at || film.playing) go(i); });
   $('stopBody').addEventListener('click', e => { const b = e.target.closest('[data-ground]'); if (b) told.ground(b.dataset.ground); });
-  $('stopBody').addEventListener('toggle', e => requestAnimationFrame(() => {
+  // A section that the visitor opens is brought into view. One that is only kept open from the last stop leaves the new card at its top.
+  $('stopBody').addEventListener('toggle', e => e.target.kept ? e.target.kept = false : requestAnimationFrame(() => {
     sheet(); aim(300);
     if (!e.target.open) return;
     if (stacked.matches) $('stopBody').scrollTop = e.target.offsetTop - $('stopBody').offsetTop; else e.target.scrollIntoView({ block: 'nearest' });
