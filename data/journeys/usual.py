@@ -28,6 +28,7 @@ def land(g):
 def usual(date, a, b):
     y = int(date[:4]); d = miles(a, b); (ca, la), (cb, lb) = land(a), land(b)
     if d < 12: return 'road', 1
+    if y < 1947 and {ca, cb} <= {'India', 'Pakistan', 'Bangladesh'}: return 'rail', 17
     if ca != cb and not {ca, cb} <= {'sa', 'zim'}: return ('sea' if y < 1946 else 'air'), 2
     c = ca
     if c == 'uk':

@@ -1,12 +1,15 @@
 # The usual way of travel
 
-These rules give the way a touring side usually went from one stop to the next, for legs with no record of their own. They need only the date, the two grounds and the distance between them in a straight line. `usual.py` beside this file applies them; the number it returns is the number here, and a leg marked `usual` carries it in `rule`.
+These rules give the way a touring side usually went from one stop to the next, for legs with no record of their own. They need only the date and the two grounds. `usual.py` beside this file says the way, with the number of its rule here; `routes.py` finds the route (see "The route" below); `build.py` writes the journey of every tour. A leg marked `usual` carries its rule's number in `rule`.
 
 "Unsure" marks a date or a distance that is the writer's judgement and has no source of its own.
 
 ## Everywhere
 1. Under 12 miles: by road. (Unsure: before 1900 some of these were by local train or tram.)
 2. Between two host countries: by sea to 1945, by air from 1946. A tour of two countries, such as Australia and New Zealand, is meant here. The first air service across the Tasman began on 30 April 1940 [a]. South Africa and Rhodesia count as one land, because a railway joined them from 1897 [b]. (Unsure: some sides still crossed by sea in 1946 to 1950.)
+22. A flight goes between the two airports nearest to the grounds that had airline services at the time (`airports.py`). Where a ground is more than 20 miles from its airport and the airport belongs to another town, the way there is by road and is shown as such: "By road to Cape Town, then by air". Where the two grounds share one airport, or the roads to and from the airports would be more than two fifths of a leg of under 250 miles, the whole leg is by road and carries this number. (Unsure: the two fifths and the 20 miles are the writer's.)
+23. In the years of the railway, a leg of under 45 miles goes by road where the railway went more than 2.2 times round, and a leg of under 90 miles where it went more than three times round, if the road was shorter. (Unsure.)
+24. A leg by rail or sea may need both, and a road at its end: the route takes the railway lines open on that day, and a ship where no line yet joined the two places or where the ship saved a long way round.
 
 ## England, Wales, Scotland and Ireland
 3. By rail to 1959, by road from 1960. The main lines from London were open before the first tour in the atlas: to Bristol in 1841 [c], to York by 1850 [d], and the Midland's own line in 1868 [e]. The first long stretch of the M1 opened on 2 November 1959 [f]. In 1961 the counties went from match to match in coaches and cars, though Glamorgan still took the train and the ferry to the Isle of Wight [ab]. (Unsure: sides used coaches for short legs before 1960, and trains for long ones after it.)
@@ -24,8 +27,8 @@ These rules give the way a touring side usually went from one stop to the next, 
 11. From 1947: by road up to 200 miles, by air beyond. (Unsure on the distance.)
 
 ## South Africa and Rhodesia
-12. To 1894: by rail where there was a line, by coach where there was none, by sea between the ports. The railway reached Kimberley in 1885, Bloemfontein in 1890 and Johannesburg in 1892 [s]. The side of 1888-89 went nearly 800 miles by horse-drawn coach or cart, with 60 hours on the road from Kimberley to Johannesburg [ad]. `usual.py` gives road for these years; each of the two tours concerned (1888-89 and 1891-92) should be looked up leg by leg.
-13. From 1895, when Durban was joined to Johannesburg [t], to 1951: by rail. Bulawayo was reached in 1897 [b]. Between Cape Town, Port Elizabeth, East London and Durban the mail steamers were as usual as the train. (Unsure.)
+12. To 1894: by rail where there was a line, by coach where there was none, by sea between the ports. The railway reached Kimberley in 1885, Bloemfontein in 1890 and Johannesburg in 1892 [s]. The side of 1888-89 went nearly 800 miles by horse-drawn coach or cart, with 60 hours on the road from Kimberley to Johannesburg [ad]. For these years the route is by the railway as far as it went, by road (coach or cart) from its end, and by ship between the ports.
+13. From 1895, when Durban was joined to Johannesburg [t], to 1951: by rail. Bulawayo was reached in 1897 [b]. Along the coast between Port Elizabeth, East London and Durban the railway went far inland, 420 miles round for 150 and 700 for 285; there the route is by the mail steamer. (Unsure.)
 14. From 1952: by road up to 120 miles, by air beyond. South African Airways had flown between the main cities since 1935 [u]. (Unsure on the year.)
 
 ## West Indies
@@ -33,14 +36,21 @@ These rules give the way a touring side usually went from one stop to the next, 
 16. On one island, and in Guyana: by road. (Unsure for Jamaica, where the railway between Kingston and Montego Bay ran from 1894 to 1992 [w].)
 
 ## India, Pakistan, Bangladesh, Sri Lanka, Zimbabwe, the Emirates
-17. India to 1952: by rail. The lines between Calcutta, Delhi, Bombay and Madras were all open by 1901, long before the first Tests there in 1933 [x].
+17. India to 1952, and the whole of British India to 1946: by rail. The lines between Calcutta, Delhi, Bombay and Madras were all open by 1901, long before the first Tests there in 1933 [x].
 18. India from 1953: by road up to 120 miles, by air beyond. Indian Airlines began on 1 August 1953 [y]. (Unsure: trains were still used for middling distances in the 1950s and 1960s.)
 19. Pakistan: by rail to 1959, then by road up to 120 miles and by air beyond. The line from Karachi to Peshawar was complete by 1900 [z]. Between West and East Pakistan always by air; Karachi and Dhaka were joined by a direct flight on 7 June 1954 [aa]. (Unsure on 1959.)
 20. Bangladesh: by road up to 120 miles, by air beyond. (Unsure.)
 21. Sri Lanka, Zimbabwe, the United Arab Emirates and anywhere else: by road up to 200 miles, by air beyond. (Unsure for Bulawayo to Harare, about 230 miles.)
 
+## The route
+- **Railways.** `rail_uk.py`, `rail_aus.py`, `rail_nz.py`, `rail_sa.py` and `rail_asia.py` hold 290 lines, each with the towns it passes and the year it opened. `lines.md` gives for every line the sentence of its Wikipedia article that has the year; five lines that opened late have no such sentence and are marked there. A leg takes the shortest way over the lines open on its day. A line that opened in the year of the leg counts as not yet open, unless its day is known. Between two towns the line on the map is straight: it shows the course of the railway, not its curves. Town positions are Wikidata's.
+- **Ships** inside a country and between the islands: `sea.py`, lanes drawn through open water and tested against `site/data/land.geojson`.
+- **Roads.** The path follows the main roads of Natural Earth's map at 1:10 million (public domain), which are today's roads. Before the Severn Bridge (1966) and the Humber Bridge (1981) the way goes round. Under 12 miles, and where that map has no road, the line is straight. The miles are measured along the line drawn.
+- **Flights** are straight, airport to airport or ground to airport.
+- The season of 1887-88 in Australia had two English sides, and the atlas lists their games as one tour. A leg between games of different sides was travelled by nobody, and its note says so.
+
 ## The test
-The rules were tried on the legs whose journey is on record in the three pilot tours: nine in Australia in 1932-33 and one in the West Indies in 1929-30. They gave the same way for all ten. For the last stretch from Port Augusta to Adelaide in 1932 the side changed to a coach, which the rule does not foresee. No journey inside South Africa in 1995-96 is on record yet, so rule 14 is untried.
+The rules were tried on the legs whose journey is on record in the three pilot tours: nine in Australia in 1932-33 and one in the West Indies in 1929-30. They gave the same way for all ten, and `routes.py` the same changes from rail to ship. For the last stretch from Port Augusta to Adelaide in 1932 the side changed to a coach, which the rule does not foresee. No journey inside South Africa in 1995-96 is on record yet, so rule 14 is untried. In eight of the ten the route found by script is also the route on record; the other two are the detours named in the next paragraph.
 
 A rule gives the way, not the route. In 1932-33 the side twice went by a city that lay off the straight line (Bendigo to Adelaide by Melbourne, Sydney to Toowoomba by Brisbane), so a railway line should run through the capitals unless a source says otherwise.
 
