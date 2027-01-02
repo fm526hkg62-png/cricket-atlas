@@ -151,7 +151,7 @@ const name = (text, cls, at, more) => ({ el: el('span', text, cls), at, ...more 
 function marksNow() {
   const { survey, geo, view } = s, out = [], r = geo.radius;
   for (const [d, t] of [[0, 'N'], [90, 'E'], [180, 'S'], [270, 'W']]) out.push(name(t, d ? 'compass' : 'compass north', at(d, r * (d ? 1 : 1) + r * 0.115)));
-  if (view === 'light' || view === 'rope') for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60), { dodge: view === 'rope' }));
+  if (view === 'light' || view === 'rope') for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60), { dodge: true }));
   if (view === 'light') {
     const d = daySun();
     if (d.rise !== null) for (const [t, w, by] of [[d.rise, 'Sunrise', -20], [d.set, 'Sunset', 20]]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(nightward(d, t, by), r * 0.82), { dodge: true }));
@@ -159,7 +159,7 @@ function marksNow() {
   }
   if (view === 'shape' && survey.pitch && geo.ring) {
     const [a, b] = survey.measures.straight, [c, d] = survey.measures.square, p = survey.pitch.bearing;
-    for (const [deg, m] of [[p, a], [p + 180, b], [p + 90, c], [p + 270, d]]) out.push(name(`${yards(m)} yd`, 'length near', at(deg, m * 0.66)));
+    for (const [deg, m] of [[p, a], [p + 180, b], [p + 90, c], [p + 270, d]]) out.push(name(`${yards(m)} yd`, 'length near', at(deg, m * 0.66), { dodge: true }));
   }
   if (view === 'shape' && s.other && geo.ghost) { const top = geo.ghost.reduce((m, q) => q[1] > m[1] ? q : m); out.push(name(short(ground(s.other)), 'ghostname', geo.flat.from(top), { dodge: true })); }
   if (view !== 'matches') for (const x of s.spots) {

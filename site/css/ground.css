@@ -153,10 +153,10 @@
 .swing>.pair{margin-top:12px}
 .dayStrip{margin-top:10px}
 .dayStrip svg{display:block;width:100%;max-width:460px;height:auto;font-family:Archivo,system-ui,sans-serif}
-.dayStrip .name{font-size:12px;font-weight:650;fill:#14221b}
-.dayStrip .side,.dayStrip .hour{font-size:11px;fill:#47584e}
+.dayStrip .name{font-size:13.4px;font-weight:650;fill:#14221b}
+.dayStrip .side,.dayStrip .hour{font-size:13.4px;fill:#47584e}
 .dayStrip .hour{text-anchor:middle}
-.dayStrip .value{font-size:12px;font-weight:650;fill:#14221b;text-anchor:end}
+.dayStrip .value{font-size:13.4px;font-weight:650;fill:#14221b;text-anchor:end}
 .dayStrip .base{stroke:#c9c2ad;stroke-width:1}
 .dayStrip .leg{fill:#b06a00}.dayStrip .off{fill:#00749a}
 .dayStrip .peak{stroke:#14221b;stroke-width:1.2}
