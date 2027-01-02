@@ -1,5 +1,5 @@
 GROUND = dict(level=18, half=130, field='present', fine=True,
-  square=px((680,660),(770,690),(735,865),(640,835)), bearing=12, within=3,
+  square=px((680,660),(770,690),(735,865),(640,835)), bearing=16, within=3,
   note='The edges of the square and the worn pitch on it can be seen. ' + MID, ends=[],
   ring=m((-5.5,70.0),(5.6,68.3),(16.4,66.0),(27.5,63.5),(37.8,58.2),(46.7,50.8),(53.5,41.6),(57.1,30.6),(57.8,19.3),(56.4,8.5),(54.5,-1.3),(51.5,-10.3),(50.0,-19.3),(48.3,-28.7),(47.4,-39.7),(42.5,-49.3),(35.1,-57.1),(26.8,-64.7),(17.0,-70.4),(5.9,-73.2),(-5.5,-73.1),(-16.5,-71.2),(-27.5,-69.2),(-38.9,-66.9),(-49.5,-61.9),(-57.8,-53.6),(-63.9,-43.8),(-68.0,-33.2),(-70.4,-22.4),(-69.0,-11.4),(-66.9,-1.3),(-63.9,8.0),(-62.2,17.1),(-60.1,26.5),(-57.6,36.6),(-53.5,46.8),(-46.8,55.6),(-38.2,62.9),(-27.9,67.8),(-16.8,70.0)),
   features=[
@@ -12,4 +12,4 @@ GROUND = dict(level=18, half=130, field='present', fine=True,
     f('road', m((-330,150),(-170,118),(80,80),(330,42)), name='Wood Street', src=ESRI + "'Wood St'", line=True),
     f('road', m((118,320),(80,75),(52,-98),(20,-290)), name='Canning Street', src=ESRI + "'Canning St'", line=True),
     f('road', m((-200,-62),(-70,-80),(55,-100),(200,-122)), name='Pratten Street', src=ESRI + "'Pratten St'", line=True),
-    f('railway', m((290,-95),(200,-140),(35,-217),(-190,-325)), name='South Western Railway', src=ESRI + "'South Western Railway'", line=True)])
+    f('railway', m((290,-95),(200,-140),(35,-217),(-190,-325)), name='South Western Railway', src=ESRI + "'South Western Railway'", line=True)])   # Esri calls this field 'Warwick Park'

@@ -1,6 +1,6 @@
 GROUND = dict(half=110, level=18, field='present', ring_note='The edge can only be made out on the west and the south, and trees hide the rest, so no boundary is drawn.',
-  square=m((-27,40),(-20,38),(-11,64),(-17,67)), bearing=23, within=4,
-  note='One worn strip with marked creases can be seen on the field north of the pin. ', ends=[],
+  square=m((-19.3,66.2),(-6.9,59.8),(-19.7,34.8),(-32.1,41.2)), bearing=27, within=3,
+  note='Two strips side by side, with white crease marks at both ends, can be seen on the field north of the pin. ', ends=[],
   features=[
     f('building', m((48,46),(61,71),(73,64),(62,40)), 9),
     f('building', m((30,5),(37,22),(50,16),(41,0)), 5),

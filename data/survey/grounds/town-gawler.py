@@ -7,7 +7,7 @@ GROUND = dict(half=130, field='present', ring_note='The records name only the to
     f('building', px((442,237),(552,240),(548,292),(440,290)), 5),
     f('building', px((1070,325),(1272,425),(1228,500),(1035,375)), 5),
     f('building', px((150,325),(208,380),(140,455),(82,395)), 5),
-    f('building', px((-60,20),(100,-70),(320,210),(210,325),(140,265),(60,160)), 9),
+    f('building', m((-147,121),(-123,156),(-109,163),(-68,129),(-83,109),(-75,93),(-94,73),(-117,102)), 9),
     f('building', px((530,20),(622,95),(590,130),(497,60)), 5),
     f('building', px((1060,1320),(1115,1320),(1100,1415),(1055,1420)), 5),
     f('trees', px((560,1260),(600,1380)), 18, line=True), f('trees', px((930,160),(1030,190),(1150,210)), 18, line=True),
@@ -15,6 +15,6 @@ GROUND = dict(half=130, field='present', ring_note='The records name only the to
     f('trees', px((1080,1230),(1200,1140),(1290,1050),(1390,1020)), 18, line=True),
     f('trees', px((20,1230),(150,1330),(350,1430),(600,1470)), 18, line=True), f('trees', px((1180,1400),(1290,1290)), 18, line=True),
     f('floodlight', px((403,393)), 25), f('floodlight', px((940,460)), 25), f('floodlight', px((335,1012)), 25), f('floodlight', px((852,1088)), 25),
-    f('road', m((-25,330),(-30,160),(0,135),(85,105),(140,20),(230,15),(330,-60)), name='Nixon Terrace', src=ESRI + "'Nixon Ter'", line=True),
+    f('road', m((-25,330),(-30,160),(0,135),(85,105)), name='Nixon Terrace', src=ESRI + "'Nixon Ter'", line=True),
     f('railway', m((-165,330),(-250,230),(-280,100),(-290,-60),(-270,-200)), name='Gawler to Angaston railway', src=ESRI + "'Gawler-Angaston Railway'", line=True),
     f('other', m((42,185)), name='Gawler Primary School', src=OSM + "'Gawler Primary School'")])

@@ -1,6 +1,5 @@
-GROUND = dict(half=130, field='present', fine=True, ring_note="The field drawn is today's Selwyn Park; no source found says that the park of 1965 was the same.",
-  square=px((735,690),(815,690),(795,860),(705,850)), bearing=6, within=8,
-  note='The worn square can be seen, but not sharply. ' + MID, ends=[],
+GROUND = dict(half=130, field='altered', field_note='Football pitches are marked on the field today.', fine=True, ring_note="The field drawn is today's Selwyn Park; no source found says that the park of 1965 was the same.",
+  pitch_note='Only a worn patch can be seen in the middle of the football pitch, not a square, so no pitch is drawn.',
   ring=m((5.5,57.9),(16.0,56.9),(26.3,54.6),(36.4,51.1),(46.4,46.7),(56.6,41.5),(66.9,34.9),(74.0,25.2),(76.1,13.3),(74.2,1.2),(72.3,-9.7),(70.3,-20.0),(66.9,-29.7),(64.8,-40.0),(63.0,-51.5),(57.2,-61.5),(46.8,-66.6),(36.8,-71.2),(26.5,-74.5),(16.1,-76.9),(5.5,-77.4),(-5.3,-77.4),(-16.3,-76.6),(-26.9,-73.3),(-36.8,-67.9),(-46.0,-61.2),(-54.0,-52.9),(-60.3,-43.2),(-64.3,-32.4),(-62.4,-20.5),(-60.8,-9.7),(-58.9,0.5),(-56.0,10.3),(-54.2,20.7),(-51.9,32.0),(-45.7,41.5),(-36.6,48.1),(-26.8,53.6),(-16.1,56.8),(-5.3,58.1)),
   features=[
     f('building', px((345,680),(418,688),(408,790),(342,780)), 5),
