@@ -11,7 +11,6 @@ GROUND = dict(half=110, field='altered', field_note='The open part of the park i
     f('trees', m((25,-52),(40,-50),(60,-65),(65,-85),(50,-95),(25,-85),(20,-70)), 18),
     f('building', m((-120,-32),(-105,-30),(-102,-52),(-112,-55),(-122,-50)), 5),
     f('other', m((72,50),(90,54),(95,18),(80,14))),
-    f('other', m((30,-35)), name='Albert Park', src=ESRI + "'Albert Park'"),
     f('road', m((-215,85),(-80,105),(60,135),(300,175)), name='Diakonia Street', src=ESRI + "'Diakonia St'", line=True),
     f('road', m((-172,30),(-172,-60),(-155,-120),(-105,-175),(-50,-205),(15,-212)), name='Margaret Mncadi Avenue', src=ESRI + "'Margaret Mncadi Ave'", line=True),
     f('other', m((220,-205),(300,-195),(300,-300),(235,-290))),
