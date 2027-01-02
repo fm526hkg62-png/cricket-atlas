@@ -8,6 +8,7 @@ Eight threads push to `ground`, so at any moment it holds grounds and tours that
 - surveys, spots, match days, relief, shapes, descriptions and journeys only of the grounds and tours in data/released.json;
 - heights and time zones of every ground: of the released ones as they are, of the others as last audited (`air` in data/released.json names that commit);
 - the usual temperature and damp of the air only of the released grounds and of the grounds on those tours;
+- descriptions that passed ahead of their ground's survey, under `texts` there;
 - a file named under `held` in data/released.json from the commit given there, where a newer one waits for its audit;
 - the scripts and notes in data/ and the README as they are.
 It prints the commit, which no branch holds until it is pushed, each under a name of its own so that nothing is forced:
@@ -56,20 +57,26 @@ if gone: sys.exit(f'STOP: photographs not there: {gone}')
 
 shapes = G / 'data/shapes.json'; raw = shapes.read_text(); all_ = json.loads(raw); kept = {k: v for k, v in all_.items() if k in grounds}
 if kept != all_: shapes.write_text(json.dumps(kept, ensure_ascii=False, separators=(',', ':')) + '\n')
-texts = json.loads((L / 'data/descriptions.json').read_text()); texts = {k: was[k] if k in grounds else v for k, v in texts.items()}
+texts = json.loads((L / 'data/descriptions.json').read_text()); alone = set(go['texts'])
+texts = {k: was[k] if k in grounds | alone else texts.get(k) for k in was if k in texts or k in alone} | {k: v for k, v in texts.items() if k not in was}
 if texts != was: (G / 'data/descriptions.json').write_text(json.dumps(texts, ensure_ascii=False, indent=1) + '\n')
 else: (G / 'data/descriptions.json').write_bytes(git('show', f'{FROM}:site/data/descriptions.json'))
 subprocess.run([sys.executable, new / 'data/texts.py', '--write', G], check=True)
 
 on = {r['ground_id'] for n in ['matches.csv', 'tests.csv'] for r in csv.DictReader(open(G / 'data' / n, newline='')) if r['tour_id'] in tours}
 head = list(air[0])
-old = {r['ground_id']: r for r in csv.DictReader(io.StringIO(git('show', f"{go['air']}:site/data/air.csv").decode()))}
+at = lambda ref, f: {r['ground_id' if 'air' in f else 'id']: r for r in csv.DictReader(io.StringIO(git('show', f'{ref}:{f}').decode()))}
+old, pins, then = at(go['air'], 'site/data/air.csv'), at(MAIN, 'site/data/grounds.csv'), at(go['air'], 'site/data/grounds.csv')
+# A ground whose pin has moved since was measured in the wrong place: nothing is said of its height until the new one has passed.
+moved = [i for i, g in pins.items() if i in then and i not in grounds and max(abs(float(g[k]) - float(then[i][k])) for k in ['lat', 'lon']) > 0.0005]
+air = [r for r in air if r['ground_id'] in pins]
 for i, r in enumerate(air):
     was_ = old.get(r['ground_id'])
     if r['ground_id'] in grounds or not was_: continue
     # A height that has moved since was measured otherwise then: from Copernicus, outside England and New Zealand.
     if was_['height'] != r['height'] and not was_.get('height_from'): was_['height_from'] = 'copernicus' if was_['height'] else ''
     air[i] = {**r, **was_}
+    if r['ground_id'] in moved: air[i].update({k: '' for k in head if k not in ['ground_id', 'tz']})
 for r in air:
     if r['ground_id'] not in grounds | on:
         for k in head:
@@ -90,6 +97,7 @@ Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01Pxq9jMVYM1oMeNw3SgcAYn"""
 c = text('commit-tree', made, '-p', MAIN, '-m', say)
 shutil.rmtree(work)
+print('moved since their heights were audited, so left blank:', moved)
 print('records changed against main (should be descriptions only):', text('diff', '--name-only', '--diff-filter=MD', MAIN, c, '--', 'site/data', 'site/img').split())
 last = text('for-each-ref', '--sort=-committerdate', '--count=1', '--format=%(refname)', 'refs/remotes/origin/release', 'refs/remotes/origin/release-*') or MAIN
 print('files of released grounds and tours that differ from the last release handed in:', text('diff', '--name-only', last, c, '--', *[f'site/data/{d}' for d in ['surveys', 'spots', 'days', 'relief', 'journeys', 'air.csv', 'shapes.json', 'descriptions.json']], 'site/img/spots').split())
