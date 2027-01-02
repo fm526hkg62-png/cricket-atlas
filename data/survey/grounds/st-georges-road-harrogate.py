@@ -1,0 +1,20 @@
+GROUND = dict(half=130, field='present', ring_note='The line follows the inner edge of the track round the field and the front of the seats.',
+  fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
+  square=m((-28,-5),(28,17),(37,0),(-17,-28)), bearing=153.5, within=3,
+  note='The mown strips of the square can be seen. ' + MID,
+  ends=[('Pavilion End', 153.5), ('St Georges Road End', 333.5)], ends_source=W + "St_George's_Road_Cricket_Ground,_Harrogate",
+  ends_note="The pavilion stands at the southern edge; St George's Road crosses to the north-west.",
+  ring=m((0,73),(20,72),(30,61),(42,43),(57,14),(62,-5),(64,-22),(58,-38),(45,-55),(25,-68),(0,-70),(-22,-66),(-35,-55),(-50,-30),(-62,-5),(-66,15),(-58,35),(-45,52),(-28,66)),
+  features=[
+    f('pavilion', m((-7,-84),(18,-84),(20,-100),(-7,-100)), 9, 'The pavilion', OS10 + "'Pavilion'"),
+    f('building', m((-26,-74),(-18,-70),(-8,-80),(-8,-98),(-20,-94)), 9),
+    f('building', m((32,64),(37,65),(66,12),(62,9)), 4),
+    f('building', m((26,-76),(30,-79),(55,-62),(72,-38),(64,-38),(50,-54)), 4),
+    f('building', m((67,-14),(80,-16),(85,-30),(70,-36),(65,-32)), 6),
+    f('building', m((16,82),(24,86),(30,76),(22,72)), 5),
+    f('building', m((-130,-8),(-78,0),(-78,-14),(-130,-20)), 6),
+    f('other', m((40,-104),(50,-92),(75,-120),(64,-130))),
+    f('trees', m((30,80),(60,72),(85,35),(98,5)), 18, line=True),
+    f('road', m((-260,-60),(-200,-15),(-180,20),(-110,60),(-60,100),(-10,150),(75,255)), name="St George's Road", src=ESRI + "'St George's Road'", line=True),
+    f('road', m((50,110),(75,70),(105,20)), name="St Mark's Avenue", src=ESRI + "'St Mark's Avenue'", line=True),
+    f('road', m((145,-45),(170,-95),(200,-155),(240,-215)), name='Kenilworth Avenue', src=ESRI + "'Kenilworth Avenue'", line=True)])

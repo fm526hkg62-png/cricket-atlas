@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='lost', field_note='Houses and their gardens cover the cricket field today.',
+  pitch_note='The field is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-36,92),(-8,92),(-6,78),(-34,80)), 9),
+    f('building', m((8,84),(54,76),(52,60),(8,68)), 9),
+    f('building', m((0,-34),(126,-46),(126,-54),(0,-42)), 6),
+    f('building', m((-20,-54),(50,-62),(126,-70),(125,-77),(50,-70),(-20,-64)), 6),
+    f('building', m((-88,22),(-76,22),(-76,-30),(-90,-30)), 6),
+    f('building', m((-46,64),(-32,64),(-30,46),(-46,46)), 6),
+    f('building', m((74,28),(108,24),(108,18),(74,20)), 5),
+    f('road', m((-258,205),(-130,160),(-20,115),(80,82),(180,65),(258,58)), name='Barton Road', src=ESRI + "'Barton Road'", line=True),
+    f('road', m((-45,125),(-58,60),(-66,0),(-62,-90),(-52,-180),(-48,-255)), name='Grantchester Road', src=ESRI + "'Grantchester Road'", line=True),
+    f('road', m((-62,-48),(0,-50),(170,-68)), name='Selwyn Road', src=ESRI + "'Selwyn Road'", line=True),
+    f('road', m((0,15),(100,5),(180,0)), name='Simpson Road', src=ESRI + "'Simpson Road'", line=True),
+    f('other', m((-50,-95),(160,-98),(150,-250),(-45,-255)), name='Downing College Sports Ground', src=ESRI + "'Downing College Sports Ground'"),
+    f('other', m((-60,230)), name='Wolfson College', src=ESRI + "'Wolfson College/University of Cambridge'")])
