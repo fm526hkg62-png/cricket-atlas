@@ -10,7 +10,8 @@ Eight threads push to `ground`, so at any moment it holds grounds and tours that
 - the usual temperature and damp of the air only of the released grounds and of the grounds on those tours;
 - a file named under `held` in data/released.json from the commit given there, where a newer one waits for its audit;
 - the scripts and notes in data/ and the README as they are.
-It prints the commit, which no branch holds until it is pushed: git push origin <commit>:refs/heads/release"""
+It prints the commit, which no branch holds until it is pushed, each under a name of its own so that nothing is forced:
+git push origin <commit>:refs/heads/release-<number>"""
 import csv, io, json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
@@ -90,5 +91,6 @@ Claude-Session: https://claude.ai/code/session_01Pxq9jMVYM1oMeNw3SgcAYn"""
 c = text('commit-tree', made, '-p', MAIN, '-m', say)
 shutil.rmtree(work)
 print('records changed against main (should be descriptions only):', text('diff', '--name-only', '--diff-filter=MD', MAIN, c, '--', 'site/data', 'site/img').split())
-print('files of released grounds and tours that differ from the last release handed in:', text('diff', '--name-only', 'origin/release', c, '--', *[f'site/data/{d}' for d in ['surveys', 'spots', 'days', 'relief', 'journeys', 'air.csv', 'shapes.json', 'descriptions.json']], 'site/img/spots').split())
+last = text('for-each-ref', '--sort=-committerdate', '--count=1', '--format=%(refname)', 'refs/remotes/origin/release', 'refs/remotes/origin/release-*') or MAIN
+print('files of released grounds and tours that differ from the last release handed in:', text('diff', '--name-only', last, c, '--', *[f'site/data/{d}' for d in ['surveys', 'spots', 'days', 'relief', 'journeys', 'air.csv', 'shapes.json', 'descriptions.json']], 'site/img/spots').split())
 print(text('diff', '--shortstat', MAIN, c)); print(c)
