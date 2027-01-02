@@ -8,6 +8,7 @@ Eight threads push to `ground`, so at any moment it holds grounds and tours that
 - surveys, spots, match days, relief, shapes, descriptions and journeys only of the grounds and tours in data/released.json;
 - heights and time zones of every ground: of the released ones as they are, of the others as last audited (`air` in data/released.json names that commit);
 - the usual temperature and damp of the air only of the released grounds and of the grounds on those tours;
+- a file named under `held` in data/released.json from the commit given there, where a newer one waits for its audit;
 - the scripts and notes in data/ and the README as they are.
 It prints the commit, which no branch holds until it is pushed: git push origin <commit>:refs/heads/release"""
 import csv, io, json, os, shutil, subprocess, sys, tempfile
@@ -28,6 +29,9 @@ G, L = new / 'site', live / 'site'
 was = json.loads((G / 'data/descriptions.json').read_text()); air = list(csv.DictReader(open(G / 'data/air.csv', newline='')))
 missing = [i for i in grounds if not (G / f'data/surveys/{i}.json').exists() or not (G / f'data/spots/{i}.json').exists()] + [t for t in tours if not (G / f'data/journeys/{t}.json').exists()]
 if missing: sys.exit(f'STOP: no files for {missing}')
+
+# A released file that was written again since its audit stays as audited until the new one has passed.
+for f, commit in go['held'].items(): (new / f).write_bytes(git('show', f'{commit}:{f}'))
 
 # The records, as they are live.
 for f in (L / 'data').iterdir():
@@ -86,4 +90,5 @@ Claude-Session: https://claude.ai/code/session_01Pxq9jMVYM1oMeNw3SgcAYn"""
 c = text('commit-tree', made, '-p', MAIN, '-m', say)
 shutil.rmtree(work)
 print('records changed against main (should be descriptions only):', text('diff', '--name-only', '--diff-filter=MD', MAIN, c, '--', 'site/data', 'site/img').split())
+print('files of released grounds and tours that differ from the last release handed in:', text('diff', '--name-only', 'origin/release', c, '--', *[f'site/data/{d}' for d in ['surveys', 'spots', 'days', 'relief', 'journeys', 'air.csv', 'shapes.json', 'descriptions.json']], 'site/img/spots').split())
 print(text('diff', '--shortstat', MAIN, c)); print(c)
