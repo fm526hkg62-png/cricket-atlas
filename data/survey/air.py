@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 from geo import HERE, ROOT
 from build import WEATHER, build, dump
-from wind_fetch import U, YEARS, full, groups, months, points, runs
+from wind_fetch import YEARS, covered, full, groups, held, months, points
 RAW = os.environ.get('ATLAS_WEATHER', '/home/user/w/wx'); GROUPS = groups(); DATA = os.path.join(ROOT, 'site/data'); HOURS = range(9, 20); GRID = 9
 rd = lambda f: list(csv.DictReader(open(os.path.join(DATA, f), newline='', encoding='utf-8')))
 
@@ -50,10 +50,9 @@ def usual(i):
     if os.path.exists(own): return [json.load(open(own))], set(range(1, 13))
     p = points()
     if i not in p: return [], set()
-    host = GROUPS[tuple(p[i][:2])]; k = host[0]; dz = p[k][2] - p[i][2]; ms = set(range(1, 13)) if os.path.exists(full(k)) else set().union(*(months(j) for j in host))
-    F = [full(k)] if os.path.exists(full(k)) else [f'{U}{k}_{a}_{b}.json' for a, b in runs(ms)]
-    if not all(map(os.path.exists, F)): return [], set()
-    o = [json.load(open(f)) for f in F]
+    k = GROUPS[tuple(p[i][:2])][0]; dz = p[k][2] - p[i][2]; own = os.path.exists(full(k)); ms = set(range(1, 13)) if own else covered(k)
+    if not months(i) <= ms or not ms: return [], set()
+    o = [json.load(open(f)) for f in ([full(k)] if own else [f for _, _, f in held(k)])]
     for r in o:
         for v in ('temperature_2m', 'dew_point_2m'): r['hourly'][v] = [x if x is None else x + .0065 * dz for x in r['hourly'][v]]
     return o, ms
@@ -122,4 +121,6 @@ if __name__ == '__main__':
         if out:
             w = csv.writer(open(os.path.join(DATA, 'days', i + '.csv'), 'w', newline='', encoding='utf-8'), lineterminator='\n')
             w.writerow(['match_id', 'date'] + [f'{k}{h:02d}' for h in HOURS for k in 'ds'] + [f'{k}{h:02d}' for h in HOURS for k in 'thc']); w.writerows(out)
-    print(k, 'grounds with usual weather;', n, 'match days written;', miss, 'days of games begun but not complete'); build()
+    print(k, 'grounds with usual weather;', n, 'match days written;', miss, 'days of games begun but not complete')
+    lack = [i for i in points() if not os.path.exists(os.path.join(WEATHER, i + '.json'))]; old = [i for i in points() if i not in lack and not usual(i)[0]]
+    print(len(lack), 'grounds with a grid point but no wind yet', *lack[:400]); print(len(old), 'grounds keep an older wind, because the answers held no longer cover their months', *old); build()

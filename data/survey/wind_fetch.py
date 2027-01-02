@@ -23,11 +23,25 @@ def months(i):
 def weight(a, b): return max(1, ((D(b) - D(a)).days + 1) / 14)
 def full(i): return f'{C}{i}_2020-01-01_2024-12-31.json'
 def points(): return json.load(open(POINTS)) if os.path.exists(POINTS) else {}
+HELD = None
+def held(i, again=False):
+    """[(first day, last day, file)] of the answers for usual months that are held for a ground"""
+    global HELD
+    if HELD is None or again:
+        HELD = collections.defaultdict(list)
+        for f in sorted(os.listdir(U)):
+            q = f[:-5].split('_')
+            if f.endswith('.json') and len(q) == 3: HELD[q[0]].append((q[1], q[2], U + f))
+    return HELD[i]
+def covered(i):
+    """the months held for a ground in all five years, each with a day to spare on either side"""
+    return {m for m in range(1, 13) if all(any(x <= a and b <= y for x, y, _ in held(i)) for a, b in runs({m}))}
 def groups():
-    """{grid point: [grounds, the one that is fetched first]}: a ground with a full record before one without, then the one with most matches"""
+    """{grid point: [grounds, the one that is fetched first]}: a ground with a full record, then one whose months are held already, then the one with most matches.
+    So a match or a ground added later does not change whose record is used"""
     o = collections.defaultdict(list)
     for i, p in points().items(): o[tuple(p[:2])].append(i)
-    return {p: sorted(v, key=lambda i: (not os.path.exists(full(i)), -len(GAMES[i]), i)) for p, v in o.items()}
+    return {p: sorted(v, key=lambda i: (not os.path.exists(full(i)), -len(held(i)), -len(GAMES[i]), i)) for p, v in o.items()}
 def runs(ms):
     """[(first day, last day)] of the spells of chosen months in 2020 to 2024, a day wider on each side, so that no first or last hour is lost to the clock"""
     o = []
@@ -47,13 +61,13 @@ def spells(i):
     return o
 def plan(want=()):
     """[(batch, kind, ground, first day, last day, file)]"""
-    P = []; known = points(); K = groups()
+    P = []; known = points(); held('', True); K = groups()
     for b in ORDER:
         I = [i for i in G if batch(i) == b and (not want or b in want or i in want)]
         P += [(b, 'points', i, ONE, ONE, f'{U}{i}_point.json') for i in I if i not in known]
         for p, v in K.items():
             if os.path.exists(full(v[0])) or not any(i in I for i in v): continue
-            P += [(b, 'usual', v[0], x, y, f'{U}{v[0]}_{x}_{y}.json') for x, y in runs(set().union(*(months(i) for i in v)))]
+            P += [(b, 'usual', v[0], x, y, f'{U}{v[0]}_{x}_{y}.json') for x, y in runs(set().union(*(months(i) for i in v)) - covered(v[0]))]
         P += sorted(((b, 'days', i, x, y, f'{C}{i}_{x}_{y}.json') for i in I for x, y in spells(i)), key=lambda q: q[4], reverse=True)
     o = []; seen = set()
     for p in P:
