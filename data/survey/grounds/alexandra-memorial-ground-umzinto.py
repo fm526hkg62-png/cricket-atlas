@@ -1,4 +1,4 @@
-GROUND = dict(half=110, level=18, field='present', ring_note='The mown grass is too small and narrow for the boundary of a full cricket field, so no boundary is drawn.',
+GROUND = dict(half=110, level=18, field='altered', field_note='The pin is on a small mown field, about 120 by 60 metres, with no sign of cricket on it today.', ring_note='The mown grass is too small and narrow for the boundary of a full cricket field, so no boundary is drawn.',
   pitch_note='No cricket square can be seen on this field, and no source found says how the pitch lay.',
   features=[
     f('building', m((65,8),(99,5),(95,-16),(70,-14),(74,-22),(63,-58),(74,-63),(66,-80),(37,-68),(62,-16)), 9),

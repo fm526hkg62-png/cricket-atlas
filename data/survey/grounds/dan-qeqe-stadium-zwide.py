@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='present', ring_note='Only the lines of a rugby pitch can be made out inside the banks, no edge of a cricket field, so no boundary is drawn.',
+GROUND = dict(half=110, field='altered', field_note='The field is marked for rugby today.', ring_note='Only the lines of a rugby pitch can be made out inside the banks, no edge of a cricket field, so no boundary is drawn.',
   pitch_note='No cricket square can be seen on the field, and no source found says how the pitch lay.',
   features=[
     f('building', m((-73,10),(-61,13),(-37,-34),(-51,-39)), 9),
