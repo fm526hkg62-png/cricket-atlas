@@ -32,7 +32,7 @@ function fill(box, id) {
   const fold = el('details'), name = el('summary', s && w ? 'Score and weather' : s ? 'Score in brief' : 'Weather');
   const inside = () => { if (fold.children.length === 1) fold.append(...(s ? score(s, box.card) : []), ...(w ? sky(w) : [])); };
   fold.append(name);
-  if (box.keep && unfolded) { fold.open = true; inside(); }
+  if (box.keep && unfolded) { fold.open = fold.kept = true; inside(); }
   fold.addEventListener('toggle', () => { inside(); if (box.keep) unfolded = fold.open; });
   box.replaceChildren(fold);
 }
