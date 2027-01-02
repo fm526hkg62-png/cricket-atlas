@@ -72,7 +72,7 @@
 "kingsmead-cricket-ground-durban": {
 "height": 2.9,
 "source": "copernicus",
-"before": 5.4
+"before": 5.3
 },
 "brisbane-exhibition-ground-brisbane": {
 "height": 7.6,
@@ -364,7 +364,7 @@
 "queens-sports-club-ground-bulawayo": {
 "height": 1336.7,
 "source": "copernicus",
-"before": 1342.5
+"before": 1342.3
 },
 "inderjit-singh-bindra-stadium-mohali": {
 "height": 311.2,
@@ -582,9 +582,10 @@
 "before": 36.3
 },
 "perth-stadium-perth": {
-"height": 8.4,
+"height": null,
 "source": "copernicus",
-"before": 7.5
+"before": 7.5,
+"note": "The height surveys here were made before the stadium was finished, so the height of its field is not known."
 },
 "manuka-oval-canberra": {
 "height": 570.6,
@@ -1076,7 +1077,7 @@
 "chatsworth-stadium-durban": {
 "height": 204.2,
 "source": "copernicus",
-"before": 208.8
+"before": 208.5
 },
 "chedwin-park-spanish-town": {
 "height": 24.2,
@@ -1216,7 +1217,7 @@
 "country-club-harare": {
 "height": 1496.0,
 "source": "copernicus",
-"before": 1499.1
+"before": 1498.9
 },
 "county-ground-beckenham": {
 "height": 30.0,
@@ -2108,7 +2109,7 @@
 "mutare-sports-club-mutare": {
 "height": 1092.2,
 "source": "copernicus",
-"before": 1093.3
+"before": 1093.2
 },
 "nahar-singh-stadium-faridabad": {
 "height": 202.2,
@@ -2179,7 +2180,7 @@
 "nf-oppenheimer-ground-randjesfontein": {
 "height": 1574.0,
 "source": "copernicus",
-"before": 1583.2
+"before": 1581.0
 },
 "no-1-oval-dubbo": {
 "height": 264.1,
@@ -2359,7 +2360,7 @@
 "pirates-cricket-club-ground-kimberley": {
 "height": 1236.9,
 "source": "copernicus",
-"before": 1242.0
+"before": 1242.1
 },
 "pithwala-stadium-surat": {
 "height": 3.9,
@@ -3317,7 +3318,7 @@
 "willowmoore-park-benoni": {
 "height": 1641.1,
 "source": "copernicus",
-"before": 1650.6
+"before": 1650.9
 },
 "wilton-park-beaconsfield": {
 "height": 111.7,

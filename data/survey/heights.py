@@ -23,6 +23,8 @@ LOOKED = {
     'jawaharlal-nehru-stadium-kochi': (4.0, 'the level just outside the stadium; the east half of the field reads falsely low'),
     'moses-mabhida-stadium-durban': (4.0, 'the values on the field without those below the sea'),
     'sylhet-academy-ground-sylhet': (29.4, 'the level just outside the field, on which the survey differs by 18 m'),
+    # the laser shows the mounds of the golf course that lay here, Copernicus was measured from 2010 to 2015; no level in the project papers that could be read
+    'perth-stadium-perth': (None, 'The height surveys here were made before the stadium was finished, so the height of its field is not known.'),
     'town-yallourn': (None, 'The town and its oval were dug away for an open coal mine, so the height of the ground is not known.'),
     'sturge-park-plymouth-montserrat': (None, 'The volcano buried the ground in 1997, so its height in the days of play is not known.')}
 # looked at and left as the middle value within 60 m: a natural slope, or a few high trees or stands that do not move it

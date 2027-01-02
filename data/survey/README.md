@@ -50,7 +50,7 @@ Written only from laser heights, and only after a look:
 `python3 terrain.py shade <id> shade.png` draws the heights as a shaded picture. If it shows things finer than 30 m that the aerial shows too (a bank, a road, the edge of a cut field), write `fine=True` in the ground's file and run `survey.py` again. If it is smooth or shows steps, leave it out. A field that is level as a whole (under 0.1 m in 100) but stands 0.3 m or more higher in the middle than near the boundary also gets `crown`. `terrain.py` prints LOOK when a field falls more than 3 m in 100: most often the pin lies beside the field. Move the centre by drawing the ring where the field is; the pin in `grounds.csv` is not yours to move, tell the planning thread.
 
 ### Heights and relief lines
-The height of every ground is in `heights.json` already. If the value is plainly wrong (a stand, a quarry), write `height=(value, 'why')` in the ground's file, or `(None, 'the sentence for the page')`.
+The height of every ground is in `heights.json` already, blank at three (Yallourn, Sturge Park, Perth Stadium). Where a ground is built over and today's land is not the land of the game (East Melbourne, the Albert Ground in Sydney), leave it blank unless a source says otherwise. If the value is plainly wrong (a stand, a quarry), write `height=(value, 'why')` in the ground's file, or `(None, 'the sentence for the page')`.
 Outside England and New Zealand `relief.py` draws contour lines from Copernicus heights, which count stands and trees as ground. `python3 relief.py look <folder> <ids>` lays them over the aerial: no line may draw a hill that is not there. Look above all at stadiums and at grounds among towers or tall trees. `flat='why'` leaves them out.
 
 ### The sea
