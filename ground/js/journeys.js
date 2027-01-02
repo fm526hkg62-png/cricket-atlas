@@ -1,8 +1,7 @@
-// The head of the Tours view: the tours whose journeys are on file, then the tours that hold a record, worked out from the data.
-import { JOURNEYS } from './have.js';
+// The head of the Tours view: the landmark tours whose journeys are on file, then the tours that hold a record, worked out from the data.
 import { climateReady, change, heatOf, heightOf, lastGames } from './climate.js';
 import { placeOf, tripOf } from './trip.js';
-import { fingerprint, shapes } from './marks.js';
+import { fingerprint } from './marks.js';
 import { el } from './dom.js';
 
 const count = (n, one) => `${n.toLocaleString('en-GB')} ${n === 1 ? one : one + 's'}`, metres = m => `${Math.round(m).toLocaleString('en-GB')} m`;
@@ -46,10 +45,10 @@ let drawn = false;
 export async function drawJourneys(box, tours) {
   if (drawn) return; drawn = true;
   const row = el('ul'); row.id = 'journeyRow'; box.replaceChildren(el('h2', 'Journeys'), row);
-  for (const t of tours.filter(x => JOURNEYS.has(x.id)).sort((a, b) => a.year - b.year)) {
-    const prints = el('span', '', 'prints');
-    row.append(card(t, 0, el('b', t.name), el('small', JOURNEYS.get(t.id)), prints));
-    shapes().then(all => prints.append(...[...new Set(tripOf(t).stops.map(s => s.ground.id))].filter(id => all[id]).slice(0, 7).map(id => fingerprint(all[id]))));
+  const marked = await fetch(new URL('../data/landmarks.json', import.meta.url)).then(r => r.ok ? r.json() : []).catch(e => { console.error(e); return []; });
+  for (const { t, line, prints } of marked.map(x => ({ ...x, t: tours.find(t => t.id === x.id) })).filter(x => x.t).sort((a, b) => a.t.year - b.t.year)) {
+    const row_ = el('span', '', 'prints'); row_.append(...prints.map(s => fingerprint(s)));
+    row.append(card(t, 0, el('b', t.name), el('small', line), row_));
   }
   try { await climateReady(); } catch (e) { console.error(e); }
   row.append(...records(tours).map(r => card(r.t, r.stop, el('em', r.title), el('b', r.says), el('small', shared(r)))));

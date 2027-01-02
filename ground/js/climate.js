@@ -65,14 +65,20 @@ export function lastGames(t) {
 
 export const FLAG = '<svg class="flag" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h1.800v18H5zM8 4h12l-3.500 4.300L20 12.600H8z"/></svg>';
 
-// Where the heights of these countries come from, with the notice that the Copernicus licence asks for in its own words.
+// The notices of those who measured the heights, in the words their licences ask for.
 const COPERNICUS = 'Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.';
-export const spaceborne = country => !['England', 'New Zealand'].includes(country);
-export function heightCredit(...countries) {
-  const box = el('div', '', 'heightCredit');
-  if (countries.includes('England')) { const p = el('small', 'Heights in England from laser surveys, by way of '); p.append(away('Mapzen’s terrain tiles', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md'), '.'); box.append(p); }
-  if (countries.includes('New Zealand')) box.append(el('small', 'Heights in New Zealand: contains data from Toitū Te Whenua Land Information New Zealand, CC BY 4.0.'));
-  if (countries.some(spaceborne)) { const d = el('details'); d.append(el('summary', 'Heights from Copernicus'), el('small', COPERNICUS)); box.append(d); }
+const LINZ = 'Contains data from Toitū Te Whenua Land Information New Zealand and the regional councils, CC BY 4.0.';
+const GA = 'Digital Elevation Model (DEM) of Australia derived from LiDAR 5 Metre Grid, © Commonwealth of Australia (Geoscience Australia) 2015, CC BY 4.0.';
+// What a ground's height was measured by: 'terrain' (England's laser heights), 'linz', 'ga' (Australia's) or 'copernicus'.
+export const heightFrom = g => air.get(g.id)?.height_from || '';
+export const spaceborne = g => heightFrom(g) === 'copernicus';
+// broad: where the page also draws the broad lie of the land, which comes from Copernicus whatever the height itself was measured by.
+export function heightCredit(grounds, broad = false) {
+  const box = el('div', '', 'heightCredit'), from = new Set(grounds.map(heightFrom)), say = (title, words) => { const d = el('details'); d.append(el('summary', title), el('small', words)); box.append(d); };
+  if (from.has('terrain')) { const p = el('small', 'Heights in England from laser surveys, by way of '); p.append(away('Mapzen’s terrain tiles', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md'), '.'); box.append(p); }
+  if (from.has('linz')) box.append(el('small', `Heights in New Zealand: ${LINZ.replace('Contains', 'contains')}`));
+  if (from.has('ga')) say('Heights from Geoscience Australia', GA);
+  if (from.has('copernicus') || broad) say(from.has('copernicus') ? 'Heights from Copernicus' : 'The broad lie of the land from Copernicus', COPERNICUS);
   return box;
 }
 // The same notice among the credits of the map, for as long as heights are on show there.
@@ -96,7 +102,7 @@ export function flagged(t, m, x) {
   const says = [rise && `${there} lies ${climb(rise)}.`, warmer && (a.heat.usual ? `It is usually ${turn(warmer)}.` : `It was ${turn(warmer)} on the first day.`), feel && `The air there is usually ${feel}.`, `The two grounds are ${apart}.`].filter(Boolean).join(' ');
   const basis = el('small');
   if (a.heat || b.heat) basis.append(away('Weather data by Open-Meteo.com', 'https://open-meteo.com/'));
-  box.append(head, el('p', says), table, basis, heightCredit(a.g.country, b.g.country));
+  box.append(head, el('p', says), table, basis, heightCredit([a.g, b.g]));
   return box;
 }
 

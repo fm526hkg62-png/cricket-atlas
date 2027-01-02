@@ -1,10 +1,17 @@
 // The fingerprint of a ground: its outline, its pitch line and a north tick, every ground at one scale.
-import { step } from './geo.js';
+import { bearing, plane, step } from './geo.js';
 const NS = 'http://www.w3.org/2000/svg', HALF = 125; // metres from the middle to the side of the drawing
 
 let asked;
 // Every surveyed outline, loaded the first time it is wanted.
 export const shapes = () => asked ??= fetch(new URL('../data/shapes.json', import.meta.url)).then(r => r.ok ? r.json() : {}).catch(e => { console.error(e); asked = null; return {}; });
+
+// The outline of one ground from its own survey, as shapes.json has it: in metres round the pitch, the pitch line running up the page.
+export function outline({ boundary, pitch, centre }) {
+  if (!boundary) return null;
+  const { to } = plane(pitch?.centre ?? centre), turn = pitch?.bearing ?? 0;
+  return { ring: boundary.ring.map(p => { const q = to(p); return step(bearing(q) - turn, Math.hypot(...q)); }), pitch: Boolean(pitch), bearing: pitch?.bearing ?? null };
+}
 
 // The outline with north at the top, in metres round the pitch.
 export const northUp = s => s.ring.map(([x, y]) => step(s.bearing ?? 0, y, step((s.bearing ?? 0) + 90, x)));

@@ -225,9 +225,9 @@
    "first_class": {
     "matches": 134,
     "wickets": 3599,
-    "spin": 1908,
-    "pace": 757,
-    "unknown": 934,
+    "spin": 2200,
+    "pace": 922,
+    "unknown": 477,
     "first": "2024-12-27",
     "last": "2026-03-30"
    }
@@ -580,9 +580,9 @@
    "first_class": {
     "matches": 13,
     "wickets": 383,
-    "spin": 243,
-    "pace": 58,
-    "unknown": 82,
+    "spin": 275,
+    "pace": 80,
+    "unknown": 28,
     "first": "2024-12-27",
     "last": "2026-03-15"
    }
@@ -591,9 +591,9 @@
    "first_class": {
     "matches": 15,
     "wickets": 403,
-    "spin": 189,
-    "pace": 109,
-    "unknown": 105,
+    "spin": 209,
+    "pace": 122,
+    "unknown": 72,
     "first": "2024-12-27",
     "last": "2026-03-22"
    }
@@ -690,9 +690,9 @@
    "first_class": {
     "matches": 5,
     "wickets": 132,
-    "spin": 85,
+    "spin": 91,
     "pace": 27,
-    "unknown": 20,
+    "unknown": 14,
     "first": "2025-01-18",
     "last": "2025-02-16"
    }
@@ -807,9 +807,9 @@
    "first_class": {
     "matches": 3,
     "wickets": 100,
-    "spin": 29,
-    "pace": 8,
-    "unknown": 63,
+    "spin": 54,
+    "pace": 15,
+    "unknown": 31,
     "first": "2024-12-27",
     "last": "2025-02-09"
    }
@@ -838,9 +838,9 @@
    "first_class": {
     "matches": 11,
     "wickets": 270,
-    "spin": 117,
-    "pace": 60,
-    "unknown": 93,
+    "spin": 163,
+    "pace": 82,
+    "unknown": 25,
     "first": "2025-02-23",
     "last": "2026-03-30"
    }
@@ -922,9 +922,9 @@
    "first_class": {
     "matches": 8,
     "wickets": 188,
-    "spin": 89,
-    "pace": 34,
-    "unknown": 65,
+    "spin": 98,
+    "pace": 66,
+    "unknown": 24,
     "first": "2025-01-10",
     "last": "2026-01-11"
    }
@@ -1385,9 +1385,9 @@
    "first_class": {
     "matches": 10,
     "wickets": 259,
-    "spin": 135,
-    "pace": 70,
-    "unknown": 54,
+    "spin": 141,
+    "pace": 93,
+    "unknown": 25,
     "first": "2025-01-03",
     "last": "2026-03-22"
    }
@@ -1436,9 +1436,9 @@
    "first_class": {
     "matches": 9,
     "wickets": 233,
-    "spin": 134,
-    "pace": 48,
-    "unknown": 51,
+    "spin": 153,
+    "pace": 57,
+    "unknown": 23,
     "first": "2024-12-27",
     "last": "2026-01-11"
    }
@@ -1456,9 +1456,9 @@
    "first_class": {
     "matches": 3,
     "wickets": 55,
-    "spin": 27,
-    "pace": 12,
-    "unknown": 16,
+    "spin": 29,
+    "pace": 18,
+    "unknown": 8,
     "first": "2026-03-13",
     "last": "2026-03-30"
    }
@@ -1498,9 +1498,9 @@
    "first_class": {
     "matches": 6,
     "wickets": 174,
-    "spin": 122,
-    "pace": 16,
-    "unknown": 36,
+    "spin": 136,
+    "pace": 23,
+    "unknown": 15,
     "first": "2025-01-03",
     "last": "2025-03-02"
    }
@@ -1595,9 +1595,9 @@
    "first_class": {
     "matches": 3,
     "wickets": 59,
-    "spin": 32,
-    "pace": 17,
-    "unknown": 10,
+    "spin": 38,
+    "pace": 18,
+    "unknown": 3,
     "first": "2025-03-05",
     "last": "2026-03-30"
    }
@@ -1618,8 +1618,8 @@
     "matches": 2,
     "wickets": 64,
     "spin": 45,
-    "pace": 6,
-    "unknown": 13,
+    "pace": 7,
+    "unknown": 12,
     "first": "2026-01-16",
     "last": "2026-03-08"
    }
@@ -1807,9 +1807,9 @@
    "first_class": {
     "matches": 5,
     "wickets": 141,
-    "spin": 67,
-    "pace": 56,
-    "unknown": 18,
+    "spin": 71,
+    "pace": 58,
+    "unknown": 12,
     "first": "2024-12-27",
     "last": "2025-12-14"
    }
@@ -2123,9 +2123,9 @@
    "first_class": {
     "matches": 10,
     "wickets": 223,
-    "spin": 93,
-    "pace": 79,
-    "unknown": 51,
+    "spin": 118,
+    "pace": 88,
+    "unknown": 17,
     "first": "2025-01-03",
     "last": "2026-02-07"
    }

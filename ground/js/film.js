@@ -67,7 +67,7 @@ export function openFilm(t, stop = 0) {
   $('dock').classList.toggle('single', trip.stops.length < 2);
   drawTotals(); totals(); sayspeed(); chooseBase(base, false); legend();
   makeRoom();
-  drawStrip(); openProfile(trip); creditHeights(map, trip.stops.some(x => spaceborne(x.ground.country)));
+  drawStrip(); openProfile(trip); climateReady().then(() => film.trip?.tour === trip.tour && creditHeights(map, trip.stops.some(x => spaceborne(x.ground))), console.error);
   folded();
   enter = () => {
     clearTimeout(fade); enter = null;

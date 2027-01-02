@@ -11,7 +11,7 @@ import { drawJourneys } from './journeys.js';
 import { addStats, drawStats, layout } from './stats.js';
 import { addMenus, clearPicks, fillGrounds, fillTours, pickGrounds, pickTours, picked } from './menus.js';
 import { addGround, down, enter, follow as followDown, hasSpots, hasSurvey, leave as leaveGround, prepare, where as whereDown } from './down.js';
-import { fingerprint, shapes } from './marks.js';
+import { fingerprint, outline } from './marks.js';
 import { addWall, closeWall, drawWall, wall } from './wall.js';
 import { amend, opened, record, share } from './address.js';
 
@@ -270,8 +270,7 @@ function open(map, g) {
 function print(g) {
   $('cardPrint').hidden = true;
   if (!hasSurvey(g.id)) return;
-  prepare(g.id).catch(console.error);
-  shapes().then(all => { if (state.current !== g || !all[g.id]) return; $('cardPrint').replaceChildren(fingerprint(all[g.id])); $('cardPrint').hidden = false; });
+  prepare(g.id).then(([survey]) => { const own = outline(survey); if (state.current !== g || !own) return; $('cardPrint').replaceChildren(fingerprint(own)); $('cardPrint').hidden = false; }).catch(console.error);
 }
 
 // The setting of a ground, in a few sentences: one small file for each ground, fetched when its card opens. Pale lines hold the place until it comes.
