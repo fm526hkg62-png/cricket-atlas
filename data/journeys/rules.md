@@ -88,3 +88,6 @@ A rule gives the way, not the route. In 1932-33 the side twice went by a city th
 
 ## Voyages out and home, for stage 2
 MCC sailed all the way to Australia in 1950-51 [ac]. In 1962-63 they flew as far as Ceylon and went on by ship, and in 1965-66 they flew all the way by jet for the first time (The Cricketer, https://thecricketer.com/Topics/news/ashes_chronicles_part_6_air_travel_spooks_england_1965_66_.html). To South Africa they went by sea in 1948-49 and 1956-57 (espncricinfo, https://www.espncricinfo.com/ci/content/story/155257.html and https://www.espncricinfo.com/ci/content/story/152662.html). A voyage is drawn only when its own ship and ports are on record.
+
+## Tours researched leg by leg
+The tours named in `landmarks.txt` are not made by `build.py`. Each has a file in `tours/` with the legs on record, the voyages, the chapters and the sources; `landmarks.py` makes the page's file from it, and every leg with no record takes the usual way from the rules above. `ocean.py` holds the sea lanes of the voyages out and home. A voyage is drawn along the usual lane of such ships; only the ports named in its `calls` are on record. The three tours of the pilot (England in Australia 1932-33, in West Indies 1929-30, in South Africa 1995-96) were written before this script.
