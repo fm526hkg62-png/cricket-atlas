@@ -41,18 +41,23 @@ export const airWords = height => height >= HIGH ? `At ${Math.round(height).toLo
 
 export const RINGED = 'Stands ring this field, so the breeze in the middle is likely to be weaker and less steady than the records say.';
 
-// day: { 9: { from, speed, temp, damp }, … }. sea: { bearing, km } or nothing.
-export function peakWords(day, bearing, sea) {
-  const on = HOURS.filter(h => day[h]), out = [], top = (list, f) => list.reduce((m, h) => m === null || f(h) > f(m) ? h : m, null);
+// day: { 9: { from, speed, temp, damp }, … }. sea: { bearing, km } or nothing, and named: true where and when a source tells of a sea breeze. usual: the average of a month, which smooths a change out, and not the record of one day.
+export function peakWords(day, bearing, sea, usual) {
+  const on = HOURS.filter(h => day[h]), out = [], is = usual ? 'is' : 'was', does = (now, then) => usual ? `usually ${now}` : then, top = (list, f) => list.reduce((m, h) => m === null || f(h) > f(m) ? h : m, null);
   if (bearing !== null && on.length) {
     const across = h => Math.abs(day[h].speed * Math.sin((day[h].from - bearing) * rad)), h = top(on, across);
-    if (across(h) >= COUNTS) out.push(`The cross-breeze is strongest at about ${oclock(h)}, at ${mph(across(h))} mph.`);
+    if (across(h) >= COUNTS) out.push(`The cross-breeze ${is} strongest at about ${oclock(h)}, at ${mph(across(h))} mph.`);
   }
-  // The breeze turns and freshens: 40 degrees round and at least 4 km/h stronger inside two hours.
-  const turn = on.find(h => day[h - 2] && apart(day[h].from, day[h - 2].from) >= 40 && day[h].speed >= day[h - 2].speed + 4 && day[h].speed >= COUNTS);
-  if (turn) out.push(sea && sea.km <= 40 && apart(day[turn].from, sea.bearing) <= 60 ? `A sea breeze arrives by about ${oclock(turn)}, from the ${eight(day[turn].from)}.` : `The breeze turns to the ${eight(day[turn].from)} and freshens by about ${oclock(turn)}.`);
+  // The breeze turns and freshens: 40 degrees round and at least 4 km/h stronger inside two hours, or four in the usual figures.
+  const span = usual ? 4 : 2, turn = on.find(h => day[h - span] && apart(day[h].from, day[h - span].from) >= 40 && day[h].speed >= day[h - span].speed + 4 && day[h].speed >= COUNTS);
+  if (turn) {
+    const to = eight(day[turn].from), when = `by about ${oclock(turn)}`, off = sea && sea.km <= 40 && apart(day[turn].from, sea.bearing) <= 60;
+    out.push(!off ? `The breeze ${does('turns', 'turned')} to the ${to} and ${usual ? 'freshens' : 'freshened'} ${when}.`
+      : sea.named ? `A sea breeze ${does('arrives', 'arrived')} ${when}, from the ${to}.`
+      : `The breeze ${does('turns', 'turned')} to come off the sea ${when}, from the ${to}.`);
+  }
   const damp = on.filter(h => day[h].damp !== null);
-  if (damp.length > 1) { const h = top(damp, h => day[h].damp); out.push(`The air is dampest at about ${oclock(h)}, at ${Math.round(day[h].damp)}% humidity. Bowlers have always fancied damp air, but experiments have not found that it makes the ball swing.`); }
+  if (damp.length > 1) { const h = top(damp, h => day[h].damp); out.push(`The air ${is} dampest at about ${oclock(h)}, at ${Math.round(day[h].damp)}% humidity. Bowlers have always fancied damp air, but experiments have not found that it makes the ball swing.`); }
   return out.join(' ');
 }
 
@@ -65,7 +70,7 @@ let left = false; // the batsman chosen holds from ground to ground
 // ends: [{ name: 'the Pavilion End', towards }] or none. day, height, sea: as above. bearing: of the pitch, or null. why: the key's entry on bowling into the wind, if it has one.
 // enclosed: stands ring the field. go(minutes): the visitor pressed the strip at that time.
 // Returns the box and two ways to move it: at(hour) for the words, and head(minutes) for the marker on the strip.
-export function swingPanel({ ends, day, height, sea, bearing, why, enclosed, go }) {
+export function swingPanel({ ends, day, usual, height, sea, bearing, why, enclosed, go }) {
   const box = el('section', '', 'swing'), rows = [], air = el('p', airWords(height ?? 0), 'swingAir'), top = el('div', '', 'swingTop'), chart = el('div', '', 'dayStrip');
   const read = Boolean(ends.length);
   let hour = 14, from = 0;
@@ -77,7 +82,7 @@ export function swingPanel({ ends, day, height, sea, bearing, why, enclosed, go 
   }
   const list = el('dl', '', 'fromEnds');
   for (const e of ends) { const dd = el('dd'), dt = el('dt', `From ${e.name}`); list.append(dt, dd); rows.push([e, dd, dt]); }
-  const peaks = el('p', peakWords(day, bearing, sea), 'peaks'), label = el('p', LABEL, 'swingLabel');
+  const peaks = el('p', peakWords(day, bearing, sea, usual), 'peaks'), label = el('p', LABEL, 'swingLabel');
   let whose = null;
   if (read) {
     whose = el('div', '', 'pair'); whose.setAttribute('role', 'group'); whose.setAttribute('aria-label', 'Show the day from this end');
