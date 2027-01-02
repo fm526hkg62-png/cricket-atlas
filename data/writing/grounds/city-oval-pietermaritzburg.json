@@ -1,0 +1,115 @@
+{
+ "description": {
+  "text": "The Msunduzi River bends round two sides of this ground, in the woods and gardens of Alexandra Park. R. G. Warton's side, the first from England to tour South Africa, played twice here in February 1889, and MCC and England teams kept coming until December 2015. The Jubilee Pavilion follows the one at Queen's Park in Chesterfield, and a tree grows inside the boundary. Anybody who makes a hundred or takes five wickets in an innings may plant another, so a good player can come back years later and sit in his own shade.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/City_Oval",
+   "https://m.tonight.co.za/ios/behindthenews/then-and-now-alexandra-park-pietermaritzburg-a4bdbab9-3715-4e54-9458-0247756e44b8",
+   "https://en.wikipedia.org/wiki/Msunduzi_River",
+   "https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1888%E2%80%9389",
+   "Esri World Topo Map: 'Alexandra Park'",
+   "Esri World Topo Map: 'Msunduze'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Msunduzi River",
+    "Esri World Topo Map: 'Msunduze'; https://en.wikipedia.org/wiki/Msunduzi_River"
+   ],
+   [
+    "Alexandra Park",
+    "Esri World Topo Map: 'Alexandra Park'"
+   ],
+   [
+    "the Jubilee Pavilion and Queen's Park, Chesterfield",
+    "https://m.tonight.co.za/ios/behindthenews/then-and-now-alexandra-park-pietermaritzburg-a4bdbab9-3715-4e54-9458-0247756e44b8"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees inside the boundary",
+   "ll": "-29.610076,30.381428",
+   "feature": "f3",
+   "text": "The playing field takes in trees on this side. A ball that hits the tree counts four, and to score six a batter must clear it without touching a leaf.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/pietermaritzburg.html",
+    "https://en.wikipedia.org/wiki/City_Oval"
+   ]
+  },
+  {
+   "kind": "pavilion",
+   "name": "The Jubilee Pavilion",
+   "ll": "-29.610370,30.379970",
+   "feature": "f1",
+   "text": "The foundation stone was laid on 22 June 1897, the day of Queen Victoria's Diamond Jubilee. The pavilion was finished on 24 May of the next year, which was her birthday.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://m.tonight.co.za/ios/behindthenews/then-and-now-alexandra-park-pietermaritzburg-a4bdbab9-3715-4e54-9458-0247756e44b8",
+    "https://en.wikipedia.org/wiki/City_Oval"
+   ],
+   "photo": {
+    "title": "00000-Alexandra Park Pavilion-Pietermaritzburg-s.jpg",
+    "caption": "The pavilion in 1988"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The Msunduzi",
+   "ll": "-29.609970,30.379098",
+   "feature": "f11",
+   "text": "A brown river that loops round the ground on its way through the park. The Dusi, a canoe race of about 75 miles to Durban, has started on it since 1951.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Msunduzi_River",
+    "https://en.wikipedia.org/wiki/Dusi_Canoe_Marathon",
+    "Esri World Topo Map: 'Msunduze'"
+   ],
+   "photo": {
+    "title": "Duzi1.jpg",
+    "caption": "The Msunduzi in Pietermaritzburg, at the College Road bridge"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Alexandra Park",
+   "ll": "-29.612400,30.382500",
+   "feature": null,
+   "text": "The park, opened in 1863, took its name from the Danish princess who married the Prince of Wales. A bandstand in honour of the regiments at Fort Napier went up in 1892, and military and civic bands played here.",
+   "basis": "map",
+   "sources": [
+    "https://m.tonight.co.za/ios/behindthenews/then-and-now-alexandra-park-pietermaritzburg-a4bdbab9-3715-4e54-9458-0247756e44b8",
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/pietermaritzburg.html",
+    "Esri World Topo Map: 'Alexandra Park'"
+   ],
+   "photo": {
+    "title": "PMB 1898 Band Stand.jpg",
+    "caption": "The bandstand in Alexandra Park, from a book of 1898",
+    "crop": [
+     0.03,
+     0.04,
+     0.97,
+     0.86
+    ],
+    "author": "Unknown photographer"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "Matting was in use when cricket settled here in 1892. The first turf pitch was laid in 1935, for the visit of Vic Richardson's Australians.",
+   "year": 1935,
+   "sources": [
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/pietermaritzburg.html"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "description": {
+  "text": "Planes come in low just to the south of this ground, on their way down to Indira Gandhi International Airport, which begins just across Dwarka Road. Two green fields lie side by side here among thick trees inside the Air Force station, Palam A to the west and Palam B to the east, and the Services side has played at Palam since 1958. One touring side has come. The South Africans lost to India A here on 29 September 2015, at the start of their tour, with the airliners for company.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palam_A_Stadium",
+   "https://en.wikipedia.org/wiki/Palam_B_Ground",
+   "https://www.espncricinfo.com/story/searching-for-civilians-in-palam-622515",
+   "Esri World Topo Map: 'Palam AFS Sports Complex'",
+   "Esri World Topo Map: 'Dwarka Road'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Indira Gandhi International Airport",
+    "Esri World Topo Map: 'Indira Gandhi International'; https://en.wikipedia.org/wiki/Palam_A_Stadium"
+   ],
+   [
+    "Dwarka Road",
+    "Esri World Topo Map: 'Dwarka Road'"
+   ],
+   [
+    "the Air Force station",
+    "https://en.wikipedia.org/wiki/Palam_A_Stadium"
+   ],
+   [
+    "Palam B",
+    "https://en.wikipedia.org/wiki/Palam_B_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Palam Air Force Station",
+   "ll": "28.572600,77.123000",
+   "feature": null,
+   "text": "The field is inside an air force station and closed to the public. In November 2017 a Ranji Trophy match here was stopped all the same, when a man drove his car across the pitch, twice.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/story/searching-for-civilians-in-palam-622515",
+    "https://www.espncricinfo.com/print/story/1125322",
+    "Esri World Topo Map: 'Palam AFS Sports Complex'",
+    "https://en.wikipedia.org/wiki/Palam_A_Stadium"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Palam B Ground",
+   "ll": "28.571600,77.123900",
+   "feature": "f11",
+   "text": "Another field lies so close that the two almost touch. Palam B was laid out in 1996 and is a home of the Services side.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Palam_B_Ground"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The airport runway",
+   "ll": "28.569930,77.116900",
+   "feature": null,
+   "text": "The eastern end of a runway of Indira Gandhi International Airport. On some mornings the airliners fly low over the pavilion roof.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/story/searching-for-civilians-in-palam-622515"
+   ],
+   "photo": {
+    "title": "Delhi Airport from Runway 1.jpg",
+    "caption": "Delhi airport seen from a runway in June 2018"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Dwarka Road",
+   "ll": "28.571480,77.121630",
+   "feature": "f10",
+   "text": "A busy road runs past, close enough for the horns to be heard. People without a pass have climbed its fence to see the cricket.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/story/searching-for-civilians-in-palam-622515",
+    "Esri World Topo Map: 'Dwarka Road'"
+   ]
+  }
+ ],
+ "notes": []
+}
