@@ -1,7 +1,7 @@
-GROUND = dict(level=18, half=130, field='present', pitch_note='The field was marked for football when the picture was taken, and no square can be seen, so no pitch is drawn.',
+GROUND = dict(level=18, half=130, field='altered', field_note='The field is marked and worn by football today.', pitch_note='No square can be seen, so no pitch is drawn.',
   ring=m((1.6,65.6),(12.3,64.2),(22.8,62.2),(34.0,60.5),(46.6,58.7),(56.8,52.0),(66.1,43.6),(76.0,34.6),(84.0,23.5),(88.2,10.4),(88.9,-3.3),(84.8,-16.5),(80.7,-29.0),(75.4,-40.9),(67.8,-51.4),(57.9,-59.7),(47.0,-65.9),(35.5,-70.0),(23.7,-71.3),(12.3,-71.2),(1.6,-70.6),(-8.9,-69.6),(-19.8,-69.2),(-31.3,-67.8),(-42.8,-64.3),(-52.2,-57.1),(-61.2,-48.9),(-71.1,-40.3),(-79.2,-29.5),(-83.2,-16.7),(-84.6,-3.3),(-83.6,10.2),(-80.0,23.2),(-73.8,35.1),(-65.4,45.4),(-54.9,53.1),(-43.6,58.9),(-32.0,62.5),(-20.4,64.3),(-9.4,66.2)),
   features=[
-    f('stand', px((457,152),(738,150),(738,218),(457,220)), 9, 'The grandstand of 1887', OSM + "'City Oval Grandstand'; the year from the caption of Commons' File:Ballarat_city_oval.jpg"),
+    f('stand', px((457,152),(738,150),(738,218),(457,220)), 9, 'The City Oval Grandstand', OSM + "'City Oval Grandstand'"),
     f('building', px((835,168),(1015,262),(985,310),(935,352),(805,270)), 5),
     f('building', px((65,1095),(165,1105),(165,1205),(60,1190)), 5, 'City Oval Bowling Club Rooms', OSM + "'City Oval Bowling Club Rooms'"),
     f('building', px((370,1275),(420,1280),(395,1430),(355,1425)), 4),

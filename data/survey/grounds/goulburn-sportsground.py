@@ -1,0 +1,15 @@
+GROUND = dict(level=18, half=130, field='present', fine=True, ring_note='The line follows the edge of the grass inside the cycling track, which OpenStreetMap names the Dunc Grey Velodrome. Trees hide the edge in the north-east.',
+  square=px((765,745),(855,790),(762,928),(685,868)), bearing=34, within=3,
+  note='The edges of the square can be seen; the line follows its long sides. ' + MID, ends=[],
+  ring=m((-0.9,53.5),(9.0,53.1),(18.8,51.1),(28.0,47.2),(37.0,42.6),(45.2,36.6),(52.1,29.0),(57.1,20.1),(59.7,10.2),(61.7,0.5),(62.2,-9.4),(61.5,-19.3),(58.9,-28.9),(54.6,-37.7),(49.4,-46.0),(43.2,-53.5),(35.9,-60.1),(27.8,-65.7),(18.8,-70.0),(9.1,-72.5),(-0.9,-73.3),(-10.9,-72.7),(-20.6,-70.3),(-29.9,-66.4),(-38.4,-61.1),(-45.8,-54.4),(-52.0,-46.6),(-57.1,-38.1),(-60.9,-29.0),(-63.1,-19.3),(-63.6,-9.4),(-63.0,0.4),(-61.7,10.3),(-58.1,19.7),(-52.9,28.3),(-46.5,36.2),(-39.0,43.1),(-30.4,48.4),(-20.7,51.5),(-10.8,53.5)),
+  features=[
+    f('building', px((205,670),(325,680),(310,855),(185,845)), 9), f('building', px((400,500),(425,525),(345,650),(318,635)), 4),
+    f('building', px((665,15),(690,90),(815,95),(820,140),(715,262),(590,180)), 9), f('building', px((875,212),(912,250),(875,290),(838,250)), 5),
+    f('floodlight', px((657,404)), 25), f('floodlight', px((1140,742)), 25), f('floodlight', px((340,875)), 25), f('floodlight', px((825,1205)), 25),
+    f('trees', px((840,420),(980,440)), 18, line=True), f('trees', px((1085,540)), 18),
+    f('trees', px((1350,780),(1190,1000),(1000,1280),(880,1450)), 8, line=True), f('trees', px((180,1000),(430,1190),(640,1340),(860,1480)), 8, line=True),
+    f('trees', px((870,100),(1050,250),(1250,400),(1450,530)), 18, line=True), f('trees', px((330,350),(230,410),(80,450)), 18, line=True), f('trees', px((1180,480)), 18),
+    f('trees', px((140,620),(60,730)), 8, line=True),
+    f('road', m((-330,100),(-170,-12),(25,-148),(235,-290)), name='Verner Street', src=ESRI + "'Verner St'", line=True),
+    f('road', m((-70,-280),(25,-148),(160,42),(285,230)), name='Faithfull Street', src=ESRI + "'Faithfull St'", line=True),
+    f('other', m((-45,180)), name='Victoria Park', src=ESRI + "'Victoria Park'")])
