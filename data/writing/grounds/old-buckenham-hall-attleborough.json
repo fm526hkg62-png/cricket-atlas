@@ -1,0 +1,83 @@
+{
+ "description": {
+  "text": "Lionel Robinson, an Australian who had made a fortune in finance, bought the estate in 1906, and had this ground laid in a clearing in the woods close to his new mansion. His eleven beat the South Africans here by 191 runs in September 1912. The Australians came at the beginning of May 1921, and as many as 10,000 people are thought to have got out to this corner of Norfolk to see Jack Hobbs make 85 against them. The mansion burnt down in 1952. The village club plays on, inside the same ring of trees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Esri World Topo Map: 'Old Buckenham'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the mansion, Old Buckenham Hall",
+    "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "52.469310,1.033930",
+   "feature": "f1",
+   "text": "This brick one was built in 1988. Robinson's pavilion was of timber with a thatched roof. The school that had the Hall after him took it away to its new fields at Brettenham in Suffolk, and it is there yet.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Old Buckenham Hall",
+   "ll": "52.470580,1.035350",
+   "feature": null,
+   "text": "Robinson pulled down the Georgian house of Frederick Duleep Singh and built a huge one in the Jacobean manner. It was a school when fire destroyed it in December 1952. Only an annexe was saved, and somebody lives in that.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The woods round the field",
+   "ll": "52.467999,1.032845",
+   "feature": "f6",
+   "text": "The trees stand close on every side, and two of the plantations have names of their own on the map, the Dell and Nuttery Plantation.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'The Dell'",
+    "Esri World Topo Map: 'Nuttery Plantation'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The gateway",
+   "ll": "52.469871,1.038030",
+   "feature": null,
+   "text": "The gate piers are of brick, with a stone bird on the tallest, and the drive behind them went through the trees to the Hall.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Gateway to Old Buckenham Hall - geograph.org.uk - 4668580.jpg",
+    "caption": "The gateway in September 2015"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2011,
+   "text": "A history of cricket in the village, published in 2011, says that the square was made with clay from a lake on the estate, held together by chicken-wire netting, under turf brought from Australia. Robinson wanted one \"as fast as those common in Australia\".",
+   "sources": [
+    "https://oldbuckenham.blogspot.com/2011/02/cricket-in-old-buckenham.html",
+    "https://en.wikipedia.org/wiki/Old_Buckenham_Hall_Cricket_Ground"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees of the Parks",
+   "at": [
+    -1.254289,
+    51.763011
+   ],
+   "feature": "f4",
+   "text": "The first trees of the arboretum were planted in 1865, sixteen years before the cricketers came. Behind the sightscreen at the Norham Gardens End they make a dark bank of leaves.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:First-class_cricket_on_The_Parks,_Oxford_-_geograph.org.uk_-_3449053.jpg",
+    "https://en.wikipedia.org/wiki/University_Parks"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-parks-oxford-1.jpg",
+    "caption": "Oxford against Worcestershire, with the trees behind, in May 2013",
+    "author": "Hugh Chevallier",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:First-class_cricket_on_The_Parks,_Oxford_-_geograph.org.uk_-_3449053.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The River Cherwell",
+   "at": [
+    -1.2469,
+    51.7629
+   ],
+   "feature": null,
+   "text": "The Cherwell runs along the eastern edge of the Parks, under a footbridge that everybody calls Rainbow Bridge for its shape.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_Parks",
+    "Esri World Topo Map: 'River Cherwell'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Martin Donnelly's bench",
+   "at": [
+    -1.253677,
+    51.761906
+   ],
+   "feature": null,
+   "text": "A bench under the trees is for Martin Donnelly, a tank major in the war, who batted for New Zealand in 1937 and 1949 and for Oxford in the two summers after the peace. Another is for Colin Cowdrey, from his Oxford friends.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Photograph_of_a_bench_(OpenBenches_483).jpg",
+    "https://commons.wikimedia.org/wiki/File:Photograph_of_a_bench_(OpenBenches_484).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-parks-oxford-3.jpg",
+    "caption": "Donnelly's bench beside the field in July 2017",
+    "author": "edent",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_bench_(OpenBenches_483).jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -1.253885,
+    51.761515
+   ],
+   "feature": "f1",
+   "text": "T. G. Jackson built this in 1881, with gables, a lantern on the roof and a Long Room behind the balcony. It was put behind the bowler's arm, at the same distance from the wicket as the one at Lord's.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Oxford_University_Cricket_Club_ground_-_geograph.org.uk_-_3918717.jpg",
+    "https://en.wikipedia.org/wiki/University_Parks",
+    "https://archive.org/stream/cu31924031254406/cu31924031254406_djvu.txt"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-parks-oxford-4.jpg",
+    "caption": "The pavilion across the field in March 2014",
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oxford_University_Cricket_Club_ground_-_geograph.org.uk_-_3918717.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1897,
+   "text": "The Jubilee Book of Cricket, published in 1897, said the move to the Parks in 1881 had given Oxford what it wanted for the early part of the season, \"a hard, fast ground\", much better practice for Lord's than the old one at Cowley.",
+   "sources": [
+    "https://archive.org/stream/cu31924031254406/cu31924031254406_djvu.txt"
+   ]
+  }
+ ]
+}

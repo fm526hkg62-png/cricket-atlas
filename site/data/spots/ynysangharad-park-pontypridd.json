@@ -1,0 +1,118 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "The River Taff",
+   "at": [
+    -3.336278,
+    51.59941
+   ],
+   "feature": "f9",
+   "text": "The Rhondda joins the Taff at a corner of the park. In 1929, the year of the South Africans' match, a flood did so much damage that the memorials and paths were laid out again farther from the water.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Taff_view_-_geograph.org.uk_-_1740564.jpg",
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park",
+    "Esri World Topo Map: 'River Taff'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "ynysangharad-park-pontypridd-1.jpg",
+    "caption": "The Taff beside the park in March 2010",
+    "author": "Derek Cummings",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taff_view_-_geograph.org.uk_-_1740564.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The lido",
+   "at": [
+    -3.338688,
+    51.601646
+   ],
+   "feature": "f12",
+   "text": "The open-air baths were added in 1927 and held a thousand people on a good day. They were shut for two decades and opened again in August 2015.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The cricket pavilion",
+   "at": [
+    -3.336658,
+    51.601251
+   ],
+   "feature": "f1",
+   "text": "A brick pavilion of two storeys was put up in the middle of the 1990s, in place of one with a single storey.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Ynysangharad_Park_Cricket_Ground_-_geograph.org.uk_-_421727.jpg",
+    "https://glamorgancricketarchives.com/pontypridd-2/"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "ynysangharad-park-pontypridd-3.jpg",
+    "caption": "The pavilion across the field in May 2007",
+    "author": "Kev Griffin",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ynysangharad_Park_Cricket_Ground_-_geograph.org.uk_-_421727.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The bandstand",
+   "at": [
+    -3.3367,
+    51.60162
+   ],
+   "feature": null,
+   "text": "The bandstand has eight sides and a red roof and stands in its own ring of benches, a short walk from the boundary.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Bandstand_in_Ynysangharad_Park,_Pontypridd_-_geograph.org.uk_-_1808818.jpg",
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "ynysangharad-park-pontypridd-4.jpg",
+    "caption": "The bandstand through the willows in April 2010",
+    "author": "Ruth Sharville",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bandstand_in_Ynysangharad_Park,_Pontypridd_-_geograph.org.uk_-_1808818.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "The memorial to Evan and James James",
+   "at": [
+    -3.336,
+    51.6025
+   ],
+   "feature": null,
+   "text": "Evan James and his son James, both of Pontypridd, wrote the words and the tune of Hen Wlad Fy Nhadau in 1856. Goscombe John's two bronze figures, for poetry and music, were unveiled in July 1930 before 10,000 people.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

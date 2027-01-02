@@ -1,0 +1,71 @@
+{
+ "description": {
+  "text": "This is a running track, and for one day in 1981 it was a cricket ground. The stadium was new that summer, and to open it Gloucestershire played the Australians here on 2 September, under lights, in a game of forty overs a side. The Australians had just lost the Ashes, and now they were bowled out for 105 and beaten by 72 runs. The athletes have had the place to themselves since, with the rugby players. Pittville Park, with its two lakes, is over the road.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prince_of_Wales_Stadium",
+   "https://i.imgci.com/db/ARCHIVE/1980S/1981/AUS_IN_ENG/AUS_GLOUCS_02SEP1981.html",
+   "https://en.wikipedia.org/wiki/Pittville",
+   "Esri World Topo Map: 'Pittville Park'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Prince of Wales Stadium",
+    "https://en.wikipedia.org/wiki/Prince_of_Wales_Stadium"
+   ],
+   [
+    "Pittville Park",
+    "Esri World Topo Map: 'Pittville Park'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The running track",
+   "ll": "51.910300,-2.080600",
+   "feature": null,
+   "text": "The track was laid again in 1999, and Cheltenham's harriers and rugby men share what is inside it. The cricket pitch of 1981 was in the same space.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Prince_of_Wales_Stadium"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "Pittville Lake",
+   "ll": "51.910000,-2.076000",
+   "feature": null,
+   "text": "Joseph Pitt laid out Pittville early in the nineteenth century with a pump room for the spa water, long gardens and two lakes.",
+   "basis": "map",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Pittville",
+    "Esri World Topo Map: 'Pittville Park'"
+   ],
+   "photo": {
+    "title": "Pittville Park Lake - geograph.org.uk - 5575269.jpg",
+    "caption": "The lake in October 2017"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "Tommy Taylor's Lane",
+   "ll": "51.910710,-2.079417",
+   "feature": "f8",
+   "text": "The lane runs past the stadium between the playing fields, with big trees along one side.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "Esri World Topo Map: 'Tommy Taylor's Lane'"
+   ],
+   "photo": {
+    "title": "Cheltenham Tommy Taylor's Lane Marle Hill - geograph.org.uk - 4263761.jpg",
+    "caption": "The lane in November 2014"
+   }
+  }
+ ],
+ "notes": []
+}

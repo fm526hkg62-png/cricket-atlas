@@ -1,0 +1,119 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "church",
+   "name": "Glover's Needle",
+   "at": [
+    -2.22283,
+    52.1911
+   ],
+   "feature": null,
+   "text": "This spire, 245 feet high, has had no church under it since 1949, when the last of St Andrew's was pulled down and the tower left where it was. Glove-making was the city's trade, and gave it the name.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Watching_cricket_at_New_Road_-_geograph.org.uk_-_8369735.jpg",
+    "https://en.wikipedia.org/wiki/Glover%27s_Needle"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "new-road-worcester-1.jpg",
+    "caption": "The spire beyond the crowd in July 2026",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Watching_cricket_at_New_Road_-_geograph.org.uk_-_8369735.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The River Severn",
+   "at": [
+    -2.224423,
+    52.190044
+   ],
+   "feature": "f11",
+   "text": "By 2024 the river had covered the ground thirty times since 1899, nineteen of them in the last twenty-four years. The groundstaff drag the silt off the square while some water still lies on it, and it goes away with the flood.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Winter_flooding_at_New_Road_-_geograph.org.uk_-_988571.jpg",
+    "https://en.wikipedia.org/wiki/New_Road,_Worcester",
+    "https://www.pitchcare.com/blogs/news/severn-up"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "new-road-worcester-2.jpg",
+    "caption": "The field under water in January 2008",
+    "author": "Mark Nightingale",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Winter_flooding_at_New_Road_-_geograph.org.uk_-_988571.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "church",
+   "name": "Worcester Cathedral",
+   "at": [
+    -2.2208,
+    52.1887
+   ],
+   "feature": null,
+   "text": "The tower was finished in 1374 and is seen best from this side of the river. The Dean and Chapter were landlords of the cricket ground until 1976, when the county bought it for £30,000.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:The_loveliest_view_in_County_Cricket,_and_Worcester%27s_County_Ground,_New_Road_-_geograph.org.uk_-_7155364.jpg",
+    "https://en.wikipedia.org/wiki/Worcester_Cathedral",
+    "https://en.wikipedia.org/wiki/New_Road,_Worcester"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "new-road-worcester-3.jpg",
+    "caption": "The cathedral over the trees in April 2022",
+    "author": "Ruth Sharville",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_loveliest_view_in_County_Cricket,_and_Worcester%27s_County_Ground,_New_Road_-_geograph.org.uk_-_7155364.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "pavilion",
+   "name": "The Graeme Hick Pavilion",
+   "at": [
+    -2.228125,
+    52.189263
+   ],
+   "feature": "f1",
+   "text": "Named after the batsman who made 315 not out for Worcestershire on this field against Durham in 2002.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:The_Graeme_Hick_Pavilion_-_geograph.org.uk_-_2525750.jpg",
+    "https://en.wikipedia.org/wiki/New_Road,_Worcester"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "new-road-worcester-4.jpg",
+    "caption": "The pavilion in July 2011",
+    "author": "Stephen Rogerson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Graeme_Hick_Pavilion_-_geograph.org.uk_-_2525750.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2018,
+   "text": "Tim Packwood, the head groundsman, said in 2018 that the weight of the floodwater helps to press the square down.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/worcestershire-ccc"
+   ]
+  }
+ ]
+}

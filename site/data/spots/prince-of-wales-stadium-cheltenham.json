@@ -1,0 +1,75 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "Tommy Taylor's Lane",
+   "at": [
+    -2.079534,
+    51.910781
+   ],
+   "feature": "f8",
+   "text": "The lane runs past the stadium between the playing fields, with big trees along one side.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Cheltenham_Tommy_Taylor%27s_Lane_Marle_Hill_-_geograph.org.uk_-_4263761.jpg",
+    "Esri World Topo Map: 'Tommy Taylor's Lane'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "prince-of-wales-stadium-cheltenham-1.jpg",
+    "caption": "The lane in November 2014",
+    "author": "Roy Hughes",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cheltenham_Tommy_Taylor%27s_Lane_Marle_Hill_-_geograph.org.uk_-_4263761.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "Pittville Lake",
+   "at": [
+    -2.076,
+    51.91
+   ],
+   "feature": null,
+   "text": "Joseph Pitt laid out Pittville early in the nineteenth century with a pump room for the spa water, long gardens and two lakes.",
+   "basis": "map",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Pittville_Park_Lake_-_geograph.org.uk_-_5575269.jpg",
+    "https://en.wikipedia.org/wiki/Pittville",
+    "Esri World Topo Map: 'Pittville Park'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "prince-of-wales-stadium-cheltenham-2.jpg",
+    "caption": "The lake in October 2017",
+    "author": "Mary and Angus Hogg",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pittville_Park_Lake_-_geograph.org.uk_-_5575269.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The running track",
+   "at": [
+    -2.0806,
+    51.9103
+   ],
+   "feature": null,
+   "text": "The track was laid again in 1999, and Cheltenham's harriers and rugby men share what is inside it. The cricket pitch of 1981 was in the same space.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Prince_of_Wales_Stadium"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

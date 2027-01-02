@@ -1,0 +1,95 @@
+{
+ "description": {
+  "text": "The Gnoll takes its name from a knoll, and ball games were played on the meadows under it in Henry Grant's time, early in the nineteenth century, below the windows of his big house. Neath's cricketers have been here since the 1840s, with the rugby men as neighbours on the other side of the stand. Glamorgan brought the Australians in 1985, 1989 and 1993, and in August 1987 a Neath Invitation XI ran the Pakistanis to within 13 runs. The wooded hill of the old estate goes up to the east, with the town on the other three sides.",
+  "sources": [
+   "https://glamorgancricketarchives.com/neath-1/",
+   "https://glamorgancricketarchives.com/neath-2/",
+   "https://en.wikipedia.org/wiki/The_Gnoll",
+   "https://en.wikipedia.org/wiki/Gnoll_Country_Park",
+   "Esri World Topo Map: 'Gnoll Park Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Gnoll estate",
+    "https://en.wikipedia.org/wiki/Gnoll_Country_Park"
+   ],
+   [
+    "the rugby ground",
+    "https://en.wikipedia.org/wiki/The_Gnoll"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The rugby ground",
+   "ll": "51.663674,-3.797770",
+   "feature": "f9",
+   "text": "Neath's rugby club plays here, back to back with the cricket. Since July 2024 it has been the home of the Welsh rugby league sides as well.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/The_Gnoll"
+   ],
+   "photo": {
+    "title": "Rugby ground side of Gnoll Park Road, Neath - geograph.org.uk - 2277128.jpg",
+    "caption": "The back of the rugby ground from Gnoll Park Road in February 2011"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "51.662694,-3.795953",
+   "feature": "f2",
+   "text": "The cricketers' pavilion stands on the side away from the rugby. The county archive has a photograph of it in 1993, the year the Australians made their third visit.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://glamorgancricketarchives.com/neath-2/"
+   ]
+  },
+  {
+   "kind": "hills",
+   "name": "The Gnoll estate",
+   "ll": "51.664200,-3.787500",
+   "feature": null,
+   "text": "The Mackworths, who made their money from coal and copper, laid out cascades and a grotto on this hillside in the eighteenth century. Their house was pulled down in 1957, and its grounds are a public park.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gnoll_Country_Park",
+    "Esri World Topo Map: 'Gnoll Country Park'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Neath Leisure Centre",
+   "ll": "51.662461,-3.797674",
+   "feature": "f5",
+   "text": "The town's sports hall is beside the field. Cricketers had been able to practise out of the rain here since October 1954, when Glamorgan's indoor school was opened at the Gnoll.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://glamorgancricketarchives.com/neath-2/",
+    "https://en.wikipedia.org/wiki/The_Gnoll"
+   ],
+   "photo": {
+    "title": "Neath Leisure Centre - geograph.org.uk - 2277163.jpg",
+    "caption": "The leisure centre in February 2011"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1969,
+   "text": "Problems with the pitch meant that from the late 1960s only one-day games were played here, the first Sunday League match among them in 1969. Glamorgan's Championship cricket came back in 1986.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Gnoll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "description": {
+  "text": "Middlesbrough's cricketers opened this ground in May 1875, with a fence eight feet high right round it and a pavilion of two storeys on the north side. Some of them had already formed Middlesbrough FC, which moved in beside the cricketers and in time had the field to itself. The Australians beat eighteen of the town here in July 1880, and returned in July 1882 to beat Yorkshire by seven wickets. Football left in 1903, and the terraces that were built on the grass stand there still.",
+  "sources": [
+   "https://yorkshireccc.com/news/throwback-thursday-middlesbrough-part-2",
+   "https://en.wikipedia.org/wiki/Linthorpe_Road",
+   "https://en.wikipedia.org/wiki/Albert_Park,_Middlesbrough",
+   "Esri World Topo Map: 'Linthorpe Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the pavilion of 1875",
+    "https://yorkshireccc.com/news/throwback-thursday-middlesbrough-part-2"
+   ],
+   [
+    "Linthorpe Road",
+    "Esri World Topo Map: 'Linthorpe Road'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "Portman Street",
+   "ll": "54.569385,-1.240651",
+   "feature": "f7",
+   "text": "Brick terraces run across the field now, with bay windows on the pavement and lanes behind.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "Esri World Topo Map: 'Portman Street'"
+   ],
+   "photo": {
+    "title": "Athol Street - geograph.org.uk - 809166.jpg",
+    "caption": "Athol Street, one of the terraces close by, in September 2006"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The football ground",
+   "ll": "54.569000,-1.240000",
+   "feature": null,
+   "text": "Middlesbrough were elected to the Football League in 1899, and 17,000 people saw them beat Everton here in September 1902. They left at the end of that season and took the grandstand with them.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Linthorpe_Road"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Albert Park",
+   "ll": "54.565500,-1.240500",
+   "feature": null,
+   "text": "Henry Bolckow, the ironmaster who was the town's first mayor, bought this land and gave it to Middlesbrough for a park. Prince Arthur opened it in August 1868, and the football club played its first games in it.",
+   "basis": "map",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Albert_Park,_Middlesbrough",
+    "Esri World Topo Map: 'Albert Park'"
+   ],
+   "photo": {
+    "title": "Main entrance to Albert Park, Middlesbrough - geograph.org.uk - 7004573.jpg",
+    "caption": "The gates and lodge of the park in October 2021"
+   }
+  }
+ ],
+ "notes": []
+}

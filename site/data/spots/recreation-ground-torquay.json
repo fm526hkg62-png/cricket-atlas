@@ -1,0 +1,130 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "pavilion",
+   "name": "The cricket pavilion",
+   "at": [
+    -3.541655,
+    50.462855
+   ],
+   "feature": "f1",
+   "text": "A white timber building behind a picket fence, with the dressing rooms upstairs and a balcony outside them that looks over the field towards the sea.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Torquay_Recreation_Ground_Cricket_Pavilion.jpg",
+    "https://www.torbayweekly.co.uk/news/sport/1829369/first-class-conditions-and-history-at-the-rec.html"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "recreation-ground-torquay-1.jpg",
+    "caption": "The pavilion, with the scoreboard on the left, in December 2017",
+    "author": "Jgjsmith006",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Torquay_Recreation_Ground_Cricket_Pavilion.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Torre Abbey",
+   "at": [
+    -3.540606,
+    50.463975
+   ],
+   "feature": "f12",
+   "text": "Six canons from Welbeck founded the abbey in 1196. The house that came down from it is now an art gallery with gardens.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Torre_Abbey"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "The King's Gardens",
+   "at": [
+    -3.539518,
+    50.460999
+   ],
+   "feature": "f15",
+   "text": "The pond in the gardens beside the field has ducks on it and, on the word of a visiting cricketer, a good many lost balls in it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Dozy_ducks,_The_King%27s_Gardens,_Torquay_-_geograph.org.uk_-_1964003.jpg",
+    "https://www.torbayweekly.co.uk/news/sport/1829369/first-class-conditions-and-history-at-the-rec.html",
+    "Esri World Topo Map: 'The King's Gardens'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "recreation-ground-torquay-3.jpg",
+    "caption": "Ducks by the pond in July 2010",
+    "author": "Tom Jolliffe",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dozy_ducks,_The_King%27s_Gardens,_Torquay_-_geograph.org.uk_-_1964003.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "stand",
+   "name": "The grandstand",
+   "at": [
+    -3.542645,
+    50.461409
+   ],
+   "feature": "f2",
+   "text": "The stand belongs to the rugby side of the ground's life. It held about 600 when it was new, and only half of it is used now.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Torquay_Recreation_Ground_Grandstand.jpg",
+    "https://en.wikipedia.org/wiki/Recreation_Ground,_Torquay"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "recreation-ground-torquay-4.jpg",
+    "caption": "The grandstand in December 2017",
+    "author": "Jgjsmith006",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Torquay_Recreation_Ground_Grandstand.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "railway",
+   "name": "Torquay Station",
+   "at": [
+    -3.543211,
+    50.461215
+   ],
+   "feature": "f10",
+   "text": "The Dartmouth and Torbay Railway opened a station here on 2 August 1859, close to the sands. Goods were kept away at the older one up the line, so that visitors should have only passengers and carriages round them.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Torquay_railway_station"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 2025,
+   "text": "Patrick Duke, a club cricketer, wrote in 2025 of a \"hard, bouncy wicket that is markedly different from many low or slow tracks at nearby grounds\".",
+   "sources": [
+    "https://www.torbayweekly.co.uk/news/sport/1829369/first-class-conditions-and-history-at-the-rec.html"
+   ]
+  }
+ ]
+}

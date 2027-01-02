@@ -1,0 +1,113 @@
+{
+ "description": {
+  "text": "The college boys go home for the summer and the county cricketers come in. Gloucestershire first played here in 1872, and the festival has been part of their summer ever since, in front of the gymnasium that F. H. Lockwood finished for Cheltenham College in 1864. W. G. Grace made 318 not out on the field against Yorkshire in August 1876. The Australians have been visitors since 1884 and have played 13 of the 28 touring matches. Cheltenham General Hospital is across Sandford Road, behind the trees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/College_Ground,_Cheltenham",
+   "https://commons.wikimedia.org/wiki/File:Cheltenham_College_Pavilion_(42815564385).jpg",
+   "https://en.wikipedia.org/wiki/Cheltenham_General_Hospital",
+   "https://www.pitchcare.com/blogs/news/cheltenham-college-gloucestershire-cricket-gets-schooled",
+   "Esri World Topo Map: 'Sandford Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the gymnasium of Cheltenham College",
+    "https://commons.wikimedia.org/wiki/File:Cheltenham_College_Pavilion_(42815564385).jpg"
+   ],
+   [
+    "Cheltenham General Hospital",
+    "https://en.wikipedia.org/wiki/Cheltenham_General_Hospital"
+   ],
+   [
+    "Sandford Road",
+    "Esri World Topo Map: 'Sandford Road'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The gymnasium",
+   "ll": "51.890685,-2.074395",
+   "feature": "f1",
+   "text": "Built as a gymnasium in 1864, with a spire near each end and a white balcony between them. At the festival it looks straight on to the game and is the pavilion of the ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://commons.wikimedia.org/wiki/File:Cheltenham_College_Pavilion_(42815564385).jpg",
+    "https://www.pitchcare.com/blogs/news/cheltenham-college-gloucestershire-cricket-gets-schooled"
+   ],
+   "photo": {
+    "title": "Cheltenham College Pavilion (42815564385).jpg",
+    "caption": "The gymnasium on a cricket day in May 2018"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "Cheltenham College chapel",
+   "ll": "51.892383,-2.075235",
+   "feature": "f4",
+   "text": "The college outgrew the chapel it began with, which is the dining hall now, and built this one on a larger scale beside the Bath Road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://www.pitchcare.com/blogs/news/cheltenham-college-gloucestershire-cricket-gets-schooled",
+    "Esri World Topo Map: 'Bath Road'"
+   ],
+   "photo": {
+    "title": "Cheltenham College Chapel - geograph.org.uk - 3496221.jpg",
+    "caption": "The chapel from the road in November 2011"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Cheltenham General Hospital",
+   "ll": "51.892660,-2.071938",
+   "feature": "f11",
+   "text": "The town's hospital moved into its new building in Sandford Road in 1849, so it was there, over the road, before the county ever played on the college field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Cheltenham_General_Hospital",
+    "https://en.wikipedia.org/wiki/College_Ground,_Cheltenham"
+   ]
+  },
+  {
+   "kind": "marquee",
+   "name": "The festival tents",
+   "ll": "51.890980,-2.071650",
+   "feature": null,
+   "text": "Tents go up round the field for the festival. In July 1952 there was a row of small white ones along this side, and a spectator in a chalk-striped jacket got his head in the way of the picture.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Cheltenham Cricket Festival, 1952 - geograph.org.uk - 4414319.jpg",
+    "caption": "The festival of July 1952"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2017,
+   "text": "Christian Brain, who looks after the college's grounds, said in 2017 that the field lies on a very sandy loam, so that little cricket is lost to water. The square is dressed with Surrey loam.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/cheltenham-college-gloucestershire-cricket-gets-schooled"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1876,
+   "text": "W. G. Grace wrote in 1891 of the pitch on which he made his 318 not out in 1876: \"I do not think I ever played on a better wicket than the one which had been prepared at Cheltenham, and I was not surprised that runs came at a great pace.\"",
+   "sources": [
+    "https://archive.org/stream/cricketwgg00gracuoft/cricketwgg00gracuoft_djvu.txt"
+   ]
+  }
+ ]
+}

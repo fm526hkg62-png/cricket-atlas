@@ -1,0 +1,68 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees round the field",
+   "at": [
+    -0.350566,
+    51.480061
+   ],
+   "feature": "f4",
+   "text": "A belt of trees goes nearly all the way round and shuts out the road, the railway and the houses.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "Osterley station",
+   "at": [
+    -0.35189,
+    51.480787
+   ],
+   "feature": "f11",
+   "text": "The Underground station was moved here beside the new road in March 1934, and given a brick tower with a concrete obelisk on top that can be picked out from a good way off. Touring sides arriving in 1932 would have found no such landmark.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Osterley_Station_-_geograph.org.uk_-_5213256.jpg",
+    "https://en.wikipedia.org/wiki/Osterley_tube_station"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "indian-gymkhana-osterley-2.jpg",
+    "caption": "The station tower in December 2016",
+    "author": "Des Blenkinsopp",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Osterley_Station_-_geograph.org.uk_-_5213256.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The Great West Road",
+   "at": [
+    -0.35143,
+    51.480816
+   ],
+   "feature": "f12",
+   "text": "This was a new road when the Indians first came, opened in 1925 to take the traffic to the west out of Brentford. The houses along it at Osterley went up in the years that followed.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Great West Road'",
+    "https://en.wikipedia.org/wiki/Osterley_tube_station",
+    "https://en.wikipedia.org/wiki/Osterley"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

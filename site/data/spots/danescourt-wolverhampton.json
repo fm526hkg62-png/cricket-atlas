@@ -1,0 +1,73 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -2.170629,
+    52.603299
+   ],
+   "feature": "f1",
+   "text": "The clubhouse is at the gate on Danescourt Road, in brick, with the name of the club across the front.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Wolverhampton_Cricket_Club_-_geograph.org.uk_-_7899625.jpg",
+    "Esri World Topo Map: 'Danescourt Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "danescourt-wolverhampton-1.jpg",
+    "caption": "The clubhouse from the gate in October 2024",
+    "author": "ElfExplorer",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wolverhampton_Cricket_Club_-_geograph.org.uk_-_7899625.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees",
+   "at": [
+    -2.169965,
+    52.602182
+   ],
+   "feature": "f7",
+   "text": "The old trees on this side separate the cricket field from Tettenhall's Upper Green.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Upper Green'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "scoreboard",
+   "name": "The scoreboard",
+   "at": [
+    -2.17086,
+    52.60204
+   ],
+   "feature": null,
+   "text": "A white box of a house under a pitched roof, with the word Total over its front. The trees behind it turn yellow and orange in October.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Wolverhampton_Cricket_Club_-_geograph.org.uk_-_7899860.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "danescourt-wolverhampton-3.jpg",
+    "caption": "The scoreboard in October 2024",
+    "author": "ElfExplorer",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wolverhampton_Cricket_Club_-_geograph.org.uk_-_7899860.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

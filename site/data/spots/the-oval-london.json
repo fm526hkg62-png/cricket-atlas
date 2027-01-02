@@ -1,0 +1,103 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The gasholder",
+   "at": [
+    -0.114027,
+    51.485279
+   ],
+   "feature": "f8",
+   "text": "The first of these went up around 1853. Henry Blofeld once told his radio listeners it was so quiet that they could hear the creak of the gasometer. The frame that is left was listed in 2016, and 200 homes are being built inside it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:The_Oval_gasholder_-_geograph.org.uk_-_7800851.jpg",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-oval-london-1.jpg",
+    "caption": "The frame of the gasholder over the stands in August 2022",
+    "author": "Mark Percy",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Oval_gasholder_-_geograph.org.uk_-_7800851.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "pavilion",
+   "name": "The Members' Pavilion",
+   "at": [
+    -0.114098,
+    51.48321
+   ],
+   "feature": "f5",
+   "text": "Finished in time for the season of 1898, with a tower at each end of its balconies. In the Second World War the field in front of it was laid out as a camp for captured parachutists.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:The_Kia_Oval_-_geograph.org.uk_-_4645561.jpg",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "the-oval-london-2.jpg",
+    "caption": "The pavilion on a full day in August 2015",
+    "author": "Mark Percy",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Kia_Oval_-_geograph.org.uk_-_4645561.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Archbishop Tenison's School",
+   "at": [
+    -0.1159,
+    51.4826
+   ],
+   "feature": null,
+   "text": "The school came here from Leicester Square in 1928, and the Prince of Wales opened its new building. Television crews have often used it as a place to film the cricket from. It closed in 2023.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archbishop_Tenison's_School",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "stand",
+   "name": "The grandstand at the Vauxhall End",
+   "at": [
+    -0.115911,
+    51.484281
+   ],
+   "feature": "f1",
+   "text": "One curved stand took the place of four in May 2005: the Surridge, the Fender, the Jardine and the Peter May. Vauxhall and its railway station, on this side of the ground, give the end its name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 2023,
+   "text": "Lee Fortis, who prepares the pitches, was asked in June 2023 what to expect of the one for the World Test Championship final. He said: \"It will be bouncy.\"",
+   "sources": [
+    "https://www.tribuneindia.com/news/sports/that-is-one-thing-it-will-be-bouncy-oval-curator-ahead-of-wtc-final-between-india-and-australia-514752/amp"
+   ]
+  }
+ ]
+}

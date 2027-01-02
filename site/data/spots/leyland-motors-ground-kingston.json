@@ -1,0 +1,82 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The aircraft factory",
+   "at": [
+    -0.305554,
+    51.428367
+   ],
+   "feature": "f12",
+   "text": "The works that gave the ground its life stood across the road until 1990. The houses that replaced them had room left for the sports field, which the borough took over.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hawker_Centre,_Kingston-upon-Thames",
+    "https://commons.wikimedia.org/wiki/File:Recreation_ground_and_housing_-_geograph.org.uk_-_1111574.jpg"
+   ],
+   "gone": true,
+   "photo": {
+    "file": "leyland-motors-ground-kingston-1.jpg",
+    "caption": "The sports ground, with the houses on the factory's site behind, in December 2008",
+    "author": "Hugh Venables",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Recreation_ground_and_housing_-_geograph.org.uk_-_1111574.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "Trowlock Island",
+   "at": [
+    -0.309394,
+    51.425145
+   ],
+   "feature": "f9",
+   "text": "Twenty-nine bungalows stand in a line on this narrow island, and the Royal Canoe Club has its clubhouse among them.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Chalets_on_Trowlock_Island_(geograph_2507655).jpg",
+    "https://en.wikipedia.org/wiki/Trowlock_Island"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "leyland-motors-ground-kingston-2.jpg",
+    "caption": "Bungalows on the island in June 2011",
+    "author": "Rod Allday",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chalets_on_Trowlock_Island_(geograph_2507655).jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The Hawker Centre",
+   "at": [
+    -0.309332,
+    51.426879
+   ],
+   "feature": "f1",
+   "text": "The YMCA has looked after the ground since 2001. The aeroplanes are remembered in the name over the door.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:YMCA_Hawker_Centre,_Lower_Ham_Road_(geograph_2243205).jpg",
+    "https://en.wikipedia.org/wiki/Hawker_Centre,_Kingston-upon-Thames"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "leyland-motors-ground-kingston-3.jpg",
+    "caption": "The centre in May 2008",
+    "author": "David Howard",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:YMCA_Hawker_Centre,_Lower_Ham_Road_(geograph_2243205).jpg"
+   }
+  }
+ ],
+ "notes": []
+}

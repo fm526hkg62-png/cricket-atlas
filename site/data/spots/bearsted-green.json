@@ -1,0 +1,108 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The Oasts",
+   "at": [
+    0.5813,
+    51.27291
+   ],
+   "feature": null,
+   "text": "Hops were dried in tall kilns like these when Kent grew them for the brewers. Six of the cones stand in a row below the green.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:The_Oasts,_The_Green,_Bearsted,_Kent_-_geograph.org.uk_-_681762.jpg",
+    "https://en.wikipedia.org/wiki/Oast_house",
+    "Esri World Topo Map: 'The Oasts'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bearsted-green-1.jpg",
+    "caption": "The kilns in February 2008",
+    "author": "Oast House Archive",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Oasts,_The_Green,_Bearsted,_Kent_-_geograph.org.uk_-_681762.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The pond",
+   "at": [
+    0.5789,
+    51.27385
+   ],
+   "feature": null,
+   "text": "A small pond with reeds and a willow lies in the corner of the green by Yeoman Lane.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Pond_on_the_green,_Bearsted_-_geograph.org.uk_-_3043454.jpg",
+    "Esri World Topo Map: 'Yeoman Lane'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bearsted-green-2.jpg",
+    "caption": "The pond in July 2012",
+    "author": "Robin Webster",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pond_on_the_green,_Bearsted_-_geograph.org.uk_-_3043454.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The White Horse Inn",
+   "at": [
+    0.579176,
+    51.274604
+   ],
+   "feature": "f2",
+   "text": "Alfred Mynn was well over six feet tall and weighed more than twenty-one stone. This was the inn he came to after a match.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:White_Horse,_Bearsted_-_geograph.org.uk_-_4152013.jpg",
+    "https://www.pressreader.com/uk/kent-messenger-maidstone/20161028/282836485627093",
+    "https://en.wikipedia.org/wiki/Alfred_Mynn"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bearsted-green-3.jpg",
+    "caption": "The White Horse in September 2014",
+    "author": "Alex McGregor",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:White_Horse,_Bearsted_-_geograph.org.uk_-_4152013.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The village sign",
+   "at": [
+    0.5797,
+    51.27403
+   ],
+   "feature": null,
+   "text": "The cricketer in the tall hat on the sign is Alfred Mynn, with his bat and a wicket of two stumps.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:The_village_sign_at_Bearsted_-_geograph.org.uk_-_6616487.jpg",
+    "https://www.pressreader.com/uk/kent-messenger-maidstone/20161028/282836485627093"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bearsted-green-4.jpg",
+    "caption": "The sign in September 2020",
+    "author": "Marathon",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_village_sign_at_Bearsted_-_geograph.org.uk_-_6616487.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

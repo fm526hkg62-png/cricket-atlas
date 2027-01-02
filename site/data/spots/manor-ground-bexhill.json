@@ -1,0 +1,78 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "St Richard's Catholic College",
+   "at": [
+    0.487709,
+    50.843068
+   ],
+   "feature": "f9",
+   "text": "The school opened in 1959, and the old ground is part of its playing field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:St_Richards_Roman_Catholic_School,_Bexhill-on-Sea_-_geograph.org.uk_-_678463.jpg",
+    "https://en.wikipedia.org/wiki/Manor_Ground_(Bexhill-on-Sea)",
+    "https://en.wikipedia.org/wiki/St_Richard's_Catholic_College"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "manor-ground-bexhill-1.jpg",
+    "caption": "The school in January 2008",
+    "author": "Bill Johnson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Richards_Roman_Catholic_School,_Bexhill-on-Sea_-_geograph.org.uk_-_678463.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "The railway",
+   "at": [
+    0.4842,
+    50.841625
+   ],
+   "feature": "f12",
+   "text": "Trains had been coming to Bexhill along this line since 1846. For the Australians' match the London, Brighton and South Coast company put on special cheap ones.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Bexhill_railway_station",
+    "https://archive.acscricket.com/cricket/1896/339"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The ruins of the Manor House",
+   "at": [
+    0.4797,
+    50.84535
+   ],
+   "feature": null,
+   "text": "The bishops of Chichester built a house here about 1250, and the Earls De La Warr came to own it with the rest of the village. What is left of its walls stands in a public garden.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bexhill-on-Sea"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1896,
+   "text": "The magazine Cricket was hard on the pitch for the Australians' match in 1896: \"it wants a great deal of attention before it is fit for a three day's match\". It was fiery on the first day and spoilt by rain on the second.",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1896/344"
+   ]
+  }
+ ]
+}
