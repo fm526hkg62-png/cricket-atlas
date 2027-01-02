@@ -137,5 +137,15 @@
    "photo": null
   }
  ],
- "notes": []
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "J. M. Kilburn, looking back in The Cricketer in August 1973, wrote that the first morning of a county match here welcomed the fast bowlers. Then the batsmen had a good day and a half, and towards the end of some matches came a turn for spin.",
+   "year": 1973,
+   "sources": [
+    "https://www.espncricinfo.com/story/a-farewell-to-a-cricket-ground-140272"
+   ]
+  }
+ ]
 }

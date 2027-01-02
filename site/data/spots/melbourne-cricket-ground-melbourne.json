@@ -149,6 +149,24 @@
      3
     ]
    }
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "Drop-in pitches have been used here since 1996. Each is a slab of black soil 35 centimetres deep, tended outside the stands during the football season and set down by crane for the summer.",
+   "year": 1996,
+   "sources": [
+    "https://www.mcg.org.au/about/stadium-operations/portable-cricket-pitches"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "ESPNcricinfo wrote in December 2021 that the drop-ins had reached their low point with the flat pitch of the 2017–18 Ashes Test. Matt Page, the curator since then, had left more grass on them and built new trays, and pace and bounce had improved.",
+   "year": 2021,
+   "sources": [
+    "https://africa.espn.com/cricket/story/_/id/32927398/aus-vs-eng-3rd-mens-ashes-test-melbourne-mcgs-massive-journey-ashes-nadir"
+   ]
   }
  ]
 }

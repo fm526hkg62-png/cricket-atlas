@@ -142,5 +142,24 @@
    "photo": null
   }
  ],
- "notes": []
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The pitch was dug up and laid again in 1975, and the park lost a season of cricket to it. Volcanic soil brought from Papatoetoe had failed, and clay from Plimmerton, of the kind used for bricks and at the Basin Reserve, took its place.",
+   "year": 1975,
+   "sources": [
+    "https://www.taranakicricket.co.nz/wp-content/uploads/2019/07/A-time-for-change-1973.pdf"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "A history put on Taranaki Cricket's website in 2019 says that the old pitch gave spinners more help than it should. After the relaying of 1975, it says, this was becoming \"a batsman's pitch rather than a spinners heaven\".",
+   "year": 2019,
+   "sources": [
+    "https://www.taranakicricket.co.nz/wp-content/uploads/2019/07/A-time-for-change-1973.pdf"
+   ]
+  }
+ ]
 }
