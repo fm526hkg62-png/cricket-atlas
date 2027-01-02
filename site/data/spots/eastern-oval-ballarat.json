@@ -108,5 +108,25 @@
    }
   }
  ],
- "notes": []
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The square was reconstructed in 2018, and turfed with the couch grass called Santa Ana.",
+   "year": 2018,
+   "sources": [
+    "https://www.pitchcraft.com.au/projects/37-eastern-oval"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "W. G. Grace, who made 126 here in January 1874, wrote in 1899 that the wicket was in the tradition of the Oval at Kennington and left nothing to be desired. He met none better on that tour.",
+   "year": 1899,
+   "sources": [
+    "https://archive.org/stream/wgcricketingremi00grac/wgcricketingremi00grac_djvu.txt",
+    "https://en.wikipedia.org/wiki/Eastern_Oval"
+   ]
+  }
+ ]
 }

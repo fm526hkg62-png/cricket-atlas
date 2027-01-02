@@ -161,6 +161,34 @@
     "https://en.wikipedia.org/wiki/Lord's_slope",
     "https://en.wikipedia.org/wiki/Lord's"
    ]
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The square has twenty-three pitches of Ongar loam, with about 30 per cent of clay in it, as Karl McDermott, the head groundsman, described it in 2021. Under the whole field, his predecessor Mick Hunt wrote in 2001, lies thick London clay, which lets hardly any water through.",
+   "year": 2021,
+   "sources": [
+    "http://www.cag.org.uk/information/odds-and-ends/lords-head-groundsman/",
+    "https://www.pitchcare.com/blogs/news/the-lords-progression"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "W. G. Grace wrote in 1899 that the clay in the soil had always handicapped the groundsmen. He remembered picking up a handful of gravel from the pitch, and how a ball would sometimes hit a small stone and fly; in 1864 Sussex had refused to play here because the ground was so rough.",
+   "year": 1899,
+   "sources": [
+    "https://archive.org/stream/wgcricketingremi00grac/wgcricketingremi00grac_djvu.txt"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "The Telegraph wrote in October 2026 that the soil of the square had been deadened by overuse, after the first \"unsatisfactory\" rating that Lord's had ever had from the International Cricket Council. One pitch had just been dug out a foot deep, to be rebuilt with gravel and new Ongar loam.",
+   "year": 2026,
+   "sources": [
+    "https://sports.yahoo.com/articles/lord-radical-plan-end-pitch-050200848.html"
+   ]
   }
  ]
 }
