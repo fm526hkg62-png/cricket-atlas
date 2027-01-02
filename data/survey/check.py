@@ -28,7 +28,7 @@ for i in ids:
         no(len({e['towards'] for e in p['ends']}) in (0, 2), i, 'two ends')
     no(not (b and s['field'] == 'lost'), i, 'boundary of a lost field'); no((i in shapes) == bool(b), i, 'shape')
     if b:
-        r = b['ring']; poly = Polygon([to_m(q, pin) for q in r]); no(r[0] == r[-1] and 24 <= len(r) - 1 <= 60, i, 'ring', len(r)); no(poly.is_valid, i, 'ring crosses itself'); no(8000 < poly.area < 26000, i, 'area')
+        r = b['ring']; poly = Polygon([to_m(q, pin) for q in r]); no(r[0] == r[-1] and 24 <= len(r) - 1 <= 60, i, 'ring', len(r)); no(poly.is_valid, i, 'ring crosses itself'); no(8000 < poly.area < 32000, i, 'area'); no(poly.area < 26000 or b['note'], i, 'a field over 26,000 square metres needs a ring_note that says what was followed')
         if p: no(poly.contains(Point(to_m(p['centre'], pin))), i, 'pitch outside')
         sh = Polygon(shapes[i]['ring']); no(abs(sh.area / poly.area - 1) < .01 and shapes[i]['pitch'] == bool(p), i, 'shape differs')
     no(s['measures'] == json.loads(json.dumps(measures(s))), i, 'measures')
