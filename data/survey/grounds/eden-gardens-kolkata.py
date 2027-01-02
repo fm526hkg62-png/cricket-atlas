@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='present',
+GROUND = dict(pin=(88.34328, 22.564623), half=110, field='present',
   flat='The land lies within a few metres of level; what lines there were followed trees and blocks of houses.',
   square=px((610,735),(795,630),(905,830),(725,935)), bearing=150.5, within=3,
   note='The strips of the square can be seen. ' + MID,

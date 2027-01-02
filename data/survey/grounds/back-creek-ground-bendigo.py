@@ -1,4 +1,4 @@
-GROUND = dict(half=120, field='present',
+GROUND = dict(pin=(144.29508, -36.76375), half=120, field='present',
   level=18,   # drawn on level 18: Esri has no level 19 here, or shows another photograph there
   square=px((735,675),(800,690),(757,842),(688,815)), bearing=18.5, within=4,
   note='The strips of the square and the worn ends of its pitches can be seen. ' + MID, ends=[],

@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='altered', field_note='The field is marked for football today.', ring_note='Trees and a shadow hide the edge at the south-east corner.',
+GROUND = dict(pin=(-77.915664, 18.468867), half=110, field='altered', field_note='The field is marked for football today.', ring_note='Trees and a shadow hide the edge at the south-east corner.',
   pitch_note='Only the lines of a football pitch can be seen, so no cricket pitch is drawn.',
   ring=px((317,680),(314,780),(342,880),(377,960),(422,1028),(500,1083),(580,1138),(650,1163),(745,1163),(840,1163),(960,1118),(1078,1058),(1115,960),(1163,840),(1178,740),(1183,650),(1173,560),(1148,480),(1108,407),(1050,332),(1000,292),(930,252),(860,232),(740,223),(640,243),(570,273),(500,313),(452,357),(402,431),(362,511),(332,601)),
   features=[

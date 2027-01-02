@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='lost', field_note="The football ground's South Stand and its car park cover the cricket field today.",
+GROUND = dict(pin=(-1.470833, 53.370278), half=110, field='lost', field_note="The football ground's South Stand and its car park cover the cricket field today.",
   fine=True,   # the shaded heights (terrain.py shade) show things finer than 30 m that the aerial shows too
   pitch_centre=(10, -55), bearing=170.0, within=20, basis='ends', source='https://www.espncricinfo.com/story/a-farewell-to-a-cricket-ground-140272',
   ends=[('Pavilion End', 170), ('Football Ground End', 350)], ends_source=W + 'Bramall_Lane',

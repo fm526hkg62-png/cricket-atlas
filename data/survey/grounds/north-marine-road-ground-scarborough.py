@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='present',
+GROUND = dict(pin=(-0.405278, 54.288333), half=110, field='present',
   fine=True,   # the shaded heights (terrain.py shade) show things finer than 30 m that the aerial shows too
   square=px((470,825),(900,590),(955,700),(530,940)), bearing=152.0, within=4,
   note='One worn pitch and the edges of the strips can be seen on the square. ' + MID,

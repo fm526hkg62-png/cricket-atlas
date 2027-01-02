@@ -1,5 +1,5 @@
 EASTERN = 'https://hdp-au-prod-app-blrt-mysay-files.s3.ap-southeast-2.amazonaws.com/3217/0313/4170/Eastern_Oval_Draft_Masterplan_-_January_2015.pdf page 5, labelled '
-GROUND = dict(half=120, field='present',
+GROUND = dict(pin=(143.863542, -37.557744), half=120, field='present',
   level=18,   # drawn on level 18: Esri has no level 19 here, or shows another photograph there
   square=px((700,705),(845,735),(815,890),(680,870)), bearing=9.5, within=2,
   note='The strips of the square can be seen. ' + MID,

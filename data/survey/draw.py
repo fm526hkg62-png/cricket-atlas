@@ -2,7 +2,7 @@
 usage: draw.py [ids]"""
 import json, math, os, sys
 import numpy as np
-from drawings import drawn, read
+from drawings import drawn, read, stamp
 from aerial import where
 from geo import HERE, SURVEYS, bearing, to_ll, to_m
 from shapely.geometry import LineString, Polygon

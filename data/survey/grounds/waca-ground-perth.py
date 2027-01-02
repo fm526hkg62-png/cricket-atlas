@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='present',
+GROUND = dict(pin=(115.8795, -31.95985), half=110, field='present',
   fine=True,   # the shaded laser heights (terrain.py shade) show the edge of the field and the banks and stands round it, as the aerial does
   square=px((715,635),(940,635),(940,838),(715,838)), bearing=180.0, within=1,
   note='The strips of the square and the worn ends of its pitches can be seen. ' + MID,

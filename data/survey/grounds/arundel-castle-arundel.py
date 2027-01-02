@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='present', ring_note='Trees hide the edge in places on the west and south sides; the line follows on between the parts that show.',
+GROUND = dict(pin=(-0.557713, 50.858719), half=110, field='present', ring_note='Trees hide the edge in places on the west and south sides; the line follows on between the parts that show.',
   fine=True,   # the shaded heights (terrain.py shade) show things finer than 30 m that the aerial shows too
   square=[(-22, -9), (16, -2), (23, -25), (-15, -32)], bearing=165.0, within=3,
   note='The mown strips of the square can be seen. ' + MID,

@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='lost', field_note='The platforms and tracks of Park Station, and the streets beside them, cover the field today.',
+GROUND = dict(pin=(28.040659, -26.19772), half=110, field='lost', field_note='The platforms and tracks of Park Station, and the streets beside them, cover the field today.',
   pitch_note='The field is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
   features=[
     f('railway', m((-118.8,-13.0), (-55.7,-31.6), (24.2,-48.3)), name='The tracks of Park Station', src=OSM + "'Johannesburg Park Station'", line=True),

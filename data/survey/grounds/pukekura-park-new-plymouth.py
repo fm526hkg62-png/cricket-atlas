@@ -1,5 +1,5 @@
 LINZ = 'Taranaki LiDAR 1m DEM (2021), Land Information New Zealand, CC BY 4.0'
-GROUND = dict(half=110, field='present',
+GROUND = dict(pin=(174.079342, -39.062744), half=110, field='present',
   fine=True,
   banks=[('east', 5, 117), ('south', 117, 215), ('west', 215, 345)],
   square=px((625,735),(765,680),(830,850),(695,900)), bearing=158.6, within=1,

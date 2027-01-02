@@ -1,5 +1,5 @@
 # the Pavilion: three storeys of some 4 m, https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg
-GROUND = dict(half=110, field='present',
+GROUND = dict(pin=(-0.172778, 51.529444), half=110, field='present',
   fine=True,   # the shaded heights (terrain.py shade) show things finer than 30 m that the aerial shows too
   square=px((550,655),(690,570),(930,920),(790,1010)), bearing=53.6, within=1,
   note='The strips of the square and the covered pitch can be seen. ' + MID,

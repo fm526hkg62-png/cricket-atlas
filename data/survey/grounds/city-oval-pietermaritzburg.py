@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='present', ring_note='Trees hide the edge on the east and south-west sides; the line follows on between the parts that show.',
+GROUND = dict(pin=(30.380825, -29.610325), half=110, field='present', ring_note='Trees hide the edge on the east and south-west sides; the line follows on between the parts that show.',
   square=px((640,630),(815,625),(825,870),(650,880)), bearing=175.6, within=2,
   note='The strips of the square can be seen. ' + MID,
   ends=[('Hulett End', 175.6), ('Duzi End', 355.6)], ends_source=W + 'City_Oval',
