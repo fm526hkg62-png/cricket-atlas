@@ -1,4 +1,4 @@
-GROUND = dict(half=130, field='present', ring_note='The line follows the hedges and trees round the field.',
+GROUND = dict(half=130, field='present', ring_note='The line follows the hedges and trees round the field; no rope or painted line is out.',
   fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
   square=m((-22,18),(15,30),(23,6),(-15,-5)), bearing=165.0, within=3,
   note='The strips of the square can be seen. ' + MID,

@@ -1,4 +1,4 @@
-GROUND = dict(half=130, field='present',
+GROUND = dict(half=130, field='altered', field_note='The ground is laid out for athletics and football today, and no cricket square can be seen.',
   pitch_note='Only the lines for athletics and football can be seen inside the running track, so no cricket pitch is drawn.',
   features=[
     f('building', m((49,30),(73,31),(73,-1),(49,-1)), 9),

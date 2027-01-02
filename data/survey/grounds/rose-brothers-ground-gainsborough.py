@@ -1,5 +1,5 @@
-GROUND = dict(half=130, field='present',
-  pitch_note='The field is marked out for football today and shows no cricket square, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+GROUND = dict(half=130, field='altered', field_note='The field is marked out for football today, and no cricket square can be seen.',
+  pitch_note='No plan, photograph or names of the ends that would fix the pitch have been found.',
   features=[
     f('other', m((-88,0),(14,0),(14,-60),(-88,-60))),
     f('other', m((-88,-62),(2,-62),(2,-122),(-88,-122))),

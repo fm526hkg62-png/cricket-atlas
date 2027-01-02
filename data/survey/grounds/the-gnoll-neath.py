@@ -12,6 +12,6 @@ GROUND = dict(half=130, field='present', ring_note='The line follows the painted
     f('building', m((-68,-43),(-62,-40),(-34,-70),(-42,-76),(-72,-52)), 5, 'Neath Leisure Centre', ESRI + "'Neath Leisure Centre'"),
     f('trees', m((-6,98),(5,110),(25,104),(45,86),(40,78),(20,86),(0,82)), 18),
     f('trees', m((64,60),(75,62),(90,45),(68,42)), 18),
-    f('other', m((-60,18),(-10,95),(-45,135),(-130,45)), name='The rugby ground', src=W + 'The_Gnoll'),
+    f('other', m((-68,8),(-8,104),(-72,146),(-138,58)), name='The rugby ground', src=W + 'The_Gnoll'),
     f('road', m((-210,-60),(-165,20),(-110,105),(-30,225)), name='Gnoll Park Road', src=ESRI + "'Gnoll Park Road'", line=True),
     f('road', m((-165,-30),(-60,-112),(20,-160),(70,-150),(200,-45)), name='Dyfed Road', src=ESRI + "'Dyfed Road'", line=True)])

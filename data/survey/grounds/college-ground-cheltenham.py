@@ -3,7 +3,7 @@ GROUND = dict(half=130, field='present',
   note='The worn strips beside the covers can be seen on the western of three squares, the one with the covers. ' + MID,
   ends=[], 
   features=[
-    f('building', m((-106,-38),(-97,-33),(-45,-64),(-45,-78),(-55,-78),(-100,-54)), 9, 'The gymnasium', OS10 + "'Gymnasium'"),
+    f('building', m((-106,-38),(-97,-33),(-45,-64),(-45,-78),(-55,-78),(-100,-54)), 9),
     f('building', m((-40,-78),(-34,-74),(-3,-95),(-10,-108),(-36,-92)), 9),
     f('building', m((3,-100),(28,-119),(22,-130),(-2,-113)), 5),
     f('church', m((-155,147),(-106,128),(-111,116),(-158,133)), 18, "Cheltenham College chapel", OS6 + "'Chap.'"),

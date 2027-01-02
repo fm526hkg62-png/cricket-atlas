@@ -1,5 +1,5 @@
-GROUND = dict(half=130, field='present',
-  pitch_note='The field is a school playing field marked with football goals, and nothing that would fix the pitch of the 1890s has been found, so no pitch line is drawn.',
+GROUND = dict(half=130, field='altered', field_note='The ground is a school playing field with football goals today, and no cricket square can be seen.',
+  pitch_note='Nothing that would fix the pitch of the 1890s has been found, so no pitch line is drawn. One worn strip of a later time lies in the eastern half of the field, pointing nearly north and south.',
   features=[
     f('building', m((84,90),(122,90),(122,65),(84,65)), 9),
     f('trees', m((28,-38),(50,-27),(68,-30),(70,-40),(50,-42)), 18),

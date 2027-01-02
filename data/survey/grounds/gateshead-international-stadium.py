@@ -1,4 +1,4 @@
-GROUND = dict(half=130, field='present',
+GROUND = dict(half=130, field='altered', field_note='The ground is an athletics stadium, and no cricket square can be seen in it.',
   pitch_note='The cricket pitch of 1992 was put in the middle of the running track for the game and nothing of it can be seen, so no pitch line is drawn.',
   features=[
     f('stand', m((-77,10),(-51,15),(-31,-56),(-57,-62)), 20, 'Tyne and Wear Stand', W + 'Gateshead_International_Stadium'),
