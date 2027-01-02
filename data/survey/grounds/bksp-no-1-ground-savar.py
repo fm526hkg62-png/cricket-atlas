@@ -1,9 +1,9 @@
-GROUND = dict(half=110, level=18, field='present', ring_note='The line follows the fence on the west and the north and the edge of the worn grass on the other sides.',
+GROUND = dict(pin=(90.2554, 23.99202), half=110, level=18, field='present', ring_note='The line follows the fence on the west and the north and the edge of the worn grass on the other sides.',
   square=m((-13,21),(11,22),(14,-6),(-8,-9)), bearing=176, within=4,
   note='Worn strips can be seen side by side in the square. ' + MID, ends=[],
   ring=m((-2,77),(7,77),(15,76),(24,74),(32,71),(41,67),(48,61),(55,55),(61,47),(65,39),(68,30),(70,20),(70,11),(70,2),(68,-8),(65,-17),(61,-25),(55,-33),(48,-39),(41,-45),(32,-49),(24,-52),(15,-54),(7,-55),(-2,-55),(-11,-55),(-19,-54),(-28,-52),(-36,-49),(-45,-45),(-52,-39),(-59,-33),(-65,-25),(-69,-17),(-72,-8),(-74,2),(-74,11),(-74,20),(-72,30),(-69,39),(-65,47),(-59,55),(-52,61),(-45,67),(-36,71),(-28,74),(-19,76),(-11,77)),
   features=[
-    f('building', m((-89,89),(-61,89),(-59,46),(-86,44)), 9),
+    f('other', m((-89,89),(-61,89),(-59,46),(-86,44))),
     f('building', m((-145,94),(-92,94),(-92,60),(-145,57)), 9),
     f('building', m((-20,95),(38,88),(38,79),(-20,83)), 5),
     f('building', m((-38,-88),(-6,-90),(-6,-150),(-38,-155)), 9),
