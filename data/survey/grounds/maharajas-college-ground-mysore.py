@@ -1,4 +1,4 @@
-GROUND = dict(half=110, field='present', ring_note='A circle about 50 metres from the pitch is marked on the bare earth. It is smaller than a full boundary, and no other edge can be made out, so none is drawn.',
+GROUND = dict(pin=(76.638932, 12.305257), half=110, field='present', ring_note='A circle about 50 metres from the pitch is marked on the bare earth. It is smaller than a full boundary, and no other edge can be made out, so none is drawn.',
   square=m((-16,16),(-6,15),(-10,-12),(-19,-10)), bearing=11, within=4,
   note='One narrow worn strip can be seen on the bare earth, in line with a pair of sightscreens.', ends=[],
   features=[
@@ -16,5 +16,5 @@ GROUND = dict(half=110, field='present', ring_note='A circle about 50 metres fro
     f('other', m((-5,190),(75,188),(72,95),(-10,95))),
     f('other', m((-205,-85),(60,-85),(55,-215),(-195,-180))),
     f('other', m((-10,156)), name='University of Mysore', src=ESRI + "'University of Mysore'"),
-    f('road', m((84,300),(80,188),(100,80),(102,-20),(64,-236)), name='K. R. B. Road', src=ESRI + "'K. R. B. Road'", line=True),
+    f('road', m((80,206),(84,180),(100,80),(102,-20),(64,-236)), name='K. R. B. Road', src=ESRI + "'K. R. B. Road'", line=True),
     f('road', m((-300,224),(-204,248),(40,215),(300,170)), name='Seetha Vilas Road', src=ESRI + "'Seetha Vilas Road'", line=True)])

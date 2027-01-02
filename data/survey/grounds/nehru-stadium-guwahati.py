@@ -1,7 +1,7 @@
-GROUND = dict(half=110, field='present', ring_note='The line follows the foot of the terraces, the edge of the whole open ground. Two football fields are marked inside it and no rope can be seen, so the boundary in a match may lie farther in.',
+GROUND = dict(pin=(91.758, 26.180556), half=110, field='present', ring_note='The line follows the foot of the terraces, the edge of the whole open ground. Two football fields are marked inside it and no rope can be seen, so the boundary in a match may lie farther in.',
   square=m((-14,-1),(-2,2),(3,-22),(-9,-25)), bearing=169, within=6,
   note='The oblong of the square can just be made out between two football fields, and its long sides give the direction. ' + MID, ends=[('Railway End',349),('Pavilion End',169)], ends_source=W + 'Nehru_Stadium,_Guwahati', ends_note='The railway runs past the north side of the ground on the map.',
-  ring=m((-0.1,67.5),(12.1,69.8),(24.5,71.2),(36.9,71.7),(49.5,70.1),(61.2,65.2),(71.3,57.5),(79.4,47.7),(84.6,36.1),(87.6,23.9),(89.8,11.7),(92.4,-0.3),(94.6,-12.6),(96.4,-24.9),(96.0,-37.3),(92.0,-49.2),(85.5,-59.8),(76.4,-68.5),(65.4,-74.6),(53.6,-78.8),(41.4,-81.3),(29.1,-83.5),(16.9,-84.1),(4.4,-84.3),(-7.9,-86.5),(-19.9,-89.8),(-32.0,-92.4),(-44.4,-93.5),(-56.8,-92.3),(-68.6,-88.3),(-78.4,-80.4),(-86.2,-70.7),(-91.8,-59.7),(-94.9,-47.6),(-97.0,-35.3),(-99.0,-23.2),(-101.9,-11.0),(-103.0,1.5),(-102.5,13.9),(-100.7,26.6),(-94.3,38.1),(-84.6,46.7),(-73.2,52.7),(-61.0,56.3),(-48.7,58.3),(-36.4,59.9),(-24.3,62.1),(-12.2,65.0)),
+  ring=m((-0.1,67.2),(12.2,69.6),(24.7,71.0),(37.2,71.7),(49.6,70.4),(61.2,65.4),(71.2,57.9),(79.4,48.2),(84.6,36.9),(87.5,24.6),(89.7,12.3),(92.3,0.0),(94.5,-12.3),(96.4,-24.7),(96.0,-37.2),(92.1,-49.1),(85.6,-59.7),(76.6,-68.6),(65.7,-74.7),(53.8,-78.8),(41.4,-81.1),(29.2,-83.5),(16.7,-84.1),(4.0,-83.8),(-8.3,-86.2),(-20.4,-89.7),(-32.6,-92.3),(-45.0,-93.8),(-57.5,-92.4),(-69.3,-88.2),(-79.1,-80.2),(-86.8,-70.3),(-92.3,-58.9),(-95.1,-46.8),(-97.2,-34.3),(-99.3,-21.9),(-102.1,-9.7),(-103.0,2.7),(-102.4,15.2),(-100.8,27.8),(-94.4,38.7),(-85.1,47.1),(-73.8,52.7),(-61.7,56.2),(-49.4,58.4),(-37.0,60.3),(-24.7,62.5),(-12.5,65.3)),
   features=[
     f('building', m((-98,50),(-85,62),(-75,68),(-22,77),(-20,66),(-65,55),(-85,48),(-100,35)), 9),
     f('building', m((0,80),(40,86),(65,78),(85,62),(98,40),(108,10),(110,-20),(98,-20),(92,10),(82,45),(65,66),(40,73),(8,70)), 9),
@@ -15,4 +15,4 @@ GROUND = dict(half=110, field='present', ring_note='The line follows the foot of
     f('building', m((-125,-120),(-30,-122),(-30,-157),(-122,-165)), 20),
     f('railway', m((-300,205),(-150,218),(50,235),(300,250)), name='North East Frontier Railway', src=ESRI + "'North East Frontier Railway'", line=True),
     f('other', m((-70,-222)), name='B. Borooah College', src=ESRI + "'B Boroah College'"),
-    f('road', m((-205,300),(-205,200),(-178,70),(-155,-60),(-130,-185),(-105,-300)), name='R. G. Baruah Road', src=ESRI + "'R. G. Baruah Road'", line=True)])
+    f('road', m((-205,300),(-205,200),(-178,70),(-155,-60),(-130,-182)), name='R. G. Baruah Road', src=ESRI + "'R. G. Baruah Road'", line=True)])
