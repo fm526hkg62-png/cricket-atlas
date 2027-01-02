@@ -156,6 +156,8 @@ function makePins() {
     b.setAttribute('aria-label', `${g.name}, ${g.town}: ${list.map(i => trip.stops[i].test ? `${trip.stops[i].item.no ? 'Test ' + trip.stops[i].item.no : 'Test'}` : `stop ${i + 1}`).join(', ')}`);
     return { b, name, list, chips: [...b.querySelectorAll('.chip')], at: mercator(g), wide: Math.min(LONGEST, width(name.textContent)), x: 0, y: 0, dx: 0, dy: 0, tests: list.some(i => trip.stops[i].test) };
   });
+  // Unseen until the next frame has put them in their places.
+  holder.style.visibility = 'hidden'; map.triggerRepaint();
   holder.replaceChildren(...pins.map(p => p.b));
   for (const p of pins) { p.one = Math.max(...p.chips.map(c => c.offsetWidth)); p.tall = p.chips[0].offsetHeight; }
   laidAt = NEW;
@@ -191,13 +193,16 @@ function layOut(o, settle) {
   const score = l => l.jammed * 1000 + missed(l).length * 10 + l.bare.length + (l.far > FAR ? 5 : 0);
   let kept = new Map(), posts = [], best = attempt(o, at, f, now, kept, posts), tries = 0;
   const better = (names, holds, warm) => {
-    const next = tries++ < TRIES[+map.isMoving()] && attempt(o, at, f, now, names, holds, warm ? best.off : null);
+    const next = tries++ < TRIES[+map.isMoving()] && attempt(o, at, f, now, names, holds, Array.isArray(warm) ? warm : warm ? best.off : null);
     if (!next || score(next) >= score(best)) return false;
     best = next; kept = names; posts = holds;
     return true;
   };
   // Pins still jammed carry on from where they stopped.
   for (let k = 0; k < 3 && best.jammed; k++) better(kept, posts, true);
+  // Pins that hold each other fast begin again, drawn apart from the middle: sideways, up and down, or both.
+  const mid = [0, 1].map(k => at.reduce((sum, p) => sum + p[k], 0) / at.length);
+  for (const [x, y] of [[0.5, 0], [0, 0.5], [0.5, 0.5], [1, 0.3], [0.3, 1]]) if (best.jammed) better(kept, posts, at.map(p => [(p[0] - mid[0]) * x, (p[1] - mid[1]) * y]));
   // A Test ground left without a name gets the room for one, and its neighbours move over.
   const names = warm => { for (const i of missed(best)) if (!best.sides[i]) (at[i][0] > (f.left + f.right) / 2 ? ['right', 'left', 'under', 'over'] : ['left', 'right', 'under', 'over']).some(side => better(new Map([...kept, [i, side]]), posts, warm)); };
   names();
