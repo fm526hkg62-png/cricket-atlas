@@ -1327,14 +1327,6 @@
    "photo"
   ]
  },
- "amar-singh-club-ground-srinagar": {
-  "text": "Tall trees and coloured tin roofs stand round this green field at Srinagar, with the Jhelum River a short walk to the south. The Shankaracharya Hill rises steeply less than a mile away, with a temple on top. Two fields lie side by side, and the pin is on the western one, the more likely for the club.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Srinagar",
-   "map",
-   "aerial"
-  ]
- },
  "antelope-ground-southampton": {
   "text": "Hampshire's first home was this field on the edge of old Southampton, named after the Antelope Hotel over the road. The docks and the two rivers that meet there were a mile or so to the south. The footballers of St Mary's took it on later, and there are terraces and a hospital on it now.",
   "sources": [
@@ -2516,7 +2508,7 @@
   ]
  },
  "ealing-cricket-club-ground": {
-  "text": "Tall red-brick villas with turrets and gables stand all round this neat green square, and big oaks lean in at the corners. The houses were built for well-to-do Victorians in the 1880s and 1890s, but the cricket was here before them. Ealing Broadway station is a little over half a mile away, handy for the evening game.",
+  "text": "Tall red-brick villas with turrets and gables stand all round this neat green square, and big oaks lean in at the corners. The houses were built for well-to-do Victorians in the 1880s and 1890s, but the cricket was here before them.",
   "sources": [
    "https://en.wikipedia.org/wiki/Ealing_Cricket_Club",
    "https://en.wikipedia.org/wiki/Ealing",
@@ -3049,14 +3041,6 @@
    "map",
    "aerial",
    "photo"
-  ]
- },
- "ian-healy-oval-brisbane": {
-  "text": "A line of big dark trees stands along the eastern side of this field, which is the smaller neighbour of the Allan Border Field. There is a trotting track to the south, and the Brisbane River is not far beyond it. Queensland's cricketers have their nets here, and hard work is always pleasant to watch.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Allan_Border_Field",
-   "map",
-   "aerial"
   ]
  },
  "icc-academy-ground-dubai": {
@@ -5837,13 +5821,12 @@
   ]
  },
  "wardown-park-luton": {
-  "text": "A black-and-white timbered pavilion stands under tall trees on the far side of this field in Luton, and old stone-grey steps make a stand down one edge. The young River Lea fills a long lake in the same park. There is a country house among the lawns, now the town museum, for when it rains.",
+  "text": "The young River Lea fills a long lake in the park. There is a country house among the lawns, now the town museum, for when it rains.",
   "sources": [
    "https://en.wikipedia.org/wiki/Luton",
    "https://en.wikipedia.org/wiki/Wardown_Park",
    "map",
-   "aerial",
-   "photo"
+   "aerial"
   ]
  },
  "wattle-flat-castlemaine": {
@@ -5893,7 +5876,7 @@
   ]
  },
  "west-oval-geelong": {
-  "text": "Low roofs and garden fences surround this oval in the western suburbs of Geelong, and above them there is nothing but sky. A cycling track runs round the edge of the grass. Big grey and white clouds come up from the south coast, and the people of John Street can judge the light from their back doors.",
+  "text": "Low roofs and garden fences surround this oval in Geelong, and above them there is nothing but sky. A cycling track runs round the edge of the grass. Big grey and white clouds come up from the south coast.",
   "sources": [
    "map",
    "aerial",

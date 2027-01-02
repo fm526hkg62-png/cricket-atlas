@@ -80,3 +80,11 @@
 .heightCredit summary::-webkit-details-marker{display:none}
 /* Links inside a sentence: a finger has 44 pixels, the lines stay where they are. */
 @media (pointer:coarse),(max-width:899px){#stopBody :is(p,small) a,#surveyBody :is(p,small,span,dd) a:not(.archive){padding-block:15px}}
+/* On a phone the note runs on in one paragraph, signs and all: every line it saves is room for the pins. */
+@media (max-width:500px){
+  .touring #straight.both{line-height:17px}
+  .touring #straight.both>span:first-child{display:inline;padding:0}
+  .touring #straight #modes:not(:has(.sailchip)){display:inline!important}
+  .touring:has(#stopCard:not([hidden])) #straight #modes:not(:has(.sailchip)),.touring #straight #modes[hidden]{display:none!important}
+  .touring #modes:not(:has(.sailchip)) .mode{margin-right:8px;vertical-align:bottom;gap:4px}
+}
