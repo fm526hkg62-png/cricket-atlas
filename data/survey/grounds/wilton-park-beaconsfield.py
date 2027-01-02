@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='present',
+  square=m((-18,13),(14,16),(13,-15),(-17,-13)), bearing=5.0, within=7,
+  note='Two squares lie side by side, and their worn strips can be seen: those at the pin point about 10 degrees east of north, those of the western square due north. It is not recorded which of them was used against the Zimbabweans, so the line is drawn between the two directions, on the square at the pin.',
+  ends=[],
+  features=[
+    f('pavilion', m((-42,77),(-49,68),(-35,61),(-31,67)), 6, 'The pavilion', OS10 + "'Pav'"),
+    f('other', m((33,72),(48,67),(41,41),(27,46))),
+    f('trees', m((-36,82),(-22,88),(-13,80),(-22,68),(-34,70)), 18),
+    f('trees', m((46,42),(58,44),(60,28),(52,18),(43,24)), 18),
+    f('trees', m((58,18),(72,22),(72,8),(66,-10),(60,-22),(55,-42),(45,-48),(40,-38),(48,-20),(60,-8)), 18),
+    f('trees', m((-180,-10),(-130,-42),(-60,-46),(-45,-45),(-30,-62),(0,-70),(40,-55),(60,-62),(95,-75),(60,-90),(0,-85),(-90,-60),(-180,-30)), 18),
+    f('trees', m((-110,100),(-60,115),(-30,98),(30,105),(80,98),(130,90),(180,150),(150,220),(60,185),(-40,150),(-110,130)), 18),
+    f('water', m((65,130),(75,118),(110,110),(150,115),(175,140),(170,172),(135,180),(100,160)), line=False),
+    f('road', m((-258,-22),(-150,-55),(-50,-80),(50,-98),(130,-105),(180,-125)), name='London Road', src=ESRI + "'London Road'", line=True),
+    f('road', m((-258,10),(-195,40),(-130,110),(-50,160),(60,200),(200,258)), name='Minerva Way', src=ESRI + "'Minerva Way'", line=True),
+    f('building', m((-112,-80),(-92,-84),(-95,-98),(-114,-94)), 9)])

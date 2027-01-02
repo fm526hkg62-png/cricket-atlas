@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='lost', field_note='The railway took the field in 1897; lines, yards and warehouses stand there today.',
+  pitch_note='The field is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-20,20),(25,20),(25,2),(-20,2)), 6),
+    f('building', m((28,48),(50,48),(50,22),(28,22)), 6),
+    f('building', m((0,60),(8,60),(8,22),(0,22)), 6),
+    f('building', m((5,120),(22,120),(22,70),(5,70)), 6),
+    f('building', m((-38,132),(-24,132),(-24,68),(-38,68)), 6),
+    f('building', m((-48,185),(50,183),(50,168),(-48,170)), 9),
+    f('building', m((20,-30),(62,-30),(62,-62),(20,-60)), 6),
+    f('road', m((68,258),(70,150),(70,0),(74,-120),(72,-250)), name='Argyle Street', src=ESRI + "'Argyle Street'", line=True),
+    f('road', m((-20,-12),(70,-8),(170,-4),(258,-2)), name='Londesborough Street', src=ESRI + "'Londesborough Street'", line=True),
+    f('railway', m((-90,255),(-85,100),(-60,20),(-20,-40),(50,-72),(150,-78),(258,-80)), line=True),
+    f('railway', m((-258,0),(-150,-35),(-50,-65),(50,-90),(150,-95),(258,-95)), line=True),
+    f('railway', m((-258,-215),(-100,-155),(20,-115),(90,-102)), line=True),
+    f('other', m((55,255),(-60,255),(-50,0),(65,0)), name='Argyle Street Industrial Estate', src=ESRI + "'Argyle Street Industrial Estate'")])
