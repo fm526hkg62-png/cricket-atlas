@@ -1,0 +1,58 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "at": [
+    28.159439,
+    -25.937713
+   ],
+   "feature": "f3",
+   "text": "In February 1994 Matthew Hayden and Dean Jones began Australia's tour at the crease here. Hayden was the first of three wickets for Jacob Malao, a left-arm spinner brought on by the cricket board's development programme, and then it rained.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/db/ARCHIVE/1993-94/AUS_IN_RSA/AUS_NICK-OPHMR-XI_10FEB1994_MR"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees",
+   "at": [
+    28.159809,
+    -25.938669
+   ],
+   "feature": "f6",
+   "text": "A dense screen of trees between the field and the estate. One of the schoolboys' party thought that somebody had dropped an English county ground into Africa.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://wbhs.org.za/?p=15374"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The clubhouse",
+   "at": [
+    28.158576,
+    -25.938915
+   ],
+   "feature": "f1",
+   "text": "The clubhouse has a library of more than 18,000 books, every one of them about cricket. A bat that W. G. Grace once used is in one of the cases. Boys of Wynberg, a school in Cape Town, wrote of both after playing here.",
+   "basis": "source",
+   "sources": [
+    "https://wbhs.org.za/?p=15374"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

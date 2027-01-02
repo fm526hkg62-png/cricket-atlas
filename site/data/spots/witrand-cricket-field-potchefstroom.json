@@ -1,0 +1,83 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "Potchefstroom Dam",
+   "at": [
+    27.09722,
+    -26.67
+   ],
+   "feature": null,
+   "text": "A reservoir on the Mooi River, one of three that the river fills on its way from Koster to the Vaal.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mooi_River_(Vaal)"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The ring of trees",
+   "at": [
+    27.073772,
+    -26.687471
+   ],
+   "feature": "f4",
+   "text": "Tall trees hem in the field on this side. They go nearly all the way round it, and only the two sightscreens stand clear.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The old fort",
+   "at": [
+    27.08662,
+    -26.71727
+   ],
+   "feature": null,
+   "text": "British troops dug in here on the edge of the town in 1880. The Boers laid siege to the fort on 16 December, and the First Boer War had begun.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:9_2_256_0008,_Old_Fort_and_Cemetery,_Potchefstroom.jpg",
+    "https://en.wikipedia.org/wiki/Potchefstroom",
+    "OpenStreetMap: 'Old Fort'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "witrand-cricket-field-potchefstroom-3.jpg",
+    "caption": "The cemetery at the fort, 2013",
+    "author": "Mariannebritsstrodl",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:9_2_256_0008,_Old_Fort_and_Cemetery,_Potchefstroom.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The Witrand hospital",
+   "at": [
+    27.073753,
+    -26.689366
+   ],
+   "feature": "f10",
+   "text": "The Witrand Psychiatric Hospital, whose grounds these are. Western Transvaal brought senior cricket back to the field in 1991, and the ICC Women's Cricket Challenge was played partly here in 2010.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Witrand_Cricket_Field",
+    "OpenStreetMap: 'Witrand Psychiatric Hospital'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

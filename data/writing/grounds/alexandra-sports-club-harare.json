@@ -1,0 +1,82 @@
+{
+ "description": {
+  "text": "Alex, as the club is often called, has its two fields in Milton Park, among big trees on the edge of the middle of Harare. Cricket was first recorded here in January 1949, when the city was Salisbury. The New Zealanders spent three days on the ground in September 1997, just before the first Test of that tour, and the Bangladeshis began their tour of 2001 here in April. The pin marks the northern field, across the clubhouse from the other.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexandra_Sports_Club",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Esri World Topo Map: 'Milton Park'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Alexandra Sports Club",
+    "https://en.wikipedia.org/wiki/Alexandra_Sports_Club"
+   ],
+   [
+    "Milton Park",
+    "Esri World Topo Map: 'Milton Park'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Josiah Chinamano Avenue",
+   "ll": "-17.817390,31.049460",
+   "feature": null,
+   "text": "This was Montagu Avenue when the city was Salisbury. By repute the first jacaranda in the city was planted here, and the trees were in flower when this picture was taken.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "OpenStreetMap: 'Josiah Chinamano Avenue'",
+    "https://mg.co.za/article/2017-12-20-00-a-death-on-josiah-chinamano-avenue/"
+   ],
+   "photo": {
+    "title": "Jacaranda trees in Montagu Ave, Harare, Zimbabwe in 1975.jpg",
+    "caption": "The avenue in 1975"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Prince Edward School",
+   "ll": "-17.820890,31.034600",
+   "feature": null,
+   "text": "A boys' school with cricketers to its name: Eddo Brandes and Graeme Cremer were both pupils. The picture shows its Jubilee ground set up for rugby.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Prince_Edward_School",
+    "OpenStreetMap: 'Prince Edward School'"
+   ],
+   "photo": {
+    "title": "Prince edward school.jpg",
+    "caption": "The Jubilee ground at Prince Edward School"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Parirenyatwa Hospital",
+   "ll": "-17.811840,31.042940",
+   "feature": null,
+   "text": "The hospital is named after Samuel Parirenyatwa, the first black Zimbabwean to qualify as a doctor. Until independence in 1980 it was the Andrew Fleming.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parirenyatwa_General_Hospital"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on Blakiston Street",
+   "ll": "-17.815209,31.038991",
+   "feature": "f3",
+   "text": "Street trees shade this side of the club. Blakiston Street is on one side of the two fields and Prince Edward Street on the other.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Blakiston Street'",
+    "Esri World Topo Map: 'Prince Edward Street'"
+   ]
+  }
+ ],
+ "notes": []
+}

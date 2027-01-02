@@ -1,0 +1,82 @@
+{
+ "description": {
+  "text": "Durban had a Lord's of its own, on sandy flat land at the corner of the Umgeni and Old Fort roads. It was the town's chief sports ground from 1895 to 1922, and it shared its turf with athletics, military tournaments and the Agricultural Show. Four Tests were played here, and South Africa won the first of them, against England in January 1910. Cricket moved a short way down the road to Kingsmead, and the railway laid its tracks over the old field.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lord's_No._1_Ground",
+   "https://m.motoring.co.za/ios/behindthenews/then-and-now-rickshas-at-lords-ground-f4d83e06-6dc8-4541-8337-fa01f92587ed",
+   "https://archive.acscricket.com/cricket/1889/57/",
+   "Esri World Topo Map: 'Umgeni Rd'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Lord's",
+    "https://en.wikipedia.org/wiki/Lord's_No._1_Ground"
+   ],
+   [
+    "the Umgeni and Old Fort roads",
+    "https://m.motoring.co.za/ios/behindthenews/then-and-now-rickshas-at-lords-ground-f4d83e06-6dc8-4541-8337-fa01f92587ed"
+   ],
+   [
+    "Kingsmead",
+    "https://en.wikipedia.org/wiki/Kingsmead_Cricket_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "railway",
+   "name": "The railway tracks",
+   "ll": "-29.850810,31.020452",
+   "feature": "f1",
+   "text": "The lines run over the place where the field was. The last Test here was against Australia in November 1921, and Lord's was pulled down in the year after it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Lord's_No._1_Ground",
+    "Atlas records: matches.csv, tests.csv"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "Umgeni Road",
+   "ll": "-29.851622,31.019158",
+   "feature": "f5",
+   "text": "This was the road outside the gate. Rickshas stood in a row there to take people home, and a photograph of 1909 shows them waiting. The first came to Durban from Japan in 1892, and about 2,000 men were pulling them by 1904.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Umgeni Rd'",
+    "https://m.motoring.co.za/ios/behindthenews/then-and-now-rickshas-at-lords-ground-f4d83e06-6dc8-4541-8337-fa01f92587ed"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Old Fort",
+   "ll": "-29.850680,31.025730",
+   "feature": null,
+   "text": "Captain Smith's troops dug in here in 1842 and were besieged by the Boers. The road beside Lord's was named after the fort, and is now K. E. Masinga Road.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Old_Fort_(Durban)",
+    "https://en.wikipedia.org/wiki/Durban",
+    "Esri World Topo Map: 'K. E. Masinga Rd'"
+   ],
+   "photo": {
+    "title": "Old Fort Durban.JPG",
+    "caption": "The Warrior's Gate, at the Old Fort"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "A letter from Major Warton's tour, printed in \"Cricket\" in 1889, says that matting was \"stretched on the plain hard sandy soil, and it played to perfection\". The grass round it was good, but too long and thick for the ball to run.",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1889/57/"
+   ],
+   "kind": "soil",
+   "year": 1889
+  }
+ ]
+}

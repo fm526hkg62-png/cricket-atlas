@@ -1,0 +1,109 @@
+{
+ "description": {
+  "text": "The beaches of the Indian Ocean are well under a mile from Kingsmead, and Durban has always liked to believe that the tide can be felt in the pitch. The trees of the Old Fort are over the road. South Africa and England played the first Test on the ground in January 1923. They met here again in March 1939, in a match with no limit of time, and after nine days of play spread over twelve it was given up as a draw, as the England team had a ship to catch.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kingsmead_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Timeless_Test",
+   "Esri World Topo Map: 'Old Fort and Warrior's Gate'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Old Fort",
+    "Esri World Topo Map: 'Old Fort and Warrior's Gate'"
+   ],
+   [
+    "Kingsmead",
+    "https://en.wikipedia.org/wiki/Kingsmead_Cricket_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The north stand",
+   "ll": "-29.849390,31.027845",
+   "feature": "f1",
+   "text": "This is the Umgeni End, called after the river that meets the sea on that side of Durban. Its full name in Zulu, uMngeni, is generally thought to mean the river of entrance.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingsmead_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Umgeni_River"
+   ]
+  },
+  {
+   "kind": "stand",
+   "name": "The south stand",
+   "ll": "-29.850702,31.027833",
+   "feature": "f3",
+   "text": "The Old Fort Road End, across the road from the fort. Yuvraj Singh hit Stuart Broad for six sixes in an over on this ground in September 2007, in the first World Twenty20.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingsmead_Cricket_Ground"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Old Fort and Warrior's Gate",
+   "ll": "-29.850644,31.026106",
+   "feature": "f8",
+   "text": "Captain Thomas Charlton Smith's troops built the fort in 1842, when the British and the Boers were at odds over Natal. The gate in the picture is the way in.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Old_Fort_(Durban)",
+    "Esri World Topo Map: 'Old Fort and Warrior's Gate'"
+   ],
+   "photo": {
+    "title": "Ou Fort-ingang, Durban.jpg",
+    "caption": "The gate of the Old Fort, 2012"
+   }
+  },
+  {
+   "kind": "hills",
+   "name": "The grass bank",
+   "ll": "-29.849697,31.028559",
+   "feature": "f2",
+   "text": "There is grass between the boundary and the seats on this side. The picture was taken late on an afternoon in April 2009, with the ground full, the shadows long and the floodlights coming on.",
+   "basis": "photo",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://www.dailymaverick.co.za/article/2023-12-06-of-fathers-sons-and-timeless-tests-wicket-tales-from-kingsmead.md"
+   ],
+   "photo": {
+    "title": "Kingsmead Panorama.JPG",
+    "caption": "Kingsmead in April 2009"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "Cricinfo's guide of 2002 called the pitch \"normally a firm true wicket\". Of the belief that it changes as the tide raises the water table, it said that the story \"has never been substantiated\", though many Natal captains held it to be true.",
+   "sources": [
+    "https://i.imgci.com/link_to_database/PRODUCTS/travel/grounds/rsa/durban.html"
+   ],
+   "kind": "reputation",
+   "year": 2002
+  },
+  {
+   "about": "pitch",
+   "text": "Shukri Conrad, South Africa's coach, said in November 2024 that the home side prepare Kingsmead to spin in domestic cricket because of the strength of their bowlers.",
+   "sources": [
+    "https://www.espncricinfo.com/page2/content/story/1461625.html"
+   ],
+   "kind": "reputation",
+   "year": 2024
+  },
+  {
+   "about": "pitch",
+   "text": "Thahir Asmal wrote for SuperSport in December 2022 that for most of its life the pitch had been known as one for the seam bowlers, and that it had come to favour spin.",
+   "sources": [
+    "https://supersport.com/cricket/sa20-202324/news/5d112293-0379-4b96-a289-8abbe08e54d5/sa20-venue-profile-durban"
+   ],
+   "kind": "reputation",
+   "year": 2022
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees by the open ground",
+   "at": [
+    31.066696,
+    -17.774037
+   ],
+   "feature": "f5",
+   "text": "A line of trees closes the field on this side. Beyond it there are no houses, only grass and bush as far as the road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Chase Road",
+   "at": [
+    31.064668,
+    -17.775619
+   ],
+   "feature": "f10",
+   "text": "The road on this side of the club. Old Georgians is one of two sports clubs in the suburb, and Mount Pleasant Sports Club is the other.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'The Chase'",
+    "https://en.wikipedia.org/wiki/Mount_Pleasant,_Harare"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The University of Zimbabwe",
+   "at": [
+    31.05208,
+    -17.78536
+   ],
+   "feature": null,
+   "text": "The country's oldest university, in the same suburb. It opened in 1952 as the University College of Rhodesia and Nyasaland, and was at first affiliated to the University of London.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_Zimbabwe",
+    "https://en.wikipedia.org/wiki/Mount_Pleasant,_Harare",
+    "OpenStreetMap: 'University of Zimbabwe'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Mount Pleasant",
+   "at": [
+    31.045,
+    -17.77
+   ],
+   "feature": null,
+   "text": "The suburb round the club. It was a farm until the early twentieth century, and one of its first owners kept it for five days before he sold it for £100.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Pleasant,_Harare"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

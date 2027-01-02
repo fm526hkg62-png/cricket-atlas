@@ -1,0 +1,83 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "The old field",
+   "at": [
+    31.004719,
+    -25.501237
+   ],
+   "feature": "f1",
+   "text": "The grass has grown rough, and there are bushes on it. The Lowvelder reported the sale of the club's land in February 2014.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.citizen.co.za/lowvelder/news-headlines/2014/02/14/debt-ridden-lvcc-sells-land/"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "hills",
+   "name": "The hills round the town",
+   "at": [
+    30.977,
+    -25.46616
+   ],
+   "feature": null,
+   "text": "The picture was taken from above the town in 2009. Nelspruit has been called Mbombela since then, a name that means many people together in a small space.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:A_view_of_Nelspruit,_South_Africa.jpg",
+    "https://en.wikipedia.org/wiki/Mbombela"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lowveld-country-club-nelspruit-2.jpg",
+    "caption": "Nelspruit and its hills, 2009",
+    "author": "Jeppestown",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_Nelspruit,_South_Africa.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "The Lowveld botanical garden",
+   "at": [
+    30.97711,
+    -25.44348
+   ],
+   "feature": null,
+   "text": "The Crocodile and the Nels rivers meet in this garden, which was opened in 1971. It has the largest collection of cycads in the country, and hippos in the water.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lowveld_National_Botanical_Garden"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "The trees",
+   "at": [
+    31.004331,
+    -25.500738
+   ],
+   "feature": "f2",
+   "text": "Thick green growth has come up to the edge of the old outfield. Nelspruit has mild, dry winters and wet, hot summers, and things grow fast.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Mbombela"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

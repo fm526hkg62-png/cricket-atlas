@@ -1,0 +1,86 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "What is left of the field",
+   "at": [
+    28.194419,
+    -25.758223
+   ],
+   "feature": "f7",
+   "text": "A strip of turf is still mown here. Northern Transvaal had Berea Park as its home until the middle of the 1980s, and then moved to Centurion Park.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Berea_Park",
+    "https://www.espncricinfo.com/story/from-project-red-to-a-swampy-beginning-67602"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees by the Apies River",
+   "at": [
+    28.195556,
+    -25.758762
+   ],
+   "feature": "f4",
+   "text": "The river runs behind these trees, most of it in a concrete channel. The Ndebele called it Tshwane, which is now the name of the whole city.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Apies_River"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The government office",
+   "at": [
+    28.194529,
+    -25.758477
+   ],
+   "feature": "f1",
+   "text": "The Department of Agriculture, Land Reform and Rural Development. It was built on part of the old sports ground after the fire of April 2010.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Department of Agriculture, Land Reform and Rural Development'",
+    "https://en.wikipedia.org/wiki/Berea_Park"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "railway",
+   "name": "Pretoria station",
+   "at": [
+    28.18917,
+    -25.75806
+   ],
+   "feature": null,
+   "text": "Herbert Baker designed the station in 1910. Berea Park was the railwaymen's own sports ground, bought for them by the company in 1903.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Pretoria_Railway_Station-001.jpg",
+    "https://en.wikipedia.org/wiki/Pretoria_railway_station",
+    "https://en.wikipedia.org/wiki/Berea_Park"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "berea-park-pretoria-4.jpg",
+    "caption": "The station at the end of the street, 2013",
+    "author": "Leo za1",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pretoria_Railway_Station-001.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

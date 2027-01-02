@@ -1,0 +1,75 @@
+{
+ "description": {
+  "text": "This is one of the ovals of Western Province Cricket Club, which owned Newlands until 2002. The club opened its sports centre here on Avenue de Mist in 2003, with trees along the fields. The suburb is Rondebosch. Its name comes from a round grove of thorn trees that Jan van Riebeeck's people found by the Liesbeek River in 1656. The Pakistanis beat the Emerging Cobras by ten wickets on the oval in February 2013, and went on to the Test at Newlands.",
+  "sources": [
+   "https://www.wpcc.co.za/about",
+   "https://en.wikipedia.org/wiki/Rondebosch",
+   "Esri World Topo Map: 'Western Province Cricket Club'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Western Province Cricket Club",
+    "Esri World Topo Map: 'Western Province Cricket Club'"
+   ],
+   [
+    "Avenue de Mist",
+    "Esri World Topo Map: 'Avenue de Mist'"
+   ],
+   [
+    "the Liesbeek River",
+    "https://en.wikipedia.org/wiki/Rondebosch"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "ll": "-33.972416,18.481724",
+   "feature": "f2",
+   "text": "The Pakistanis won their game here in two days, on 10 and 11 February 2013. The second Test began at Newlands on the 14th.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Atlas records: matches.csv, tests.csv"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees between the fields",
+   "ll": "-33.972615,18.481973",
+   "feature": "f6",
+   "text": "Rows of tall trees part this oval from the next field. The club describes the place as eight hectares of park-like surrounds.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.wpcc.co.za/about"
+   ]
+  },
+  {
+   "kind": "hills",
+   "name": "Devil's Peak",
+   "ll": "-33.954610,18.440390",
+   "feature": null,
+   "text": "An old story has a Dutchman named Jan van Hunks, a great smoker of pipes, meeting the Devil up here. They had a contest, Van Hunks won it, and the cloud that lies along the mountain is the smoke they made.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Devil's_Peak_(Cape_Town)"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Rondebosch Common",
+   "ll": "-33.955270,18.483000",
+   "feature": null,
+   "text": "Soldiers used to camp on the common. Since 1961 it has been a national monument, and rare heathland plants of the Cape Flats grow on it.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rondebosch",
+    "OpenStreetMap: 'Rondebosch Common'"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,121 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Cradock Primary School",
+   "at": [
+    25.618007,
+    -32.160303
+   ],
+   "feature": "f8",
+   "text": "The school stands beside the field. The nearest streets are Deary Avenue and Queen Street.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Cradock Primary School'",
+    "Esri World Topo Map: 'Deary Ave'",
+    "Esri World Topo Map: 'Queen St'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "church",
+   "name": "The Dutch Reformed church",
+   "at": [
+    25.6175,
+    -32.16929
+   ],
+   "feature": null,
+   "text": "The Moederkerk of Cradock, built in 1868. It was designed after St Martin-in-the-Fields in Trafalgar Square, London.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:NG_kerk_Cradock_syaansig.jpg",
+    "https://en.wikipedia.org/wiki/Nxuba",
+    "https://en.wikipedia.org/wiki/Dutch_Reformed_Church,_Cradock",
+    "OpenStreetMap: 'NG Kerk'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "standard-cricket-club-ground-cradock-2.jpg",
+    "caption": "The church from the side, 2012",
+    "author": "Morné van Rooyen",
+    "licence": "Attribution",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NG_kerk_Cradock_syaansig.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Schreiner House",
+   "at": [
+    25.61787,
+    -32.17348
+   ],
+   "feature": null,
+   "text": "Olive Schreiner, who wrote The Story of an African Farm, lived here as a girl. Her brother came to Cradock in 1867 as headmaster. The house is a museum of her life now.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Olive_Schreiner_House_Cradock-001.jpg",
+    "https://en.wikipedia.org/wiki/Nxuba",
+    "https://en.wikipedia.org/wiki/Olive_Schreiner"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "standard-cricket-club-ground-cradock-3.jpg",
+    "caption": "The house in Cross Street, 2012",
+    "author": "Leo za1",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Olive_Schreiner_House_Cradock-001.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "The Great Fish River",
+   "at": [
+    25.61672,
+    -32.17576
+   ],
+   "feature": null,
+   "text": "Cradock was founded as a military post on this river after the war of 1811 and 1812 with the Xhosa. Since 1975 a tunnel 83 kilometres long has brought it water from the Orange River.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nxuba",
+    "OpenStreetMap: 'Great Fish River'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 5,
+   "kind": "hills",
+   "name": "Oukop",
+   "at": [
+    25.6058,
+    -32.1603
+   ],
+   "feature": null,
+   "text": "One of the dry, stony hills that stand round the town. The Great Fish River runs between it and the field.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:View_of_Cradock,_Eastern_Cape,_South_Africa.jpg",
+    "https://www.wikidata.org/wiki/Q31700199",
+    "Esri World Topo Map: 'Great Fish'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "standard-cricket-club-ground-cradock-5.jpg",
+    "caption": "Cradock and its hills, 1992",
+    "author": "Cornellier",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Cradock,_Eastern_Cape,_South_Africa.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

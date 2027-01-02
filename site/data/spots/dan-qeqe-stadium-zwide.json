@@ -1,0 +1,59 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The banks",
+   "at": [
+    25.558032,
+    -33.864451
+   ],
+   "feature": "f3",
+   "text": "Grass banks for the crowd. The Kwaru men levelled their first field themselves, planted the grass and put up a fence of scrap corrugated iron, and the Daily Maverick says that about 20,000 people came to a cup final there in September 1975.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.dailymaverick.co.za/article/2023-11-07-for-the-love-of-nonracial-rugby-story-of-dan-qeqe/"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The stadium",
+   "at": [
+    25.557139,
+    -33.864284
+   ],
+   "feature": "f1",
+   "text": "The PE Express reported in January 2024 that R60 million was to be spent on building the stadium again.",
+   "basis": "source",
+   "sources": [
+    "https://novanews.co.za/peexpress/?p=3833"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Ndzondelelo High School",
+   "at": [
+    25.556593,
+    -33.862877
+   ],
+   "feature": "f6",
+   "text": "The school across from the stadium, on Koyana Street. Qeqe's church work left other buildings in the townships, among them two churches he helped to put up.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Ndzondelelo High School'",
+    "Esri World Topo Map: 'Koyana St'",
+    "https://en.wikipedia.org/wiki/Dan_Qeqe"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

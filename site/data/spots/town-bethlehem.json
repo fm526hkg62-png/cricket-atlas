@@ -1,0 +1,94 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees by Commissioner Street",
+   "at": [
+    28.305321,
+    -28.225325
+   ],
+   "feature": "f4",
+   "text": "A row of trees on this side of the field. Commissioner Street, Golf Street and Cambridge Street go round the park, and the town's golf course is over the road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Commissioner St'",
+    "Esri World Topo Map: 'Golf St'",
+    "Esri World Topo Map: 'Cambridge St'",
+    "Esri World Topo Map: 'Bethlehem Golf & Country Club'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "church",
+   "name": "The Dutch Reformed church",
+   "at": [
+    28.31083,
+    -28.23361
+   ],
+   "feature": null,
+   "text": "President Jan Brand laid the cornerstone of an earlier church in 1880. That one had to be pulled down, and President M. T. Steyn laid the cornerstone of this one on 12 April 1910.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dutch_Reformed_Church,_Bethlehem"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "Pretorius Kloof",
+   "at": [
+    28.3123,
+    -28.24224
+   ],
+   "feature": null,
+   "text": "A small rocky gorge inside the town, kept as a park. The Jordaan runs through it, with pools under the cliffs.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Jordaanrivier_in_Pretoriuskloof,_Bethlehem,_a.jpg",
+    "OpenStreetMap: 'Pretorius Kloof'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-bethlehem-3.jpg",
+    "caption": "The Jordaan in Pretorius Kloof",
+    "author": "JMK",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jordaanrivier_in_Pretoriuskloof,_Bethlehem,_a.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "railway",
+   "name": "Bethlehem station",
+   "at": [
+    28.30232,
+    -28.22439
+   ],
+   "feature": null,
+   "text": "The station stands on the line between Bloemfontein and Durban. In August 1979, when this picture was taken, steam engines of Class 25NC were still at work from the depot.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:008._1979-08._Bethlehem_Depot_on_a_gloomy_winter_morning_(Class_25NC)_(5369283307).jpg",
+    "https://en.wikipedia.org/wiki/Bethlehem,_South_Africa",
+    "OpenStreetMap: 'Bethlehem'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-bethlehem-4.jpg",
+    "caption": "A Class 25NC engine at Bethlehem depot, August 1979",
+    "author": "Michel Huhardeaux from Brussels, Belgium",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:008._1979-08._Bethlehem_Depot_on_a_gloomy_winter_morning_(Class_25NC)_(5369283307).jpg"
+   }
+  }
+ ],
+ "notes": []
+}
