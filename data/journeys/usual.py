@@ -45,8 +45,8 @@ def usual(date, a, b):
             vic = lambda g: float(g['lat']) < -35.9 and float(g['lon']) > 141
             sau = lambda g: float(g['lon']) <= 141
             qld = lambda g: float(g['lat']) > -29 and float(g['lon']) > 141
-            if vic(a) != vic(b) and not (sau(a) or sau(b)) and date < '1883-07-01': return 'sea', 5
-            if (sau(a) or sau(b)) and not (sau(a) and sau(b)) and date < '1887-02-01': return 'sea', 5
+            if vic(a) != vic(b) and not (sau(a) or sau(b)) and date < '1881-02-03': return 'sea', 5
+            if (sau(a) or sau(b)) and not (sau(a) and sau(b)) and date < '1887-01-19': return 'sea', 5
             if qld(a) != qld(b) and date < '1889-05-01': return 'sea', 5
         return 'rail', 5
     if c == 'nz':

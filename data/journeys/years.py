@@ -8,7 +8,7 @@ T = {a: re.split(r'(?<=[.!?])\s+|\n', plain(article(a)[1]).split('==References')
 o = ['# The railway lines behind the usual way of travel', '', 'Made by `years.py`; do not edit. Each line with the year from which the routes use it, and the sentence of its Wikipedia article that gives the year. "No sentence found" means that the year is the writer\'s own knowledge. That matters only for a line that opened after the first tour that could have used it; those are marked **check**.']; n = [0, 0, 0]
 for name, m, first in M:
     o += ['', f'## {name} (first leg by rail: {first})', '', '| From | To | Year | Source |', '| --- | --- | --- | --- |']
-    for y, a, t in L[m]:
+    for y, a, t, *_ in L[m]:
         t = t.split('|'); best = (0, '')
         for x in a.split('|'):
             for s in T[x]:

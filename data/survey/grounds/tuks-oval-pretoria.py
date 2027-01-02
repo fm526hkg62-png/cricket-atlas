@@ -1,0 +1,16 @@
+GROUND = dict(half=110, field='present', ring_note='Nets, courts and a clubhouse stand round the field, and the grass runs on between them without a clear line, so no boundary is drawn.',
+  square=m((-17,30),(8,30),(8,3),(-17,3)), bearing=9, within=3,
+  note='One worn pitch and the strips beside it can be seen. ' + MID, ends=[],
+  features=[
+    f('building', m((-89,35),(-80,35),(-78,28),(-74,23),(-79,15),(-80,5),(-92,6)), 9),
+    f('building', m((-62,-50),(-52,-38),(-32,-52),(-45,-68),(-52,-64)), 9),
+    f('building', m((17,112),(65,110),(72,105),(72,83),(58,84),(17,96)), 9),
+    f('building', m((94,45),(109,45),(97,-47),(83,-46)), 20),
+    f('sightscreen', m((-8,95),(20,91)), 4, line=True),
+    f('sightscreen', m((-28,-58),(0,-62)), 4, line=True),
+    f('floodlight', m((68,51)), 25), f('floodlight', m((62,2)), 25), f('floodlight', m((-62,68)), 25), f('floodlight', m((-70,-32)), 25),
+    f('trees', m((-110,-35),(-90,-38),(-80,-50),(-85,-65),(-105,-62)), 18),
+    f('trees', m((-5,-95),(5,-90),(40,-95),(38,-105),(0,-112),(-10,-105)), 18),
+    f('other', m((108,55),(120,68),(195,72),(200,55),(195,-65),(180,-85),(120,-85),(105,-60))),
+    f('water', m((60,-300),(80,-262),(150,-240),(195,-255),(200,-300))),
+    f('road', m((-300,-232),(-195,-225),(0,-208),(300,-180)), name='South Street', src=ESRI + "'South St'", line=True)])

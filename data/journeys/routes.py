@@ -4,6 +4,7 @@ import heapq, importlib, json, math, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from sea import LANES
 from airports import AIR
+from roads_more import ROADS
 T = json.load(open(os.path.join(HERE, 'towns.json'), encoding='utf-8'))
 NE = os.path.expanduser('~/work/ne/roads.geojson')
 def hav(a, b):
@@ -22,12 +23,13 @@ _nets = {}
 def surface(country, date):
     """the network of railways and ships open on a day"""
     L = importlib.import_module(RAIL[country]).LINES if country in RAIL else []
-    opened = tuple(i for i, l in enumerate(L) if (str(l[0]) if len(str(l[0])) > 4 else f'{l[0]}-12-31' if str(l[0]) == date[:4] else f'{l[0]}-01-01') <= date)
+    opened = tuple(i for i, l in enumerate(L) if not (len(l) > 3 and l[3].get('end', 9999) <= int(date[:4])) and (str(l[0]) if len(str(l[0])) > 4 else f'{l[0]}-12-31' if str(l[0]) == date[:4] else f'{l[0]}-01-01') <= date)
     if (country, opened) not in _nets:
         net = {}
         for i in opened:
-            t = L[i][2].split('|')
-            for a, b in zip(t, t[1:]): add(net, a, b, hav(T[a], T[b]), 'rail', [T[a], T[b]])
+            t = L[i][2].split('|'); slow = L[i][3].get('slow', 1) if len(L[i]) > 3 else 1
+            for a, b in zip(t, t[1:]): add(net, a, b, hav(T[a], T[b]) * slow, 'rail', [T[a], T[b]])
+        if country == 'aus' and '1881-02-03' <= date < '1883-06-14': add(net, 'Wodonga', 'Albury', 10, 'road', [T['Wodonga'], T['Albury']])      # the railways stood on either side of the Murray
         if country != 'uk':
             for a, b, p in LANES:
                 add(net, ('port', a), ('port', b), miles(p) * (1.8 if country in ('sa', 'zim') else 1.5) + 25, 'sea', p)
@@ -79,9 +81,9 @@ def by_land_and_sea(a, b, country, date, reach=90):
     if len(out) > 1 and out[-1][0] in ('rail', 'road') and miles(out[-1][3]) < 14 and out[-2][0] == 'sea': out[-2][3] += out[-1][3][1:]; out[-2][2] = out[-1][2]; out = out[:-1]
     return [(p[0], p[1], p[2], p[3]) for p in out]
 # ---- the roads
-_grid, _road, _comp, _of, _at = {}, {}, {}, {}, {}
+_grid, _road, _comp, _of, _at, _more = {}, {}, {}, {}, {}, set()
 COST = {'Major Highway': 1, 'Beltway': 1, 'Bypass': 1, 'Secondary Highway': 1.12, 'Road': 1.25, 'Unknown': 1.25}
-BRIDGES = [((-2.80, 51.50, -2.55, 51.66), 1966), ((-0.60, 53.60, -0.30, 53.78), 1981)]      # the Severn and the Humber, closed to the road before
+BRIDGES = [((-2.75, 51.55, -2.61, 51.625), 1966), ((-0.60, 53.60, -0.30, 53.78), 1981)]      # the Severn and the Humber, closed to the road before
 BOX = [(-11, 49.8, 2, 59), (113, -44, 154, -10), (166, -47.5, 179, -34), (16, -35, 41, -15), (66, 5, 97, 37), (-62.5, 5, -56, 12), (-79, 17.5, -76, 18.7), (51, 22, 57, 26.5), (-82, 24, -80, 27)]
 STEP = .01
 def roads():
@@ -107,6 +109,14 @@ def roads():
                         w = hav(_at[last], _at[c]) * COST[t]
                         if w < _road[last].get(c, 9e9): _road[last][c] = _road[c][last] = w
                     last = c
+    for _, where_, r in ROADS:
+        r = [near_cell(T[n]) for n in r.split('|')]
+        for p, q in zip(r, r[1:]):
+            n = max(1, math.ceil(max(abs(p[0] - q[0]), abs(p[1] - q[1])))); last = None
+            for i in range(n + 1):
+                c = (round(p[0] + (q[0] - p[0]) * i / n), round(p[1] + (q[1] - p[1]) * i / n)); _more.update({c} - set(_road)); _road.setdefault(c, {}); _at.setdefault(c, (c[0] * STEP, c[1] * STEP))
+                if last is not None and c != last: _road[last][c] = _road[c][last] = hav(_at[last], _at[c])
+                last = c
     for c in _road:
         for d in ((1, 0), (0, 1), (1, 1), (1, -1)):
             e = (c[0] + d[0], c[1] + d[1])
@@ -122,12 +132,13 @@ def roads():
         _comp[k] = c
     _of.update(seen)
     for n in _road: _grid.setdefault((int(_at[n][0] // .5), int(_at[n][1] // .5)), []).append(n)
+def near_cell(p): return (round(p[0] / STEP), round(p[1] / STEP))
 def near_road(p, big=400):
     roads(); c = (int(p[0] // .5), int(p[1] // .5)); N = []
     for r in (1, 2, 3):
         N = [(hav(p, _at[n]), n) for i in range(-r, r + 1) for j in range(-r, r + 1) for n in _grid.get((c[0] + i, c[1] + j), ()) if _comp[_of[n]] >= big]
         if N: break
-    return sorted(N)[:6]
+    N.sort(); return N[:6] + [x for x in N[6:200] if x[1] not in _more][:4] if any(n in _more for _, n in N[:6]) else N[:6]
 def thin(p, tol=.009):
     if len(p) < 3: return p
     a, b = p[0], p[-1]; k = math.cos(math.radians(a[1])); dx, dy = (b[0] - a[0]) * k, b[1] - a[1]; L = math.hypot(dx, dy) or 1e-9
@@ -169,7 +180,7 @@ def by_road(a, b, date, country=''):
             n, p = back['B'], []
             while n in back: p.append(n); n = back[n]
             p.append(n); p = thin([list(a)] + [list(_at[x]) for x in p[::-1]] + [list(b)])
-            if miles(p) < d * (2.6 if country == 'uk' else 1.9) or shut or wet(a, b): out = p
+            if miles(p) < d * (2.6 if country == 'uk' else 2.2) or shut or wet(a, b): out = p
     if len(out) == 2 and d >= 12 and all(-61.9 < p[0] < -60.9 and 10 < p[1] < 10.9 for p in (a, b)) and (a[1] - 10.5) * (b[1] - 10.5) < 0: out = [list(a), [-61.41, 10.516], list(b)]      # Trinidad: by Chaguanas
     _memo[key] = out
     return out

@@ -137,7 +137,7 @@ Birsa Munda Airport|Ranchi|0|9999
 Swami Vivekananda Airport|Raipur|0|9999
 Dehradun Airport|Dehradun|0|9999
 Kangra Airport|Kangra|0|9999
-Kolhapur Airport|Kolhapur|0|9999
+Kolhapur Airport|Kolhapur|1987|9999
 Jinnah International Airport|Karachi|0|9999
 Allama Iqbal International Airport|Lahore|0|9999
 Benazir Bhutto International Airport|Rawalpindi|0|2017

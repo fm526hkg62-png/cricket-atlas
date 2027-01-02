@@ -8,7 +8,7 @@ These rules give the way a touring side usually went from one stop to the next, 
 1. Under 12 miles: by road. (Unsure: before 1900 some of these were by local train or tram.)
 2. Between two host countries: by sea to 1945, by air from 1946. A tour of two countries, such as Australia and New Zealand, is meant here. The first air service across the Tasman began on 30 April 1940 [a]. South Africa and Rhodesia count as one land, because a railway joined them from 1897 [b]. (Unsure: some sides still crossed by sea in 1946 to 1950.)
 22. A flight goes between the two airports nearest to the grounds that had airline services at the time (`airports.py`). Where a ground is more than 20 miles from its airport and the airport belongs to another town, the way there is by road and is shown as such: "By road to Cape Town, then by air". Where the two grounds share one airport, or the roads to and from the airports would be more than two fifths of a leg of under 250 miles, the whole leg is by road and carries this number. (Unsure: the two fifths and the 20 miles are the writer's.)
-23. In the years of the railway, a leg of under 45 miles goes by road where the railway went more than 2.2 times round, and a leg of under 90 miles where it went more than three times round, if the road was shorter. (Unsure.)
+23. In the years of the railway, a leg of under 45 miles goes by road where the railway went more than 2.2 times round, and a leg of under 100 miles where it went more than three times round, if the road was shorter. In the years of rule 12 a leg of under 100 miles goes by coach where railway and ship together went more than three times round. (Unsure.)
 24. A leg by rail or sea may need both, and a road at its end: the route takes the railway lines open on that day, and a ship where no line yet joined the two places or where the ship saved a long way round.
 
 ## England, Wales, Scotland and Ireland
@@ -16,7 +16,7 @@ These rules give the way a touring side usually went from one stop to the next, 
 4. Between Great Britain and Ireland: by sea to 1945, by air from 1946. (Unsure.)
 
 ## Australia
-5. The eastern colonies and states, to 1945: by rail once the line was open, by sea before that. Melbourne and Sydney were joined at Albury in 1883 [g], Melbourne and Adelaide at Serviceton in 1887 [h], and Sydney and Brisbane when the last link, between Sydney and Newcastle, opened on 1 May 1889 [i]. Until 1930 the way from Sydney to Brisbane was by Wallangarra and Toowoomba [j].
+5. The eastern colonies and states, to 1945: by rail once the line was open, by sea before that. Melbourne and Sydney were joined at Albury on 14 June 1883, but from 3 February 1881 the two railways stood on either side of the Murray, at Wodonga and Albury [g]; for the legs between those days the route is by rail with two miles by road across the river. (Unsure: some sides will still have taken the steamer.) Melbourne and Adelaide were joined at Serviceton on 19 January 1887 [h], and Sydney and Brisbane when the last link, between Sydney and Newcastle, opened on 1 May 1889 [i]. Until 1930 the way from Sydney to Brisbane was by Wallangarra and Toowoomba [j].
 6. To and from Perth: by sea until the two halves of the Trans-Australian Railway met on 17 October 1917 [k], by rail to 1945, by air from 1946.
 7. Tasmania: across Bass Strait by the Launceston steamer to 1945 [l], with a train at each end, and by air from 1946. Within the island by rail to 1945 (Launceston to Hobart, open since 1876 [m]) and by road after that.
 8. From 1946: by road up to 120 miles, by air beyond. Trans Australia Airlines began in 1946 beside Australian National Airways [n]. MCC in 1950-51 were the first side to make all their journeys inside Australia by air [ac], so the long legs of 1946-47 may still have been by train.
@@ -29,25 +29,25 @@ These rules give the way a touring side usually went from one stop to the next, 
 ## South Africa and Rhodesia
 12. To 1894: by rail where there was a line, by coach where there was none, by sea between the ports. The railway reached Kimberley in 1885, Bloemfontein in 1890 and Johannesburg in 1892 [s]. The side of 1888-89 went nearly 800 miles by horse-drawn coach or cart, with 60 hours on the road from Kimberley to Johannesburg [ad]. For these years the route is by the railway as far as it went, by road (coach or cart) from its end, and by ship between the ports.
 13. From 1895, when Durban was joined to Johannesburg [t], to 1951: by rail. Bulawayo was reached in 1897 [b]. Along the coast between Port Elizabeth, East London and Durban the railway went far inland, 420 miles round for 150 and 700 for 285; there the route is by the mail steamer. (Unsure.)
-14. From 1952: by road up to 120 miles, by air beyond. South African Airways had flown between the main cities since 1935 [u]. (Unsure on the year.)
+14. From 1952, and in Zimbabwe to this day: by road up to 120 miles, by air beyond. South African Airways had flown between the main cities since 1935 [u]. (Unsure on the year.)
 
 ## West Indies
 15. Between islands, and to and from British Guiana: by sea to 1946, by air from 1947. British West Indian Airways began on 27 November 1940 [v].
 16. On one island, and in Guyana: by road. (Unsure for Jamaica, where the railway between Kingston and Montego Bay ran from 1894 to 1992 [w].)
 
-## India, Pakistan, Bangladesh, Sri Lanka, Zimbabwe, the Emirates
+## India, Pakistan, Bangladesh, Sri Lanka, the Emirates
 17. India to 1952, and the whole of British India to 1946: by rail. The lines between Calcutta, Delhi, Bombay and Madras were all open by 1901, long before the first Tests there in 1933 [x].
 18. India from 1953: by road up to 120 miles, by air beyond. Indian Airlines began on 1 August 1953 [y]. (Unsure: trains were still used for middling distances in the 1950s and 1960s.)
 19. Pakistan: by rail to 1959, then by road up to 120 miles and by air beyond. The line from Karachi to Peshawar was complete by 1900 [z]. Between West and East Pakistan always by air; Karachi and Dhaka were joined by a direct flight on 7 June 1954 [aa]. (Unsure on 1959.)
 20. Bangladesh: by road up to 120 miles, by air beyond. (Unsure.)
-21. Sri Lanka, Zimbabwe, the United Arab Emirates and anywhere else: by road up to 200 miles, by air beyond. (Unsure for Bulawayo to Harare, about 230 miles.)
+21. Sri Lanka, the United Arab Emirates and anywhere else: by road up to 200 miles, by air beyond.
 
 ## The route
-- **Railways.** `rail_uk.py`, `rail_aus.py`, `rail_nz.py`, `rail_sa.py` and `rail_asia.py` hold 290 lines, each with the towns it passes and the year it opened. `lines.md` gives for every line the sentence of its Wikipedia article that has the year; five lines that opened late have no such sentence and are marked there. A leg takes the shortest way over the lines open on its day. A line that opened in the year of the leg counts as not yet open, unless its day is known. Between two towns the line on the map is straight: it shows the course of the railway, not its curves. Town positions are Wikidata's.
+- **Railways.** `rail_uk.py`, `rail_aus.py`, `rail_nz.py`, `rail_sa.py` and `rail_asia.py` hold the lines, each with the towns it passes and the year it opened. `lines.md` gives for every line the sentence of its Wikipedia article that has the year; the few that opened late and have no such sentence are marked there. Three winding single lines (Cheltenham to Andover, Swansea to Shrewsbury through mid-Wales, Guildford to Horsham) and one cross-country line (Kettering to Cambridge) count a fifth longer when the way is chosen, so that they are taken only where they save a good deal. (Unsure on the fifth.) A leg takes the shortest way over the lines open on its day. A line that opened in the year of the leg counts as not yet open, unless its day is known. Between two towns the line on the map is straight: it shows the course of the railway, not its curves. Town positions are Wikidata's.
 - **Ships** inside a country and between the islands: `sea.py`, lanes drawn through open water and tested against `site/data/land.geojson`.
-- **Roads.** The path follows the main roads of Natural Earth's map at 1:10 million (public domain), which are today's roads. Before the Severn Bridge (1966) and the Humber Bridge (1981) the way goes round. Under 12 miles, and where that map has no road, the line is straight. The miles are measured along the line drawn.
+- **Roads.** The path follows the main roads of Natural Earth's map at 1:10 million (public domain), which are today's roads. Main roads that this map lacks or breaks off are in `roads_more.py`, drawn from town to town. Before the Severn Bridge (1966) and the Humber Bridge (1981) the way goes round. Under 12 miles, and where that map has no road, the line is straight. The miles are measured along the line drawn.
 - **Flights** are straight, airport to airport or ground to airport.
-- The season of 1887-88 in Australia had two English sides, and the atlas lists their games as one tour. A leg between games of different sides was travelled by nobody, and its note says so.
+- The season of 1887-88 in Australia had two English sides, and the atlas lists their games as one tour. A leg between games of different sides was travelled by nobody, and its note says so. For the Test the two sides played as one, so the legs to it and from it have no note.
 
 ## The test
 The rules were tried on the legs whose journey is on record in the three pilot tours: nine in Australia in 1932-33 and one in the West Indies in 1929-30. They gave the same way for all ten, and `routes.py` the same changes from rail to ship. For the last stretch from Port Augusta to Adelaide in 1932 the side changed to a coach, which the rule does not foresee. No journey inside South Africa in 1995-96 is on record yet, so rule 14 is untried. In eight of the ten the route found by script is also the route on record; the other two are the detours named in the next paragraph.
@@ -61,8 +61,8 @@ A rule gives the way, not the route. In 1932-33 the side twice went by a city th
 - [d] East Coast Main Line: https://en.wikipedia.org/wiki/East_Coast_Main_Line
 - [e] Midland Main Line: https://en.wikipedia.org/wiki/Midland_Main_Line
 - [f] M1 motorway: https://en.wikipedia.org/wiki/M1_motorway
-- [g] History of rail transport in Australia: https://en.wikipedia.org/wiki/History_of_rail_transport_in_Australia
-- [h] Melbourne–Adelaide rail corridor: https://en.wikipedia.org/wiki/Melbourne%E2%80%93Adelaide_rail_corridor
+- [g] Albury railway station: https://en.wikipedia.org/wiki/Albury_railway_station
+- [h] Adelaide–Wolseley railway line: https://en.wikipedia.org/wiki/Adelaide%E2%80%93Wolseley_railway_line; Serviceton railway station: https://en.wikipedia.org/wiki/Serviceton_railway_station
 - [i] History of rail transport in Australia: https://en.wikipedia.org/wiki/History_of_rail_transport_in_Australia
 - [j] Sydney–Brisbane rail corridor: https://en.wikipedia.org/wiki/Sydney%E2%80%93Brisbane_rail_corridor
 - [k] Trans-Australian Railway: https://en.wikipedia.org/wiki/Trans-Australian_Railway
