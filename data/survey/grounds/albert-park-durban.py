@@ -1,0 +1,17 @@
+GROUND = dict(half=110, field='altered', field_note='The open part of the park is worn grass and earth, marked for football today.',
+  ring_note='No edge of a cricket field can be made out between the trees, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen in the park, and no source found says how the pitch lay.',
+  features=[
+    f('trees', m((-60,65),(-40,70),(-10,75),(15,62),(15,42),(-8,40),(-10,20),(-20,5),(-32,-10),(-45,0),(-55,20),(-65,40)), 18),
+    f('trees', m((-70,92),(-50,90),(-50,75),(-65,55),(-70,70)), 18),
+    f('trees', m((-10,95),(10,108),(30,105),(32,90),(25,70),(-10,75)), 18),
+    f('trees', m((48,98),(85,92),(88,75),(78,58),(60,45),(48,60),(60,80)), 18),
+    f('trees', m((32,20),(50,35),(70,30),(65,12),(50,0),(35,2)), 18),
+    f('trees', m((40,-5),(55,0),(80,-10),(100,-30),(105,-50),(65,-60),(48,-50),(60,-35),(45,-25),(25,-35),(38,-20)), 18),
+    f('trees', m((25,-52),(40,-50),(60,-65),(65,-85),(50,-95),(25,-85),(20,-70)), 18),
+    f('building', m((-120,-32),(-105,-30),(-102,-52),(-112,-55),(-122,-50)), 5),
+    f('other', m((72,50),(90,54),(95,18),(80,14))),
+    f('road', m((-215,85),(-80,105),(60,135),(300,175)), name='Diakonia Street', src=ESRI + "'Diakonia St'", line=True),
+    f('road', m((-172,30),(-172,-60),(-155,-120),(-105,-175),(-50,-205),(15,-212)), name='Margaret Mncadi Avenue', src=ESRI + "'Margaret Mncadi Ave'", line=True),
+    f('other', m((220,-205),(300,-195),(300,-300),(235,-290))),
+    f('railway', m((-300,-120),(-240,-130),(-150,-155),(-60,-235),(0,-250),(90,-225),(300,-130)), line=True)])

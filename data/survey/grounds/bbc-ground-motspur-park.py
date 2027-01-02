@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='altered', field_note="The old sports ground is rough grass and scrub today, with paths worn through it and no cricket square.",
+  pitch_note='No pitch can be seen in the grass today, and no plan, photograph or names of the ends that would fix it have been found.',
+  features=[
+    f('other', m((-75,-15)), name='Site of the club house', src=OS10 + "'Club House'"),
+    f('building', m((80,45),(95,42),(92,28),(79,32)), 6),
+    f('building', m((52,-88),(60,-86),(60,-100),(49,-100)), 5),
+    f('other', m((-110,10),(-95,40),(-72,32),(-66,18),(-98,-2))),
+    f('other', m((-10,82),(5,100),(18,94),(22,76),(5,66))),
+    f('trees', m((-45,8),(-25,42),(-5,52),(20,68),(35,72),(40,92),(20,112),(0,104),(-30,86),(-55,64),(-68,45),(-62,12)), 9),
+    f('trees', m((40,92),(75,112),(110,100),(104,50),(96,50),(75,48),(60,60),(35,72)), 9),
+    f('trees', m((80,20),(92,10),(88,-30),(62,-80),(60,-58),(75,-35)), 9),
+    f('trees', m((-88,-35),(-62,-20),(-42,-42),(-8,-72),(-30,-106),(-60,-90)), 4),
+    f('building', m((140,-52),(150,-62),(153,-78),(145,-95),(130,-101),(114,-96),(106,-82),(108,-65),(120,-54)), 20),
+    f('railway', m((162,258),(110,40),(70,-130),(35,-258)), line=True),
+    f('water', m((65,258),(100,150),(115,75),(155,10),(165,-60),(175,-180),(198,-258)), name='Beverley Brook', src=OS10 + "'Beverley Brook'", line=True),
+    f('road', m((-258,8),(-150,72),(20,172),(140,245)), name='Motspur Park', src=ESRI + "'Motspur Park'", line=True)])

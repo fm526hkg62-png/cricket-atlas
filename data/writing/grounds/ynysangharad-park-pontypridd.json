@@ -1,0 +1,99 @@
+{
+ "description": {
+  "text": "The people of Pontypridd bought this park themselves. The workers of the town raised the money in 1919, Field Marshal Allenby named it in memory of the war dead in 1923, and the first cricket match on record was played the next summer. The River Taff runs along one side. The South Africans came over Whitsun in May 1929, the next touring side to play here was South African too, sixty-five years later, and the Pakistanis of 1996 were the last. A wooded hill fills the gaps between the trees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park",
+   "https://en.wikipedia.org/wiki/Ynysangharad_Park",
+   "Esri World Topo Map: 'River Taff'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv",
+   "https://commons.wikimedia.org/wiki/File:Ynysangharad_Park,_Pontypridd_-_geograph.org.uk_-_421736.jpg"
+  ],
+  "names": [
+   [
+    "the park",
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park"
+   ],
+   [
+    "the River Taff",
+    "Esri World Topo Map: 'River Taff'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The cricket pavilion",
+   "ll": "51.601251,-3.336658",
+   "feature": "f1",
+   "text": "A brick pavilion of two storeys was put up in the middle of the 1990s, in place of one with a single storey.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://glamorgancricketarchives.com/pontypridd-2/"
+   ],
+   "photo": {
+    "title": "Ynysangharad Park Cricket Ground - geograph.org.uk - 421727.jpg",
+    "caption": "The pavilion across the field in May 2007"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The River Taff",
+   "ll": "51.599560,-3.336297",
+   "feature": "f9",
+   "text": "The Rhondda joins the Taff at a corner of the park. In 1929, the year of the South Africans' match, a flood did so much damage that the memorials and paths were laid out again farther from the water.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park",
+    "Esri World Topo Map: 'River Taff'"
+   ],
+   "photo": {
+    "title": "Taff view - geograph.org.uk - 1740564.jpg",
+    "caption": "The Taff beside the park in March 2010"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The bandstand",
+   "ll": "51.601620,-3.336700",
+   "feature": null,
+   "text": "The bandstand has eight sides and a red roof and stands in its own ring of benches, a short walk from the boundary.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park"
+   ],
+   "photo": {
+    "title": "Bandstand in Ynysangharad Park, Pontypridd - geograph.org.uk - 1808818.jpg",
+    "caption": "The bandstand through the willows in April 2010"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The lido",
+   "ll": "51.601646,-3.338688",
+   "feature": "f12",
+   "text": "The open-air baths were added in 1927 and held a thousand people on a good day. They were shut for two decades and opened again in August 2015.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The memorial to Evan and James James",
+   "ll": "51.602500,-3.336000",
+   "feature": null,
+   "text": "Evan James and his son James, both of Pontypridd, wrote the words and the tune of Hen Wlad Fy Nhadau in 1856. Goscombe John's two bronze figures, for poetry and music, were unveiled in July 1930 before 10,000 people.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ynysangharad_War_Memorial_Park"
+   ]
+  }
+ ],
+ "notes": []
+}

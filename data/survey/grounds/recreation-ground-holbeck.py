@@ -1,0 +1,17 @@
+GROUND = dict(half=130, field='lost', field_note='Terraced streets cover the field today; several still carry its name, such as Recreation Street and Recreation View.',
+  pitch_note='The field is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-12,19),(92,28),(92,19),(-12,10))),
+    f('building', m((-12,-2),(92,6.5),(92,-2.5),(-12,-11.5))),
+    f('building', m((-12,-22),(92,-14),(92,-23),(-12,-31))),
+    f('building', m((-12,-43),(92,-35),(92,-44),(-12,-52))),
+    f('building', m((-100,6),(-24,-2),(-24,-10.5),(-100,-4))),
+    f('building', m((-10,-55),(40,-58),(42,-75),(5,-90),(-8,-88)), 6),
+    f('road', m((-100,17),(-20,8),(90,15)), name='Recreation Street', src=ESRI + "'Recreation Street'", line=True),
+    f('road', m((-100,-9),(-20,-17),(90,-9)), name='Recreation View', src=ESRI + "'Recreation View'", line=True),
+    f('road', m((-22,255),(-22,120),(-20,0),(-12,-130)), name='Crosby Road', src=ESRI + "'Crosby Road'", line=True),
+    f('road', m((77,250),(87,190),(90,87),(105,45),(125,18)), name='Top Moor Side', src=ESRI + "'Top Moor Side'", line=True),
+    f('road', m((-140,-255),(0,-153),(60,-100),(113,-53),(180,-8),(260,28)), name='M621', src=ESRI + "'M621'", line=True),
+    f('road', m((-15,-212),(50,-188),(95,-180)), name='Elland Road', src=ESRI + "'Elland Road'", line=True),
+    f('other', m((100,240),(130,215),(260,180),(260,90),(180,55),(110,70),(92,130)), name='Holbeck Moor', src=ESRI + "'Holbeck Moor Road'"),
+    f('church', m((56,-210),(90,-212),(88,-232),(54,-230)), 9, 'City Evangelical Church', ESRI + "'City Evangelical Church'")])

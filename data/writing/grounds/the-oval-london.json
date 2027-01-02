@@ -1,0 +1,95 @@
+{
+ "description": {
+  "text": "In 1844 this was a cabbage patch and market garden belonging to the Duchy of Cornwall. A year later ten thousand turfs from Tooting Common had been laid over it, and by 1853 or so the gasholders were going up beyond the wall, where the frame of the largest is still in place. England's first home Test was played here in September 1880. The red-brick pavilion, finished for the season of 1898, looks across to the Vauxhall End, and 110 Tests have now been played in front of it or its predecessor.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Oval",
+   "Esri World Topo Map: 'Kennington Oval'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the gasholders",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ],
+   [
+    "the pavilion of 1898",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ],
+   [
+    "the Vauxhall End",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The gasholder",
+   "ll": "51.485279,-0.114027",
+   "feature": "f8",
+   "text": "The first of these went up around 1853. Henry Blofeld once told his radio listeners it was so quiet that they could hear the creak of the gasometer. The frame that is left was listed in 2016, and 200 homes are being built inside it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ],
+   "photo": {
+    "title": "The Oval gasholder - geograph.org.uk - 7800851.jpg",
+    "caption": "The frame of the gasholder over the stands in August 2022"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The Members' Pavilion",
+   "ll": "51.483210,-0.114098",
+   "feature": "f5",
+   "text": "Finished in time for the season of 1898, with a tower at each end of its balconies. In the Second World War the field in front of it was laid out as a camp for captured parachutists.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ],
+   "photo": {
+    "title": "The Kia Oval - geograph.org.uk - 4645561.jpg",
+    "caption": "The pavilion on a full day in August 2015"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The grandstand at the Vauxhall End",
+   "ll": "51.484219,-0.115846",
+   "feature": "f1",
+   "text": "One curved stand took the place of four in May 2005: the Surridge, the Fender, the Jardine and the Peter May. Vauxhall and its railway station, on this side of the ground, give the end its name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Archbishop Tenison's School",
+   "ll": "51.482600,-0.115900",
+   "feature": null,
+   "text": "The school came here from Leicester Square in 1928, and the Prince of Wales opened its new building. Television crews have often used it as a place to film the cricket from. It closed in 2023.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archbishop_Tenison's_School",
+    "https://en.wikipedia.org/wiki/The_Oval"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 2023,
+   "text": "Lee Fortis, who prepares the pitches, was asked in June 2023 what to expect of the one for the World Test Championship final. He said: \"It will be bouncy.\"",
+   "sources": [
+    "https://www.tribuneindia.com/news/sports/that-is-one-thing-it-will-be-bouncy-oval-curator-ahead-of-wtc-final-between-india-and-australia-514752/amp"
+   ]
+  }
+ ]
+}

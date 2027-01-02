@@ -1,0 +1,86 @@
+{
+ "description": {
+  "text": "A golf course goes round two sides of this field, with dark water shining among its trees, in the eastern suburbs of Harare. The district next to it is called Highlands, for it has some of the highest land in the city. Zimbabwe's cricket academy had its headquarters here, and its young players met the New Zealanders on this field in 2000 and the Indians and West Indians in 2001. John Ward, reporting on a match that July, found \"a somnolent atmosphere at this scenic ground\".",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Highlands,_Harare",
+   "Esri World Topo Map: 'The Country Club Golf Course'",
+   "https://www.espncricinfo.com/story/bowlers-day-as-west-indies-clash-with-zcu-president-s-xi-101391",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Country Club golf course",
+    "Esri World Topo Map: 'The Country Club Golf Course'"
+   ],
+   [
+    "Highlands",
+    "https://en.wikipedia.org/wiki/Highlands,_Harare"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "water",
+   "name": "The lake on the golf course",
+   "ll": "-17.813258,31.090213",
+   "feature": "f10",
+   "text": "The biggest of several pieces of water on the course. It lies just behind a belt of trees.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'The Country Club Golf Course'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees by the course",
+   "ll": "-17.812310,31.090468",
+   "feature": "f7",
+   "text": "A line of trees divides the outfield from the fairways. Beyond them the course runs down both sides of a chain of ponds.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  },
+  {
+   "kind": "church",
+   "name": "Nazareth House",
+   "ll": "-17.791620,31.104930",
+   "feature": null,
+   "text": "A Roman Catholic house in Highlands, on Enterprise Road. Its church is called after the Immaculate Conception.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "OpenStreetMap: 'Nazareth House'"
+   ],
+   "photo": {
+    "title": "Nazareth House.jpg",
+    "caption": "The Church of the Immaculate Conception, 2016"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Ballantyne Park",
+   "ll": "-17.771390,31.099790",
+   "feature": null,
+   "text": "A park at one of the highest points in Harare, with a nature reserve and a field for cricket and football. It is some 1,600 metres above the sea.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Highlands,_Harare",
+    "OpenStreetMap: 'Ballantyne Park'"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "John Ward, reporting for Cricinfo on the West Indians' match in July 2001, called the pitch \"rather slow\". Bowlers who kept the ball up to the bat, he wrote, \"found good seam movement\".",
+   "sources": [
+    "https://www.espncricinfo.com/story/bowlers-day-as-west-indies-clash-with-zcu-president-s-xi-101391"
+   ],
+   "kind": "reputation",
+   "year": 2001
+  }
+ ]
+}

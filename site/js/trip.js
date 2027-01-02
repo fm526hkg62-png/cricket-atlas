@@ -25,6 +25,12 @@ export function miles(a, b) {
   return 2 * 6371.0088 * Math.asin(Math.min(1, Math.sqrt(h))) * 0.621371;
 }
 
+// A town goes by its first name, "Launceston" for "Launceston, Tasmania", unless that is only a part of the town.
+const PARTS = new Set(['Queens Domain', 'Civil Lines', 'Salt Lake', 'Lucas Street']);
+export const townOf = g => { const [a, b] = g.town.replace(/ \(.*?\)/, '').split(', '); return PARTS.has(a) ? b : a; };
+// Where a leg began or ended: the town, or the ground where both are in one town.
+export const placeOf = (g, other) => other && townOf(g) === townOf(other) ? g.name_original || g.name_current : townOf(g);
+
 const byDate = (a, b) => a.start_date.localeCompare(b.start_date);
 
 // Every match of the tour in the order it was played.

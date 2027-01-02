@@ -1,0 +1,17 @@
+GROUND = dict(half=110, field='present', ring_note='The line follows the foot of the stands and the clubhouse.',
+  square=m((-10,31),(58,7),(41,-28),(-24,1)), bearing=22, within=2,
+  note='A row of worn strips can be seen across the square. ' + MID, ends=[('Church Gate End',22),('Pavilion End',202)], ends_source=W + 'Brabourne_Stadium', ends_note='The clubhouse with the pavilion stands on the south-western side, across from the public stands.',
+  ring=m((0.0,87.3),(10.6,85.5),(20.5,81.4),(30.4,77.3),(40.4,73.1),(50.5,69.2),(60.5,65.2),(70.0,60.3),(79.2,54.7),(87.0,47.2),(92.2,37.7),(95.0,27.4),(95.4,16.6),(92.3,6.2),(88.4,-3.9),(84.5,-14.0),(81.4,-24.3),(78.3,-34.5),(74.2,-44.6),(70.2,-54.6),(64.4,-63.5),(56.5,-70.8),(46.5,-74.8),(36.0,-77.0),(25.3,-77.5),(14.7,-75.6),(5.0,-71.1),(-5.2,-67.6),(-15.5,-64.7),(-26.0,-61.8),(-36.1,-58.2),(-46.0,-53.8),(-54.9,-47.7),(-61.9,-39.5),(-67.9,-30.6),(-70.7,-20.1),(-70.6,-9.4),(-68.0,1.0),(-64.1,11.1),(-61.0,21.4),(-57.2,31.5),(-53.1,41.4),(-49.0,51.4),(-44.5,61.2),(-37.8,69.7),(-30.2,77.4),(-21.0,82.8),(-10.6,85.8)),
+  features=[
+    f('stand', m((-38,112),(40,112),(85,85),(112,62),(92,43),(78,57),(40,75),(12,87),(-15,86),(-35,75)), 20, name='North Stand', src=W + 'Brabourne_Stadium'),
+    f('stand', m((-40,110),(-60,92),(-98,5),(-103,-30),(-98,-43),(-73,-36),(-75,-12),(-62,15),(-45,60),(-38,73)), 20, name='West Stand', src=W + 'Brabourne_Stadium'),
+    f('stand', m((95,40),(112,40),(108,0),(100,-45),(85,-80),(65,-97),(50,-75),(68,-62),(80,-32),(92,0)), 20, name='East Stand', src=W + 'Brabourne_Stadium'),
+    f('pavilion', m((-50,-62),(-30,-65),(0,-80),(14,-85),(14,-97),(0,-110),(-12,-98),(-35,-86),(-56,-88),(-54,-72)), 9, name='Clubhouse', src=W + 'Brabourne_Stadium'),
+    f('building', m((17,-98),(25,-87),(38,-89),(48,-84),(52,-96),(35,-102)), 9),
+    f('building', m((-74,-52),(-63,-46),(-56,-57),(-65,-65),(-73,-58)), 9),
+    f('water', m((-120,300),(-160,120),(-190,0),(-240,-110),(-300,-220),(-300,300))),
+    f('road', m((-85,300),(-112,160),(-150,0),(-185,-100),(-240,-210),(-285,-300)), name='Marine Drive', src=ESRI + "'Marine Drive Road'", line=True),
+    f('road', m((-110,155),(0,140),(150,110),(300,90)), name='Veer Nariman Road', src=ESRI + "'Veer Nariman Road'", line=True),
+    f('road', m((-180,-75),(-60,-110),(40,-160),(90,-175)), name='Dinshaw Wachha Road', src=ESRI + "'Dinshaw Wachha Road'", line=True),
+    f('railway', m((265,300),(290,220)), line=True),
+    f('other', m((285,245)), name='Churchgate Railway Station', src=ESRI + "'Churchgate Railway Station'")])

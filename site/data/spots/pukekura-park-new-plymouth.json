@@ -1,0 +1,166 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The dark trees",
+   "at": [
+    174.08,
+    -39.0625
+   ],
+   "feature": "f4",
+   "text": "Pines and native bush stand thick above this side. When the park opened in May 1876 four trees were planted: an oak for Britain, a puriri for New Zealand, a Norfolk pine for the Pacific and a radiata pine for America.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Pukekura_Park"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "stand",
+   "name": "The terraces",
+   "at": [
+    174.079615,
+    -39.063416
+   ],
+   "feature": "f8",
+   "text": "This was swamp until 1883, when volunteers began to fill it in to make a sports ground. The grass terraces were built round it early in the 1890s, in time for the first cricket match of December 1892.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Pukekura_Park_514.jpg",
+    "https://terangiaoaonunui.pukeariki.com/all-stories/taranaki-stories/pukekura-park-timeline"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "pukekura-park-new-plymouth-2.jpg",
+    "caption": "The terraces across the field",
+    "author": "Schwede66",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pukekura_Park_514.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The Tea House",
+   "at": [
+    174.07932,
+    -39.06437
+   ],
+   "feature": null,
+   "text": "A Tea House beside the main lake, built in 1931 and paid for largely by a Mr and Mrs Burgess to mark their golden wedding.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Tea_House_0290_01.jpg",
+    "https://en.wikipedia.org/wiki/Pukekura_Park"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "pukekura-park-new-plymouth-3.jpg",
+    "caption": "The Tea House",
+    "author": "Schwede66",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tea_House_0290_01.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "The Poet's Bridge",
+   "at": [
+    174.0791,
+    -39.06583
+   ],
+   "feature": null,
+   "text": "This red bridge over the lake is named after a racehorse. James T. Davis won £500 on a horse called The Poet, and the first bridge was opened in 1884. The present one dates from 1938.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Poet%27s_Bridge_in_Pukekura_Park,_New_Plymouth.jpg",
+    "https://en.wikipedia.org/wiki/Pukekura_Park"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "pukekura-park-new-plymouth-4.jpg",
+    "caption": "The Poet's Bridge, with the top of Mount Taranaki above the trees",
+    "author": "Itineris55",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Poet%27s_Bridge_in_Pukekura_Park,_New_Plymouth.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "The band rotunda",
+   "at": [
+    174.0787,
+    -39.0643
+   ],
+   "feature": null,
+   "text": "A bandstand with cast-iron columns made in Christchurch, opened in 1891 before more than 5,000 people. Concerts are still given in it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:NZ_NP_Band_Rotunda_(1).jpg",
+    "https://en.wikipedia.org/wiki/Pukekura_Park"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "pukekura-park-new-plymouth-5.jpg",
+    "caption": "A concert at the band rotunda",
+    "author": "Itineris55",
+    "licence": "CC0 (public domain)",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NZ_NP_Band_Rotunda_(1).jpg"
+   }
+  },
+  {
+   "n": 6,
+   "kind": "water",
+   "name": "Fountain Lake",
+   "at": [
+    174.077921,
+    -39.063456
+   ],
+   "feature": "f9",
+   "text": "A small dark lake in the trees, made in 1893. The fountain, with its 228 jets, was put in for the royal visit of the 1950s.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Pukekura_Park",
+    "https://terangiaoaonunui.pukeariki.com/all-stories/taranaki-stories/pukekura-park-timeline"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The pitch was dug up and laid again in 1975. Volcanic soil from Papatoetoe failed and clay from Plimmerton, of the kind used for bricks and at the Basin Reserve, took its place; a later guide by New Zealand Cricket gives the block as Patumahoe, another clay.",
+   "year": 1975,
+   "sources": [
+    "https://www.taranakicricket.co.nz/wp-content/uploads/2019/07/A-time-for-change-1973.pdf",
+    "https://www.nzc.nz/media/10250/pitch-prep_p4_digital.pdf"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "A history put on Taranaki Cricket's website in 2019 says that the old pitch gave spinners more help than it should. After the relaying of 1975, it says, this was becoming \"a batsman's pitch rather than a spinners heaven\".",
+   "year": 2019,
+   "sources": [
+    "https://www.taranakicricket.co.nz/wp-content/uploads/2019/07/A-time-for-change-1973.pdf"
+   ]
+  }
+ ]
+}

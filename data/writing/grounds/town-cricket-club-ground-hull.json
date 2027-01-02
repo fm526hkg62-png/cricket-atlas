@@ -1,0 +1,73 @@
+{
+ "description": {
+  "text": "Hull's cricketers had this field from the North Eastern Railway, with the line along the edge of it, and put up a pavilion in 1874. W. G. Grace made 126 here two years later. Eighteen of the town played the Australians in July 1880 and came out of it with a draw. The railway always had the last word. It took the ground back at the end of 1897 and covered it with tracks, engine sheds and a turntable, and trains are still cleaned and mended beside Argyle Street.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Town_Cricket_Club_Ground",
+   "https://yorkshireccc.com/news/throwback-thursday-hull",
+   "Esri World Topo Map: 'Argyle Street'",
+   "https://commons.wikimedia.org/wiki/File:Botanic_rail_depot,_Hull_(geograph_3863699).jpg",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the pavilion of 1874",
+    "https://yorkshireccc.com/news/throwback-thursday-hull"
+   ],
+   [
+    "Argyle Street",
+    "Esri World Topo Map: 'Argyle Street'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The railway yard",
+   "ll": "53.746031,-0.360400",
+   "feature": "f11",
+   "text": "The lines into the depot run through what was the cricket field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://yorkshireccc.com/news/throwback-thursday-hull"
+   ],
+   "photo": {
+    "title": "Tracks into Hull train maintenance depot - geograph.org.uk - 6343979.jpg",
+    "caption": "Tracks to the depot, seen from the bridge, in December 2019"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Argyle Street",
+   "ll": "53.746668,-0.359327",
+   "feature": "f8",
+   "text": "This was Asylum Lane until the 1860s. It climbs over the railway on a long bridge with brick walls.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://yorkshireccc.com/news/throwback-thursday-hull",
+    "Esri World Topo Map: 'Argyle Street'"
+   ],
+   "photo": {
+    "title": "Argyle Street rail bridge, Hull - geograph.org.uk - 3706526.jpg",
+    "caption": "The bridge in October 2013"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "53.746800,-0.360900",
+   "feature": null,
+   "text": "The pavilion was built in 1874. The ground round it was thought too small for first-class cricket, though four such matches were played on it between 1875 and 1879.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://yorkshireccc.com/news/throwback-thursday-hull",
+    "https://en.wikipedia.org/wiki/Town_Cricket_Club_Ground"
+   ]
+  }
+ ],
+ "notes": []
+}

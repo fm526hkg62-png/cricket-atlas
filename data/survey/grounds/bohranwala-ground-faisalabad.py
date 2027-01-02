@@ -1,0 +1,15 @@
+GROUND = dict(half=110, field='present', ring_note='Trees and their shadows hide the edge of the field on the east and the south, so no boundary is drawn.',
+  square=m((4,13),(10,13),(4,-18),(-5,-18)), bearing=14, within=5,
+  note='One broad pale strip can be seen in the middle of the field. ' + MID, ends=[],
+  features=[
+    f('building', m((-68,-62),(-55,-58),(-53,-68),(-62,-78),(-70,-72)), 9),
+    f('building', m((-85,95),(-50,64),(-80,37),(-112,68)), 9),
+    f('building', m((98,-9),(107,-9),(110,-18),(100,-22),(92,-16)), 5),
+    f('trees', m((50,48),(75,50),(90,20),(90,-20),(95,-50),(60,-75),(35,-85),(35,-62),(50,-45),(62,-20),(66,15)), 18),
+    f('trees', m((-5,90),(5,105),(30,110),(50,80),(45,62),(25,67),(15,82)), 18),
+    f('trees', m((-110,-28),(-88,-30),(-75,-50),(-75,-72),(-110,-72)), 18),
+    f('trees', m((-45,-75),(-20,-85),(15,-90),(15,-102),(-20,-105),(-45,-90)), 18),
+    f('trees', m((-68,26),(-45,50),(-22,75)), 18, line=True),
+    f('other', m((164,-158)), name='Jinnah Garden', src=ESRI + "'Jinnah Garden'"),
+    f('road', m((-124,300),(-32,245),(140,92),(300,-55)), name='Bilal Road', src=ESRI + "'Bilal Road'", line=True),
+    f('road', m((-300,68),(-164,-48),(-52,-144),(120,-300)), name='Club Road', src=ESRI + "'Club Road'", line=True)])

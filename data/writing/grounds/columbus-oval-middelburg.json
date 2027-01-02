@@ -1,0 +1,69 @@
+{
+ "description": {
+  "text": "Middelburg began as a halfway stop on the road from Pretoria to the gold town of Lydenburg, and took its name from that in 1872. It stands 4,800 feet up on the open grassland, beside the railway that runs down to the sea at Maputo. MCC spent two days here in January 1906, in the week after the first Test, and beat the local side by an innings and 119 runs. The old oval cannot be placed for certain. The pin marks the town's main sports ground, where no sign of cricket can be seen now.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Middelburg,_Mpumalanga",
+   "Atlas records: matches.csv, tests.csv",
+   "Esri World Imagery (aerial): trees, water and open ground only"
+  ],
+  "names": [
+   [
+    "Middelburg",
+    "https://en.wikipedia.org/wiki/Middelburg,_Mpumalanga"
+   ],
+   [
+    "the railway to Maputo",
+    "https://en.wikipedia.org/wiki/Middelburg,_Mpumalanga"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "church",
+   "name": "Die Witkerk",
+   "ll": "-25.762110,29.457020",
+   "feature": null,
+   "text": "The White Church, as the Dutch Reformed church is known here. It was built in 1890, and was still a new church when MCC came.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Middelburg,_Mpumalanga",
+    "OpenStreetMap: 'Nederduitse Gerformeerde Kerk Middelburg (Witkerk)'"
+   ],
+   "photo": {
+    "title": "The Dutch Reformed Church (NG Kerk).jpg",
+    "caption": "The Witkerk, 2012"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "Middelburg station",
+   "ll": "-25.773910,29.469670",
+   "feature": null,
+   "text": "A station on the line from Pretoria to Maputo, which was Delagoa Bay in 1906. MCC came from Pretoria for the match, and were playing there again on the day after it ended.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Middelburg,_Mpumalanga",
+    "OpenStreetMap: 'Middelburg'",
+    "Atlas records: matches.csv"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Botshabelo",
+   "ll": "-25.699700,29.409700",
+   "feature": null,
+   "text": "A mission founded in 1865 by Alexander Merensky of Berlin. The name means place of refuge, and its stone fort is still standing. The painter Gerard Sekoto was born here in 1913.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Botshabelo,_Mpumalanga"
+   ],
+   "photo": {
+    "title": "Fort Merensky, Middelburg District.jpg",
+    "caption": "Fort Merensky at Botshabelo, 2006"
+   }
+  }
+ ],
+ "notes": []
+}

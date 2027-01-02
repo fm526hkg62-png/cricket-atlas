@@ -1,0 +1,133 @@
+{
+ "description": {
+  "text": "Cattle have first call on this ring, where Brisbane holds its show every August. The John MacDonald Stand and the Ernest Baynes Stand look across it, and a railway station waits just behind them for show days. In 1928 the showmen tried for the big cricket too. The first England Test in Queensland began here on 30 November, with Don Bradman in his first Test, and England won by 675 runs. The West Indians played another in January 1931, and no touring side has been back since.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+   "https://en.wikipedia.org/wiki/Exhibition_railway_station,_Brisbane",
+   "OpenStreetMap: 'John McDonald Stand'",
+   "OpenStreetMap: 'Ernest Baynes Stand'",
+   "OpenStreetMap: 'Exhibition'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "John MacDonald Stand",
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds"
+   ],
+   [
+    "Ernest Baynes Stand",
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds"
+   ],
+   [
+    "a railway station",
+    "OpenStreetMap: 'Exhibition'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The Ernest Baynes Stand",
+   "ll": "-27.450459,153.031718",
+   "feature": "f3",
+   "text": "Built in 1922 and 1923 where a grandstand of 1885 had stood. It was full for the Test of 1928, when Don Bradman first played for Australia.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "OpenStreetMap: 'Ernest Baynes Stand'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Ernest Baynes Stand at the Exhibition Grounds in Brisbane, 1928 (22195662014).jpg",
+    "caption": "The stand and the crowd at the first Test, 1928"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The John MacDonald Stand",
+   "ll": "-27.449602,153.032064",
+   "feature": "f1",
+   "text": "The architect Claude Chambers designed this grandstand in 1906. Soldiers camped on the showground in the Second World War, and the bars underneath it served as their canteens.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "OpenStreetMap: 'John McDonald Stand'",
+    "photo"
+   ],
+   "photo": {
+    "title": "John MacDonald Stand, Ekka, Brisbane, 2015.jpg",
+    "caption": "The stand from across the ring on a show day in 2015"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "Exhibition station",
+   "ll": "-27.450108,153.031109",
+   "feature": "f10",
+   "text": "Opened in 1881, with a siding for livestock, and for most of its life used only at show time. Troop trains left from its platforms in the Second World War.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exhibition_railway_station,_Brisbane",
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "OpenStreetMap: 'Exhibition'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Exhibition Station, August 1970.jpg",
+    "caption": "Visitors leaving the train for the show in August 1970"
+   }
+  },
+  {
+   "kind": "hills",
+   "name": "Machinery Hill",
+   "ll": "-27.449476,153.032893",
+   "feature": "f4",
+   "text": "Sideshow booths stood on this rise until 1906, when they were sent across the railway and farm machines took their place. The hill has had the name ever since.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "photo"
+   ],
+   "photo": {
+    "title": "Machinery Hill Stand, Ekka, Brisbane, 2015.jpg",
+    "caption": "The seats below Machinery Hill in 2015"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The Grand Parade",
+   "ll": "-27.450300,153.033350",
+   "feature": null,
+   "text": "At the August show the prize cattle are led round the ring in a Grand Parade. The cricketers of ten touring matches shared the same grass.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "photo",
+    "Atlas records: matches.csv"
+   ],
+   "photo": {
+    "title": "Cattle taking part in the Grand Parade at the Exhibition, Brisbane, 1921 (7642240680).jpg",
+    "caption": "Cattle in the ring at the show of 1921"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Bowen Park",
+   "ll": "-27.448376,153.029844",
+   "feature": "f13",
+   "text": "The Acclimatisation Society began its gardens here in 1863 and tried out plants for the new colony, mangoes, ginger and sugar cane among them. The first shows were held beside it.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bowen_Park,_Brisbane",
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "Esri World Topo Map: 'Bowen Park'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Bird's eye view of the Queensland Exhibition at Bowen Park, Brisbane, in 1876 (7642220658).jpg",
+    "caption": "The Queensland Exhibition at Bowen Park, drawn in 1876"
+   }
+  }
+ ],
+ "notes": []
+}

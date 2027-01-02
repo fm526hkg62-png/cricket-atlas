@@ -1,0 +1,86 @@
+{
+ "description": {
+  "text": "Mountains stand all round Mutare, on Zimbabwe's border with Mozambique, and the cricket field lies just outside the centre, between Park Road and dark woodland. Until 1982 the city was Umtali, and this was the Umtali Sports Club. The New Zealanders of 2000 and the Indians of 2001 and 2005 each began their tour here. In the last of those games the coach, Greg Chappell, suggested to his captain, Sourav Ganguly, that he should stand down, and the quarrel that followed is known by both their names.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mutare_Sports_Club",
+   "https://en.wikipedia.org/wiki/Mutare",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Esri World Topo Map: 'Park Rd'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Park Road",
+    "Esri World Topo Map: 'Park Rd'"
+   ],
+   [
+    "the Umtali Sports Club",
+    "https://en.wikipedia.org/wiki/Mutare_Sports_Club"
+   ],
+   [
+    "Greg Chappell and Sourav Ganguly",
+    "https://en.wikipedia.org/wiki/Mutare_Sports_Club"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "hills",
+   "name": "Christmas Pass",
+   "ll": "-18.946140,32.634430",
+   "feature": null,
+   "text": "The mountain pass by which the road from Harare comes down into the city. Some of the colonial pioneers camped at the foot of it on Christmas Day 1890.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Mutare",
+    "OpenStreetMap: 'Christmas Pass'"
+   ],
+   "photo": {
+    "title": "Mutare Area, Zimbabwe.jpg",
+    "caption": "Mutare and its mountains from Christmas Pass"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The middle of Mutare",
+   "ll": "-18.973000,32.669000",
+   "feature": null,
+   "text": "The main street, with a line of palms down the centre. Trams ran there from 1897 to 1921, from the railway station up to the Umtali Club.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Mutare"
+   ],
+   "photo": {
+    "title": "Mutare aerial.jpg",
+    "caption": "The main street in late 2001, the year of the second Indian visit"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "Mutare station",
+   "ll": "-18.984080,32.663310",
+   "feature": null,
+   "text": "One of the chief stations on the line from Bulawayo to the port of Beira. The town was moved bodily in 1896 to be near this railway, and the British South Africa Company paid the townspeople for the cost of moving.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mutare",
+    "OpenStreetMap: 'Mutare'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The woodland",
+   "ll": "-18.983208,32.671821",
+   "feature": "f3",
+   "text": "Trees crowd up to the field behind the club's buildings. Nigel Fleming, writing in May 2001, noted that the newest building had been placed where no falling tree could hit it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/link_to_database/ARCHIVE/CRICKET_NEWS/2001/MAY/126559_ZIM_22MAY2001.html"
+   ]
+  }
+ ],
+ "notes": []
+}

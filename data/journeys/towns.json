@@ -1,0 +1,4114 @@
+{
+"A. N. R. Robinson International Airport": [
+-60.8322,
+11.1497
+],
+"Abergavenny": [
+-3.0172,
+51.8331
+],
+"Abu Road": [
+72.78,
+24.48
+],
+"Accrington": [
+-2.3638,
+53.7534
+],
+"Adelaide": [
+138.6,
+-34.9275
+],
+"Adelaide Airport": [
+138.5306,
+-34.945
+],
+"Adra, Purulia": [
+86.6672,
+23.4981
+],
+"Agra": [
+78.02,
+27.18
+],
+"Ahmedabad": [
+72.5797,
+23.0219
+],
+"Ahmedabad Airport": [
+72.6347,
+23.0772
+],
+"Ajmer": [
+74.639,
+26.468
+],
+"Akola": [
+77.0,
+20.7333
+],
+"Albany Airport (Western Australia)": [
+117.809,
+-34.9433
+],
+"Albury": [
+146.9144,
+-36.0733
+],
+"Albury Airport": [
+146.9603,
+-36.0667
+],
+"Aldershot": [
+-0.7614,
+51.2483
+],
+"Alice Springs Airport": [
+133.9022,
+-23.8069
+],
+"Alicedale": [
+26.0833,
+-33.3167
+],
+"Aligarh": [
+78.08,
+27.88
+],
+"Allama Iqbal International Airport": [
+74.4025,
+31.5214
+],
+"Alnmouth": [
+-1.615,
+55.388
+],
+"Alwar": [
+76.6167,
+27.5667
+],
+"Ambala": [
+76.7725,
+30.3786
+],
+"Ambergate": [
+-1.4821,
+53.0588
+],
+"Amersham": [
+-0.6333,
+51.6667
+],
+"Amritsar": [
+74.877,
+31.6269
+],
+"Anand, Gujarat": [
+72.951,
+22.556
+],
+"Anantapur": [
+77.6,
+14.6833
+],
+"Andover, Hampshire": [
+-1.4667,
+51.2167
+],
+"Appleby-in-Westmorland": [
+-2.485,
+54.577
+],
+"Arakkonam": [
+79.6667,
+13.1
+],
+"Ararat, Victoria": [
+142.933,
+-37.285
+],
+"Argyle International Airport": [
+-61.1503,
+13.1564
+],
+"Armidale": [
+151.6667,
+-30.5
+],
+"Arundel": [
+-0.5547,
+50.8547
+],
+"Asansol": [
+86.9667,
+23.6833
+],
+"Ashburton, New Zealand": [
+171.7456,
+-43.9056
+],
+"Ashby-de-la-Zouch": [
+-1.476,
+52.746
+],
+"Ashford, Kent": [
+0.8676,
+51.1465
+],
+"Attleborough": [
+1.0192,
+52.5183
+],
+"Attock": [
+72.3667,
+33.7667
+],
+"Auckland": [
+174.7653,
+-36.8492
+],
+"Auckland Airport": [
+174.7917,
+-37.0081
+],
+"Audley End railway station": [
+0.2073,
+52.0045
+],
+"Axminster": [
+-3.0,
+50.7833
+],
+"Aylesbury": [
+-0.8124,
+51.8168
+],
+"Bacchus Marsh": [
+144.4389,
+-37.675
+],
+"Bacha Khan International Airport": [
+71.5147,
+33.9939
+],
+"Bahawalpur": [
+71.6722,
+29.3956
+],
+"Bahawalpur Airport": [
+71.7178,
+29.3481
+],
+"Bairnsdale": [
+147.625,
+-37.8275
+],
+"Bakewell": [
+-1.678,
+53.213
+],
+"Balasore": [
+86.9336,
+21.4928
+],
+"Balclutha, New Zealand": [
+169.7396,
+-46.2368
+],
+"Ballan, Victoria": [
+144.229,
+-37.602
+],
+"Ballarat": [
+143.8475,
+-37.5608
+],
+"Banbury": [
+-1.3392,
+52.0614
+],
+"Bangarapet": [
+78.2,
+12.97
+],
+"Bangor, Gwynedd": [
+-4.128,
+53.228
+],
+"Bardhaman": [
+87.85,
+23.25
+],
+"Bareilly": [
+79.415,
+28.364
+],
+"Barnsley": [
+-1.4789,
+53.5536
+],
+"Barrow-in-Furness": [
+-3.2264,
+54.1108
+],
+"Basingstoke": [
+-1.0862,
+51.2628
+],
+"Bath, Somerset": [
+-2.3597,
+51.3814
+],
+"Bathurst Airport (New South Wales)": [
+149.6547,
+-33.4136
+],
+"Bathurst, New South Wales": [
+149.5778,
+-33.42
+],
+"Battle, East Sussex": [
+0.4833,
+50.9167
+],
+"Bearsted": [
+0.5789,
+51.2738
+],
+"Beaufort West": [
+22.5833,
+-32.35
+],
+"Beaufort, Victoria": [
+143.382,
+-37.433
+],
+"Beawar": [
+74.3203,
+26.1011
+],
+"Bedford": [
+-0.4631,
+52.1344
+],
+"Begum Nusrat Bhutto International Airport": [
+68.7917,
+27.7219
+],
+"Begumpet Airport": [
+78.4675,
+17.4531
+],
+"Bellville, South Africa": [
+18.6333,
+-33.9
+],
+"Belper": [
+-1.475,
+53.029
+],
+"Benalla": [
+145.9817,
+-36.5519
+],
+"Benazir Bhutto International Airport": [
+73.0992,
+33.6164
+],
+"Bendigo": [
+144.2667,
+-36.75
+],
+"Bengaluru": [
+77.5913,
+12.9791
+],
+"Benoni, South Africa": [
+28.3206,
+-26.1883
+],
+"Berkhamsted": [
+-0.56,
+51.76
+],
+"Berwick-upon-Tweed": [
+-2.0025,
+55.7692
+],
+"Bethlehem, South Africa": [
+28.3,
+-28.2333
+],
+"Bethulie": [
+25.9667,
+-30.4667
+],
+"Beverley": [
+-0.4316,
+53.8425
+],
+"Bexhill-on-Sea": [
+0.4711,
+50.8417
+],
+"Bharuch": [
+72.9667,
+21.7
+],
+"Bhopal": [
+77.4125,
+23.2589
+],
+"Bhubaneswar": [
+85.825,
+20.295
+],
+"Bhusawal": [
+75.77,
+21.05
+],
+"Bicester": [
+-1.15,
+51.9
+],
+"Biju Patnaik Airport": [
+85.8178,
+20.2444
+],
+"Bilaspur, Chhattisgarh": [
+82.0167,
+22.15
+],
+"Billericay": [
+0.4184,
+51.628
+],
+"Billingshurst": [
+-0.4508,
+51.0226
+],
+"Bina, Madhya Pradesh": [
+78.2,
+24.18
+],
+"Bingham, Nottinghamshire": [
+-0.954,
+52.95
+],
+"Birmingham": [
+-1.9025,
+52.48
+],
+"Birsa Munda Airport": [
+85.3217,
+23.3142
+],
+"Bishop's Stortford": [
+0.1725,
+51.872
+],
+"Blackburn": [
+-2.4769,
+53.7449
+],
+"Blackpool": [
+-3.05,
+53.8167
+],
+"Blacktown": [
+150.9067,
+-33.7706
+],
+"Blandford Forum": [
+-2.1627,
+50.8615
+],
+"Blayney, New South Wales": [
+149.25,
+-33.5333
+],
+"Bletchley": [
+-0.732,
+51.994
+],
+"Blisworth": [
+-0.937,
+52.175
+],
+"Bloemfontein": [
+26.2167,
+-29.1
+],
+"Bloemhof": [
+25.59,
+-27.65
+],
+"Bognor Regis": [
+-0.6764,
+50.7824
+],
+"Bogra": [
+89.3667,
+24.85
+],
+"Boksburg": [
+28.25,
+-26.2167
+],
+"Bolton": [
+-2.43,
+53.5783
+],
+"Bordertown, South Australia": [
+140.767,
+-36.3
+],
+"Boston, Lincolnshire": [
+-0.0214,
+52.9746
+],
+"Bourke, New South Wales": [
+145.9511,
+-30.0817
+],
+"Bournemouth": [
+-1.88,
+50.72
+],
+"Bowmans, South Australia": [
+138.2594,
+-34.1589
+],
+"Bowral": [
+150.4178,
+-34.4817
+],
+"Brackley": [
+-1.147,
+52.032
+],
+"Bradford": [
+-1.7519,
+53.7944
+],
+"Bradford on Avon": [
+-2.251,
+51.3469
+],
+"Brahmapur, Odisha": [
+84.78,
+19.32
+],
+"Bram Fischer International Airport": [
+26.3039,
+-29.0939
+],
+"Brandfort": [
+26.4667,
+-28.7
+],
+"Brentwood, Essex": [
+0.305,
+51.6203
+],
+"Bridgend": [
+-3.5784,
+51.5072
+],
+"Bridgewater, Tasmania": [
+147.2442,
+-42.7347
+],
+"Bridgwater": [
+-2.993,
+51.128
+],
+"Bridlington": [
+-0.2004,
+54.088
+],
+"Brigg": [
+-0.485,
+53.5529
+],
+"Brighouse": [
+-1.794,
+53.707
+],
+"Brighton": [
+-0.1375,
+50.8208
+],
+"Brisbane": [
+153.0278,
+-27.4678
+],
+"Brisbane Airport": [
+153.1183,
+-27.3833
+],
+"Bristol": [
+-2.5975,
+51.4536
+],
+"Brockenhurst": [
+-1.58,
+50.82
+],
+"Broken Hill": [
+141.4511,
+-31.965
+],
+"Bromley": [
+0.0183,
+51.4064
+],
+"Bromsgrove": [
+-2.0579,
+52.3353
+],
+"Bronkhorstspruit": [
+28.7464,
+-25.805
+],
+"Broxbourne": [
+-0.0216,
+51.7495
+],
+"Buckingham": [
+-1.0,
+52.0
+],
+"Bulawayo": [
+28.5667,
+-20.1667
+],
+"Bundaberg": [
+152.35,
+-24.85
+],
+"Bundaberg Airport": [
+152.3186,
+-24.9039
+],
+"Bungendore": [
+149.4511,
+-35.2483
+],
+"Burgersdorp": [
+26.3247,
+-30.9922
+],
+"Burnley": [
+-2.2481,
+53.7889
+],
+"Burra, South Australia": [
+138.9333,
+-33.6667
+],
+"Burton upon Trent": [
+-1.6367,
+52.8019
+],
+"Bury St Edmunds": [
+0.7125,
+52.2467
+],
+"Buxar": [
+83.9805,
+25.5605
+],
+"Buxton": [
+-1.911,
+53.259
+],
+"Caboolture": [
+152.967,
+-27.0667
+],
+"Cairns Airport": [
+145.7553,
+-16.8858
+],
+"Calicut International Airport": [
+75.955,
+11.1361
+],
+"Cambridge": [
+0.1225,
+52.2081
+],
+"Cambridge Aerodrome": [
+147.475,
+-42.8267
+],
+"Camden, New South Wales": [
+150.6936,
+-34.0589
+],
+"Campania, Tasmania": [
+147.421,
+-42.6639
+],
+"Campbell Town, Tasmania": [
+147.4928,
+-41.9328
+],
+"Campbelltown, New South Wales": [
+150.8261,
+-34.0733
+],
+"Canberra": [
+149.1269,
+-35.2931
+],
+"Canberra Airport": [
+149.195,
+-35.3069
+],
+"Canterbury": [
+1.0775,
+51.2783
+],
+"Cape Town": [
+18.4239,
+-33.9253
+],
+"Cape Town International Airport": [
+18.5972,
+-33.9694
+],
+"Cardiff": [
+-3.1792,
+51.4817
+],
+"Carlisle": [
+-2.9364,
+54.8947
+],
+"Casino, New South Wales": [
+153.05,
+-28.8667
+],
+"Castle Cary": [
+-2.5139,
+51.088
+],
+"Castleford": [
+-1.356,
+53.716
+],
+"Castlemaine, Victoria": [
+144.2172,
+-37.0636
+],
+"Cathcart, South Africa": [
+27.1333,
+-32.3
+],
+"Cato Ridge": [
+30.5833,
+-29.7333
+],
+"Centurion, South Africa": [
+28.1894,
+-25.8603
+],
+"Chandigarh Airport": [
+76.7886,
+30.6733
+],
+"Chandrapur": [
+79.3,
+19.95
+],
+"Chapel-en-le-Frith": [
+-1.917,
+53.322
+],
+"Chaudhary Charan Singh International Airport": [
+80.8833,
+26.7619
+],
+"Cheddi Jagan International Airport": [
+-58.2539,
+6.4983
+],
+"Chegutu": [
+30.15,
+-18.14
+],
+"Chelmsford": [
+0.4798,
+51.7361
+],
+"Cheltenham": [
+-2.0784,
+51.8965
+],
+"Chennai": [
+80.275,
+13.0825
+],
+"Chennai International Airport": [
+80.1636,
+12.9822
+],
+"Chepstow": [
+-2.675,
+51.6419
+],
+"Chester": [
+-2.8833,
+53.2
+],
+"Chester-le-Street": [
+-1.5699,
+54.8594
+],
+"Chesterfield, Derbyshire": [
+-1.4275,
+53.2358
+],
+"Chhatrapati Shivaji Maharaj International Airport": [
+72.8681,
+19.0886
+],
+"Chichester": [
+-0.7792,
+50.8365
+],
+"Chief Dawid Stuurman International Airport": [
+25.6103,
+-33.99
+],
+"Chippenham": [
+-2.1158,
+51.4585
+],
+"Chittagong": [
+91.8325,
+22.335
+],
+"Chorley": [
+-2.632,
+53.653
+],
+"Christchurch": [
+172.6361,
+-43.5311
+],
+"Christchurch Airport": [
+172.5322,
+-43.4894
+],
+"Church Fenton": [
+-1.221,
+53.8251
+],
+"Cirencester": [
+-1.968,
+51.719
+],
+"Clare, South Australia": [
+138.614,
+-33.8356
+],
+"Clarence Valley Regional Airport": [
+153.0306,
+-29.7595
+],
+"Clay Cross": [
+-1.4128,
+53.1637
+],
+"Clunes, Victoria": [
+143.7833,
+-37.3
+],
+"Coalville": [
+-1.369,
+52.724
+],
+"Cochin International Airport": [
+76.4019,
+10.1519
+],
+"Cockburn, South Australia": [
+140.983,
+-32.0667
+],
+"Coega": [
+25.6917,
+-33.8033
+],
+"Coffs Harbour": [
+153.1189,
+-30.3023
+],
+"Coffs Harbour Airport": [
+153.1167,
+-30.32
+],
+"Colchester": [
+0.9036,
+51.8886
+],
+"Colchester, South Africa": [
+25.8,
+-33.6833
+],
+"Colesberg": [
+25.1,
+-30.7167
+],
+"Colne": [
+-2.1756,
+53.8554
+],
+"Colwyn Bay": [
+-3.7,
+53.29
+],
+"Comilla": [
+91.2,
+23.45
+],
+"Conara, Tasmania": [
+147.4333,
+-41.8333
+],
+"Congleton": [
+-2.217,
+53.162
+],
+"Cook, South Australia": [
+130.413,
+-30.6131
+],
+"Cookhouse, South Africa": [
+25.8167,
+-32.75
+],
+"Coolgardie, Western Australia": [
+121.164,
+-30.953
+],
+"Cooma–Snowy Mountains Airport": [
+148.9733,
+-36.3
+],
+"Coonalpyn, South Australia": [
+139.85,
+-35.6833
+],
+"Cootamundra": [
+148.0344,
+-34.6483
+],
+"Coventry": [
+-1.5167,
+52.4167
+],
+"Cranleigh": [
+-0.4784,
+51.1363
+],
+"Craven Arms": [
+-2.835,
+52.44
+],
+"Creswick": [
+143.9,
+-37.4333
+],
+"Crewe": [
+-2.44,
+53.099
+],
+"Crowborough": [
+0.16,
+51.06
+],
+"Croydon": [
+-0.1003,
+51.3736
+],
+"Culcairn": [
+147.0344,
+-35.665
+],
+"Cuttack": [
+85.8667,
+20.45
+],
+"Dabolim Airport": [
+73.8314,
+15.3808
+],
+"Dahod": [
+74.15,
+22.52
+],
+"Dandenong": [
+145.215,
+-37.981
+],
+"Dannevirke": [
+176.0994,
+-40.2061
+],
+"Darlington": [
+-1.5572,
+54.5228
+],
+"Dartford": [
+0.2172,
+51.4444
+],
+"Darwin International Airport": [
+130.8767,
+-12.4147
+],
+"Daund": [
+74.6,
+18.47
+],
+"Dawlish": [
+-3.466,
+50.581
+],
+"De Aar": [
+24.0167,
+-30.65
+],
+"De Rust": [
+22.5333,
+-33.4889
+],
+"Deakin, Western Australia": [
+128.97,
+-30.767
+],
+"Dehradun": [
+78.029,
+30.318
+],
+"Dehradun Airport": [
+78.1803,
+30.1897
+],
+"Delhi": [
+77.2167,
+28.6667
+],
+"Deloraine, Tasmania": [
+146.6667,
+-41.5333
+],
+"Derby": [
+-1.4767,
+52.9217
+],
+"Devi Ahilya Bai Holkar Airport": [
+75.8008,
+22.7217
+],
+"Devonport Airport": [
+146.4303,
+-41.1697
+],
+"Devonport, Tasmania": [
+146.3503,
+-41.18
+],
+"Dewsbury": [
+-1.6333,
+53.6833
+],
+"Dhaka": [
+90.3944,
+23.7289
+],
+"Dhanbad": [
+86.435,
+23.7928
+],
+"Dhone": [
+77.8833,
+15.4167
+],
+"Didcot": [
+-1.2411,
+51.6061
+],
+"Dimboola": [
+142.0167,
+-36.45
+],
+"Diss, Norfolk": [
+1.1079,
+52.3812
+],
+"Doncaster": [
+-1.1325,
+53.5228
+],
+"Dorking": [
+-0.3306,
+51.2325
+],
+"Douglas–Charles Airport": [
+-61.3,
+15.5469
+],
+"Dover": [
+1.3122,
+51.1275
+],
+"Dr. Babasaheb Ambedkar International Airport": [
+79.0472,
+21.0925
+],
+"Driffield": [
+-0.438,
+54.005
+],
+"Droitwich Spa": [
+-2.153,
+52.267
+],
+"Dronfield": [
+-1.4664,
+53.3024
+],
+"Dubbo": [
+148.6011,
+-32.2483
+],
+"Dubbo Regional Airport": [
+148.5747,
+-32.2167
+],
+"Dudley": [
+-2.1,
+52.5167
+],
+"Dunedin": [
+170.5036,
+-45.8742
+],
+"Dunedin Airport": [
+170.1983,
+-45.9281
+],
+"Dungog, New South Wales": [
+151.7528,
+-32.4047
+],
+"Dunkeld, Victoria": [
+142.35,
+-37.65
+],
+"Dunolly": [
+143.731,
+-36.858
+],
+"Durban": [
+31.025,
+-29.8583
+],
+"Durban International Airport": [
+30.9478,
+-29.9686
+],
+"Durham, England": [
+-1.5667,
+54.7833
+],
+"E. T. Joshua Airport": [
+-61.2108,
+13.1444
+],
+"Earby": [
+-2.1446,
+53.9143
+],
+"Easington, County Durham": [
+-1.35,
+54.78
+],
+"East Boldon": [
+-1.4282,
+54.9445
+],
+"East Grinstead": [
+-0.0144,
+51.1286
+],
+"East London, South Africa": [
+27.9047,
+-33.0175
+],
+"Eastbourne": [
+0.2861,
+50.7664
+],
+"Eccles, Greater Manchester": [
+-2.339,
+53.4824
+],
+"Edale": [
+-1.816,
+53.366
+],
+"Edenburg": [
+25.9369,
+-29.7347
+],
+"Eketāhuna": [
+175.703,
+-40.645
+],
+"Elham, Kent": [
+1.1111,
+51.1528
+],
+"Ely, Cambridgeshire": [
+0.2622,
+52.3981
+],
+"Epsom": [
+-0.2675,
+51.3361
+],
+"Essendon Fields Airport": [
+144.9019,
+-37.7281
+],
+"Estcourt": [
+29.8833,
+-29.0
+],
+"Etawah": [
+79.03,
+26.77
+],
+"Evesham": [
+-1.95,
+52.09
+],
+"Exeter": [
+-3.5269,
+50.7256
+],
+"Faisalabad": [
+73.079,
+31.418
+],
+"Faisalabad International Airport": [
+72.9947,
+31.365
+],
+"Fareham": [
+-1.18,
+50.85
+],
+"Faridabad": [
+77.3132,
+28.4112
+],
+"Faringdon": [
+-1.586,
+51.657
+],
+"Farnborough, Hampshire": [
+-0.75,
+51.29
+],
+"Farnham": [
+-0.799,
+51.214
+],
+"Farnworth": [
+-2.3999,
+53.5452
+],
+"Fatehpur, Uttar Pradesh": [
+80.8,
+25.93
+],
+"Faversham": [
+0.8928,
+51.3177
+],
+"Featherston, New Zealand": [
+175.326,
+-41.117
+],
+"Feni, Bangladesh": [
+91.3967,
+23.015
+],
+"Ficksburg": [
+27.8781,
+-28.8737
+],
+"Filey": [
+-0.2893,
+54.2101
+],
+"Firsby": [
+0.1756,
+53.147
+],
+"Flint, Flintshire": [
+-3.132,
+53.244
+],
+"Folkestone": [
+1.1794,
+51.0792
+],
+"Fordingbridge": [
+-1.7901,
+50.9275
+],
+"Forrest, Western Australia": [
+127.685,
+-30.74
+],
+"Fort Lauderdale–Hollywood International Airport": [
+-80.1528,
+26.0725
+],
+"Francistown": [
+27.5125,
+-21.1736
+],
+"Gaborone": [
+25.9086,
+-24.6569
+],
+"Gainsborough, Lincolnshire": [
+-0.7732,
+53.4016
+],
+"Garforth": [
+-1.388,
+53.792
+],
+"Gatton, Queensland": [
+152.2833,
+-27.55
+],
+"Gawler": [
+138.745,
+-34.5981
+],
+"Gaya, India": [
+85.0167,
+24.75
+],
+"Geelong": [
+144.35,
+-38.15
+],
+"George Airport": [
+22.3808,
+-34.0067
+],
+"George F. L. Charles Airport": [
+-60.9931,
+14.02
+],
+"George, South Africa": [
+22.45,
+-33.9667
+],
+"Geraldton Airport": [
+114.7075,
+-28.7961
+],
+"Germiston": [
+28.1667,
+-26.2167
+],
+"Ghaziabad": [
+77.4167,
+28.6667
+],
+"Gillingham, Dorset": [
+-2.2748,
+51.0375
+],
+"Gillingham, Kent": [
+0.5498,
+51.3792
+],
+"Gingindlovu": [
+31.5833,
+-29.0167
+],
+"Gisborne Airport": [
+177.9783,
+-38.6633
+],
+"Gladstone, Queensland": [
+151.2519,
+-23.8436
+],
+"Glen Innes, New South Wales": [
+151.7361,
+-29.75
+],
+"Glencoe, KwaZulu-Natal": [
+30.15,
+-28.1833
+],
+"Glenreagh": [
+152.9844,
+-30.0483
+],
+"Glossop": [
+-1.9489,
+53.4435
+],
+"Gloucester": [
+-2.2458,
+51.8653
+],
+"Gloucester, New South Wales": [
+151.9603,
+-32.0094
+],
+"Godalming": [
+-0.61,
+51.185
+],
+"Gold Coast Airport": [
+153.5011,
+-28.165
+],
+"Gondia": [
+80.2,
+21.45
+],
+"Goole": [
+-0.8692,
+53.6992
+],
+"Gore, New Zealand": [
+168.9464,
+-46.0992
+],
+"Gosford": [
+151.3414,
+-33.4233
+],
+"Goulburn": [
+149.7186,
+-34.7547
+],
+"Gqeberha": [
+25.6,
+-33.9581
+],
+"Graaff-Reinet": [
+24.5406,
+-32.2522
+],
+"Grafton, New South Wales": [
+152.9344,
+-29.6817
+],
+"Grange-over-Sands": [
+-2.915,
+54.19
+],
+"Grantham": [
+-0.6381,
+52.9181
+],
+"Grantley Adams International Airport": [
+-59.4925,
+13.0747
+],
+"Gravesend": [
+0.3686,
+51.4417
+],
+"Grays, Essex": [
+0.3247,
+51.4724
+],
+"Griffith Airport": [
+146.0678,
+-34.2483
+],
+"Grimsby": [
+-0.08,
+53.5675
+],
+"Groot-Brakrivier": [
+22.217,
+-34.05
+],
+"Gudur": [
+79.8477,
+14.1473
+],
+"Guildford": [
+-0.5746,
+51.2354
+],
+"Guiseley": [
+-1.706,
+53.875
+],
+"Gujranwala": [
+74.1833,
+32.15
+],
+"Gujrat, Pakistan": [
+74.0789,
+32.5736
+],
+"Gunnedah": [
+150.2511,
+-30.9817
+],
+"Guntakal": [
+77.38,
+15.17
+],
+"Gwalior": [
+78.1775,
+26.2125
+],
+"Gwalior Airport": [
+78.2278,
+26.2933
+],
+"Gweru": [
+29.8153,
+-19.4533
+],
+"Gympie": [
+152.6667,
+-26.1833
+],
+"HAL Airport": [
+77.6683,
+12.95
+],
+"Hafizabad": [
+73.6833,
+32.0667
+],
+"Halifax, West Yorkshire": [
+-1.863,
+53.725
+],
+"Halls Gap": [
+142.55,
+-37.1167
+],
+"Haltwhistle": [
+-2.458,
+54.97
+],
+"Hamilton Airport (New Zealand)": [
+175.3319,
+-37.8667
+],
+"Hamilton Airport (Victoria)": [
+142.065,
+-37.6483
+],
+"Hamilton, New Zealand": [
+175.2833,
+-37.7833
+],
+"Hamilton, Victoria": [
+142.017,
+-37.7333
+],
+"Hamley Bridge, South Australia": [
+138.683,
+-34.35
+],
+"Harare": [
+31.0522,
+-17.8292
+],
+"Harden, New South Wales": [
+148.3628,
+-34.5531
+],
+"Haridwar": [
+78.1667,
+29.9667
+],
+"Harrismith": [
+29.1333,
+-28.2833
+],
+"Harrogate": [
+-1.5378,
+53.9919
+],
+"Hartlepool": [
+-1.2167,
+54.6833
+],
+"Haslemere": [
+-0.7117,
+51.0899
+],
+"Hastings": [
+0.5833,
+50.855
+],
+"Hastings, New Zealand": [
+176.8333,
+-39.65
+],
+"Haswell, County Durham": [
+-1.4177,
+54.7834
+],
+"Hatfield, Hertfordshire": [
+-0.2258,
+51.7636
+],
+"Hathersage": [
+-1.658,
+53.33
+],
+"Havant": [
+-0.98,
+50.85
+],
+"Haverhill, Suffolk": [
+0.44,
+52.08
+],
+"Hawke's Bay Airport": [
+176.87,
+-39.4658
+],
+"Haywards Heath": [
+-0.0979,
+51.0048
+],
+"Hazrat Shahjalal International Airport": [
+90.4005,
+23.845
+],
+"Hebden Bridge": [
+-2.009,
+53.742
+],
+"Heidelberg, Gauteng": [
+28.3583,
+-26.5006
+],
+"Helensburgh, New South Wales": [
+150.9811,
+-34.1889
+],
+"Hemel Hempstead": [
+-0.4486,
+51.7533
+],
+"Hereford": [
+-2.7161,
+52.0564
+],
+"Hexham": [
+-2.1,
+54.9667
+],
+"Hinckley": [
+-1.3725,
+52.5413
+],
+"Hindupur": [
+77.49,
+13.83
+],
+"Hitchin": [
+-0.283,
+51.947
+],
+"Hobart": [
+147.3167,
+-42.8833
+],
+"Hobart Airport": [
+147.5103,
+-42.8361
+],
+"Holyhead": [
+-4.6333,
+53.3167
+],
+"Honiton": [
+-3.19,
+50.8
+],
+"Hopetown": [
+24.0856,
+-29.6258
+],
+"Hornsby, New South Wales": [
+151.0972,
+-33.7017
+],
+"Horsham": [
+-0.325,
+51.062
+],
+"Horsham, Victoria": [
+142.2,
+-36.7167
+],
+"Howden": [
+-0.8634,
+53.7441
+],
+"Howick, South Africa": [
+30.2306,
+-29.4861
+],
+"Huddersfield": [
+-1.7797,
+53.645
+],
+"Hungerford": [
+-1.5146,
+51.4144
+],
+"Huntingdon": [
+-0.1717,
+52.3364
+],
+"Hyderabad": [
+78.4747,
+17.3617
+],
+"Hyderabad Airport (Sindh)": [
+68.3667,
+25.3183
+],
+"Hyderabad, Pakistan": [
+68.3683,
+25.3792
+],
+"Hāwera": [
+174.282,
+-39.589
+],
+"INS Garuda": [
+76.2731,
+9.9497
+],
+"Ilford": [
+0.0858,
+51.5575
+],
+"Ilkeston": [
+-1.3092,
+52.9711
+],
+"Ilkley": [
+-1.822,
+53.925
+],
+"Indira Gandhi International Airport": [
+77.0833,
+28.5574
+],
+"Indore": [
+75.855,
+22.7186
+],
+"Invercargill": [
+168.3474,
+-46.4114
+],
+"Invercargill Airport": [
+168.3128,
+-46.4122
+],
+"Ipswich": [
+1.1556,
+52.0594
+],
+"Ipswich, Queensland": [
+152.7667,
+-27.6167
+],
+"Islamabad International Airport": [
+72.8347,
+33.5536
+],
+"Itarsi": [
+77.75,
+22.62
+],
+"Jabalpur": [
+79.9333,
+23.1667
+],
+"Jabalpur Airport": [
+80.0603,
+23.1834
+],
+"Jaipur": [
+75.82,
+26.915
+],
+"Jaipur International Airport": [
+75.8122,
+26.8242
+],
+"Jalandhar": [
+75.5792,
+31.3256
+],
+"Jamalpur, Bihar": [
+86.5,
+25.3
+],
+"Jammu Airport": [
+74.8375,
+32.6892
+],
+"Jamnagar": [
+70.07,
+22.47
+],
+"Jamshedpur": [
+86.1833,
+22.8
+],
+"Jansenville": [
+24.6667,
+-32.9333
+],
+"Jashore Airport": [
+89.1608,
+23.1836
+],
+"Jhansi": [
+78.5696,
+25.4486
+],
+"Jharsuguda": [
+84.0333,
+21.85
+],
+"Jhelum": [
+73.7264,
+32.9331
+],
+"Jinnah International Airport": [
+67.1608,
+24.9067
+],
+"Jodhpur Airport": [
+73.0489,
+26.2511
+],
+"Johannesburg": [
+28.0416,
+-26.2044
+],
+"John A. Osborne Airport": [
+-62.1933,
+16.7914
+],
+"Jolarpettai": [
+78.58,
+12.56
+],
+"Jorhat Airport": [
+94.1756,
+26.7317
+],
+"Joshua Mqabuko Nkomo International Airport": [
+28.6179,
+-20.0174
+],
+"Junee": [
+147.5822,
+-34.8661
+],
+"Kadapa": [
+78.8167,
+14.4667
+],
+"Kadoma, Zimbabwe": [
+29.9167,
+-18.35
+],
+"Kalaburagi": [
+76.8333,
+17.3333
+],
+"Kalgoorlie": [
+121.4661,
+-30.7489
+],
+"Kalgoorlie–Boulder Airport": [
+121.4617,
+-30.7894
+],
+"Kalyan": [
+73.15,
+19.25
+],
+"Kangra Airport": [
+76.2633,
+32.165
+],
+"Kanpur": [
+80.3311,
+26.4725
+],
+"Kanpur Airport": [
+80.4269,
+26.3995
+],
+"Kapiti Coast Airport": [
+174.9892,
+-40.9047
+],
+"Karachi": [
+67.01,
+24.86
+],
+"Karnal": [
+76.9883,
+29.69
+],
+"Katni": [
+80.3943,
+23.837
+],
+"Katoomba": [
+150.312,
+-33.715
+],
+"Katpadi": [
+79.13,
+12.98
+],
+"Kazipet": [
+79.5,
+17.9667
+],
+"Keighley": [
+-1.9167,
+53.8667
+],
+"Keith, South Australia": [
+140.35,
+-36.0833
+],
+"Kemble, Gloucestershire": [
+-2.0181,
+51.6767
+],
+"Kempegowda International Airport": [
+77.7056,
+13.1989
+],
+"Kempsey, New South Wales": [
+152.835,
+-31.0819
+],
+"Kettering": [
+-0.7333,
+52.4
+],
+"Khammam": [
+80.15,
+17.25
+],
+"Khandwa": [
+76.33,
+21.83
+],
+"Khanewal": [
+71.9333,
+30.3
+],
+"Kharagpur": [
+87.3237,
+22.3302
+],
+"Kiama": [
+150.8542,
+-34.6708
+],
+"Kidderminster": [
+-2.249,
+52.3885
+],
+"Kidsgrove": [
+-2.2478,
+53.0874
+],
+"Kimberley Airport": [
+24.7636,
+-28.8017
+],
+"Kimberley, South Africa": [
+24.7639,
+-28.7383
+],
+"King Phalo Airport": [
+27.8214,
+-33.035
+],
+"King Shaka International Airport": [
+31.1164,
+-29.6144
+],
+"Kingoonya": [
+135.3,
+-30.9
+],
+"Kingston upon Hull": [
+-0.3325,
+53.7444
+],
+"Kirkby Stephen": [
+-2.3479,
+54.4716
+],
+"Kirkham, Lancashire": [
+-2.87,
+53.782
+],
+"Klerksdorp": [
+26.6667,
+-26.8667
+],
+"Knaresborough": [
+-1.467,
+54.0084
+],
+"Kolhapur Airport": [
+74.2894,
+16.6647
+],
+"Kolkata": [
+88.37,
+22.5675
+],
+"Kota, Rajasthan": [
+75.83,
+25.18
+],
+"Kotri": [
+68.3122,
+25.366
+],
+"Kroonstad": [
+27.2317,
+-27.6456
+],
+"Kruger Mpumalanga International Airport": [
+31.1056,
+-25.3833
+],
+"Kurnool": [
+78.035,
+15.8222
+],
+"KwaDukuza": [
+31.2894,
+-29.3281
+],
+"Kwekwe": [
+29.815,
+-18.9281
+],
+"Kyneton": [
+144.455,
+-37.247
+],
+"Kyogle": [
+153.0,
+-28.6167
+],
+"Ladybrand": [
+27.45,
+-29.2
+],
+"Ladysmith, KwaZulu-Natal": [
+29.7825,
+-28.5539
+],
+"Lahore": [
+74.3436,
+31.5497
+],
+"Laingsburg, South Africa": [
+20.8592,
+-33.195
+],
+"Lal Bahadur Shastri Airport": [
+82.8594,
+25.4522
+],
+"Lancaster, Lancashire": [
+-2.8014,
+54.0489
+],
+"Langley Mill": [
+-1.339,
+53.018
+],
+"Latrobe, Tasmania": [
+146.4246,
+-41.2464
+],
+"Launceston Airport": [
+147.215,
+-41.545
+],
+"Launceston, Tasmania": [
+147.1378,
+-41.4444
+],
+"Leamington Spa": [
+-1.5358,
+52.2919
+],
+"Ledbury": [
+-2.4235,
+52.0339
+],
+"Leeds": [
+-1.5436,
+53.7975
+],
+"Leicester": [
+-1.1331,
+52.6361
+],
+"Leighton Buzzard": [
+-0.6617,
+51.9165
+],
+"Leominster": [
+-2.7333,
+52.2333
+],
+"Levin, New Zealand": [
+175.2833,
+-40.625
+],
+"Lewes": [
+0.0117,
+50.8747
+],
+"Lichfield": [
+-1.8265,
+52.6835
+],
+"Lincoln, England": [
+-0.55,
+53.25
+],
+"Lindley, Free State": [
+27.9167,
+-27.8667
+],
+"Liskeard": [
+-4.4651,
+50.4536
+],
+"Lismore Airport": [
+153.26,
+-28.8281
+],
+"Lithgow, New South Wales": [
+150.1511,
+-33.4817
+],
+"Littlehampton": [
+-0.5409,
+50.8094
+],
+"Liverpool": [
+-2.9917,
+53.4072
+],
+"Llandeilo": [
+-3.9992,
+51.8841
+],
+"Llandovery": [
+-3.795,
+51.995
+],
+"Llandrindod Wells": [
+-3.3855,
+52.2435
+],
+"Llandudno": [
+-3.825,
+53.3225
+],
+"Loftus, North Yorkshire": [
+-0.8919,
+54.5569
+],
+"Lokpriya Gopinath Bordoloi International Airport": [
+91.5858,
+26.1061
+],
+"Lonavala": [
+73.4072,
+18.7481
+],
+"London": [
+-0.1275,
+51.5072
+],
+"Long Eaton": [
+-1.271,
+52.899
+],
+"Longton, Staffordshire": [
+-2.1327,
+52.9877
+],
+"Loongana, Western Australia": [
+127.038,
+-30.946
+],
+"Loughborough": [
+-1.2046,
+52.7705
+],
+"Lucknow": [
+80.947,
+26.847
+],
+"Ludhiana": [
+75.8486,
+30.9083
+],
+"Ludlow": [
+-2.7167,
+52.3667
+],
+"Luton": [
+-0.4147,
+51.8783
+],
+"Lutterworth": [
+-1.2029,
+52.4585
+],
+"Lydney": [
+-2.5285,
+51.7286
+],
+"Lytham St Annes": [
+-2.997,
+53.7426
+],
+"Lyttelton, New Zealand": [
+172.7167,
+-43.6
+],
+"Macclesfield": [
+-2.1274,
+53.2581
+],
+"Mackay Airport": [
+149.1797,
+-21.1717
+],
+"Mafikeng": [
+25.6442,
+-25.8653
+],
+"Mahbubnagar": [
+77.9833,
+16.7333
+],
+"Maidenhead": [
+-0.7167,
+51.5167
+],
+"Maidstone": [
+0.5294,
+51.2717
+],
+"Maitland, New South Wales": [
+151.5511,
+-32.7317
+],
+"Makhanda, South Africa": [
+26.5333,
+-33.3
+],
+"Malton, North Yorkshire": [
+-0.792,
+54.139
+],
+"Malvern, Worcestershire": [
+-2.325,
+52.108
+],
+"Manchester": [
+-2.2453,
+53.4794
+],
+"Mandya": [
+76.8958,
+12.5242
+],
+"Manmad": [
+74.45,
+20.25
+],
+"Mansfield": [
+-1.1963,
+53.1435
+],
+"March, Cambridgeshire": [
+0.07,
+52.54
+],
+"Margate": [
+1.3838,
+51.385
+],
+"Market Harborough": [
+-0.9206,
+52.4775
+],
+"Market Weighton": [
+-0.6624,
+53.8642
+],
+"Marlborough, Wiltshire": [
+-1.7274,
+51.4212
+],
+"Marsden, West Yorkshire": [
+-1.9267,
+53.6011
+],
+"Marton, New Zealand": [
+175.3783,
+-40.0692
+],
+"Marwar Junction": [
+73.6,
+25.733
+],
+"Maryborough Airport (Queensland)": [
+152.715,
+-25.5133
+],
+"Maryborough, Queensland": [
+152.7019,
+-25.5375
+],
+"Maryborough, Victoria": [
+143.735,
+-37.05
+],
+"Maryport": [
+-3.4926,
+54.7128
+],
+"Masterton": [
+175.65,
+-40.9667
+],
+"Mathura": [
+77.6737,
+27.4924
+],
+"Matjiesfontein": [
+20.5822,
+-33.2313
+],
+"Matlock, Derbyshire": [
+-1.55,
+53.14
+],
+"Maurice Bishop International Airport": [
+-61.7861,
+12.0042
+],
+"Meerut": [
+77.7064,
+28.98
+],
+"Mehsana": [
+72.4,
+23.6
+],
+"Melbourne": [
+144.9631,
+-37.8142
+],
+"Melbourne Airport": [
+144.8433,
+-37.6733
+],
+"Melton Mowbray": [
+-0.886,
+52.7661
+],
+"Meredith, Victoria": [
+144.075,
+-37.843
+],
+"Merredin, Western Australia": [
+118.2778,
+-31.4824
+],
+"Mexborough": [
+-1.2833,
+53.4942
+],
+"Mhow": [
+75.76,
+22.55
+],
+"Middelburg, Eastern Cape": [
+25.0172,
+-31.4939
+],
+"Middelburg, Mpumalanga": [
+29.4547,
+-25.7681
+],
+"Middlesbrough": [
+-1.2333,
+54.5739
+],
+"Midland, Western Australia": [
+116.01,
+-31.888
+],
+"Mildura Airport": [
+142.0856,
+-34.2292
+],
+"Millom": [
+-3.2702,
+54.2096
+],
+"Milton, New Zealand": [
+169.967,
+-46.1167
+],
+"Mirzapur": [
+82.5653,
+25.145
+],
+"Mittagong": [
+150.4511,
+-34.4483
+],
+"Molteno, South Africa": [
+26.3631,
+-31.3961
+],
+"Mooi River (town)": [
+29.9833,
+-29.2
+],
+"Moradabad": [
+78.7287,
+28.8432
+],
+"Moreton-in-Marsh": [
+-1.701,
+51.988
+],
+"Morley, West Yorkshire": [
+-1.6023,
+53.7492
+],
+"Morpeth, Northumberland": [
+-1.6908,
+55.1675
+],
+"Moss Vale": [
+150.3678,
+-34.5483
+],
+"Mossel Bay": [
+22.1333,
+-34.1833
+],
+"Mount Gambier Airport": [
+140.7853,
+-37.7456
+],
+"Mughalsarai": [
+83.12,
+25.3
+],
+"Multan": [
+71.4711,
+30.1978
+],
+"Multan International Airport": [
+71.4192,
+30.2033
+],
+"Mumbai": [
+72.8775,
+19.0758
+],
+"Murray Bridge, South Australia": [
+139.2765,
+-35.1189
+],
+"Murrurundi": [
+150.8344,
+-31.765
+],
+"Murtoa": [
+142.4833,
+-36.6
+],
+"Muswellbrook": [
+150.9,
+-32.2667
+],
+"Mysore": [
+76.6531,
+12.3086
+],
+"Nagpur": [
+79.0806,
+21.1497
+],
+"Nambour": [
+152.9592,
+-26.6269
+],
+"Napier, New Zealand": [
+176.9178,
+-39.4903
+],
+"Narrabri": [
+149.7678,
+-30.3317
+],
+"Nashik": [
+73.7833,
+20.0
+],
+"Nawabshah": [
+68.41,
+26.2442
+],
+"Neath": [
+-3.81,
+51.66
+],
+"Nellore": [
+79.9667,
+14.4333
+],
+"Nelson Airport (New Zealand)": [
+173.221,
+-41.2983
+],
+"Nelson, Lancashire": [
+-2.218,
+53.8346
+],
+"Netaji Subhas Chandra Bose International Airport": [
+88.4467,
+22.6539
+],
+"New Mills": [
+-2.007,
+53.367
+],
+"New Milton": [
+-1.6682,
+50.7586
+],
+"New Plymouth": [
+174.0742,
+-39.0578
+],
+"New Plymouth Airport": [
+174.1792,
+-39.0086
+],
+"Newark-on-Trent": [
+-0.81,
+53.0765
+],
+"Newbury, Berkshire": [
+-1.3235,
+51.4009
+],
+"Newcastle Airport (New South Wales)": [
+151.834,
+-32.795
+],
+"Newcastle upon Tyne": [
+-1.6133,
+54.9778
+],
+"Newcastle, KwaZulu-Natal": [
+29.9328,
+-27.7464
+],
+"Newcastle, New South Wales": [
+151.75,
+-32.9167
+],
+"Newport, Wales": [
+-2.9978,
+51.5886
+],
+"Newton Abbot": [
+-3.6087,
+50.5403
+],
+"Newton-le-Willows": [
+-2.633,
+53.45
+],
+"Nhill": [
+141.65,
+-36.3333
+],
+"Norman Manley International Airport": [
+-76.7875,
+17.9356
+],
+"Normanton, West Yorkshire": [
+-1.416,
+53.697
+],
+"Northallerton": [
+-1.4285,
+54.3378
+],
+"Northam, Western Australia": [
+116.6661,
+-31.6531
+],
+"Northampton": [
+-0.9,
+52.2333
+],
+"Norwich": [
+1.2928,
+52.6286
+],
+"Nottingham": [
+-1.15,
+52.9533
+],
+"Noupoort": [
+24.95,
+-31.1833
+],
+"Nowra": [
+150.6,
+-34.8833
+],
+"Nowshera, Pakistan": [
+71.9747,
+34.0153
+],
+"Ntabozuko, South Africa": [
+27.588,
+-32.874
+],
+"Nuneaton": [
+-1.4683,
+52.523
+],
+"Nxuba": [
+25.6175,
+-32.165
+],
+"Nyngan": [
+147.2,
+-31.5667
+],
+"O. R. Tambo International Airport": [
+28.2461,
+-26.1392
+],
+"OThongathi": [
+31.1167,
+-29.5667
+],
+"Oakham": [
+-0.7333,
+52.6705
+],
+"Oamaru": [
+170.9701,
+-45.0998
+],
+"Ohakune": [
+175.3994,
+-39.4186
+],
+"Okara, Pakistan": [
+73.4597,
+30.81
+],
+"Olary, South Australia": [
+140.327,
+-32.2809
+],
+"Oldham": [
+-2.1183,
+53.5447
+],
+"Olney, Buckinghamshire": [
+-0.7,
+52.153
+],
+"Ongole": [
+80.05,
+15.5
+],
+"Ooldea, South Australia": [
+131.833,
+-30.45
+],
+"Orange Airport": [
+149.1344,
+-33.3817
+],
+"Orange, New South Wales": [
+149.1011,
+-33.2817
+],
+"Ormskirk": [
+-2.8869,
+53.5665
+],
+"Osmani International Airport": [
+91.8669,
+24.9633
+],
+"Oudtshoorn": [
+22.2,
+-33.5833
+],
+"Oundle": [
+-0.472,
+52.48
+],
+"Oxenholme": [
+-2.7237,
+54.3016
+],
+"Oxford": [
+-1.2578,
+51.7519
+],
+"Oxted": [
+-0.0065,
+51.2574
+],
+"Paarl": [
+18.9558,
+-33.7242
+],
+"Paddock Wood": [
+0.3955,
+51.1756
+],
+"Paekākāriki": [
+174.954,
+-40.983
+],
+"Palanpur": [
+72.4333,
+24.1667
+],
+"Palapye": [
+27.1333,
+-22.55
+],
+"Palmerston North": [
+175.6095,
+-40.3549
+],
+"Palmerston North Airport": [
+175.6169,
+-40.3206
+],
+"Palmerston, New Zealand": [
+170.7153,
+-45.484
+],
+"Palmietfontein Airport": [
+28.1467,
+-26.3367
+],
+"Panipat": [
+76.97,
+29.3875
+],
+"Par, Cornwall": [
+-4.7111,
+50.3505
+],
+"Parafield Airport": [
+138.6331,
+-34.7933
+],
+"Parattah": [
+147.4,
+-42.35
+],
+"Parkes Airport": [
+148.2344,
+-33.1317
+],
+"Parramatta": [
+151.0017,
+-33.8147
+],
+"Paterson, South Africa": [
+25.9667,
+-33.45
+],
+"Patiala": [
+76.6333,
+30.5667
+],
+"Patna": [
+85.1414,
+25.61
+],
+"Pearls Airport": [
+-61.6167,
+12.1436
+],
+"Penistone": [
+-1.629,
+53.525
+],
+"Penrith, Cumbria": [
+-2.7548,
+54.6648
+],
+"Penrith, New South Wales": [
+150.6942,
+-33.7511
+],
+"Pershore": [
+-2.08,
+52.114
+],
+"Perth": [
+115.8597,
+-31.9558
+],
+"Perth Airport": [
+115.965,
+-31.94
+],
+"Peshawar": [
+71.5675,
+34.0144
+],
+"Peterborough": [
+-0.2431,
+52.5725
+],
+"Peterborough, South Australia": [
+138.8333,
+-32.9667
+],
+"Petersfield": [
+-0.9345,
+51.0038
+],
+"Petrusburg": [
+25.4167,
+-29.1167
+],
+"Pewsey": [
+-1.764,
+51.343
+],
+"Piarco International Airport": [
+-61.3372,
+10.5953
+],
+"Picton, New South Wales": [
+150.6011,
+-34.1817
+],
+"Pietermaritzburg": [
+30.3796,
+-29.6009
+],
+"Pilning": [
+-2.6417,
+51.564
+],
+"Pimba, South Australia": [
+136.783,
+-31.25
+],
+"Pinetown": [
+30.85,
+-29.8167
+],
+"Plumtree, Zimbabwe": [
+27.8042,
+-20.4869
+],
+"Plymouth": [
+-4.1422,
+50.3714
+],
+"Polegate": [
+0.2442,
+50.8216
+],
+"Pontypridd": [
+-3.3368,
+51.5967
+],
+"Poole": [
+-1.9833,
+50.7167
+],
+"Port Augusta": [
+137.7658,
+-32.4925
+],
+"Port Lincoln Airport": [
+135.8803,
+-34.6053
+],
+"Port Pirie": [
+138.0169,
+-33.1858
+],
+"Portsmouth": [
+-1.0872,
+50.8058
+],
+"Potchefstroom": [
+27.1033,
+-26.715
+],
+"Prayagraj": [
+81.85,
+25.45
+],
+"Preston, Lancashire": [
+-2.6981,
+53.7594
+],
+"Pretoria": [
+28.1881,
+-25.7464
+],
+"Pudsey": [
+-1.663,
+53.797
+],
+"Pukekohe": [
+174.904,
+-37.203
+],
+"Pulborough": [
+-0.51,
+50.96
+],
+"Pune": [
+73.8553,
+18.5211
+],
+"Pune Airport": [
+73.9197,
+18.5822
+],
+"Qonce": [
+27.4,
+-32.8833
+],
+"Queanbeyan": [
+149.2342,
+-35.3533
+],
+"Queenstown Airport": [
+168.7392,
+-45.0211
+],
+"Queenstown, South Africa": [
+26.8833,
+-31.9
+],
+"Quetta International Airport": [
+66.9387,
+30.2521
+],
+"Quorn, South Australia": [
+138.033,
+-32.3333
+],
+"RNZAF Base Auckland": [
+174.6303,
+-36.7878
+],
+"Rahim Yar Khan": [
+70.3033,
+28.4206
+],
+"Raichur": [
+77.3506,
+16.2
+],
+"Raipur": [
+81.6337,
+21.2379
+],
+"Rajahmundry": [
+81.7833,
+16.9833
+],
+"Rajiv Gandhi International Airport": [
+78.4294,
+17.2386
+],
+"Rajkot": [
+70.7933,
+22.2917
+],
+"Rajkot Airport": [
+70.7794,
+22.3092
+],
+"Rajkot International Airport": [
+71.0283,
+22.3881
+],
+"Rajpura": [
+76.6,
+30.48
+],
+"Ramanagara": [
+77.3,
+12.7167
+],
+"Ramsgate": [
+1.404,
+51.3439
+],
+"Randfontein": [
+27.7042,
+-26.1797
+],
+"Ratlam": [
+75.0667,
+23.3167
+],
+"Rawalpindi": [
+73.0679,
+33.6007
+],
+"Rawlinna, Western Australia": [
+125.333,
+-31.0
+],
+"Reading, Berkshire": [
+-0.9731,
+51.4542
+],
+"Redcar": [
+-1.0686,
+54.6186
+],
+"Redhill, Surrey": [
+-0.1726,
+51.2393
+],
+"Reigate": [
+-0.2058,
+51.2376
+],
+"Renigunta": [
+79.52,
+13.65
+],
+"Renmark Airport": [
+140.6733,
+-34.1967
+],
+"Retford": [
+-0.9408,
+53.3169
+],
+"Rewari": [
+76.6167,
+28.1833
+],
+"Rhyl": [
+-3.4802,
+53.3212
+],
+"Richard Pearse Airport": [
+171.2253,
+-44.3028
+],
+"Richmond, New South Wales": [
+150.7511,
+-33.5983
+],
+"Richmond, North Yorkshire": [
+-1.7372,
+54.4036
+],
+"Ringwood, Hampshire": [
+-1.78,
+50.85
+],
+"Ripon": [
+-1.5236,
+54.1381
+],
+"Riversdale, South Africa": [
+21.2622,
+-34.0969
+],
+"Riverton, South Australia": [
+138.733,
+-34.15
+],
+"Robert Gabriel Mugabe International Airport": [
+31.0928,
+-17.9318
+],
+"Robert L. Bradshaw International Airport": [
+-62.7186,
+17.3114
+],
+"Robertson, South Africa": [
+19.8833,
+-33.8
+],
+"Robin Hood's Bay": [
+-0.5344,
+54.4345
+],
+"Rochdale": [
+-2.161,
+53.6136
+],
+"Rochester, Kent": [
+0.5055,
+51.3876
+],
+"Rockhampton": [
+150.5109,
+-23.379
+],
+"Rockhampton Airport": [
+150.475,
+-23.3817
+],
+"Rohri": [
+68.9125,
+27.6774
+],
+"Rolleston, New Zealand": [
+172.383,
+-43.596
+],
+"Roma Airport": [
+148.7747,
+-26.545
+],
+"Romford": [
+0.1801,
+51.5768
+],
+"Romsey": [
+-1.4966,
+50.989
+],
+"Roorkee": [
+77.8889,
+29.8614
+],
+"Ross, Tasmania": [
+147.4919,
+-42.03
+],
+"Ross-on-Wye": [
+-2.5869,
+51.9139
+],
+"Rotherham": [
+-1.3572,
+53.43
+],
+"Rotorua Airport": [
+176.3172,
+-38.1092
+],
+"Rourkela": [
+84.8828,
+22.2492
+],
+"Royal Tunbridge Wells": [
+0.263,
+51.132
+],
+"Royston, Hertfordshire": [
+-0.0202,
+52.0471
+],
+"Rugby, Warwickshire": [
+-1.26,
+52.37
+],
+"Runcorn": [
+-2.7336,
+53.3419
+],
+"Rye, East Sussex": [
+0.7333,
+50.95
+],
+"Safdarjung Airport": [
+77.2058,
+28.5844
+],
+"Saharanpur": [
+77.546,
+29.964
+],
+"Sahiwal": [
+73.1064,
+30.6706
+],
+"Sale, Victoria": [
+147.067,
+-38.1
+],
+"Salisbury": [
+-1.7936,
+51.074
+],
+"Sandbach": [
+-2.367,
+53.146
+],
+"Sandy, Bedfordshire": [
+-0.297,
+52.131
+],
+"Sangster International Airport": [
+-77.9133,
+18.5036
+],
+"Sasaram": [
+84.03,
+24.95
+],
+"Satna": [
+80.8281,
+24.5984
+],
+"Sawai Madhopur": [
+76.3536,
+26.0211
+],
+"Scarborough, North Yorkshire": [
+-0.4,
+54.2825
+],
+"Scunthorpe": [
+-0.6502,
+53.5809
+],
+"Seascale": [
+-3.4797,
+54.3964
+],
+"Secunderabad": [
+78.5,
+17.45
+],
+"Selby": [
+-1.0703,
+53.7818
+],
+"Serviceton": [
+140.9881,
+-36.3756
+],
+"Settle, North Yorkshire": [
+-2.2819,
+54.0721
+],
+"Sevenoaks": [
+0.1874,
+51.2781
+],
+"Severn Tunnel Junction railway station": [
+-2.7771,
+51.5842
+],
+"Seymour, Victoria": [
+145.13,
+-37.03
+],
+"Shah Amanat International Airport": [
+91.8133,
+22.2497
+],
+"Shahjahanpur": [
+79.9086,
+27.8775
+],
+"Sheffield": [
+-1.4703,
+53.3808
+],
+"Sheffield Park railway station": [
+-0.0011,
+50.9956
+],
+"Shepton Mallet": [
+-2.546,
+51.193
+],
+"Shipley, West Yorkshire": [
+-1.777,
+53.833
+],
+"Shrewsbury": [
+-2.7544,
+52.7081
+],
+"Sialkot": [
+74.5333,
+32.5
+],
+"Sialkot International Airport": [
+74.3639,
+32.5356
+],
+"Singleton, New South Wales": [
+151.1678,
+-32.565
+],
+"Sirajganj": [
+89.7167,
+24.45
+],
+"Sittingbourne": [
+0.74,
+51.34
+],
+"Skegness": [
+0.3428,
+53.1436
+],
+"Skipton": [
+-2.017,
+53.962
+],
+"Sleaford": [
+-0.413,
+52.996
+],
+"Slough": [
+-0.5931,
+51.5097
+],
+"Snowtown, South Australia": [
+138.2,
+-33.7833
+],
+"Solapur": [
+75.9011,
+17.6703
+],
+"Solihull": [
+-1.772,
+52.413
+],
+"Somerset West": [
+18.8639,
+-34.0972
+],
+"Southampton": [
+-1.4044,
+50.9067
+],
+"Southend-on-Sea": [
+0.7138,
+51.5379
+],
+"Southern Cross, Western Australia": [
+119.35,
+-31.25
+],
+"Spalding, Lincolnshire": [
+-0.1529,
+52.7858
+],
+"Springfontein": [
+25.7039,
+-30.2625
+],
+"Springs, South Africa": [
+28.4428,
+-26.2547
+],
+"Sri Guru Ram Das Ji International Airport": [
+74.7992,
+31.7078
+],
+"Srinagar Airport": [
+74.7742,
+33.9871
+],
+"St Albans": [
+-0.336,
+51.755
+],
+"St Austell": [
+-4.795,
+50.338
+],
+"Stafford": [
+-2.1171,
+52.8066
+],
+"Stalybridge": [
+-2.04,
+53.4834
+],
+"Stamford, Lincolnshire": [
+-0.4837,
+52.6556
+],
+"Standerton": [
+29.25,
+-26.95
+],
+"Stanthorpe, Queensland": [
+151.9343,
+-28.6553
+],
+"Staveley, Derbyshire": [
+-1.3484,
+53.2694
+],
+"Stawell, Victoria": [
+142.78,
+-37.057
+],
+"Sterkstroom": [
+26.55,
+-31.5667
+],
+"Stevenage": [
+-0.2019,
+51.9017
+],
+"Steynsburg": [
+25.79,
+-31.2944
+],
+"Stockport": [
+-2.1494,
+53.4083
+],
+"Stockton-on-Tees": [
+-1.32,
+54.57
+],
+"Stoke-on-Trent": [
+-2.1833,
+53.0
+],
+"Stone, Staffordshire": [
+-2.15,
+52.9
+],
+"Stourbridge": [
+-2.148,
+52.458
+],
+"Stowmarket": [
+1.0,
+52.19
+],
+"Strand, Western Cape": [
+18.8167,
+-34.1167
+],
+"Stratford, New Zealand": [
+174.284,
+-39.341
+],
+"Stratford, Victoria": [
+147.083,
+-37.9667
+],
+"Stratford-upon-Avon": [
+-1.7064,
+52.1928
+],
+"Stroud": [
+-2.215,
+51.7442
+],
+"Stutterheim": [
+27.4167,
+-32.5667
+],
+"Sudbury, Suffolk": [
+0.7281,
+52.0417
+],
+"Sultanpur, Uttar Pradesh": [
+82.0717,
+26.2617
+],
+"Sunbury, Victoria": [
+144.714,
+-37.5811
+],
+"Sunderland": [
+-1.3811,
+54.9044
+],
+"Surat": [
+72.84,
+21.205
+],
+"Surbiton": [
+-0.3,
+51.3923
+],
+"Surendranagar Dudhrej": [
+71.6333,
+22.725
+],
+"Sutherland, New South Wales": [
+151.058,
+-34.0331
+],
+"Swami Vivekananda Airport": [
+81.7389,
+21.1803
+],
+"Swanley": [
+0.18,
+51.4
+],
+"Swansea": [
+-3.95,
+51.6167
+],
+"Swellendam": [
+20.44,
+-34.0231
+],
+"Swindon": [
+-1.7811,
+51.5583
+],
+"Sydney": [
+151.21,
+-33.8678
+],
+"Sydney Airport": [
+151.1761,
+-33.9483
+],
+"Taieri Aerodrome": [
+170.3583,
+-45.86
+],
+"Taihape": [
+175.7967,
+-39.6767
+],
+"Tailem Bend, South Australia": [
+139.45,
+-35.25
+],
+"Tamworth Regional Airport": [
+150.8511,
+-31.0817
+],
+"Tamworth, New South Wales": [
+150.9317,
+-31.0906
+],
+"Tamworth, Staffordshire": [
+-1.695,
+52.6339
+],
+"Tandur": [
+77.58,
+17.23
+],
+"Tangail": [
+90.0,
+24.4
+],
+"Tarcoola, South Australia": [
+134.567,
+-30.7
+],
+"Taree": [
+152.4511,
+-31.915
+],
+"Taumarunui": [
+175.2617,
+-38.8833
+],
+"Taunton": [
+-3.1031,
+51.0147
+],
+"Tauranga Airport": [
+176.1961,
+-37.6719
+],
+"Te Kūiti": [
+175.165,
+-38.335
+],
+"Tejgaon Airport": [
+90.3825,
+23.7786
+],
+"Templecombe": [
+-2.4151,
+51.0
+],
+"Tenterden": [
+0.6898,
+51.0696
+],
+"Tenterfield, New South Wales": [
+152.0178,
+-29.0553
+],
+"Terowie, South Australia": [
+138.9167,
+-33.15
+],
+"Tewkesbury": [
+-2.136,
+51.986
+],
+"Thaba 'Nchu": [
+26.8333,
+-29.2
+],
+"The Rock, New South Wales": [
+147.1178,
+-35.265
+],
+"Thetford": [
+0.74,
+52.41
+],
+"Thirsk": [
+-1.342,
+54.2327
+],
+"Thiruvananthapuram International Airport": [
+76.92,
+8.4822
+],
+"Thornbury, Gloucestershire": [
+-2.5249,
+51.6094
+],
+"Thorne, South Yorkshire": [
+-0.9583,
+53.6083
+],
+"Thrapston": [
+-0.535,
+52.394
+],
+"Timaru": [
+171.2508,
+-44.3931
+],
+"Tiverton, Devon": [
+-3.488,
+50.903
+],
+"Toba Tek Singh": [
+72.4833,
+30.9667
+],
+"Todmorden": [
+-2.096,
+53.713
+],
+"Tonbridge": [
+0.275,
+51.1958
+],
+"Toowoomba": [
+151.95,
+-27.55
+],
+"Torquay": [
+-3.5281,
+50.4625
+],
+"Totnes": [
+-3.6839,
+50.4322
+],
+"Townsville Airport": [
+146.765,
+-19.2533
+],
+"Traralgon": [
+146.54,
+-38.1958
+],
+"Trowbridge": [
+-2.207,
+51.32
+],
+"Truro": [
+-5.051,
+50.26
+],
+"Tulbagh": [
+19.1378,
+-33.285
+],
+"Tundla": [
+78.2368,
+27.2146
+],
+"Uckfield": [
+0.1,
+50.97
+],
+"Uitenhage": [
+25.4,
+-33.75
+],
+"Ulverston": [
+-3.09,
+54.193
+],
+"Upper Hutt": [
+175.05,
+-41.1333
+],
+"Uttoxeter": [
+-1.86,
+52.898
+],
+"V. C. Bird International Airport": [
+-61.7931,
+17.1367
+],
+"Vadodara": [
+73.2,
+22.3
+],
+"Vadodara Airport": [
+73.2189,
+22.33
+],
+"Valsad": [
+72.9333,
+20.6333
+],
+"Van Reenen": [
+29.381,
+-28.376
+],
+"Varanasi": [
+83.0128,
+25.3189
+],
+"Vereeniging": [
+27.9319,
+-26.6736
+],
+"Victoria West": [
+23.1206,
+-31.4031
+],
+"Vijayawada": [
+80.6167,
+16.5167
+],
+"Vijayawada Airport": [
+80.7967,
+16.5275
+],
+"Viramgam": [
+72.03,
+23.12
+],
+"Visakhapatnam": [
+83.2922,
+17.6939
+],
+"Visakhapatnam Airport": [
+83.2244,
+17.7211
+],
+"Vizianagaram": [
+83.4167,
+18.1167
+],
+"Volksrust": [
+29.8833,
+-27.3667
+],
+"Vryburg": [
+24.7322,
+-26.9586
+],
+"W. H. Bramble Airport": [
+-62.1564,
+16.7589
+],
+"Wadi, Karnataka": [
+76.98,
+17.07
+],
+"Wagga Wagga": [
+147.3667,
+-35.1194
+],
+"Wagga Wagga Airport": [
+147.4664,
+-35.1653
+],
+"Waimate": [
+171.0481,
+-44.7327
+],
+"Waipukurau": [
+176.557,
+-39.995
+],
+"Wakefield": [
+-1.4975,
+53.6825
+],
+"Wallangarra, Queensland": [
+151.933,
+-28.9
+],
+"Walsall": [
+-1.98,
+52.58
+],
+"Wangaratta": [
+146.312,
+-36.3583
+],
+"Wankaner": [
+70.9531,
+22.6161
+],
+"Warangal": [
+79.6011,
+17.9756
+],
+"Wardha": [
+78.6167,
+20.75
+],
+"Warminster": [
+-2.18,
+51.209
+],
+"Warragul": [
+145.95,
+-38.17
+],
+"Warrenton, South Africa": [
+24.8497,
+-28.1114
+],
+"Warrington": [
+-2.6029,
+53.3873
+],
+"Warwick, Queensland": [
+152.0347,
+-28.2172
+],
+"Watford": [
+-0.3958,
+51.6553
+],
+"Wauchope, New South Wales": [
+152.7344,
+-31.465
+],
+"Wazirabad": [
+74.1142,
+32.4411
+],
+"Wellingborough": [
+-0.6964,
+52.294
+],
+"Wellington": [
+174.7772,
+-41.2889
+],
+"Wellington Airport": [
+174.8117,
+-41.329
+],
+"Wellington, New South Wales": [
+148.9333,
+-32.55
+],
+"Wellington, Shropshire": [
+-2.5157,
+52.7001
+],
+"Wellington, South Africa": [
+18.9833,
+-33.6333
+],
+"Werribee": [
+144.664,
+-37.9
+],
+"Werris Creek": [
+150.6511,
+-31.3483
+],
+"Westbury, Wiltshire": [
+-2.191,
+51.26
+],
+"Western Junction, Tasmania": [
+147.2282,
+-41.5543
+],
+"Weston-super-Mare": [
+-2.9781,
+51.3478
+],
+"Whangamōmona": [
+174.739,
+-39.145
+],
+"Whanganui": [
+175.0519,
+-39.9325
+],
+"Whanganui Airport": [
+175.0253,
+-39.9622
+],
+"Whangarei Airport": [
+174.365,
+-35.7683
+],
+"Whitby": [
+-0.6206,
+54.4858
+],
+"Whitchurch, Shropshire": [
+-2.6827,
+52.969
+],
+"Whitehaven": [
+-3.5855,
+54.548
+],
+"Whitstable": [
+1.0257,
+51.3607
+],
+"Whittlesea, Victoria": [
+145.114,
+-37.5139
+],
+"Whyalla Airport": [
+137.5144,
+-33.0589
+],
+"Widnes": [
+-2.728,
+53.363
+],
+"Wigan": [
+-2.6317,
+53.5447
+],
+"Wigton": [
+-3.159,
+54.823
+],
+"Willowmore": [
+23.48,
+-33.2897
+],
+"Wilmslow": [
+-2.239,
+53.325
+],
+"Wimborne Minster": [
+-1.978,
+50.804
+],
+"Winburg": [
+27.0167,
+-28.5333
+],
+"Winchester": [
+-1.3086,
+51.0633
+],
+"Windsor, New South Wales": [
+150.8117,
+-33.6136
+],
+"Wingham, New South Wales": [
+152.367,
+-31.85
+],
+"Winsford": [
+-2.52,
+53.194
+],
+"Witbank": [
+29.201,
+-25.8766
+],
+"Wodonga": [
+146.8881,
+-36.1214
+],
+"Woking": [
+-0.5611,
+51.3161
+],
+"Wokingham": [
+-0.84,
+51.41
+],
+"Wollongong": [
+150.8831,
+-34.4331
+],
+"Wolverhampton": [
+-2.1253,
+52.5842
+],
+"Wolverton": [
+-0.8167,
+52.0625
+],
+"Woodford Halse": [
+-1.207,
+52.171
+],
+"Woodville, New Zealand": [
+175.8667,
+-40.3371
+],
+"Worcester, England": [
+-2.2206,
+52.1911
+],
+"Worcester, South Africa": [
+19.4436,
+-33.645
+],
+"Workington": [
+-3.5549,
+54.6365
+],
+"Worksop": [
+-1.1228,
+53.3097
+],
+"Worthing": [
+-0.3714,
+50.8147
+],
+"Wyong, New South Wales": [
+151.418,
+-33.282
+],
+"Yarm": [
+-1.348,
+54.505
+],
+"Yass, New South Wales": [
+148.9136,
+-34.8203
+],
+"Yate": [
+-2.4186,
+51.5408
+],
+"Yea, Victoria": [
+145.4239,
+-37.2125
+],
+"Yeovil": [
+-2.637,
+50.9452
+],
+"York": [
+-1.0833,
+53.95
+],
+"Yunta, South Australia": [
+139.56,
+-32.58
+],
+"Zanthus, Western Australia": [
+123.567,
+-31.0333
+]
+}

@@ -1,0 +1,134 @@
+{
+ "description": {
+  "text": "Clifton College stands along the north side of the Close, with Big School, the Wilson Tower and the chapel in a row above the grass. Henry Newbolt was head of the school in 1881, and it was this field he had in mind when he wrote \"There's a breathless hush in the Close to-night\". W. G. Grace made thirteen hundreds here for Gloucestershire and sent his sons to the college. The Australians played seven matches on it between 1880 and 1888, and Gloucestershire won the last of them by 257 runs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clifton_College_Close_Ground",
+   "https://en.wikipedia.org/wiki/Clifton_College",
+   "https://en.wikipedia.org/wiki/Henry_Newbolt",
+   "https://en.wikipedia.org/wiki/A._E._J._Collins",
+   "Esri World Topo Map: 'Clifton College/School House'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Clifton College",
+    "Esri World Topo Map: 'Clifton College/School House'"
+   ],
+   [
+    "Big School, the Wilson Tower and the chapel",
+    "https://en.wikipedia.org/wiki/Clifton_College"
+   ],
+   [
+    "the Close",
+    "https://en.wikipedia.org/wiki/Clifton_College_Close_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "church",
+   "name": "The chapel of Clifton College",
+   "ll": "51.462106,-2.619779",
+   "feature": "f1",
+   "text": "Built in 1867 and rebuilt in 1910. One of its windows has a game of cricket on the Close in it, set below a view of the heavenly Jerusalem.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Clifton_College"
+   ],
+   "photo": {
+    "title": "Clifton college bristol from the close arp.jpg",
+    "caption": "The chapel, in the middle, from the Close in November 2006"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Big School and the Wilson Tower",
+   "ll": "51.462028,-2.620802",
+   "feature": "f2",
+   "text": "Charles Hansom drew the plans for the college, beginning with Big School. The Wilson Tower came late, in 1890, two summers after the Australians had played the last of their seven matches here.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Clifton_College",
+    "Atlas records: matches.csv"
+   ],
+   "photo": {
+    "title": "OldCliftonClose.jpg",
+    "caption": "The college from the Close in 1898"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The memorial arch",
+   "ll": "51.461529,-2.621172",
+   "feature": null,
+   "text": "Charles Holden designed this arch for the teachers and pupils killed in the two World Wars. By custom hats come off and hands come out of pockets on the way through it.",
+   "basis": "map",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Clifton_College"
+   ],
+   "photo": {
+    "title": "Clifton College Victory Arch.jpg",
+    "caption": "The arch on College Road, with the statue of Douglas Haig on the right"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The cricket pavilion",
+   "ll": "51.460415,-2.618991",
+   "feature": "f6",
+   "text": "A neo-classical pavilion from the time of Dr John King, who was headmaster through the First World War. The New Zealanders of 1931 and the Indians of 1932 were the last touring sides to use it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Clifton_College",
+    "Atlas records: matches.csv"
+   ],
+   "photo": {
+    "title": "Clifton College Cricket Pavilion (geograph 2531939).jpg",
+    "caption": "The pavilion in May 2011"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Collins' Piece",
+   "ll": "51.462450,-2.617900",
+   "feature": null,
+   "text": "In June 1899 A. E. J. Collins, aged thirteen, made 628 not out on this outfield off Guthrie Road, in a match between two houses of the school. The score stood as the record until 2016.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/A._E._J._Collins",
+    "https://en.wikipedia.org/wiki/Clifton_College",
+    "Esri World Topo Map: 'Guthrie Road'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Bristol Zoo",
+   "ll": "51.463333,-2.622222",
+   "feature": null,
+   "text": "The zoo was over the wall behind the college from 1836 until it shut its gates for the last time on 3 September 2022.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bristol_Zoo"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1898,
+   "text": "W. G. Grace, who made a hundred in each innings here against Kent in 1887, wrote in the 1898 Badminton Library's Cricket that the wicket on the first day \"was perfect of its kind, every ball coming easy and with very little break\". It had been watered, and the rest of the field was much harder.",
+   "sources": [
+    "https://archive.org/stream/cricketc00steerich/cricketc00steerich_djvu.txt"
+   ]
+  }
+ ]
+}

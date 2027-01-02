@@ -1,0 +1,103 @@
+{
+ "description": {
+  "text": "Worcester Cathedral stands across the Severn from this field, and in many winters the river comes over to meet it. Worcestershire rented the land from the Dean and Chapter in 1896 and had to wait until 1976 to own it. Fourteen tours of England have opened here, those of the Australians in 1930, 1934, 1938 and 1948 among them, most of them in the last cold days of April or the first of May. By then the silt of the winter has been washed away and the grass is green again.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Road,_Worcester",
+   "https://en.wikipedia.org/wiki/Worcester_Cathedral",
+   "Esri World Topo Map: 'River Severn'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv",
+   "https://www.pitchcare.com/blogs/news/severn-up"
+  ],
+  "names": [
+   [
+    "Worcester Cathedral",
+    "https://en.wikipedia.org/wiki/Worcester_Cathedral"
+   ],
+   [
+    "the River Severn",
+    "Esri World Topo Map: 'River Severn'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "church",
+   "name": "Worcester Cathedral",
+   "ll": "52.1887,-2.2208",
+   "feature": null,
+   "text": "The tower was finished in 1374 and is seen best from this side of the river. The Dean and Chapter were landlords of the cricket ground until 1976, when the county bought it for £30,000.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Worcester_Cathedral",
+    "https://en.wikipedia.org/wiki/New_Road,_Worcester"
+   ],
+   "photo": {
+    "title": "The loveliest view in County Cricket, and Worcester's County Ground, New Road - geograph.org.uk - 7155364.jpg",
+    "caption": "The cathedral over the trees in April 2022"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The River Severn",
+   "ll": "52.189713,-2.224626",
+   "feature": "f11",
+   "text": "By 2024 the river had covered the ground thirty times since 1899, nineteen of them in the last twenty-four years. The groundstaff drag the silt off the square while some water still lies on it, and it goes away with the flood.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/New_Road,_Worcester",
+    "https://www.pitchcare.com/blogs/news/severn-up"
+   ],
+   "photo": {
+    "title": "Winter flooding at New Road - geograph.org.uk - 988571.jpg",
+    "caption": "The field under water in January 2008"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "Glover's Needle",
+   "ll": "52.1911,-2.22283",
+   "feature": null,
+   "text": "This spire, 245 feet high, has had no church under it since 1949, when the last of St Andrew's was pulled down and the tower left where it was. Glove-making was the city's trade, and gave it the name.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Glover%27s_Needle"
+   ],
+   "photo": {
+    "title": "Watching cricket at New Road - geograph.org.uk - 8369735.jpg",
+    "caption": "The spire beyond the crowd in July 2026"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The Graeme Hick Pavilion",
+   "ll": "52.189263,-2.228125",
+   "feature": "f1",
+   "text": "Named after the batsman who made 315 not out for Worcestershire on this field against Durham in 2002.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/New_Road,_Worcester"
+   ],
+   "photo": {
+    "title": "The Graeme Hick Pavilion - geograph.org.uk - 2525750.jpg",
+    "caption": "The pavilion in July 2011"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2018,
+   "text": "Tim Packwood, the head groundsman, said in 2018 that the weight of the floodwater helps to press the square down.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/worcestershire-ccc"
+   ]
+  }
+ ]
+}

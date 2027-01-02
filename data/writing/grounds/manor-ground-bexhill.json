@@ -1,0 +1,79 @@
+{
+ "description": {
+  "text": "The De La Warr family were turning a small village into a seaside resort, and there was cricket on the Earl's own ground at the manor from 1894. He led his own team against the Australians here at the end of July 1896. He was run out for one, but his men won by four wickets, and the railway ran cheap trains from Victoria each day to bring people down to see it. St Richard's Catholic College has the field now, and the only marks on it are for football.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manor_Ground_(Bexhill-on-Sea)",
+   "https://en.wikipedia.org/wiki/Gilbert_Sackville,_8th_Earl_De_La_Warr",
+   "https://en.wikipedia.org/wiki/Bexhill-on-Sea",
+   "https://archive.acscricket.com/cricket/1896/344",
+   "https://archive.acscricket.com/cricket/1896/339",
+   "Esri World Topo Map: 'St Richard's Catholic College'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the manor",
+    "https://en.wikipedia.org/wiki/Bexhill-on-Sea"
+   ],
+   [
+    "St Richard's Catholic College",
+    "Esri World Topo Map: 'St Richard's Catholic College'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "St Richard's Catholic College",
+   "ll": "50.843068,0.487709",
+   "feature": "f9",
+   "text": "The school opened in 1959, and the old ground is part of its playing field.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Manor_Ground_(Bexhill-on-Sea)",
+    "https://en.wikipedia.org/wiki/St_Richard's_Catholic_College"
+   ],
+   "photo": {
+    "title": "St Richards Roman Catholic School, Bexhill-on-Sea - geograph.org.uk - 678463.jpg",
+    "caption": "The school in January 2008"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The railway",
+   "ll": "50.841625,0.484200",
+   "feature": "f12",
+   "text": "Trains had been coming to Bexhill along this line since 1846. For the Australians' match the London, Brighton and South Coast company put on special cheap ones.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Bexhill_railway_station",
+    "https://archive.acscricket.com/cricket/1896/339"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The ruins of the Manor House",
+   "ll": "50.845350,0.479700",
+   "feature": null,
+   "text": "The bishops of Chichester built a house here about 1250, and the Earls De La Warr came to own it with the rest of the village. What is left of its walls stands in a public garden.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bexhill-on-Sea"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1896,
+   "text": "The magazine Cricket was hard on the pitch for the Australians' match in 1896: \"it wants a great deal of attention before it is fit for a three day's match\". It was fiery on the first day and spoilt by rain on the second.",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1896/344"
+   ]
+  }
+ ]
+}

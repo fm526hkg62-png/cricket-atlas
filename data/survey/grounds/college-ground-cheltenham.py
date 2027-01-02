@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='present',
+  square=m((-95,13),(-80,41),(-54,26),(-70,1)), bearing=120.0, within=3,
+  note='The worn strips beside the covers can be seen on the western of three squares, the one with the covers. ' + MID,
+  ends=[], 
+  features=[
+    f('building', m((-106,-38),(-97,-33),(-45,-64),(-45,-78),(-55,-78),(-100,-54)), 9),
+    f('building', m((-40,-78),(-34,-74),(-3,-95),(-10,-108),(-36,-92)), 9),
+    f('building', m((3,-100),(28,-119),(22,-130),(-2,-113)), 5),
+    f('church', m((-155,147),(-106,128),(-111,116),(-158,133)), 18, "Cheltenham College chapel", OS6 + "'Chap.'"),
+    f('building', m((-215,105),(-195,137),(-130,110),(-135,90),(-148,52),(-165,40),(-212,62)), 18, 'Cheltenham College', OS10 + "'CHELTENHAM COLLEGE'"),
+    f('trees', m((-60,128),(-20,112),(0,96),(20,84),(40,66),(60,48),(80,40),(100,22),(125,14)), 18, line=True),
+    f('trees', m((125,-18),(122,-50),(112,-75),(106,-95),(100,-120)), 18, line=True),
+    f('road', m((-210,197),(-110,175),(-50,135),(20,95),(80,45),(160,12),(250,-5)), name='Sandford Road', src=ESRI + "'Sandford Road'", line=True),
+    f('road', m((-250,18),(-190,-2),(-100,-55),(-20,-108),(60,-165),(130,-215)), name='Thirlestaine Road', src=ESRI + "'Thirlestaine Road'", line=True),
+    f('road', m((160,12),(140,-50),(105,-130),(80,-180)), name='College Lawn', src=ESRI + "'College Lawn'", line=True),
+    f('other', m((90,165)), name='Cheltenham General Hospital', src=ESRI + "'Cheltenham General Hospital'")])

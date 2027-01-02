@@ -1,0 +1,16 @@
+GROUND = dict(half=110, level=18, field='present', ring_note='Faint lines of a rugby pitch and the trees round the field hide any edge of a cricket field, so no boundary is drawn.',
+  square=m((-4,13),(5,11),(0,-12),(-9,-12)), bearing=14, within=5,
+  note='One worn strip can be seen in the middle of the field.', ends=[],
+  features=[
+    f('building', m((-59,21),(-48,20),(-52,-12),(-63,-10)), 6),
+    f('building', m((-50,-80),(-48,-72),(-35,-72),(-32,-65),(-2,-68),(20,-72),(18,-85),(-12,-90)), 9),
+    f('building', m((58,62),(72,64),(120,58),(122,25),(60,37)), 9),
+    f('trees', m((-52,75),(-35,85),(20,76),(62,68),(60,60),(20,62),(-45,66)), 18),
+    f('trees', m((-68,20),(-50,40),(-48,65),(-60,68),(-72,40)), 18),
+    f('trees', m((-75,-12),(-62,-15),(-65,-40),(-72,-80),(-85,-75),(-80,-35)), 18),
+    f('floodlight', m((48,30)), 25),
+    f('floodlight', m((41,-68)), 25),
+    f('other', m((50,25),(106,18),(98,-76),(42,-62))),
+    f('other', m((69,-204)), name='Kingswood College', src=OSM + "'Kingswood College'"),
+    f('road', m((-30,300),(-52,105),(-65,60),(-78,-40),(-110,-300)), name='Ayliff Street', src=ESRI + "'Ayliff St'", line=True),
+    f('road', m((-52,95),(50,78),(240,48),(300,38)), name='Carnarvon Street', src=ESRI + "'Carnarvon St'", line=True)])

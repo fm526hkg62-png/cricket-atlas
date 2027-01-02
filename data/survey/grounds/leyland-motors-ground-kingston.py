@@ -1,0 +1,15 @@
+GROUND = dict(half=130, field='altered', field_note='The ground is marked out for football today, and no cricket square can be seen.',
+  pitch_note='Only the lines of football pitches can be seen, so no cricket pitch is drawn.',
+  features=[
+    f('building', m((-114,57),(-70,48),(-72,20),(-80,8),(-96,12),(-100,35),(-112,38)), 6),
+    f('trees', m((70,100),(72,50),(70,0),(70,-45)), 18, line=True),
+    f('trees', m((60,-45),(42,-65),(28,-95),(45,-100),(75,-80),(76,-50)), 18),
+    f('trees', m((-130,10),(-85,0),(-55,-25),(-38,-30),(-22,-62),(0,-85),(-8,-95),(-50,-55),(-90,-15)), 18),
+    f('trees', m((-110,-5),(-70,-50),(-30,-95),(0,-130),(-20,-128),(-60,-88),(-105,-35)), 18),
+    f('road', m((78,125),(77,60),(78,-20),(80,-100),(82,-180),(95,-250)), name='Lower Ham Road', src=ESRI + "'Lower Ham Road'", line=True),
+    f('road', m((75,258),(80,170),(95,120),(135,45),(180,-40),(220,-110),(258,-190)), name='Richmond Road', src=ESRI + "'Richmond Road'", line=True),
+    f('water', m((-250,75),(-180,35),(-110,-25),(-60,-80),(0,-165),(45,-250)), name='River Thames', src=ESRI + "'River Thames'", line=True),
+    f('other', m((-150,-80),(-120,-90),(-50,-180),(-45,-255),(-95,-255),(-90,-180)), name='Trowlock Island', src=OS10 + "'Trowlock Island'"),
+    f('building', m((-55,125),(-40,130),(-35,100),(-50,100)), 9),
+    f('building', m((5,125),(28,128),(28,108),(5,106)), 9),
+    f('building', m((140,215),(208,215),(212,180),(140,175)), 9)])

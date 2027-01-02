@@ -1,0 +1,16 @@
+GROUND = dict(half=110, field='altered', field_note='The pin is on a levelled patch of rough grass beside a cemetery, with no sign of cricket on it today.',
+  ring_note='No edge of a cricket field can be made out, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen on the field, and no source found says how the pitch lay.',
+  features=[
+    f('wall', m((38,106),(83,90),(66,30),(22,42),(38,106)), 2, line=True),
+    f('building', m((28,48),(33,59),(33,46),(70,35),(67,32),(30,44)), 5),
+    f('building', m((65,73),(78,71),(74,60),(63,62)), 5),
+    f('trees', m((-100,58),(-50,70),(-50,55),(-62,22),(-68,0),(-85,-30),(-105,-60),(-110,0)), 18),
+    f('trees', m((62,22),(75,18),(76,2),(62,0)), 18),
+    f('trees', m((40,-60),(52,-58),(50,-75),(40,-70)), 18),
+    f('building', m((-128,-60),(-100,-52),(-98,-75),(-110,-115),(-145,-98)), 5),
+    f('other', m((215,-161)), name='Burgershoop Cemetery', src=ESRI + "'Burgershoop Cemetery'"),
+    f('other', m((-252,13)), name='Johanna Botha Park', src=ESRI + "'Johanna Botha Park'"),
+    f('road', m((174,300),(108,105),(60,-60),(-12,-276)), name='Halgryn Street', src=ESRI + "'Halgryn St'", line=True),
+    f('road', m((-66,171),(-138,-51)), name='Roode Street', src=ESRI + "'Roode St'", line=True),
+    f('road', m((-300,-216),(-12,-276),(120,-300)), name='Luipaard Street', src=ESRI + "'Luipaard St'", line=True)])

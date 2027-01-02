@@ -1,0 +1,71 @@
+{
+ "description": {
+  "text": "The Indian Gymkhana was founded in 1916 and wandered from field to field until it could buy this one, near the Great West Road at Osterley. It became the place where a touring side could count on finding friends. The Indians of 1932, in England for the first Test between the two countries, came at the end of August, and by 1996 there had been 13 such matches, seven of them for the Indians and the rest for the Pakistanis, West Indians and Sri Lankans. Piccadilly line trains run past behind the trees.",
+  "sources": [
+   "https://londonist.com/london/history/100-years-of-london-s-first-multi-ethnic-sports-club-indian-gymkhana",
+   "https://en.wikipedia.org/wiki/Indian_Gymkhana_Cricket_Club_Ground",
+   "https://en.wikipedia.org/wiki/Osterley_tube_station",
+   "Esri World Topo Map: 'Great West Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Indian Gymkhana",
+    "https://en.wikipedia.org/wiki/Indian_Gymkhana_Cricket_Club_Ground"
+   ],
+   [
+    "the Great West Road",
+    "Esri World Topo Map: 'Great West Road'"
+   ],
+   [
+    "the Piccadilly line",
+    "https://en.wikipedia.org/wiki/Osterley_tube_station"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "railway",
+   "name": "Osterley station",
+   "ll": "51.480787,-0.351890",
+   "feature": "f11",
+   "text": "The Underground station was moved here beside the new road in March 1934, and given a brick tower with a concrete obelisk on top that can be picked out from a good way off. Touring sides arriving in 1932 would have found no such landmark.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Osterley_tube_station"
+   ],
+   "photo": {
+    "title": "Osterley Station - geograph.org.uk - 5213256.jpg",
+    "caption": "The station tower in December 2016"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Great West Road",
+   "ll": "51.480816,-0.351430",
+   "feature": "f12",
+   "text": "This was a new road when the Indians first came, opened in 1925 to take the traffic to the west out of Brentford. The houses along it at Osterley went up in the years that followed.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Great West Road'",
+    "https://en.wikipedia.org/wiki/Osterley_tube_station",
+    "https://en.wikipedia.org/wiki/Osterley"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees round the field",
+   "ll": "51.480061,-0.350566",
+   "feature": "f4",
+   "text": "A belt of trees goes nearly all the way round and shuts out the road, the railway and the houses.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,78 @@
+{
+ "description": {
+  "text": "Lancashire were bowled out here for 30 and 34 in 1868, in the first first-class match on the ground, and it was never a place for easy runs. The Australians of 1882 beat Alfred Shaw's eleven by 89, and those of 1888 lost to Arthur Shrewsbury's by four wickets, both in the second week of September. The rugby men went off to Elland Road in 1897, and the cricketers were turned out at the end of the 1900 season. The builders who came after left the old name on Recreation Street, Recreation View and half a dozen more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Recreation_Ground_(Holbeck)",
+   "https://en.wikipedia.org/wiki/Elland_Road",
+   "Esri World Topo Map: 'Recreation Street'",
+   "Esri World Topo Map: 'Recreation View'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Recreation Street and Recreation View",
+    "Esri World Topo Map: 'Recreation Street'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "Recreation View",
+   "ll": "53.782695,-1.560752",
+   "feature": "f8",
+   "text": "One of a whole family of brick terraces called after the lost ground. Recreation Street, Place, Grove, Row, Mount, Terrace and Crescent are all close by.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "Esri World Topo Map: 'Recreation View'",
+    "Esri World Topo Map: 'Recreation Street'"
+   ],
+   "photo": {
+    "title": "Recreation View - Holbeck - geograph.org.uk - 632031.jpg",
+    "caption": "Recreation View in December 2007"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "Crosby Road",
+   "ll": "53.783350,-1.560888",
+   "feature": "f9",
+   "text": "This runs straight through the middle of the old field, and the Recreation terraces open off it on both sides.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "Esri World Topo Map: 'Crosby Road'"
+   ],
+   "photo": {
+    "title": "Crosby Road - Holbeck - geograph.org.uk - 632027.jpg",
+    "caption": "Crosby Road in December 2007"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Elland Road",
+   "ll": "53.781063,-1.559943",
+   "feature": "f12",
+   "text": "Holbeck's rugby club left the Recreation Ground in 1897 and bought a field from Bentley's Brewery along this road. It was the Old Peacock Ground then and is the football ground of Leeds United now.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Elland_Road",
+    "Esri World Topo Map: 'Elland Road'"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1882,
+   "text": "The magazine Cricket, reporting the Australians' match of September 1882, said: \"The Holbeck ground is not at any time one for great run getting, and Sunday's rain had not improved its condition.\"",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1882/305"
+   ]
+  }
+ ]
+}

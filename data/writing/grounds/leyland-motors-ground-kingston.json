@@ -1,0 +1,80 @@
+{
+ "description": {
+  "text": "Two engineering firms gave this field its names. Hawker, the aircraft company, had made it for the men of its factory at Kingston, and Leyland Motors, which had the factory on a lease until 1948, left its name on the cricket. The West Indians played a one-day game here in April 1950, in the first days of their tour. In September 1953 the Australians beat the Combined Services by an innings and 261 runs. The Thames goes by on the west side, with the bungalows of Trowlock Island over on the far side.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hawker_Centre,_Kingston-upon-Thames",
+   "https://en.wikipedia.org/wiki/Trowlock_Island",
+   "Esri World Topo Map: 'River Thames'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Hawker's factory",
+    "https://en.wikipedia.org/wiki/Hawker_Centre,_Kingston-upon-Thames"
+   ],
+   [
+    "Trowlock Island",
+    "Esri World Topo Map: 'Trowlock Island'"
+   ],
+   [
+    "the Thames",
+    "Esri World Topo Map: 'River Thames'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "water",
+   "name": "Trowlock Island",
+   "ll": "51.425132,-0.309408",
+   "feature": "f9",
+   "text": "Twenty-nine bungalows stand in a line on this narrow island, and the Royal Canoe Club has its clubhouse among them.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Trowlock_Island"
+   ],
+   "photo": {
+    "title": "Chalets on Trowlock Island (geograph 2507655).jpg",
+    "caption": "Bungalows on the island in June 2011"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The aircraft factory",
+   "ll": "51.428367,-0.305554",
+   "feature": "f12",
+   "text": "The works that gave the ground its life stood across the road until 1990. The houses that replaced them had room left for the sports field, which the borough took over.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hawker_Centre,_Kingston-upon-Thames",
+    "https://commons.wikimedia.org/wiki/File:Recreation_ground_and_housing_-_geograph.org.uk_-_1111574.jpg",
+    "photo"
+   ],
+   "photo": {
+    "title": "Recreation ground and housing - geograph.org.uk - 1111574.jpg",
+    "caption": "The sports ground, with the houses on the factory's site behind, in December 2008"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The Hawker Centre",
+   "ll": "51.426879,-0.309332",
+   "feature": "f1",
+   "text": "The YMCA has looked after the ground since 2001. The aeroplanes are remembered in the name over the door.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Hawker_Centre,_Kingston-upon-Thames"
+   ],
+   "photo": {
+    "title": "YMCA Hawker Centre, Lower Ham Road (geograph 2243205).jpg",
+    "caption": "The centre in May 2008"
+   }
+  }
+ ],
+ "notes": []
+}

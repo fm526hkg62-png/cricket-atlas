@@ -1,0 +1,74 @@
+{
+ "description": {
+  "text": "The Pirates of Kimberley were a long way from the sea. Boys who had sung in The Pirates of Penzance formed the club in 1883, in a town where people had come to dig for diamonds. The field beside their old pavilion is used by Kimberley Boys' High School now. Major Warton's English team lost here by ten wickets twice in a week in January 1889, first to Kimberley and then to a side from the whole Cape Colony. The place is the likely one, as nothing found says where the Pirates played that year.",
+  "sources": [
+   "https://www.kimberley.org.za/?p=5653",
+   "https://en.wikipedia.org/wiki/Kimberley_Boys'_High_School",
+   "https://en.wikipedia.org/wiki/Kimberley,_Northern_Cape",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Pirates",
+    "https://www.kimberley.org.za/?p=5653"
+   ],
+   [
+    "Kimberley Boys' High School",
+    "https://www.kimberley.org.za/?p=5653"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The Pirates' pavilion",
+   "ll": "-28.751851,24.766853",
+   "feature": "f1",
+   "text": "The clubhouse of the old Pirates club. The Boys' High School has it as a sports pavilion.",
+   "basis": "source",
+   "sources": [
+    "https://www.kimberley.org.za/?p=5653"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on Dalham Road",
+   "ll": "-28.750967,24.767190",
+   "feature": "f3",
+   "text": "Shade is worth having in Kimberley, which is high, dry and hot in the cricket months. The visitors of 1889 found the cricket grounds of the town all alike, with bare red earth in place of grass.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Dalham Rd'",
+    "https://archive.acscricket.com/cricket/1889/37/"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Honoured Dead Memorial",
+   "ll": "-28.751330,24.769390",
+   "feature": null,
+   "text": "Twenty-seven soldiers who died in the siege of Kimberley lie under it. The gun on its steps is Long Cecil, which was made in the workshops of De Beers while the town was cut off.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Honoured_Dead_Memorial"
+   ],
+   "photo": {
+    "title": "Honoured Dead Memorial, Kimberley, Northern Cape, South Africa (19919048174).jpg",
+    "caption": "The Honoured Dead Memorial"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "A letter from Warton's tour, printed in \"Cricket\" in 1889, describes Kimberley's ground as red, \"deep brick red, patched with white sand\", and \"as hard as asphalte, and as level as a billiard table\". The writer thought that the grounds of the Diamond Fields were all alike.",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1889/37/"
+   ],
+   "kind": "soil",
+   "year": 1889
+  }
+ ]
+}

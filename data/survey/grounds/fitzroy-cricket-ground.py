@@ -1,0 +1,10 @@
+GROUND = dict(half=130, field='present', ring_note='Trees overhang the edge on the west, south and east; the line follows on between the parts that show.',
+  square=px((650,682),(772,700),(740,855),(625,828)), bearing=13, within=2, note='The worn pitch and the mown strips beside it can be seen clearly; the line follows them. ' + MID, ends=[],
+  ring=m((-0.7,63.7),(9.9,62.6),(20.5,61.1),(31.7,59.3),(42.4,55.0),(52.8,49.2),(62.5,41.6),(70.2,31.9),(75.6,20.5),(78.3,8.3),(78.4,-4.2),(77.2,-16.6),(73.7,-28.4),(69.0,-39.7),(62.6,-50.2),(54.3,-59.3),(44.3,-66.2),(33.6,-71.5),(22.2,-74.7),(10.6,-75.6),(-0.7,-73.6),(-11.4,-71.6),(-21.9,-69.5),(-32.7,-67.0),(-44.3,-64.2),(-56.3,-59.9),(-65.8,-51.6),(-73.4,-41.3),(-77.9,-29.3),(-79.0,-16.6),(-78.3,-4.2),(-75.5,7.6),(-72.6,19.1),(-71.1,31.6),(-66.1,43.3),(-56.2,51.3),(-45.7,57.7),(-35.1,63.2),(-23.4,65.6),(-11.4,63.5)),
+  features=[
+    f('stand', px((780,230),(995,232),(995,292),(780,278)), 9, 'The Kevin Murray Stand', OSM + "'Kevin Murray Stand'"), f('building', px((1000,230),(1115,235),(1115,315),(1000,310)), 9), f('building', px((340,45),(585,80),(580,128),(310,160)), 5), f('building', px((205,1155),(300,1160),(298,1182),(205,1180)), 4),
+    f('trees', px((260,480),(290,600),(250,800),(260,920)), 18, line=True), f('trees', px((480,365),(385,440)), 18, line=True), f('trees', px((560,250),(680,330)), 18, line=True), f('trees', px((380,1180),(560,1200),(700,1200),(900,1200),(1000,1180)), 18, line=True), f('trees', px((1050,395)), 8), f('trees', px((1230,370)), 18),
+    f('trees', px((1240,690),(1240,880),(1150,1050)), 18, line=True), f('trees', px((380,240),(470,240)), 18, line=True),
+    f('floodlight', px((1120,475)), 20), f('floodlight', px((387,1122)), 20), f('floodlight', px((548,345)), 20),
+    f('road', m((22,328),(-66,212),(-80,197),(-99,36),(-120,-109),(-142,-328)), name='Brunswick Street', src=ESRI + "'Brunswick St'", line=True), f('road', m((-328,-44),(-109,-80),(84,-109)), name='Freeman Street', src=ESRI + "'Freeman St'", line=True),
+    f('other', m((165,225)), name='Edinburgh Gardens', src=ESRI + "'Edinburgh Gardens'")])

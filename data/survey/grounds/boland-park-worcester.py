@@ -1,0 +1,15 @@
+GROUND = dict(half=110, level=18, field='altered', field_note='The pin is on a wide stretch of rough grass beside an athletics track, with no sign of cricket on it today.',
+  ring_note='No edge of a cricket field can be made out on the rough grass, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen, and no source found says how the pitch lay.',
+  features=[
+    f('other', m((-95,110),(-65,104),(-46,80),(-43,60),(-43,-5),(-50,-35),(-65,-52),(-95,-60),(-125,-48),(-136,-20),(-136,70),(-125,98))),
+    f('trees', m((-36,82),(-27,92),(-20,85),(-20,35),(-27,20),(-36,28)), 18),
+    f('trees', m((-38,-5),(-25,3),(-14,-6),(-22,-24),(-36,-18)), 18),
+    f('building', m((-27,14),(-16,12),(-16,2),(-27,1)), 5),
+    f('building', m((-172,57),(-158,57),(-157,2),(-170,2)), 9),
+    f('building', m((98,98),(108,85),(112,78),(108,76),(88,92)), 5),
+    f('other', m((-30,175),(65,173),(65,140),(-30,140))),
+    f('trees', m((115,85),(150,30),(175,-20),(205,-75)), 18, line=True),
+    f('road', m((45,246),(84,186),(168,45),(240,-84),(288,-162)), name='Fisher Street', src=ESRI + "'Fisher St'", line=True),
+    f('road', m((-300,180),(-240,84),(-156,-66),(-48,-249)), name='Fairbairn Street', src=ESRI + "'Fairbairn St'", line=True),
+    f('road', m((-240,84),(-60,189),(18,234)), name='Albertyn Street', src=ESRI + "'Albertyn St'", line=True)])

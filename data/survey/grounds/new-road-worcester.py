@@ -1,0 +1,20 @@
+GROUND = dict(half=110, field='present', ring_note='The line follows the wall at the foot of the seats.',
+  fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
+  square=px((590,680),(1030,490),(1125,620),(645,830)), bearing=157.5, within=2,
+  note='The mown strips of the square can be seen. ' + MID,
+  ends=[('Diglis End', 157.5), ('New Road End', 337.5)], ends_source=W + 'New_Road,_Worcester',
+  ends_note='New Road runs along the north-west side; Diglis lies downriver to the south.',
+  ring=px((345,545),(400,475),(470,405),(550,325),(620,255),(690,203),(750,172),(830,150),(900,150),(970,165),(1040,200),(1100,250),(1150,290),(1200,350),(1270,440),(1330,530),(1358,600),(1370,680),(1362,760),(1335,830),(1290,885),(1230,935),(1160,985),(1080,1020),(980,1060),(880,1105),(800,1145),(740,1162),(680,1157),(630,1125),(560,1060),(500,995),(440,930),(390,870),(350,800),(341,720),(340,620)),
+  features=[
+    f('pavilion', px((105,600),(262,600),(262,795),(105,790)), 9, 'Graeme Hick Pavilion', 'https://www.geograph.org.uk/photo/2525750'),
+    f('building', px((262,640),(340,620),(341,760),(262,760)), 4),
+    f('building', px((600,140),(740,0),(840,0),(860,70),(820,100),(750,120),(650,180)), 9),
+    f('building', px((890,110),(840,0),(1000,0),(1200,170),(1130,268),(1000,180)), 20),
+    f('building', px((1130,268),(1215,180),(1255,200),(1200,300)), 9),
+    f('building', px((265,915),(315,900),(355,980),(315,1000)), 5),
+    f('marquee', px((315,1000),(390,970),(430,1020),(505,1130),(480,1170),(430,1165)), 4),
+    f('trees', px((475,1070)), 8),
+    f('building', px((1235,965),(1335,905),(1350,930),(1260,1035)), 4),
+    f('road', m((-260,-25),(-150,8),(-70,42),(-20,82),(10,120),(18,160),(60,225)), name='New Road', src=ESRI + "'New Road'", line=True),
+    f('water', m((20,215),(60,190),(120,150),(190,80),(235,10),(245,-60),(240,-160)), name='River Severn', src=W + 'New_Road,_Worcester', line=True),
+    f('other', m((-180,110)), name='Cripplegate Park', src=ESRI + "'Cripplegate Park'")])
