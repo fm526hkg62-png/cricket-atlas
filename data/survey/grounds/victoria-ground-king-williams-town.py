@@ -1,0 +1,17 @@
+GROUND = dict(half=110, field='present', ring_note='The field is marked for rugby, and trees stand inside the fence on the east, so no boundary is drawn.',
+  square=m((4,12),(17,20),(28,3),(15,-8)), bearing=151, within=4,
+  note='The square can be seen as an oblong of worn earth, and the line of its long sides is taken for the pitch. ' + MID, ends=[],
+  features=[
+    f('building', m((-88,56),(-66,55),(-65,28),(-88,28)), 5),
+    f('building', m((-59,10),(-55,12),(-44,-7),(-48,-12)), 6),
+    f('building', m((-62,-10),(-55,-6),(-44,-10),(-27,-40),(-40,-48)), 9),
+    f('building', m((-28,-58),(-22,-55),(-19,-68),(-27,-74)), 5),
+    f('floodlight', m((44,64)), 25), f('floodlight', m((89,20)), 25),
+    f('trees', m((-75,75),(-45,82),(-50,62),(-62,62)), 18),
+    f('trees', m((-25,90),(0,110),(28,95),(20,85),(5,72),(-15,74)), 18),
+    f('trees', m((70,30),(88,33),(85,10),(65,0),(62,12)), 18),
+    f('trees', m((60,-45),(78,-50),(75,-70),(60,-62)), 18),
+    f('trees', m((-85,15),(-62,22),(-62,0),(-80,-30),(-95,-25)), 18),
+    f('road', m((-300,-25),(-225,15),(-30,110),(25,135),(300,255)), name='Cathcart Street', src=ESRI + "'Cathcart St'", line=True),
+    f('road', m((25,135),(55,75),(100,40),(150,-30),(210,-130),(300,-300)), name='Buffalo Road', src=ESRI + "'Buffalo Rd'", line=True),
+    f('road', m((-5,-125),(110,-55),(300,58)), name='Ayliff Street', src=ESRI + "'Ayliff St'", line=True)])

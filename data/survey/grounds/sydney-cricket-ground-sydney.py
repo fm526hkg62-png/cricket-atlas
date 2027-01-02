@@ -1,0 +1,18 @@
+GROUND = dict(half=130, field='present', fine=True,
+  square=px((732,655),(893,680),(868,825),(710,805)), bearing=8.5, within=2,
+  note='The strips of the square can be seen. ' + MID,
+  ends=[('Paddington End', 8.5), ('Randwick End', 188.5)], ends_source=W + 'Sydney_Cricket_Ground',
+  ends_note='The source puts the Paddington End at the north and the Randwick End at the south.',
+  ring=m((6.0,81.1),(18.7,79.9),(31.1,76.6),(41.8,69.7),(52.4,63.3),(61.7,55.2),(69.0,45.3),(74.0,34.2),(76.5,22.4),(78.2,10.9),(78.8,-0.5),(78.2,-11.9),(76.4,-23.4),(73.5,-34.9),(68.6,-46.0),(61.9,-56.4),(53.1,-65.3),(41.9,-70.9),(30.6,-76.1),(18.6,-80.1),(6.0,-80.9),(-6.2,-77.7),(-17.9,-74.2),(-29.2,-69.5),(-38.5,-61.8),(-46.5,-53.0),(-53.1,-43.4),(-58.4,-33.3),(-62.4,-22.7),(-65.4,-11.8),(-66.0,-0.5),(-65.7,10.9),(-64.0,22.3),(-60.3,33.3),(-54.1,43.2),(-47.0,52.5),(-39.2,61.8),(-30.0,70.1),(-19.4,77.8),(-6.9,81.1)),
+  features=[
+    f('stand', px((605,172),(660,285),(760,245),(860,235),(960,250),(1060,300),(1140,355),(1205,432),(1300,380),(1297,290),(1270,200),(1200,110),(1100,50),(980,15),(860,15),(740,45),(650,110)), 20, 'M. A. Noble, Bradman and Messenger stands', W + 'Sydney_Cricket_Ground'),
+    f('stand', px((1258,605),(1390,575),(1418,740),(1410,930),(1390,935),(1350,1110),(1225,1055),(1265,960),(1278,800)), 20, "Bill O'Reilly Stand", OSM + "'Bill O'Reilly Stand'"),
+    f('stand', px((1265,1090),(1415,1150),(1350,1270),(1250,1370),(1100,1460),(950,1500),(690,1500),(710,1350),(850,1360),(1000,1330),(1120,1260),(1210,1170)), 20, 'Victor Trumper Stand', OSM + "'Victor Trumper Stand'"),
+    f('stand', px((290,1265),(415,1180),(500,1250),(600,1310),(715,1350),(690,1500),(600,1490),(450,1420),(350,1330)), 20, 'Clive Churchill Stand', OSM + "'Clive Churchill Stand'"),
+    f('stand', px((175,700),(308,705),(300,800),(325,920),(370,1060),(415,1180),(290,1265),(210,1170),(190,1000),(170,850)), 20, 'Brewongle Stand', OSM + "'Brewongle Stand'"),
+    f('pavilion', px((190,520),(250,470),(310,405),(405,465),(350,580),(295,680),(195,650),(200,590)), 9, "The Ladies' Pavilion", W + 'Sydney_Cricket_Ground'),
+    f('pavilion', px((330,400),(270,320),(350,230),(440,160),(560,210),(605,300),(540,350),(400,450),(385,445)), 9, "The Members' Pavilion", W + 'Sydney_Cricket_Ground'),
+    f('road', m((-122,300),(-113,120),(-106,0),(-98,-140)), name='Driver Avenue', src=ESRI + "'Driver Ave'", line=True),
+    f('water', m((-215,215)), name='Kippax Lake', src=ESRI + "'Kippax Lake'"),
+    f('other', m((60,275)), name='Sydney Football Stadium', src=W + 'Sydney_Football_Stadium_(2022)'),
+    f('other', m((-227,-38)), name='Tramway Oval', src=OSM + "'Tramway Oval'")])

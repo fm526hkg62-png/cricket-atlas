@@ -1,0 +1,122 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "Joubert Park",
+   "at": [
+    28.0462,
+    -26.1962
+   ],
+   "feature": null,
+   "text": "The club's founders rode to Pretoria about 1888 to ask Paul Kruger for land beside this park. He let them have 31 acres, and the ground was first called Kruger's Park.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Old_Wanderers",
+    "https://en.wikipedia.org/wiki/Joubert_Park",
+    "Esri World Topo Map: 'Joubert Park'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "Park Station",
+   "at": [
+    28.0422,
+    -26.1976
+   ],
+   "feature": "f3",
+   "text": "The Park Station of today, built after the railway took over the Wanderers' ground in 1946. In 1945 some 130,000 passengers a day were using the old one.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Old_Wanderers",
+    "Esri World Topo Map: 'Johannesburg Park Station'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "old-wanderers-johannesburg-2.jpg",
+    "caption": "Inside Park Station",
+    "author": "Rute Martins of Leoa's Photography ( www.leoa.co.za )",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JohannesburgStation-001.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "railway",
+   "name": "The old Park Station",
+   "at": [
+    28.0405,
+    -26.1981
+   ],
+   "feature": null,
+   "text": "The Park Station of the cricket days lay along the edge of the ground. Jimmy Sinclair is said to have hit a six into a waiting train, and the ball was found two days later in Cape Town.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Wanderers"
+   ],
+   "gone": true,
+   "photo": {
+    "file": "old-wanderers-johannesburg-3.jpg",
+    "caption": "Park Station about 1896",
+    "author": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Station_Park_c._1896.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "now",
+   "name": "The tracks",
+   "at": [
+    28.0403,
+    -26.1973
+   ],
+   "feature": "f2",
+   "text": "Lines and platforms cover the field where Tests were played from 1896 to 1939. In 1902 the pitch was a strip of green matting eight feet wide, stretched over the hard earth and nailed down.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Old_Wanderers"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "old-wanderers-johannesburg-4.jpg",
+    "caption": "Athletic sports on the field in 1893, with a crowd round the pavilion",
+    "author": "J. Davis",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JOBURG_(1893)_Wanderers_Club,_athletic_sports.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "A strip of coconut matting, eight feet wide, was nailed down over hard, bare, dark red ground, and every Test here up to February 1931 was played on matting. By the end of the 1930s all first-class cricket in South Africa had gone over to turf.",
+   "year": 1931,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Wanderers",
+    "https://en.wikipedia.org/wiki/English_cricket_team_in_South_Africa_in_1930%E2%80%9331",
+    "https://en.wikipedia.org/wiki/History_of_cricket_in_South_Africa_from_1918%E2%80%9319_to_1945"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "E. W. Ballantine wrote in the Sydney Morning Herald in January 1903 that the ground was so hard that the ball tended to rise considerably. Pelham Warner, who had toured in 1898–99, called the wicket \"exceptionally fast\" in a book of the same year, and remembered Schofield Haigh making the ball turn every now and again.",
+   "year": 1903,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Wanderers",
+    "https://en.wikisource.org/wiki/Cricket_(Hutchinson)/Chapter_14"
+   ]
+  }
+ ]
+}

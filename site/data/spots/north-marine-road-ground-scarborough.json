@@ -1,0 +1,176 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -0.40515,
+    54.28907
+   ],
+   "feature": "f1",
+   "text": "A red-brick pavilion, raised above the field, built in 1895 for £2,150. Many a touring side played the last game of its summer in front of it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:North_Marine_Road_cricket_ground,_Scarborough._-_geograph.org.uk_-_522584.jpg",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-marine-road-ground-scarborough-1.jpg",
+    "caption": "The pavilion in July 2007",
+    "author": "David Pickersgill",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:North_Marine_Road_cricket_ground,_Scarborough._-_geograph.org.uk_-_522584.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The North Sea",
+   "at": [
+    -0.402194,
+    54.290481
+   ],
+   "feature": "f9",
+   "text": "North Bay is just down the hill from the ground. The castle on the headland at the far end of it goes back to the middle of the twelfth century.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:North_Bay,_Scarborough_-_geograph.org.uk_-_787174.jpg",
+    "https://en.wikipedia.org/wiki/Scarborough_Castle",
+    "Esri World Topo Map: 'Royal Albert Drive'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-marine-road-ground-scarborough-2.jpg",
+    "caption": "North Bay at low tide, with the castle on its headland",
+    "author": "Andrew Smith",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:North_Bay,_Scarborough_-_geograph.org.uk_-_787174.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The houses of North Marine Road",
+   "at": [
+    -0.404085,
+    54.288673
+   ],
+   "feature": "f7",
+   "text": "The backs of these houses close in one side of the field. The ground was known as Queen's before it took the name of the road, and it was the first home of Scarborough's football club.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Scarborough,_cricket_fans_and_chimney_pots_-_geograph.org.uk_-_3498687.jpg",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough",
+    "Esri World Topo Map: 'North Marine Road'",
+    "https://en.wikipedia.org/wiki/Scarborough_F.C."
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-marine-road-ground-scarborough-3.jpg",
+    "caption": "Cricket followers and chimney pots in June 2013",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Scarborough,_cricket_fans_and_chimney_pots_-_geograph.org.uk_-_3498687.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "stand",
+   "name": "The wooden benches",
+   "at": [
+    -0.404307,
+    54.288591
+   ],
+   "feature": "f3",
+   "text": "Row upon row of wooden benches. When Yorkshire met Derbyshire here in 1947, 22,946 people squeezed into the ground, which is still the record.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:North_Marine_Road2.jpg",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-marine-road-ground-scarborough-4.jpg",
+    "caption": "The wooden benches, with the pavilion beyond",
+    "author": "Mdcollins1984",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:North_Marine_Road2.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "Trafalgar Square",
+   "at": [
+    -0.4048,
+    54.28755
+   ],
+   "feature": "f8",
+   "text": "C. I. Thornton, the great Victorian hitter, once drove a ball over the houses at this end into the square. Somebody took it for the square in London, and he is said to have answered: \"At The Oval, and the ball went via Westminster.\"",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Charles_Thornton_(cricketer)",
+    "https://www.espncricinfo.com/story/the-spirit-of-scarborough-247620",
+    "Esri World Topo Map: 'Trafalgar Square'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-marine-road-ground-scarborough-5.jpg",
+    "caption": "The Trafalgar Square End in September 2008",
+    "author": "Mdcollins1984",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:North_Marine_Road_trafalgar_square_end.JPG"
+   }
+  },
+  {
+   "n": 6,
+   "kind": "trees",
+   "name": "Peasholm Park",
+   "at": [
+    -0.409731,
+    54.290489
+   ],
+   "feature": "f10",
+   "text": "The Peasholm Park End takes its name from these trees. On the lake among them model warships, most of them with a man inside, have fought sea battles in summer for over 80 years.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Peasholm_Park",
+    "https://en.wikipedia.org/wiki/North_Marine_Road_Ground,_Scarborough",
+    "OpenStreetMap: 'Peasholm Park'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "north-marine-road-ground-scarborough-6.jpg",
+    "caption": "A sea battle on the lake in July 2010",
+    "author": "hayley green",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Naval_Warfare_Battle,_Peasholm_Park_-_geograph.org.uk_-_1986084.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The square is of Ongar loam. Each of the six county pitches is a slab of it eight feet wide and twelve inches deep.",
+   "year": 2019,
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/scarborough-cricket-club"
+   ]
+  }
+ ]
+}

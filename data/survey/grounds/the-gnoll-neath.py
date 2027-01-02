@@ -1,0 +1,17 @@
+GROUND = dict(half=130, field='present', ring_note='The line follows the painted edge and the boards, and the foot of the long stand on the west. Thin cloud lies over the south-east of the picture.',
+  square=m((-27,-1),(-6,23),(20,2),(-2,-20)), bearing=38.0, within=2,
+  note='The worn strips of the square can be seen. ' + MID,
+  ends=[],
+  ring=m((-5,81),(4,79),(16,74),(28,66),(40,56),(52,45),(60,35),(65,24),(68,12),(69,0),(66,-14),(57,-26),(45,-37),(35,-48),(27,-59),(17,-66),(5,-70),(-8,-71),(-20,-69),(-32,-60),(-45,-48),(-58,-37),(-67,-27),(-71,-16),(-69,-3),(-62,4),(-47,23),(-33,43),(-19,62)),
+  features=[
+    f('building', m((-11,90),(-4,85),(-60,7),(-68,13)), 6),
+    f('pavilion', m((36,-46),(60,-29),(66,-40),(43,-60)), 9, 'The pavilion', OS10 + "'Pav.'"),
+    f('building', m((64,26),(72,29),(76,20),(67,17)), 4),
+    f('building', m((72,-28),(104,-3),(110,-12),(78,-36)), 5),
+    f('building', m((-96,-65),(-80,-46),(-36,-82),(-50,-98)), 9, 'Neath Leisure Centre', ESRI + "'Neath Leisure Centre'"),
+    f('building', m((-68,-43),(-62,-40),(-34,-70),(-42,-76),(-72,-52)), 5, 'Neath Leisure Centre', ESRI + "'Neath Leisure Centre'"),
+    f('trees', m((-6,98),(5,110),(25,104),(45,86),(40,78),(20,86),(0,82)), 18),
+    f('trees', m((64,60),(75,62),(90,45),(68,42)), 18),
+    f('other', m((-60,18),(-10,95),(-45,135),(-130,45)), name='The rugby ground', src=W + 'The_Gnoll'),
+    f('road', m((-210,-60),(-165,20),(-110,105),(-30,225)), name='Gnoll Park Road', src=ESRI + "'Gnoll Park Road'", line=True),
+    f('road', m((-165,-30),(-60,-112),(20,-160),(70,-150),(200,-45)), name='Dyfed Road', src=ESRI + "'Dyfed Road'", line=True)])

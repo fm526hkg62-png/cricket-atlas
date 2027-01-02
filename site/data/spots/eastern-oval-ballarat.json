@@ -1,0 +1,132 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The grass banks",
+   "at": [
+    143.8643,
+    -37.5583
+   ],
+   "feature": null,
+   "text": "Grass banks rise behind the fence. In March 1862 a crowd packed the ring of the field to see twenty-two men of Ballarat take on H. H. Stephenson's eleven, who had come out from England by sea.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Eastern_Oval_1862.png",
+    "https://en.wikipedia.org/wiki/Eastern_Oval"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eastern-oval-ballarat-1.jpg",
+    "caption": "The Twenty-Two of Ballarat against the English eleven in March 1862",
+    "author": "East Point Football Netball Club/The Courier",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eastern_Oval_1862.png"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "The railway yard",
+   "at": [
+    143.8635,
+    -37.5596
+   ],
+   "feature": "f11",
+   "text": "The line from Melbourne curves in to the station past old signal posts. The station opened on 11 April 1862, a few weeks too late for that first English side.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Ballarat_railway_station_Melbourne_end.jpg",
+    "https://en.wikipedia.org/wiki/Ballarat_railway_station",
+    "https://en.wikipedia.org/wiki/Eastern_Oval",
+    "Esri World Topo Map: 'Ballarat Station'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eastern-oval-ballarat-2.jpg",
+    "caption": "The Melbourne end of the station yard",
+    "author": "Marcus Wong Wongm",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ballarat_railway_station_Melbourne_end.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The timber grandstand",
+   "at": [
+    143.86273,
+    -37.557364
+   ],
+   "feature": "f5",
+   "text": "The grandstand went up in 1904, in timber, and is painted dark red and gold. England and Sri Lanka played a World Cup match in front of it in March 1992.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Eastern_Oval_2026_8.jpg",
+    "https://www.ballarat.vic.gov.au/news/eastern-oval-grandstand-undergo-repair-works",
+    "https://en.wikipedia.org/wiki/Eastern_Oval"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eastern-oval-ballarat-3.jpg",
+    "caption": "Inside the grandstand in February 2026",
+    "author": "Totallynotarandomalt69",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eastern_Oval_2026_8.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "W. G. Grace's elm",
+   "at": [
+    143.86302,
+    -37.55718
+   ],
+   "feature": "f1",
+   "text": "A Dutch elm said to have been planted by W. G. Grace when his side came here in January 1874. In 2011 it was measured at more than 100 feet, the last of a ring of elms that once stood round the ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Eastern_Oval_2026_13.jpg",
+    "https://vhd.heritagecouncil.vic.gov.au/places/70819"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "eastern-oval-ballarat-4.jpg",
+    "caption": "The grandstand and the elm in February 2026",
+    "author": "Totallynotarandomalt69",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eastern_Oval_2026_13.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The square was reconstructed in 2018, and turfed with the couch grass called Santa Ana.",
+   "year": 2018,
+   "sources": [
+    "https://www.pitchcraft.com.au/projects/37-eastern-oval"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "W. G. Grace, who made 126 here in January 1874, wrote in 1899 that the wicket was in the tradition of the Oval at Kennington and left nothing to be desired. He met none better on that tour.",
+   "year": 1899,
+   "sources": [
+    "https://archive.org/stream/wgcricketingremi00grac/wgcricketingremi00grac_djvu.txt",
+    "https://en.wikipedia.org/wiki/Eastern_Oval"
+   ]
+  }
+ ]
+}
