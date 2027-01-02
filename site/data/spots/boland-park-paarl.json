@@ -1,0 +1,140 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The Drakenstein mountains",
+   "at": [
+    19.055,
+    -33.745
+   ],
+   "feature": null,
+   "text": "This is the range that stands beside Paarl. The mountains and the valley at their foot were called after Hendrik van Rheede tot Drakenstein, who came out to the Cape for the Dutch East India Company in 1685.",
+   "basis": "map",
+   "sources": [
+    "aerial",
+    "https://commons.wikimedia.org/wiki/File:Boland_Park_Cricket_Ground.jpg",
+    "https://en.wikipedia.org/wiki/Drakenstein",
+    "https://en.wikipedia.org/wiki/Paarl"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "boland-park-paarl-1.jpg",
+    "caption": "The field and the mountains",
+    "author": "Jshecket",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boland_Park_Cricket_Ground.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "hills",
+   "name": "The grass banks",
+   "at": [
+    18.99881,
+    -33.74179
+   ],
+   "feature": null,
+   "text": "Banks of grass for the crowd on this side. On 11 January 2012 people here saw Sri Lanka all out for 43 against South Africa, their lowest total in any one-day international.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Boland_Park"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The Afrikaans Language Monument",
+   "at": [
+    18.9425,
+    -33.76577
+   ],
+   "feature": null,
+   "text": "The Afrikaanse Taalmonument, on the slopes of Paarl Mountain, honours the Afrikaans language. The foundations of the language were laid in the town by a society of its speakers, the Genootskap van Regte Afrikaners.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paarl",
+    "OpenStreetMap: 'Afrikaanse Taalmonument'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "hills",
+   "name": "Paarl Rock",
+   "at": [
+    18.94243,
+    -33.74478
+   ],
+   "feature": null,
+   "text": "Three bare granite domes. In 1657 a Dutch traveller saw them shining after rain and wrote of a diamond and a pearl, and the town has been called Paarl, the Dutch for pearl, ever since.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Paarl",
+    "OpenStreetMap: 'Paarl Rock'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "boland-park-paarl-4.jpg",
+    "caption": "The granite domes above the vineyards",
+    "author": "Nick Boalch",
+    "licence": "CC BY-SA 1.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/1.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paarl_mountains.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "water",
+   "name": "The Berg River",
+   "at": [
+    18.97026,
+    -33.7409
+   ],
+   "feature": null,
+   "text": "The river rises in the mountains south of Franschhoek, runs north past the town, and has gone about 180 miles when it meets the Atlantic.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Berg_River"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2026,
+   "text": "Rupert Bailey, the groundsman, said in September 2026 that he had built four new pitches into the square in the last couple of years. Another, grown in a steel tray on the same local bulli soil, was then waiting for its first trial.",
+   "sources": [
+    "https://iol.co.za/sport/rugby/urc/2026-09-20-revolution-on-the-square-drop-in-pitches-reshape-sa-cricket-venues-ahead-of-2027-world-cup/",
+    "https://www.sacricketmag.com/csa-clears-the-air-on-drop-in-pitches-in-south-africa/"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "Werner Erasmus wrote for SuperSport in January 2023 that the pitches here tend to be sluggish and to help the slower bowlers. The quick ones get little from them, he said, so the new ball matters, above all if there is live grass on the pitch.",
+   "year": 2023,
+   "sources": [
+    "https://supersport.com/cricket/sa20-202223/news/7a68fef0-c3a4-4539-ae94-b63655810794/sa20-venue-profile-paarl"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "Rupert Bailey told IOL in September 2026 that his other pitches probably bounced a bit lower and slower than the new one, grown in a tray, was going to.",
+   "year": 2026,
+   "sources": [
+    "https://iol.co.za/sport/rugby/urc/2026-09-20-revolution-on-the-square-drop-in-pitches-reshape-sa-cricket-venues-ahead-of-2027-world-cup/"
+   ]
+  }
+ ]
+}

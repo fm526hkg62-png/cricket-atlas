@@ -1,0 +1,50 @@
+{
+ "description": {
+  "text": "Red earth starts again just outside Western Oval, on the edge of a mining city more than 300 miles by road from the coast at Adelaide. Silver, lead and zinc made Broken Hill, and the spoil heaps of the Line of Lode rise over its streets. Andrew Stoddart's team came in January 1895, a little over eleven years after the first claim was staked. Archie MacLaren's men followed in 1902, and the South Africans in March 1911, for the last match of their tour. There is no cricket pitch on the field today.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Broken_Hill",
+   "https://en.wikipedia.org/wiki/Broken_Hill_ore_deposit",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "https://commons.wikimedia.org/wiki/File:BrokenHillMullockHeap.JPG",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Line of Lode",
+    "https://en.wikipedia.org/wiki/Broken_Hill"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "hills",
+   "name": "The Line of Lode",
+   "ll": "-31.962147,141.467294",
+   "feature": null,
+   "text": "Waste rock from the mines is heaped along the line of ore that runs through the city. Charles Rasp, a boundary rider, staked the first claim on it on 5 September 1883.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Broken_Hill",
+    "https://en.wikipedia.org/wiki/Broken_Hill_ore_deposit",
+    "photo"
+   ],
+   "photo": {
+    "title": "BrokenHillMullockHeap.JPG",
+    "caption": "The heaps and the miners' memorial in August 2009"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The red ground",
+   "ll": "-31.957000,141.450700",
+   "feature": null,
+   "text": "Outside the fence the soil is bare and red. Broken Hill has about ten inches of rain in a year.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Broken_Hill"
+   ]
+  }
+ ],
+ "notes": []
+}

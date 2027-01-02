@@ -1,0 +1,18 @@
+GROUND = dict(level=18, half=130, field='present', ring_note='The line follows the fence and, where trees and shadow hide it, the edge of the watered grass.',
+  square=px((760,680),(812,690),(775,845),(722,835)), bearing=24, within=5,
+  note='A worn pitch can be seen, not sharply; the line follows it. ' + MID,
+  ends=[("Traeger Avenue", 24), ("MacDonnell Ranges", 204)], ends_source=W + 'Traeger_Park', ends_note='Traeger Avenue runs past the north side of the ground.',
+  ring=m((-0.7,90.7),(13.3,89.9),(26.5,85.3),(38.9,79.1),(51.2,72.8),(61.1,63.3),(69.5,52.5),(74.9,40.0),(77.6,26.9),(78.9,14.1),(77.6,1.5),(74.5,-10.4),(70.5,-21.7),(65.4,-32.2),(59.6,-42.3),(53.1,-52.3),(45.7,-62.3),(36.5,-71.4),(25.7,-79.7),(13.3,-86.7),(-0.7,-89.5),(-15.0,-89.1),(-29.6,-87.4),(-43.1,-81.7),(-55.2,-73.6),(-65.2,-63.1),(-73.5,-51.4),(-78.0,-37.9),(-79.5,-24.1),(-79.9,-11.1),(-79.0,1.5),(-76.8,13.5),(-72.8,24.9),(-68.0,35.8),(-62.9,46.7),(-57.5,58.3),(-49.0,68.0),(-39.9,78.5),(-28.2,86.2),(-14.6,89.6)),
+  features=[
+    f('building', px((265,412),(395,455),(318,622),(195,570)), 9), f('building', px((400,330),(530,235),(555,250),(470,355),(385,435),(305,375),(340,325)), 9),
+    f('building', px((122,245),(185,218),(222,325),(160,345)), 5), f('building', px((310,1262),(445,1290),(435,1365),(295,1310)), 5),
+    f('building', m((-39,-98),(4,-115),(3,-125),(26,-133),(23,-146),(-48,-109)), 9), f('building', px((865,1405),(925,1445),(880,1500),(830,1470)), 5),
+    f('building', px((1130,90),(1255,130),(1195,220),(1160,190)), 5), f('building', px((1140,360),(1165,345),(1175,385),(1150,395)), 4), f('building', px((85,840),(120,860),(95,915),(55,895)), 4),
+    f('sightscreen', px((905,245),(1040,315)), 4, line=True), f('sightscreen', px((450,1180),(580,1250)), 4, line=True),
+    f('trees', px((960,210),(1000,160)), 8, line=True), f('trees', px((1220,300),(1260,500),(1290,560)), 8, line=True), f('trees', px((200,830),(200,950),(240,1060)), 18, line=True),
+    f('trees', px((1380,800),(1290,920),(1250,1020)), 8, line=True), f('trees', px((770,1330)), 8), f('trees', px((1020,1210)), 8),
+    f('floodlight', px((1222,472)), 25), f('floodlight', px((1248,550)), 25), f('floodlight', px((925,1240)), 25), f('floodlight', px((850,1318)), 25), f('floodlight', px((670,130)), 25), f('floodlight', px((525,130)), 25), f('floodlight', px((215,1015)), 25),
+    f('road', m((-165,290),(0,212),(170,140)), name='Traeger Avenue', src=ESRI + "'Traeger Ave'", line=True),
+    f('road', m((300,330),(190,140),(125,0),(45,-165),(-60,-320)), name='Gap Road', src=ESRI + "'Gap Rd'", line=True),
+    f('road', m((-290,-20),(-100,-100),(45,-165)), name='Speed Street', src=ESRI + "'Speed St'", line=True),
+    f('road', m((-160,310),(-230,150),(-330,-70)), name='Stuart Highway', src=ESRI + "'Telegraph Ter Stuart Hwy'", line=True)])

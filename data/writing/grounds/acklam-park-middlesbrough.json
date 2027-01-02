@@ -1,0 +1,61 @@
+{
+ "description": {
+  "text": "The rugby club bought this field for £1,200 in 1928 and grew oats and wheat on it to help pay off the loan. Cricket followed in May 1933, on the part of the twelve acres beside Green Lane. Yorkshire's first team came in 1956 and played here every summer for forty years, in front of banks of open seats that were often full. The West Indians of May 1963 were the only touring side to try it, and Yorkshire, with Fred Trueman in the side, beat them by 111 runs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acklam_Park",
+   "https://yorkshireccc.com/news/throwback-thursday-middlesbrough-part-2",
+   "Esri World Topo Map: 'Green Lane'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Green Lane",
+    "Esri World Topo Map: 'Green Lane'"
+   ],
+   [
+    "the open seats on banks",
+    "https://yorkshireccc.com/news/throwback-thursday-middlesbrough-part-2"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The rugby field",
+   "ll": "54.549127,-1.253512",
+   "feature": "f12",
+   "text": "Middlesbrough's rugby men played their first games here in 1929, four years before there was any cricket. The cricket club became joint owner of the field in 1932.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Acklam_Park"
+   ]
+  },
+  {
+   "kind": "stand",
+   "name": "The banks",
+   "ll": "54.550300,-1.252900",
+   "feature": null,
+   "text": "Open seats on low banks went nearly all the way round when Yorkshire played here, and they were full for the big matches.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://yorkshireccc.com/news/throwback-thursday-middlesbrough-part-2"
+   ]
+  },
+  {
+   "kind": "pavilion",
+   "name": "The clubhouse",
+   "ll": "54.549146,-1.254389",
+   "feature": "f6",
+   "text": "Three have served the ground: one of the 1930s, a larger one of 1975 that took in the pavilion, and the present clubhouse, opened in 2008 and shared by both games.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Acklam_Park",
+    "https://yorkshireccc.com/news/throwback-thursday-middlesbrough-part-2"
+   ]
+  }
+ ],
+ "notes": []
+}

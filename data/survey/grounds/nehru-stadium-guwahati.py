@@ -1,0 +1,18 @@
+GROUND = dict(half=110, field='present', ring_note='The line follows the foot of the terraces, the edge of the whole open ground. Two football fields are marked inside it and no rope can be seen, so the boundary in a match may lie farther in.',
+  square=m((-14,-1),(-2,2),(3,-22),(-9,-25)), bearing=169, within=6,
+  note='The oblong of the square can just be made out between two football fields, and its long sides give the direction. ' + MID, ends=[('Railway End',349),('Pavilion End',169)], ends_source=W + 'Nehru_Stadium,_Guwahati', ends_note='The railway runs past the north side of the ground on the map.',
+  ring=m((-0.1,67.5),(12.1,69.8),(24.5,71.2),(36.9,71.7),(49.5,70.1),(61.2,65.2),(71.3,57.5),(79.4,47.7),(84.6,36.1),(87.6,23.9),(89.8,11.7),(92.4,-0.3),(94.6,-12.6),(96.4,-24.9),(96.0,-37.3),(92.0,-49.2),(85.5,-59.8),(76.4,-68.5),(65.4,-74.6),(53.6,-78.8),(41.4,-81.3),(29.1,-83.5),(16.9,-84.1),(4.4,-84.3),(-7.9,-86.5),(-19.9,-89.8),(-32.0,-92.4),(-44.4,-93.5),(-56.8,-92.3),(-68.6,-88.3),(-78.4,-80.4),(-86.2,-70.7),(-91.8,-59.7),(-94.9,-47.6),(-97.0,-35.3),(-99.0,-23.2),(-101.9,-11.0),(-103.0,1.5),(-102.5,13.9),(-100.7,26.6),(-94.3,38.1),(-84.6,46.7),(-73.2,52.7),(-61.0,56.3),(-48.7,58.3),(-36.4,59.9),(-24.3,62.1),(-12.2,65.0)),
+  features=[
+    f('building', m((-98,50),(-85,62),(-75,68),(-22,77),(-20,66),(-65,55),(-85,48),(-100,35)), 9),
+    f('building', m((0,80),(40,86),(65,78),(85,62),(98,40),(108,10),(110,-20),(98,-20),(92,10),(82,45),(65,66),(40,73),(8,70)), 9),
+    f('building', m((-142,66),(-108,66),(-103,28),(-130,28)), 9),
+    f('building', m((-145,18),(-120,15),(-105,-50),(-115,-70),(-135,-68),(-125,-20)), 9),
+    f('building', m((-105,-3),(-103,-50),(-116,-50),(-118,-5)), 9),
+    f('building', m((20,-96),(20,-87),(60,-80),(85,-68),(92,-76),(60,-90)), 9),
+    f('building', m((100,-18),(110,-18),(108,-38),(99,-38)), 9),
+    f('building', m((-43,-95),(-22,-93),(18,-95),(18,-108),(-43,-108)), 9),
+    f('building', m((45,-103),(112,-98),(125,-98),(128,-130),(50,-142)), 20),
+    f('building', m((-125,-120),(-30,-122),(-30,-157),(-122,-165)), 20),
+    f('railway', m((-300,205),(-150,218),(50,235),(300,250)), name='North East Frontier Railway', src=ESRI + "'North East Frontier Railway'", line=True),
+    f('other', m((-70,-222)), name='B. Borooah College', src=ESRI + "'B Boroah College'"),
+    f('road', m((-205,300),(-205,200),(-178,70),(-155,-60),(-130,-185),(-105,-300)), name='R. G. Baruah Road', src=ESRI + "'R. G. Baruah Road'", line=True)])

@@ -1,0 +1,20 @@
+GROUND = dict(half=130, field='present', ring_note="The line follows the edge of the mower's pattern. No rope is out.",
+  fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
+  square=m((-37,5),(-30,27),(17,14),(10,-11)), bearing=18.2, within=2,
+  note='The worn strips of the square can be seen. ' + MID,
+  ends=[('City End', 18.2), ('Beckenham End', 198.2)], ends_source=W + 'County_Cricket_Ground,_Beckenham',
+  ends_note='The City of London lies to the north and the middle of Beckenham to the south.',
+  ring=m((-84,5),(-84,28),(-77,50),(-61,67),(-40,76),(-18,79),(2,78),(22,70),(42,64),(57,54),(66,40),(69,24),(67,8),(62,-8),(58,-25),(52,-42),(41,-52),(22,-56),(0,-56),(-20,-55),(-42,-52),(-60,-45),(-70,-32),(-78,-15)),
+  features=[
+    f('building', m((-76,86),(-56,98),(-30,106),(5,106),(4,92),(-25,94),(-48,88),(-69,74)), 6),
+    f('building', m((65,-30),(80,13),(95,8),(84,-37)), 9),
+    f('building', m((85,-34),(98,6),(120,-3),(108,-43)), 9),
+    f('building', m((36,-82),(62,-64),(70,-75),(46,-94)), 6),
+    f('building', m((-118,-15),(-98,-10),(-72,-42),(-84,-58),(-100,-50),(-96,-35)), 9),
+    f('sightscreen', m((2,81),(22,73)), 4, line=True),
+    f('sightscreen', m((-32,-61),(-15,-65)), 4, line=True),
+    f('trees', m((66,62),(75,62),(75,50),(66,50)), 9),
+    f('trees', m((50,-98),(72,-98),(70,-118),(50,-118)), 18),
+    f('other', m((-128,-58),(40,-98),(25,-135),(-128,-135))),
+    f('road', m((70,258),(110,190),(142,100),(145,0),(118,-110),(85,-250)), name='Worsley Bridge Road', src=ESRI + "'Worsley Bridge Road'", line=True),
+    f('road', m((55,258),(-60,135),(-170,20),(-258,-90)), name='Copers Cope Road', src=ESRI + "'Copers Cope Road'", line=True)])

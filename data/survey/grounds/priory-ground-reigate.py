@@ -1,0 +1,15 @@
+GROUND = dict(half=130, field='present',
+  square=m((-23,14),(13,31),(24,8),(8,-22),(-20,-8)), bearing=27.0, within=3,
+  note='The mown strips and worn run-ups of the square can be seen, with covers lying across its southern end. ' + MID, ends=[],
+  features=[
+    f('pavilion', m((-3,-64),(16,-60),(21,-82),(0,-86)), 9, 'Reigate Priory Cricket Club pavilion', OSM + "'Reigate Priory Cricket Club Pavilion'"),
+    f('building', m((73,-15),(80,-18),(77,-24),(73,-22)), 4),
+    f('building', m((72,-28),(100,-46),(97,-52),(70,-35)), 5),
+    f('other', m((-102,58),(-66,45),(-68,22),(-104,35))),
+    f('trees', m((28,-34),(36,-34),(40,-52),(30,-54)), 9),
+    f('trees', m((-72,38),(-60,38),(-60,20),(-76,-18),(-86,-24)), 6, line=True),
+    f('trees', m((-62,95),(-42,98),(-30,80),(-50,68),(-66,76)), 9),
+    f('trees', m((45,52),(60,40),(78,32)), 6, line=True),
+    f('road', m((-260,195),(-140,188),(-60,162),(40,115),(140,62),(260,8)), name='West Street', src=ESRI + "'West Street'", line=True),
+    f('road', m((150,55),(125,-20),(70,-115),(0,-215),(-25,-258)), name='Park Lane', src=ESRI + "'Park Lane'", line=True),
+    f('road', m((-188,-90),(-90,-112),(-10,-130),(42,-160)), name='Green Lane', src=ESRI + "'Green Lane'", line=True)])

@@ -1,0 +1,79 @@
+{
+ "description": {
+  "text": "Trees stand close round this field, which lies inside the grounds of the Witrand Psychiatric Hospital on the western side of Potchefstroom. In the last days of 1905 MCC beat Western Transvaal here by an innings, and the first Test began in Johannesburg three days later. The Australians had one day on the field in February 1994, without a result. The town beyond the trees is generally held to be the oldest that the Voortrekkers founded north of the Vaal, and its river is the Mooi, which is Afrikaans for pretty.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Witrand_Cricket_Field",
+   "https://en.wikipedia.org/wiki/Potchefstroom",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Witrand Psychiatric Hospital",
+    "OpenStreetMap: 'Witrand Psychiatric Hospital'"
+   ],
+   [
+    "Potchefstroom",
+    "https://en.wikipedia.org/wiki/Potchefstroom"
+   ],
+   [
+    "the Vaal and the Mooi",
+    "https://en.wikipedia.org/wiki/Potchefstroom"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The ring of trees",
+   "ll": "-26.687471,27.073723",
+   "feature": "f4",
+   "text": "Tall trees hem in the field on this side. They go nearly all the way round it, and only the two sightscreens stand clear.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Witrand hospital",
+   "ll": "-26.689366,27.073753",
+   "feature": "f10",
+   "text": "The Witrand Psychiatric Hospital, whose grounds these are. Western Transvaal brought senior cricket back to the field in 1991, and the ICC Women's Cricket Challenge was played partly here in 2010.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Witrand_Cricket_Field",
+    "OpenStreetMap: 'Witrand Psychiatric Hospital'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The old fort",
+   "ll": "-26.717270,27.086620",
+   "feature": null,
+   "text": "British troops dug in here on the edge of the town in 1880. The Boers laid siege to the fort on 16 December, and the First Boer War had begun.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Potchefstroom",
+    "OpenStreetMap: 'Old Fort'"
+   ],
+   "photo": {
+    "title": "9 2 256 0008, Old Fort and Cemetery, Potchefstroom.jpg",
+    "caption": "The cemetery at the fort, 2013"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "Potchefstroom Dam",
+   "ll": "-26.670000,27.097220",
+   "feature": null,
+   "text": "A reservoir on the Mooi River, one of three that the river fills on its way from Koster to the Vaal.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mooi_River_(Vaal)"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,75 @@
+{
+ "description": {
+  "text": "Nelspruit is down in the Lowveld, the warm low country on the way to Mozambique, among orange and mango farms. Three brothers named Nel, who brought their cattle here in the winter, founded the town in 1895. The Bangladeshis won by 22 runs at the country club in September 2002, in the second game of their tour. The club was more than a century old when its debts forced it to sell land in 2014. Bushes and new houses have closed in on the field since, and the grass is rough.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mbombela",
+   "https://www.citizen.co.za/lowvelder/news-headlines/2014/02/14/debt-ridden-lvcc-sells-land/",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Nelspruit",
+    "https://en.wikipedia.org/wiki/Mbombela"
+   ],
+   [
+    "the country club",
+    "https://www.citizen.co.za/lowvelder/news-headlines/2014/02/14/debt-ridden-lvcc-sells-land/"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "The old field",
+   "ll": "-25.501245,31.004758",
+   "feature": "f1",
+   "text": "The grass has grown rough, and there are bushes on it. The Lowvelder reported the sale of the club's land in February 2014.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.citizen.co.za/lowvelder/news-headlines/2014/02/14/debt-ridden-lvcc-sells-land/"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees",
+   "ll": "-25.500776,31.004350",
+   "feature": "f2",
+   "text": "Thick green growth has come up to the edge of the old outfield. Nelspruit has mild, dry winters and wet, hot summers, and things grow fast.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Mbombela"
+   ]
+  },
+  {
+   "kind": "hills",
+   "name": "The hills round the town",
+   "ll": "-25.466160,30.977000",
+   "feature": null,
+   "text": "The picture was taken from above the town in 2009. Nelspruit has been called Mbombela since then, a name that means many people together in a small space.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Mbombela"
+   ],
+   "photo": {
+    "title": "A view of Nelspruit, South Africa.jpg",
+    "caption": "Nelspruit and its hills, 2009"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The Lowveld botanical garden",
+   "ll": "-25.443480,30.977110",
+   "feature": null,
+   "text": "The Crocodile and the Nels rivers meet in this garden, which was opened in 1971. It has the largest collection of cycads in the country, and hippos in the water.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lowveld_National_Botanical_Garden"
+   ]
+  }
+ ],
+ "notes": []
+}

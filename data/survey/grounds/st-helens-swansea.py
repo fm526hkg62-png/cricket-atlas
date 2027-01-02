@@ -1,0 +1,18 @@
+GROUND = dict(half=130, field='present',
+  square=m((-15,21),(14,27),(20,3),(-10,-4)), bearing=166.5, within=2,
+  note='The worn strips of the square can be seen. ' + MID, ends=[],
+  features=[
+    f('pavilion', m((-96,92),(-72,98),(-30,98),(-32,86),(-64,84),(-82,77)), 9, 'The pavilion', OS10 + "'Pav'"),
+    f('bank', m((-132,8),(-102,22),(-52,62),(-28,72),(-8,78),(-10,90),(-32,84),(-70,80),(-132,38))),
+    f('building', m((-92,-62),(-20,-47),(-18,-58),(-88,-76)), 18),
+    f('building', m((22,-46),(42,-41),(42,-49),(22,-53)), 5),
+    f('floodlight', m((12,-45)), 30),
+    f('wall', m((12,70),(42,52),(58,34),(65,10),(64,-10),(57,-26)), 2, line=True),
+    f('building', m((107,2),(128,18),(150,-4),(148,-22),(116,-30)), 9, 'Patti Pavilion', OSM + "'Patti Pavilion'"),
+    f('other', m((90,45),(150,70),(220,140),(258,90),(258,0),(200,-35),(160,-25),(152,5),(125,25))),
+    f('other', m((200,40)), name='Victoria Park', src=ESRI + "'Victoria Park'"),
+    f('church', m((-232,45),(-205,70),(-192,60),(-215,35)), 18, "St Gabriel's Church", ESRI + "'St Gabriels Parish Church'"),
+    f('road', m((-258,-178),(-150,-108),(-80,-82),(0,-62),(130,-60),(258,-38)), name='Mumbles Road', src=ESRI + "'Mumbles Road'", line=True),
+    f('road', m((0,98),(40,72),(78,42),(103,5),(108,-45)), name='Gorse Lane', src=ESRI + "'Gorse Lane'", line=True),
+    f('road', m((-258,-15),(-180,40),(-110,92),(-70,105),(0,98)), name='Bryn Road', src=ESRI + "'Bryn Road'", line=True),
+    f('water', m((-170,-258),(0,-205),(130,-160),(258,-110),(258,-258)))])

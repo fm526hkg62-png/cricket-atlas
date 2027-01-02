@@ -1,0 +1,2774 @@
+{
+"melbourne-cricket-ground-melbourne": [
+"-37.819943",
+"144.983447"
+],
+"the-oval-london": [
+"51.483719",
+"-0.114981"
+],
+"sydney-cricket-ground-sydney": [
+"-33.891667",
+"151.224722"
+],
+"old-trafford-cricket-ground-manchester": [
+"53.456389",
+"-2.286667"
+],
+"lords-london": [
+"51.529444",
+"-0.172778"
+],
+"adelaide-oval-adelaide": [
+"-34.915556",
+"138.596111"
+],
+"st-georges-park-gqeberha": [
+"-33.9665",
+"25.610193"
+],
+"newlands-cricket-ground-cape-town": [
+"-33.9737",
+"18.468933"
+],
+"old-wanderers-johannesburg": [
+"-26.19772",
+"28.040659"
+],
+"trent-bridge-nottingham": [
+"52.936883",
+"-1.132161"
+],
+"headingley-cricket-ground-leeds": [
+"53.8177",
+"-1.58198"
+],
+"edgbaston-cricket-ground-birmingham": [
+"52.455852",
+"-1.902651"
+],
+"bramall-lane-sheffield": [
+"53.370278",
+"-1.470833"
+],
+"lords-no-1-ground-durban": [
+"-29.8509",
+"31.0204"
+],
+"kingsmead-cricket-ground-durban": [
+"-29.850058",
+"31.027814"
+],
+"brisbane-exhibition-ground-brisbane": [
+"-27.45",
+"153.032778"
+],
+"lancaster-park-christchurch": [
+"-43.542178",
+"172.65422"
+],
+"kensington-oval-bridgetown": [
+"13.105",
+"-59.6225"
+],
+"basin-reserve-wellington": [
+"-41.300278",
+"174.780278"
+],
+"queens-park-oval-port-of-spain": [
+"10.667386",
+"-61.5237"
+],
+"eden-park-auckland": [
+"-36.87502",
+"174.744914"
+],
+"bourda-georgetown": [
+"6.808167",
+"-58.149872"
+],
+"sabina-park-kingston": [
+"17.977908",
+"-76.782567"
+],
+"the-gabba-brisbane": [
+"-27.485833",
+"153.038056"
+],
+"bombay-gymkhana-ground-mumbai": [
+"18.938182",
+"72.831286"
+],
+"eden-gardens-kolkata": [
+"22.564623",
+"88.34328"
+],
+"m-a-chidambaram-stadium-chennai": [
+"13.062778",
+"80.279337"
+],
+"arun-jaitley-stadium-new-delhi": [
+"28.637778",
+"77.243056"
+],
+"brabourne-stadium-mumbai": [
+"18.932222",
+"72.824722"
+],
+"ellis-park-stadium-johannesburg": [
+"-26.1975",
+"28.060833"
+],
+"green-park-stadium-kanpur": [
+"26.482184",
+"80.347878"
+],
+"university-ground-lucknow": [
+"26.864167",
+"80.935833"
+],
+"bangabandhu-national-stadium-dhaka": [
+"23.72801",
+"90.41353"
+],
+"bahawal-stadium-bahawalpur": [
+"29.404167",
+"71.684167"
+],
+"bagh-e-jinnah-lahore": [
+"31.55231",
+"74.332774"
+],
+"peshawar-club-ground-peshawar": [
+"33.99725",
+"71.53175"
+],
+"national-stadium-karachi": [
+"24.896111",
+"67.081389"
+],
+"carisbrook-dunedin": [
+"-45.893611",
+"170.490556"
+],
+"lal-bahadur-shastri-stadium-hyderabad": [
+"17.399333",
+"78.473333"
+],
+"jawaharlal-nehru-stadium-chennai": [
+"13.085556",
+"80.271667"
+],
+"new-wanderers-stadium-johannesburg": [
+"-26.131158",
+"28.057414"
+],
+"gaddafi-stadium-lahore": [
+"31.513333",
+"74.333333"
+],
+"pindi-club-ground-rawalpindi": [
+"33.591397",
+"73.052103"
+],
+"vidarbha-cricket-association-ground-nagpur": [
+"21.1573",
+"79.0765"
+],
+"waca-ground-perth": [
+"-31.95985",
+"115.8795"
+],
+"niaz-stadium-hyderabad": [
+"25.382372",
+"68.338181"
+],
+"m-chinnaswamy-stadium-bangalore": [
+"12.978806",
+"77.599556"
+],
+"wankhede-stadium-mumbai": [
+"18.938917",
+"72.825722"
+],
+"iqbal-stadium-faisalabad": [
+"31.433889",
+"73.085833"
+],
+"mclean-park-napier": [
+"-39.501944",
+"176.912778"
+],
+"ibn-e-qasim-bagh-stadium-multan": [
+"30.197778",
+"71.474167"
+],
+"antigua-recreation-ground-st-johns": [
+"17.122356",
+"-61.839031"
+],
+"paikiasothy-saravanamuttu-stadium-colombo": [
+"6.918942",
+"79.884125"
+],
+"asgiriya-stadium-kandy": [
+"7.299956",
+"80.63405"
+],
+"gandhi-stadium-jalandhar": [
+"31.344768",
+"75.560468"
+],
+"narendra-modi-stadium-ahmedabad": [
+"23.091716",
+"72.597307"
+],
+"singhalese-sports-club-cricket-ground-colombo": [
+"6.905922",
+"79.869403"
+],
+"colombo-cricket-club-ground-colombo": [
+"6.907808",
+"79.865911"
+],
+"jinnah-stadium-sialkot": [
+"32.500833",
+"74.553889"
+],
+"barabati-stadium-cuttack": [
+"20.481011",
+"85.868504"
+],
+"sawai-mansingh-stadium-jaipur": [
+"26.894031",
+"75.803225"
+],
+"bellerive-oval-hobart": [
+"-42.87734",
+"147.373718"
+],
+"sector-16-stadium-chandigarh": [
+"30.741717",
+"76.774863"
+],
+"seddon-park-hamilton": [
+"-37.786667",
+"175.274167"
+],
+"jinnah-stadium-gujranwala": [
+"32.163611",
+"74.191101"
+],
+"r-premadasa-stadium-colombo": [
+"6.939987",
+"79.872296"
+],
+"de-soysa-stadium-moratuwa": [
+"6.795599",
+"79.889022"
+],
+"harare-sports-club-ground-harare": [
+"-17.814075",
+"31.0509"
+],
+"bulawayo-athletic-club-ground-bulawayo": [
+"-20.164836",
+"28.593483"
+],
+"southend-club-cricket-stadium-karachi": [
+"24.795833",
+"67.056389"
+],
+"rawalpindi-cricket-stadium-rawalpindi": [
+"33.651511",
+"73.076061"
+],
+"k-d-singh-babu-stadium-lucknow": [
+"26.855389",
+"80.937733"
+],
+"queens-sports-club-ground-bulawayo": [
+"-20.145108",
+"28.588944"
+],
+"inderjit-singh-bindra-stadium-mohali": [
+"30.690858",
+"76.737473"
+],
+"arbab-niaz-stadium-peshawar": [
+"34.021631",
+"71.578277"
+],
+"centurion-park-centurion": [
+"-25.8599",
+"28.1954"
+],
+"sheikhupura-stadium-sheikhupura": [
+"31.707909",
+"73.975376"
+],
+"arnos-vale-stadium-kingstown": [
+"13.141861",
+"-61.211806"
+],
+"galle-international-stadium-galle": [
+"6.031495",
+"80.216113"
+],
+"mangaung-oval-bloemfontein": [
+"-29.116678",
+"26.205269"
+],
+"multan-cricket-stadium-multan": [
+"30.170833",
+"71.524722"
+],
+"m-a-aziz-stadium-chittagong": [
+"22.34596",
+"91.82443"
+],
+"sharjah-cricket-stadium-sharjah": [
+"25.330822",
+"55.420956"
+],
+"national-cricket-stadium-st-georges": [
+"12.059056",
+"-61.752111"
+],
+"buffalo-park-east-london": [
+"-33.006706",
+"27.919367"
+],
+"senwes-park-potchefstroom": [
+"-26.695658",
+"27.100772"
+],
+"riverside-ground-chester-le-street": [
+"54.8496",
+"-1.56071"
+],
+"darren-sammy-cricket-ground-rodney-bay": [
+"14.07066",
+"-60.931711"
+],
+"marrara-stadium-darwin": [
+"-12.399167",
+"130.887222"
+],
+"cazalys-stadium-cairns": [
+"-16.935679",
+"145.74906"
+],
+"zohur-ahmed-chowdhury-stadium-chittagong": [
+"22.3558",
+"91.7679"
+],
+"shaheed-chandu-stadium-bogra": [
+"24.839617",
+"89.365225"
+],
+"khan-shaheb-osman-ali-stadium-fatullah": [
+"23.650161",
+"90.488811"
+],
+"warner-park-stadium-basseterre": [
+"17.298611",
+"-62.722138"
+],
+"sher-e-bangla-national-cricket-stadium-mirpur": [
+"23.80695",
+"90.36356"
+],
+"university-of-otago-oval-dunedin": [
+"-45.865758",
+"170.525621"
+],
+"providence-stadium-providence": [
+"6.757611",
+"-58.177806"
+],
+"sir-vivian-richards-stadium-st-johns": [
+"17.103275",
+"-61.78485"
+],
+"vidarbha-cricket-association-stadium-nagpur": [
+"21.01355",
+"79.039761"
+],
+"sophia-gardens-cardiff": [
+"51.4872",
+"-3.19139"
+],
+"rajiv-gandhi-international-cricket-stadium-hyderabad": [
+"17.4065",
+"78.550444"
+],
+"dubai-international-cricket-stadium-dubai": [
+"25.046812",
+"55.218889"
+],
+"sheikh-zayed-cricket-stadium-abu-dhabi": [
+"24.396604",
+"54.540749"
+],
+"pallekele-international-cricket-stadium-pallekele": [
+"7.28065",
+"80.72249"
+],
+"rose-bowl-southampton": [
+"50.924167",
+"-1.321944"
+],
+"windsor-park-roseau": [
+"15.301944",
+"-61.384467"
+],
+"sheikh-abu-naser-stadium-khulna": [
+"22.844475",
+"89.537353"
+],
+"hagley-oval-christchurch": [
+"-43.534373",
+"172.618785"
+],
+"holkar-stadium-indore": [
+"22.724303",
+"75.87965"
+],
+"saurashtra-cricket-association-stadium-rajkot": [
+"22.362901",
+"70.709732"
+],
+"dr-y-s-rajasekhara-reddy-international-cricket-stadium-visakhapatnam": [
+"17.79746",
+"83.352213"
+],
+"maharashtra-cricket-association-stadium-pune": [
+"18.674444",
+"73.70655"
+],
+"jsca-international-stadium-complex-ranchi": [
+"23.310053",
+"85.274885"
+],
+"himachal-pradesh-cricket-association-stadium-dharamshala": [
+"32.197672",
+"76.325997"
+],
+"malahide-cricket-club-ground-dublin": [
+"53.448757",
+"-6.160318"
+],
+"sylhet-international-cricket-stadium-sylhet": [
+"24.920917",
+"91.868539"
+],
+"perth-stadium-perth": [
+"-31.9511",
+"115.8891"
+],
+"manuka-oval-canberra": [
+"-35.318144",
+"149.134615"
+],
+"rajiv-gandhi-international-cricket-stadium-dehradun": [
+"30.296900",
+"78.105620"
+],
+"bay-oval-mount-maunganui": [
+"-37.652814",
+"176.190736"
+],
+"brsabv-ekana-cricket-stadium-lucknow": [
+"26.811296",
+"81.016854"
+],
+"tolerance-oval-abu-dhabi": [
+"24.39707",
+"54.53845"
+],
+"stormont-belfast": [
+"54.59586",
+"-5.83228"
+],
+"assam-cricket-association-stadium-guwahati": [
+"26.145236",
+"91.736458"
+],
+"maharaja-yadavindra-singh-international-cricket-stadium-new-chandigarh": [
+"30.778815",
+"76.723738"
+],
+"brian-lara-cricket-academy-san-fernando": [
+"10.29623",
+"-61.431143"
+],
+"great-barrier-reef-arena-mackay": [
+"-21.1595",
+"149.186268"
+],
+"abbeydale-park-sheffield": [
+"53.326389",
+"-1.520556"
+],
+"acklam-park-middlesbrough": [
+"54.550274",
+"-1.253833"
+],
+"adcock-stadium-gqeberha": [
+"-33.922034",
+"25.573071"
+],
+"aigburth-liverpool": [
+"53.363056",
+"-2.919167"
+],
+"ajitsinhji-ground-jamnagar": [
+"22.47105",
+"70.064471"
+],
+"albert-cricket-ground-melbourne": [
+"-37.845278",
+"144.9775"
+],
+"albert-ground-sydney": [
+"-33.8955",
+"151.2078"
+],
+"albert-park-cootamundra": [
+"-34.63843",
+"148.03008"
+],
+"albert-park-durban": [
+"-29.864558",
+"31.013352"
+],
+"albert-park-gympie": [
+"-26.19504",
+"152.660343"
+],
+"albion-ground-maitland": [
+"-32.7457",
+"151.5615"
+],
+"albury-sports-ground": [
+"-36.08311",
+"146.90878"
+],
+"alexandra-athletic-ground-crewe": [
+"53.0884",
+"-2.4356"
+],
+"alexandra-memorial-ground-umzinto": [
+"-30.30913",
+"30.65879"
+],
+"alexandra-sports-club-harare": [
+"-17.815345",
+"31.037991"
+],
+"allan-border-field-brisbane": [
+"-27.435278",
+"153.046111"
+],
+"antelope-ground-southampton": [
+"50.9119",
+"-1.3997"
+],
+"aorangi-oval-timaru": [
+"-44.383578",
+"171.205981"
+],
+"archdeacon-meadow-gloucester": [
+"51.870546",
+"-2.251626"
+],
+"army-ground-catterick": [
+"54.37669",
+"-1.72361"
+],
+"arundel-castle-arundel": [
+"50.858719",
+"-0.557713"
+],
+"ashbrooke-sunderland": [
+"54.895247",
+"-1.38682"
+],
+"aston-lower-grounds-birmingham": [
+"52.5104",
+"-1.8864"
+],
+"asylum-ground-yarra-bend": [
+"-37.7908",
+"145.0106"
+],
+"athletic-club-ground-kimberley": [
+"-28.7385",
+"24.7697"
+],
+"athletic-oval-toowoomba": [
+"-27.546481",
+"151.965242"
+],
+"aylestone-road-leicester": [
+"52.62178",
+"-1.137929"
+],
+"ayub-national-stadium-quetta": [
+"30.20389",
+"66.99806"
+],
+"back-creek-ground-bendigo": [
+"-36.76375",
+"144.29508"
+],
+"bairnsdale-city-oval": [
+"-37.8327",
+"147.6248"
+],
+"bandodkar-ground-panaji": [
+"15.492122",
+"73.815732"
+],
+"bandra-kurla-complex-mumbai": [
+"19.061343",
+"72.86642"
+],
+"bankstown-oval-sydney": [
+"-33.921944",
+"151.032222"
+],
+"barkatullah-khan-stadium-jodhpur": [
+"26.273333",
+"73.001111"
+],
+"barlow-park-cairns": [
+"-16.930278",
+"145.767222"
+],
+"bashundhara-sports-city-dhaka": [
+"23.825431",
+"90.4697"
+],
+"bassett-park-roma": [
+"-26.5504",
+"148.7859"
+],
+"bat-and-ball-ground-gravesend": [
+"51.437",
+"0.365"
+],
+"bath-road-newcastle-upon-tyne": [
+"54.9834",
+"-1.6084"
+],
+"bathurst-sports-ground": [
+"-33.420794",
+"149.586631"
+],
+"bay-oval-no-2-mount-maunganui": [
+"-37.652183",
+"176.193365"
+],
+"bbc-ground-motspur-park": [
+"51.391464",
+"-0.242498"
+],
+"bearsted-green": [
+"51.273599",
+"0.579973"
+],
+"benares-palace-ground-varanasi": [
+"25.3368",
+"82.989"
+],
+"benjamins-park-portsmouth-dominica": [
+"15.575239",
+"-61.454573"
+],
+"bent-gate-haslingden": [
+"53.6926",
+"-2.3136"
+],
+"berea-park-pretoria": [
+"-25.75822",
+"28.19426"
+],
+"berri-oval": [
+"-34.28608",
+"140.6058"
+],
+"bert-sutcliffe-oval-lincoln": [
+"-43.6467",
+"172.4628"
+],
+"bksp-no-1-ground-savar": [
+"23.99202",
+"90.25540"
+],
+"bksp-no-3-ground-savar": [
+"23.989622",
+"90.247723"
+],
+"bksp-no-4-ground-savar": [
+"23.988348",
+"90.248131"
+],
+"blacktown-international-sportspark-sydney": [
+"-33.76926",
+"150.859286"
+],
+"bodes-ground-wollongong": [
+"-34.41187",
+"150.8937"
+],
+"bohranwala-ground-faisalabad": [
+"31.4282",
+"73.0837"
+],
+"boland-park-paarl": [
+"-33.741264",
+"18.998033"
+],
+"boland-park-worcester": [
+"-33.64714",
+"19.45474"
+],
+"botanical-cricket-ground-graaff-reinet": [
+"-32.2562",
+"24.5433"
+],
+"botanical-gardens-roseau": [
+"15.301245",
+"-61.38223"
+],
+"bowral-recreation-ground": [
+"-34.4785",
+"150.4185"
+],
+"brackenfell-sports-fields-cape-town": [
+"-33.866105",
+"18.68515"
+],
+"bradman-oval-bowral": [
+"-34.482169",
+"150.42505"
+],
+"brelsford-park-coffs-harbour": [
+"-30.300531",
+"153.118666"
+],
+"brighton-beach-oval": [
+"-37.9285",
+"144.991"
+],
+"brighton-grammar-school-ground": [
+"-37.9093",
+"144.993"
+],
+"broughton-cricket-club-ground-salford": [
+"53.50146",
+"-2.26487"
+],
+"brumby-hall-scunthorpe": [
+"53.583213",
+"-0.657793"
+],
+"brunton-memorial-ground-radlett": [
+"51.676073",
+"-0.309073"
+],
+"burwood-park-northam": [
+"-31.64156",
+"116.67039"
+],
+"busbridge-hall-godalming": [
+"51.1727",
+"-0.605"
+],
+"butcher-meadow-rochdale": [
+"53.6156",
+"-2.165"
+],
+"cahill-oval-belmont": [
+"-33.03336",
+"151.66461"
+],
+"callie-de-wet-robertson": [
+"-33.81254",
+"19.89451"
+],
+"cardiff-arms-park-cardiff": [
+"51.479722",
+"-3.183611"
+],
+"caringbah-oval-sydney": [
+"-34.0446",
+"151.1201"
+],
+"carrara-oval-gold-coast": [
+"-28.006389",
+"153.367222"
+],
+"castle-park-colchester": [
+"51.895",
+"0.903"
+],
+"centenary-oval-port-lincoln": [
+"-34.7212",
+"135.8553"
+],
+"centennial-oval-albany": [
+"-35.012051",
+"117.8853"
+],
+"central-college-ground-bengaluru": [
+"12.974038",
+"77.584318"
+],
+"central-gymkhana-ground-indore": [
+"22.70949",
+"75.88321"
+],
+"central-hindu-college-ground-varanasi": [
+"25.303074",
+"82.995341"
+],
+"central-park-stawell": [
+"-37.0586",
+"142.77434"
+],
+"central-recreation-ground-hastings": [
+"50.857",
+"0.5805"
+],
+"chalkwell-park-westcliff": [
+"51.545",
+"0.674918"
+],
+"chalvey-road-slough": [
+"51.5054",
+"-0.6003"
+],
+"chatsworth-stadium-durban": [
+"-29.908352",
+"30.878963"
+],
+"chedwin-park-spanish-town": [
+"17.9812",
+"-77.0027"
+],
+"cheriton-road-folkestone": [
+"51.086461",
+"1.161751"
+],
+"chester-road-sunderland": [
+"54.9025",
+"-1.4085"
+],
+"chiswick-park-chiswick": [
+"51.4846",
+"-0.2714"
+],
+"christ-church-ground-oxford": [
+"51.747033",
+"-1.2443"
+],
+"christ-college-brecon": [
+"51.94503",
+"-3.395975"
+],
+"city-lords-grahamstown": [
+"-33.3011",
+"26.53162"
+],
+"city-oval-ballarat": [
+"-37.5581",
+"143.8379"
+],
+"city-oval-horsham": [
+"-36.721229",
+"142.201073"
+],
+"city-oval-pietermaritzburg": [
+"-29.610325",
+"30.380825"
+],
+"civil-service-ground-chiswick": [
+"51.476767",
+"-0.255373"
+],
+"clare-oval": [
+"-33.8376",
+"138.6143"
+],
+"clarence-park-weston-super-mare": [
+"51.336556",
+"-2.977569"
+],
+"cleethorpes-cricket-ground": [
+"53.548306",
+"-0.020636"
+],
+"cleveland-showgrounds": [
+"-27.534499",
+"153.261657"
+],
+"close-ground-clifton-bristol": [
+"51.4613",
+"-2.6194"
+],
+"cobham-oval-whangarei": [
+"-35.735",
+"174.331389"
+],
+"colin-maiden-park-auckland": [
+"-36.881243",
+"174.849967"
+],
+"college-ground-cheltenham": [
+"51.891177",
+"-2.073245"
+],
+"colts-cricket-club-ground-colombo": [
+"6.886389",
+"79.867778"
+],
+"columbus-oval-middelburg": [
+"-25.76974",
+"29.45755"
+],
+"commerce-college-ground-ahmedabad": [
+"23.0379",
+"72.5554"
+],
+"cooks-gardens-whanganui": [
+"-39.9341",
+"175.0493"
+],
+"coolidge-cricket-ground-antigua": [
+"17.140833",
+"-61.794722"
+],
+"cooma-showground": [
+"-36.24",
+"149.1207"
+],
+"corio-oval-geelong": [
+"-38.151336",
+"144.383867"
+],
+"corrigin-oval": [
+"-32.33272",
+"117.880794"
+],
+"country-club-harare": [
+"-17.8124",
+"31.0896"
+],
+"county-ground-beckenham": [
+"51.42",
+"-0.028"
+],
+"county-ground-bristol": [
+"51.477222",
+"-2.584167"
+],
+"county-ground-chelmsford": [
+"51.731667",
+"0.469167"
+],
+"county-ground-derby": [
+"52.9275",
+"-1.461111"
+],
+"county-ground-exeter": [
+"50.733247",
+"-3.529556"
+],
+"county-ground-hove": [
+"50.831098",
+"-0.16348"
+],
+"county-ground-lakenham": [
+"52.616065",
+"1.301464"
+],
+"county-ground-leyton": [
+"51.567222",
+"-0.010833"
+],
+"county-ground-northampton": [
+"52.248056",
+"-0.871111"
+],
+"county-ground-southampton": [
+"50.919444",
+"-1.41"
+],
+"county-ground-stoke-on-trent": [
+"53.0098",
+"-2.18"
+],
+"county-ground-swindon": [
+"51.5657",
+"-1.7721"
+],
+"county-ground-taunton": [
+"51.018889",
+"-3.100833"
+],
+"county-ground-trowbridge": [
+"51.326667",
+"-2.207222"
+],
+"crusaders-ground-durban": [
+"-29.789251",
+"31.042471"
+],
+"crystal-palace-park-london": [
+"51.421",
+"-0.064"
+],
+"daly-college-ground-indore": [
+"22.702846",
+"75.892303"
+],
+"dan-qeqe-stadium-zwide": [
+"-33.864",
+"25.5576"
+],
+"danescourt-wolverhampton": [
+"52.602566",
+"-2.171116"
+],
+"de-beers-stadium-kimberley": [
+"-28.7267",
+"24.77685"
+],
+"dean-park-bournemouth": [
+"50.727222",
+"-1.871389"
+],
+"deane-park-shepparton": [
+"-36.377006",
+"145.407936"
+],
+"denis-compton-oval-shenley": [
+"51.69",
+"-0.2975"
+],
+"desmond-haynes-oval-bridgetown": [
+"13.1237",
+"-59.6257"
+],
+"devonport-oval-devonport": [
+"-41.166944",
+"146.358889"
+],
+"dhruve-pandove-stadium-patiala": [
+"30.338852",
+"76.390674"
+],
+"diamond-oval-kimberley": [
+"-28.742431",
+"24.797722"
+],
+"dick-fourie-stadium-vereeniging": [
+"-26.65286",
+"27.95871"
+],
+"driffield-town-cricket-club-driffield": [
+"54.0036",
+"-0.4455"
+],
+"drummoyne-oval-sydney": [
+"-33.851111",
+"151.15"
+],
+"dy-patil-stadium-navi-mumbai": [
+"19.041944",
+"73.026667"
+],
+"eagle-farm-racecourse-brisbane": [
+"-27.4277",
+"153.0674"
+],
+"ealing-cricket-club-ground": [
+"51.51881",
+"-0.29732"
+],
+"east-melbourne-cricket-ground": [
+"-37.8172",
+"144.9778"
+],
+"east-rand-proprietary-mines-ground-boksburg": [
+"-26.2227",
+"28.229426"
+],
+"east-road-longsight": [
+"53.4536",
+"-2.1894"
+],
+"eastern-oval-ballarat": [
+"-37.557744",
+"143.863542"
+],
+"eclectics-cricket-club-ground-kimberley": [
+"-28.7426",
+"24.7728"
+],
+"eden-park-outer-oval-auckland": [
+"-36.87464",
+"174.742877"
+],
+"edenside-carlisle": [
+"54.90083",
+"-2.93944"
+],
+"elders-and-fyffes-new-malden": [
+"51.4",
+"-0.256"
+],
+"ems-stadium-kozhikode": [
+"11.256405",
+"75.785708"
+],
+"endeavour-park-townsville": [
+"-19.3105",
+"146.80386"
+],
+"everest-cricket-club-ground-georgetown": [
+"6.8235",
+"-58.1561"
+],
+"exies-oval-griffith": [
+"-34.28626",
+"146.06397"
+],
+"feethams-darlington": [
+"54.520561",
+"-1.555064"
+],
+"fenners-cambridge": [
+"52.2",
+"0.131944"
+],
+"field-view-wandsworth": [
+"51.44349",
+"-0.18051"
+],
+"fitzherbert-park-palmerston-north": [
+"-40.3689",
+"175.6161"
+],
+"fitzroy-cricket-ground": [
+"-37.789",
+"144.981223"
+],
+"fort-hare-alice": [
+"-32.7816",
+"26.85133"
+],
+"frank-worrell-ground-kingston": [
+"17.9977",
+"-76.7405"
+],
+"frank-worrell-ground-st-augustine": [
+"10.639512",
+"-61.396309"
+],
+"fraser-park-timaru": [
+"-44.3967",
+"171.2264"
+],
+"fremantle-oval": [
+"-32.0561",
+"115.7514"
+],
+"ftz-sports-complex-katunayake": [
+"7.164955",
+"79.888155"
+],
+"gandhi-sports-complex-ground-amritsar": [
+"31.638889",
+"74.873056"
+],
+"gardens-oval-benalla": [
+"-36.5522",
+"145.9777"
+],
+"garrison-ground-colchester": [
+"51.8824",
+"0.9018"
+],
+"garrison-ground-gillingham": [
+"51.388268",
+"0.539927"
+],
+"garrison-ground-jabalpur": [
+"23.155434",
+"79.950622"
+],
+"gateshead-international-stadium": [
+"54.9611",
+"-1.5797"
+],
+"gatton-main-oval-lawes": [
+"-27.5586",
+"152.33637"
+],
+"george-jackman-oval-southport": [
+"-27.96956",
+"153.40267"
+],
+"geraldton-recreation-ground": [
+"-28.780668",
+"114.603305"
+],
+"gilbert-park-california": [
+"10.4137",
+"-61.4718"
+],
+"glenelg-oval-adelaide": [
+"-34.983611",
+"138.521667"
+],
+"gold-park-toowoomba": [
+"-27.5823",
+"151.9526"
+],
+"goldington-bury-bedford": [
+"52.145",
+"-0.428"
+],
+"goulburn-sportsground": [
+"-34.751416",
+"149.710408"
+],
+"government-house-pretoria": [
+"-25.7399",
+"28.2299"
+],
+"grace-road-leicester": [
+"52.607778",
+"-1.142778"
+],
+"great-western-railway-ground-swindon": [
+"51.5675",
+"-1.7634"
+],
+"guaracara-park-pointe-a-pierre": [
+"10.310278",
+"-61.451389"
+],
+"guru-nanak-college-ground-chennai": [
+"12.991865",
+"80.221454"
+],
+"gymkhana-ground-secunderabad": [
+"17.445047",
+"78.490022"
+],
+"hambantota-stadium-hambantota": [
+"6.353644",
+"81.02687"
+],
+"hampshire-hogs-ground-warnford": [
+"51.0037",
+"-1.1195"
+],
+"harare-south-country-club-harare": [
+"-18.0069",
+"30.962"
+],
+"hard-ings-road-keighley": [
+"53.8757",
+"-1.904"
+],
+"harmony-gold-mine-virginia": [
+"-28.079777",
+"26.873946"
+],
+"harry-barker-reserve-gisborne": [
+"-38.649806",
+"177.995508"
+],
+"henzell-park-caloundra": [
+"-26.80096",
+"153.12633"
+],
+"heritage-oval-toowoomba": [
+"-27.542264",
+"151.963228"
+],
+"highclere-castle-ground": [
+"51.324927",
+"-1.360571"
+],
+"higher-common-ground-tunbridge-wells": [
+"51.129485",
+"0.253"
+],
+"higher-hillgate-stockport": [
+"53.3997",
+"-2.1524"
+],
+"holyport-maidenhead": [
+"51.494",
+"-0.7141"
+],
+"horntye-park-hastings": [
+"50.861",
+"0.564"
+],
+"howe-park-singleton": [
+"-32.56371",
+"151.1821"
+],
+"hurst-park-east-molesey": [
+"51.4079",
+"-0.3531"
+],
+"hutt-recreation-ground-lower-hutt": [
+"-41.215728",
+"174.904664"
+],
+"ian-healy-oval-brisbane": [
+"-27.405298",
+"153.044260"
+],
+"icc-academy-ground-dubai": [
+"25.036589",
+"55.227649"
+],
+"ind-coope-ground-burton": [
+"52.817778",
+"-1.648889"
+],
+"indian-gymkhana-osterley": [
+"51.479187",
+"-0.350854"
+],
+"indira-gandhi-stadium-solapur": [
+"17.6712",
+"75.9018"
+],
+"indira-gandhi-stadium-vijayawada": [
+"16.505",
+"80.638056"
+],
+"indira-priyadarshini-stadium-visakhapatnam": [
+"17.705669",
+"83.294756"
+],
+"islamabad-club-cricket-oval-islamabad": [
+"33.705303",
+"73.095301"
+],
+"ivydene-worcester-park": [
+"51.381337",
+"-0.243715"
+],
+"jadavpur-university-ground-kolkata": [
+"22.562212",
+"88.413579"
+],
+"jahanzeb-polo-ground-multan": [
+"30.19303",
+"71.433472"
+],
+"james-oval-perth": [
+"-31.97999",
+"115.817951"
+],
+"jan-smuts-ground-east-london": [
+"-33.006761",
+"27.905279"
+],
+"jan-smuts-stadium-pietermaritzburg": [
+"-29.617388",
+"30.385641"
+],
+"jarrett-park-montego-bay": [
+"18.468867",
+"-77.915664"
+],
+"jawaharlal-nehru-stadium-kochi": [
+"9.997222",
+"76.301111"
+],
+"jawaharlal-nehru-stadium-new-delhi": [
+"28.5828",
+"77.2344"
+],
+"jubilee-oval-northam": [
+"-31.6517",
+"116.6823"
+],
+"junction-oval-melbourne": [
+"-37.855833",
+"144.98"
+],
+"jw-hobbs-ground-norbury": [
+"51.412",
+"-0.114"
+],
+"kadirana-cricket-ground-gampaha": [
+"7.2245",
+"79.8736"
+],
+"kalgoorlie-oval": [
+"-30.742713",
+"121.468155"
+],
+"karachi-gymkhana-ground-karachi": [
+"24.848396",
+"67.026578"
+],
+"karen-rolton-oval-adelaide": [
+"-34.9225",
+"138.585278"
+],
+"keenan-stadium-jamshedpur": [
+"22.805747",
+"86.191378"
+],
+"kensington-oval-adelaide": [
+"-34.92164",
+"138.65282"
+],
+"kitcheners-field-berkhamsted": [
+"51.766539",
+"-0.557425"
+],
+"kokstad-oval": [
+"-30.5517",
+"29.4208"
+],
+"krl-stadium-rawalpindi": [
+"33.618959",
+"73.105581"
+],
+"kwekwe-sports-club-kwekwe": [
+"-18.940556",
+"29.821111"
+],
+"landau-recreation-club-witbank": [
+"-25.9418",
+"29.225"
+],
+"langa-cricket-ground-cape-town": [
+"-33.94545",
+"18.51835"
+],
+"latrobe-recreation-ground": [
+"-41.235807",
+"146.421356"
+],
+"lavington-sports-ground-albury": [
+"-36.035",
+"146.913056"
+],
+"lenasia-stadium-johannesburg": [
+"-26.31508",
+"27.83108"
+],
+"leongatha-recreation-reserve": [
+"-38.4693",
+"145.9486"
+],
+"leyland-motors-ground-kingston": [
+"51.42657",
+"-0.30797"
+],
+"lichfield-road-stone": [
+"52.8975",
+"-2.138207"
+],
+"lilac-hill-park-perth": [
+"-31.891583",
+"115.973417"
+],
+"lincoln-green-canterbury": [
+"-43.6442",
+"172.4614"
+],
+"lindum-sports-club-lincoln": [
+"53.238269",
+"-0.529081"
+],
+"linthorpe-road-west-middlesbrough": [
+"54.5689",
+"-1.2407"
+],
+"lithgow-cricket-ground": [
+"-33.48014",
+"150.14189"
+],
+"llandudno-cricket-ground": [
+"53.3199",
+"-3.8379"
+],
+"loftus-versfeld-pretoria": [
+"-25.753333",
+"28.222778"
+],
+"london-road-sleaford": [
+"52.99406",
+"-0.40889"
+],
+"lower-domain-ground-hobart": [
+"-42.877",
+"147.332"
+],
+"lowveld-country-club-nelspruit": [
+"-25.5012",
+"31.0044"
+],
+"loxton-oval": [
+"-34.450186",
+"140.577064"
+],
+"lucas-lane-hitchin": [
+"51.9517",
+"-0.2917"
+],
+"lymington-road-hampstead": [
+"51.5507",
+"-0.186942"
+],
+"madan-mohan-malaviya-stadium-prayagraj": [
+"25.4523",
+"81.8477"
+],
+"madhavrao-scindia-ground-rajkot": [
+"22.302011",
+"70.789036"
+],
+"magdalen-ground-oxford": [
+"51.7435",
+"-1.2295"
+],
+"maharaja-college-ground-jaipur": [
+"26.911636",
+"75.817176"
+],
+"maharaja-pratapsingh-gymkhana-ground-vadodara": [
+"22.292004",
+"73.197961"
+],
+"maharajas-college-ground-mysore": [
+"12.305257",
+"76.638932"
+],
+"malvern-cricket-ground": [
+"-37.856136",
+"145.031094"
+],
+"manly-oval": [
+"-33.796",
+"151.2841"
+],
+"manor-fields-bletchley": [
+"51.9942",
+"-0.7114"
+],
+"manor-ground-bexhill": [
+"50.8427",
+"0.4842"
+],
+"matjiesfontein-cricket-ground": [
+"-33.23086",
+"20.58371"
+],
+"maulana-azad-stadium-jammu": [
+"32.723",
+"74.854"
+],
+"mayo-college-ground-ajmer": [
+"26.446683",
+"74.656817"
+],
+"mcdonald-park-mount-gambier": [
+"-37.82957",
+"140.79423"
+],
+"mckittrick-park-grafton": [
+"-29.707334",
+"152.935822"
+],
+"mcquades-paddock-windsor": [
+"-33.61561",
+"150.803046"
+],
+"melbourne-park-kingston": [
+"17.973414",
+"-76.783736"
+],
+"melville-oval-hamilton": [
+"-37.7406",
+"142.0223"
+],
+"memorial-oval-euroa": [
+"-36.7462",
+"145.575"
+],
+"memorial-park-port-pirie": [
+"-33.181265",
+"138.006996"
+],
+"merchant-taylors-school-northwood": [
+"51.63407",
+"-0.43031"
+],
+"merrylands-oval-sydney": [
+"-33.80855",
+"150.9999"
+],
+"merton-college-ground-oxford": [
+"51.7578",
+"-1.2508"
+],
+"michelin-ground-stoke-on-trent": [
+"52.9896",
+"-2.1878"
+],
+"mildura-city-oval": [
+"-34.194999",
+"142.162592"
+],
+"mill-cricket-ground-bedford": [
+"-32.6372",
+"26.1442"
+],
+"mindoo-phillip-park-castries": [
+"14.004239",
+"-60.984586"
+],
+"molyneux-park-alexandra": [
+"-45.243264",
+"169.383589"
+],
+"moran-oval-armidale": [
+"-30.527401",
+"151.664856"
+],
+"mote-park-maidstone": [
+"51.267967",
+"0.536073"
+],
+"motera-b-ground-ahmedabad": [
+"23.092813",
+"72.599708"
+],
+"moti-bagh-stadium-vadodara": [
+"22.289722",
+"73.19"
+],
+"municipal-gardens-ground-hyderabad": [
+"25.38368",
+"68.34239"
+],
+"murgon-showground": [
+"-26.24704",
+"151.940644"
+],
+"mutare-sports-club-mutare": [
+"-18.9831",
+"32.6726"
+],
+"nahar-singh-stadium-faridabad": [
+"28.38709",
+"77.295833"
+],
+"nambour-showground": [
+"-26.61920",
+"152.96900"
+],
+"narrandera-park": [
+"-34.746976",
+"146.562928"
+],
+"narrogin-racecourse": [
+"-32.928114",
+"117.172747"
+],
+"national-bank-sports-complex-karachi": [
+"24.811468",
+"67.031784"
+],
+"nda-ground-dehra-dun": [
+"30.3308",
+"77.9766"
+],
+"nda-ground-khadakvasla": [
+"18.45759",
+"73.754379"
+],
+"nehru-stadium-guwahati": [
+"26.180556",
+"91.758"
+],
+"nehru-stadium-indore": [
+"22.709167",
+"75.881389"
+],
+"nehru-stadium-pune": [
+"18.502222",
+"73.855556"
+],
+"nelson-park-napier": [
+"-39.4984",
+"176.9102"
+],
+"new-college-ground-oxford": [
+"51.7584",
+"-1.2483"
+],
+"new-road-worcester": [
+"52.189167",
+"-2.226944"
+],
+"nf-oppenheimer-ground-randjesfontein": [
+"-25.9382",
+"28.15913"
+],
+"no-1-oval-dubbo": [
+"-32.248583",
+"148.6073"
+],
+"no-1-oval-tamworth": [
+"-31.0923",
+"150.9284"
+],
+"no-1-sports-ground-newcastle": [
+"-32.931389",
+"151.763333"
+],
+"nondescripts-cricket-club-ground-colombo": [
+"6.907831",
+"79.867822"
+],
+"north-ipswich-reserve": [
+"-27.6108",
+"152.7647"
+],
+"north-marine-road-ground-scarborough": [
+"54.288333",
+"-0.405278"
+],
+"north-road-sporting-complex-albany": [
+"-35.0117",
+"117.8886"
+],
+"north-sydney-oval-sydney": [
+"-33.831944",
+"151.209444"
+],
+"nsca-ground-jorhat": [
+"26.755",
+"94.206944"
+],
+"ntca-ground-launceston": [
+"-41.429722",
+"147.151667"
+],
+"oakes-oval-lismore": [
+"-28.8105",
+"153.2814"
+],
+"officers-club-ground-aldershot": [
+"51.2603",
+"-0.7713"
+],
+"officers-club-ground-pretoria": [
+"-25.77",
+"28.23"
+],
+"old-buckenham-hall-attleborough": [
+"52.469261",
+"1.033"
+],
+"old-county-ground-brentwood": [
+"51.6239",
+"0.3092"
+],
+"old-georgians-sports-club-harare": [
+"-17.7742",
+"31.0658"
+],
+"old-hararians-sports-club-harare": [
+"-17.814858",
+"31.02768"
+],
+"old-malton-road-malton": [
+"54.1382",
+"-0.7851"
+],
+"oldfields-uttoxeter": [
+"52.9002",
+"-1.8736"
+],
+"orleans-club-ground-twickenham": [
+"51.4486",
+"-0.3188"
+],
+"orleton-park-wellington": [
+"52.695228",
+"-2.535869"
+],
+"osborne-avenue-jesmond": [
+"54.987222",
+"-1.599444"
+],
+"owen-delany-park-taupo": [
+"-38.669167",
+"176.098056"
+],
+"palam-a-stadium-delhi": [
+"28.5715",
+"77.1226"
+],
+"pam-brink-stadium-springs": [
+"-26.251761",
+"28.427906"
+],
+"paradise-oval-newcastle-natal": [
+"-27.75692",
+"29.92111"
+],
+"park-avenue-bradford": [
+"53.7825",
+"-1.77"
+],
+"park-drive-hartlepool": [
+"54.6848",
+"-1.2448"
+],
+"parramatta-park-cairns": [
+"-16.92695",
+"145.76468"
+],
+"pelsham-peasmarsh": [
+"50.957601",
+"0.672957"
+],
+"pen-basson-field-wellington": [
+"-33.643301",
+"19.011831"
+],
+"penrhyn-avenue-colwyn-bay": [
+"53.311389",
+"-3.745833"
+],
+"peter-burge-oval-brisbane": [
+"-27.4904",
+"153.2359"
+],
+"phillip-oval-canberra": [
+"-35.34",
+"149.086111"
+],
+"piggott-park-farnworth": [
+"53.542321",
+"-2.406916"
+],
+"pirates-cricket-club-ground-kimberley": [
+"-28.7514",
+"24.7676"
+],
+"pithwala-stadium-surat": [
+"21.08366",
+"72.73281"
+],
+"place-of-water-alice": [
+"-32.773725",
+"26.834553"
+],
+"playground-whitehaven": [
+"54.54395",
+"-3.58732"
+],
+"police-park-ground-colombo": [
+"6.89416",
+"79.86254"
+],
+"police-recreation-ground-st-johns": [
+"17.11778",
+"-61.81528"
+],
+"police-sports-ground-kirkee": [
+"18.562169",
+"73.857016"
+],
+"poona-club-ground-pune": [
+"18.52337",
+"73.8793"
+],
+"pound-lane-marlow": [
+"51.567133",
+"-0.780755"
+],
+"pratten-park-ashfield": [
+"-33.8931",
+"151.1231"
+],
+"prince-of-wales-stadium-cheltenham": [
+"51.910833",
+"-2.080556"
+],
+"princes-park-maryborough": [
+"-37.04311",
+"143.74168"
+],
+"princes-park-melbourne": [
+"-37.783889",
+"144.961667"
+],
+"priory-ground-reigate": [
+"51.23769",
+"-0.21235"
+],
+"priory-park-chichester": [
+"50.839172",
+"-0.775577"
+],
+"private-banks-ground-catford": [
+"51.443401",
+"-0.024"
+],
+"progress-park-st-andrews-grenada": [
+"12.132842",
+"-61.620257"
+],
+"pukekura-park-new-plymouth": [
+"-39.062744",
+"174.079342"
+],
+"punjab-university-ground-lahore": [
+"31.560506",
+"74.306715"
+],
+"punt-road-oval": [
+"-37.8222",
+"144.9882"
+],
+"pvg-raju-complex-vizianagaram": [
+"18.065498",
+"83.406664"
+],
+"quaid-e-azam-stadium-sahiwal": [
+"30.662146",
+"73.097997"
+],
+"queen-elizabeth-oval-bendigo": [
+"-36.755644",
+"144.275562"
+],
+"queen-elizabeth-park-masterton": [
+"-40.9499",
+"175.6666"
+],
+"queens-college-ground-cambridge": [
+"52.1963",
+"0.1014"
+],
+"queens-park-chesterfield": [
+"53.232701",
+"-1.4328"
+],
+"queens-park-invercargill": [
+"-46.404983",
+"168.358189"
+],
+"queenstown-events-centre-queenstown": [
+"-45.016111",
+"168.738333"
+],
+"racecourse-durham": [
+"54.775076",
+"-1.565805"
+],
+"racecourse-ground-northampton": [
+"52.2491",
+"-0.8838"
+],
+"radella-cricket-ground": [
+"6.933627",
+"80.717728"
+],
+"rajkumar-college-ground-rajkot": [
+"22.291712",
+"70.79676"
+],
+"ramblers-ground-bloemfontein": [
+"-29.111667",
+"26.220688"
+],
+"recreation-ground-bath": [
+"51.38249",
+"-2.353776"
+],
+"recreation-ground-dunolly": [
+"-36.853229",
+"143.732144"
+],
+"recreation-ground-holbeck": [
+"53.7828",
+"-1.5606"
+],
+"recreation-ground-oudtshoorn": [
+"-33.5933",
+"22.2"
+],
+"recreation-ground-torquay": [
+"50.462222",
+"-3.541944"
+],
+"recreation-reserve-bunbury": [
+"-33.3224",
+"115.63305"
+],
+"rectory-field-blackheath": [
+"51.478",
+"0.028"
+],
+"reid-oval-warrnambool": [
+"-38.381468",
+"142.498219"
+],
+"reliance-stadium-vadodara": [
+"22.347717",
+"73.141697"
+],
+"renmark-oval": [
+"-34.1666",
+"140.7418"
+],
+"richardson-park-perth": [
+"-31.9785",
+"115.8517"
+],
+"richmond-drive-skegness": [
+"53.142191",
+"0.336402"
+],
+"rm-hooper-oval-hastings": [
+"-38.28569",
+"145.13783"
+],
+"robertson-oval-wagga-wagga": [
+"-35.1183",
+"147.372457"
+],
+"rockhampton-cricket-ground": [
+"-23.37561",
+"150.51934"
+],
+"roop-singh-stadium-gwalior": [
+"26.2107",
+"78.1836"
+],
+"ropery-lane-chester-le-street": [
+"54.852303",
+"-1.571219"
+],
+"rose-brothers-ground-gainsborough": [
+"53.4115",
+"-0.7887"
+],
+"rose-hall-canje": [
+"6.24444",
+"-57.48722"
+],
+"roseworth-terrace-gosforth": [
+"55.004077",
+"-1.617753"
+],
+"rupertswood-cricket-ground": [
+"-37.5713",
+"144.7378"
+],
+"rushton-park-mandurah": [
+"-32.53278",
+"115.74083"
+],
+"rutland-recreation-ground-ilkeston": [
+"52.969722",
+"-1.316667"
+],
+"rydal-school-colwyn-bay": [
+"53.296689",
+"-3.740206"
+],
+"sakariya-ground-modasa": [
+"23.463",
+"73.299"
+],
+"sale-oval-sale": [
+"-38.105722",
+"147.081119"
+],
+"salem-oval-montserrat": [
+"16.7477",
+"-62.222507"
+],
+"salk-oval-palm-beach": [
+"-28.1349",
+"153.4736"
+],
+"salter-oval-bundaberg": [
+"-24.8753",
+"152.330458"
+],
+"sandringham-ground-queenstown": [
+"-31.905538",
+"26.887752"
+],
+"sandwell-park-west-bromwich": [
+"52.5118",
+"-1.9718"
+],
+"sardar-vallabhbhai-patel-stadium-ahmedabad": [
+"23.0422",
+"72.5644"
+],
+"sargodha-cricket-stadium": [
+"32.07714",
+"72.68538"
+],
+"savile-ground-dewsbury": [
+"53.6839",
+"-1.6339"
+],
+"savile-park-castleford": [
+"53.720468",
+"-1.3657"
+],
+"saxton-oval-nelson": [
+"-41.330833",
+"173.212778"
+],
+"selwyn-park-beaudesert": [
+"-27.98914",
+"152.99038"
+],
+"settlers-hill-baldivis": [
+"-32.33799",
+"115.80127"
+],
+"settlers-park-ladysmith": [
+"-28.56938",
+"29.77206"
+],
+"shaw-park-scarborough-tobago": [
+"11.1754",
+"-60.7482"
+],
+"sheffield-park-uckfield": [
+"50.996715",
+"0.023244"
+],
+"shepley-oval-dandenong": [
+"-37.9958",
+"145.2219"
+],
+"shivaji-stadium-kolhapur": [
+"16.693056",
+"74.228611"
+],
+"showground-moss-vale": [
+"-34.547135",
+"150.382469"
+],
+"showground-nowra": [
+"-34.87417",
+"150.59193"
+],
+"showground-oval-maryborough": [
+"-25.533773",
+"152.693041"
+],
+"showgrounds-toowoomba": [
+"-27.5555",
+"151.9637"
+],
+"simonds-stadium-geelong": [
+"-38.158089",
+"144.354593"
+],
+"skinner-park-san-fernando": [
+"10.266647",
+"-61.460356"
+],
+"slade-park-warwick": [
+"-28.22173",
+"152.03597"
+],
+"smallbone-park-rotorua": [
+"-38.15435",
+"176.231625"
+],
+"sonning-lane-reading": [
+"51.46565",
+"-0.91142"
+],
+"southchurch-park-southend": [
+"51.533",
+"0.7355"
+],
+"soweto-cricket-oval-soweto": [
+"-26.265",
+"27.867361"
+],
+"sports-reserve-townsville": [
+"-19.24982",
+"146.80666"
+],
+"st-anns-bay-sports-club": [
+"18.4385",
+"-77.2043"
+],
+"st-anns-ground-barnes": [
+"51.4757",
+"-0.2473"
+],
+"st-cyprians-school-ground-eastbourne": [
+"50.7681",
+"0.2651"
+],
+"st-georges-road-harrogate": [
+"53.978889",
+"-1.539722"
+],
+"st-helens-swansea": [
+"51.6125",
+"-3.965556"
+],
+"st-james-end-northampton": [
+"52.237",
+"-0.917"
+],
+"st-johns-ground-huddersfield": [
+"53.662015",
+"-1.784337"
+],
+"st-lawrence-ground-canterbury": [
+"51.26751",
+"1.091622"
+],
+"st-peters-college-adelaide": [
+"-34.9143",
+"138.6167"
+],
+"stamford-bridge-london": [
+"51.4817",
+"-0.191"
+],
+"standard-cricket-club-ground-cradock": [
+"-32.1614",
+"25.6158"
+],
+"stanley-park-blackpool": [
+"53.814678",
+"-3.029211"
+],
+"stellenbosch-university-ground": [
+"-33.941556",
+"18.869376"
+],
+"strand-ground": [
+"-34.10209",
+"18.8406"
+],
+"strathvaal-cricket-club-stilfontein": [
+"-26.84471",
+"26.75622"
+],
+"sturge-park-plymouth-montserrat": [
+"16.7144",
+"-62.225"
+],
+"sukkur-stadium-sukkur": [
+"27.69623",
+"68.8702"
+],
+"sunrise-sports-club-harare": [
+"-17.8438",
+"31.016929"
+],
+"sylhet-academy-ground-sylhet": [
+"24.919082",
+"91.868675"
+],
+"tafe-ground-innisfail": [
+"-17.51744",
+"146.036052"
+],
+"takashinga-cricket-club-harare": [
+"-17.887428",
+"30.990592"
+],
+"tca-ground-hobart": [
+"-42.871237",
+"147.328377"
+],
+"temuka-oval-temuka": [
+"-44.24795",
+"171.283097"
+],
+"the-circle-hull": [
+"53.745956",
+"-0.367142"
+],
+"the-coppice-oldham": [
+"53.533",
+"-2.121"
+],
+"the-gnoll-neath": [
+"51.663067",
+"-3.796686"
+],
+"the-parks-oxford": [
+"51.762266",
+"-1.254717"
+],
+"the-saffrons-eastbourne": [
+"50.766032",
+"0.274898"
+],
+"three-ws-oval-cave-hill": [
+"13.135556",
+"-59.630833"
+],
+"tipton-road-dudley": [
+"52.515772",
+"-2.072128"
+],
+"tony-ireland-stadium-townsville": [
+"-19.317566",
+"146.731881"
+],
+"town-ararat": [
+"-37.27719",
+"142.93306"
+],
+"town-bethlehem": [
+"-28.22546",
+"28.30473"
+],
+"town-bourke": [
+"-30.10024",
+"145.92759"
+],
+"town-brookton": [
+"-32.369559",
+"117.00398"
+],
+"town-camden": [
+"-34.05444",
+"150.69204"
+],
+"town-candelo": [
+"-36.7372",
+"149.712"
+],
+"town-cricket-club-ground-hull": [
+"53.7466",
+"-0.3604"
+],
+"town-cunderdin": [
+"-31.648127",
+"117.23562"
+],
+"town-eshowe": [
+"-28.87530",
+"31.47579"
+],
+"town-fochville": [
+"-26.47112",
+"27.48043"
+],
+"town-gawler": [
+"-34.59924",
+"138.74045"
+],
+"town-glen-innes": [
+"-29.74138",
+"151.74327"
+],
+"town-ground-kettering": [
+"52.392404",
+"-0.734024"
+],
+"town-ground-peterborough": [
+"52.5778",
+"-0.2377"
+],
+"town-harvey": [
+"-33.07786",
+"115.892257"
+],
+"town-moora": [
+"-30.63322",
+"116.00573"
+],
+"town-narrabri": [
+"-30.324798",
+"149.78086"
+],
+"town-penrith": [
+"-33.74836",
+"150.69942"
+],
+"town-portland": [
+"-38.34494",
+"141.59986"
+],
+"town-richmond-new-south-wales": [
+"-33.598019",
+"150.751342"
+],
+"town-stanmore": [
+"-33.8942",
+"151.1644"
+],
+"town-wellington-nsw": [
+"-32.548567",
+"148.949917"
+],
+"town-whyalla": [
+"-33.03432",
+"137.57"
+],
+"town-wongan-hills": [
+"-30.899967",
+"116.71731"
+],
+"town-yallourn": [
+"-38.19647",
+"146.35245"
+],
+"townfield-lane-oxton": [
+"53.38008",
+"-3.053226"
+],
+"traeger-park-alice-springs": [
+"-23.709766",
+"133.875937"
+],
+"trafalgar-park-nelson": [
+"-41.266944",
+"173.283056"
+],
+"trafalgar-road-ground-southport": [
+"53.6282",
+"-3.0208"
+],
+"traralgon-showgrounds": [
+"-38.1991",
+"146.546"
+],
+"trelawny-stadium-trelawny": [
+"18.473992",
+"-77.633235"
+],
+"tremorvah-truro": [
+"50.2694",
+"-5.0448"
+],
+"trentham-road-longton": [
+"52.971111",
+"-2.153611"
+],
+"tuks-oval-pretoria": [
+"-25.750873",
+"28.247124"
+],
+"turf-moor-cricket-ground-burnley": [
+"53.7896",
+"-2.2324"
+],
+"turney-road-dulwich": [
+"51.447605",
+"-0.090283"
+],
+"ubl-sports-complex-karachi": [
+"24.930878",
+"67.084253"
+],
+"uitvlugt-community-centre-ground-uitvlugt": [
+"6.87793",
+"-58.30125"
+],
+"union-castle-ground-lee-green": [
+"51.45725",
+"0.0172"
+],
+"united-services-ground-portsmouth": [
+"50.7959",
+"-1.0973"
+],
+"university-oval-sydney": [
+"-33.8879",
+"151.1851"
+],
+"university-stadium-thiruvananthapuram": [
+"8.507856",
+"76.951203"
+],
+"uxbridge-cricket-club-ground-uxbridge": [
+"51.552701",
+"-0.469423"
+],
+"uyanwatte-stadium-matara": [
+"5.949444",
+"80.549167"
+],
+"valentines-park-ilford": [
+"51.56803",
+"0.06673"
+],
+"vansittart-park-mount-gambier": [
+"-37.8247",
+"140.7735"
+],
+"victoria-barracks-sydney": [
+"-33.88545",
+"151.22294"
+],
+"victoria-ground-cheltenham": [
+"51.899",
+"-2.0608"
+],
+"victoria-ground-king-williams-town": [
+"-32.8803",
+"27.3859"
+],
+"victoria-park-echuca": [
+"-36.127986",
+"144.745283"
+],
+"victoria-park-whanganui": [
+"-39.924992",
+"175.034275"
+],
+"victoria-park-yass": [
+"-34.83497",
+"148.90826"
+],
+"village-green-christchurch": [
+"-43.491233",
+"172.704892"
+],
+"w-h-lavertons-ground-westbury": [
+"51.254",
+"-2.183"
+],
+"wade-park-orange": [
+"-33.2892",
+"149.101507"
+],
+"wagon-works-ground-gloucester": [
+"51.8448",
+"-2.2501"
+],
+"waitaki-boys-high-school-oamaru": [
+"-45.075385",
+"170.991489"
+],
+"walker-ground-southgate": [
+"51.625494",
+"-0.129239"
+],
+"wally-wilson-oval-cape-town": [
+"-33.97284",
+"18.48141"
+],
+"wangaratta-showgrounds": [
+"-36.34696",
+"146.3173"
+],
+"wardown-park-luton": [
+"51.89584",
+"-0.41776"
+],
+"wattle-flat-castlemaine": [
+"-37.04585",
+"144.20631"
+],
+"welagedara-stadium-kurunegala": [
+"7.4923",
+"80.3676"
+],
+"wembley-park-cricket-ground": [
+"51.5598",
+"-0.2768"
+],
+"west-bridgford-nottingham": [
+"52.927393",
+"-1.139922"
+],
+"west-cliff-preston": [
+"53.751724",
+"-2.70864"
+],
+"west-oval-geelong": [
+"-38.130092",
+"144.345977"
+],
+"west-rand-consolidated-mines-krugersdorp": [
+"-26.101166",
+"27.758137"
+],
+"western-oval-broken-hill": [
+"-31.955873",
+"141.449223"
+],
+"whangarei-high-school-ground": [
+"-35.7193",
+"174.3184"
+],
+"white-swan-ground-yeadon": [
+"53.86531",
+"-1.67543"
+],
+"williamstown-cricket-ground": [
+"-37.8711",
+"144.9033"
+],
+"willowmoore-park-benoni": [
+"-26.195278",
+"28.318056"
+],
+"wilton-park-beaconsfield": [
+"51.60242",
+"-0.62939"
+],
+"windward-park-lucas-street": [
+"13.1276",
+"-59.458729"
+],
+"witrand-cricket-field-potchefstroom": [
+"-26.6872",
+"27.0731"
+],
+"wolseley-park-gunnedah": [
+"-30.975217",
+"150.250653"
+],
+"wonthella-oval-geraldton": [
+"-28.76989",
+"114.635789"
+],
+"woodbridge-road-guildford": [
+"51.243046",
+"-0.577222"
+],
+"woodhouse-hill-ground-leeds": [
+"53.77028",
+"-1.52333"
+],
+"woodward-park-parkes": [
+"-33.1332",
+"148.1693"
+],
+"wormsley-park-stokenchurch": [
+"51.642889",
+"-0.930166"
+],
+"wudinna-oval": [
+"-33.04591",
+"135.46489"
+],
+"yea-recreation-reserve": [
+"-37.209424",
+"145.423621"
+],
+"yeshwant-club-ground-indore": [
+"22.724",
+"75.876"
+],
+"ynysangharad-park-pontypridd": [
+"51.600564",
+"-3.33596"
+],
+"zafar-ali-stadium-sahiwal": [
+"30.6603",
+"73.1001"
+],
+"albion-sports-complex-albion": [
+"6.26656",
+"-57.374179"
+],
+"bugti-stadium-quetta": [
+"30.201667",
+"66.998166"
+],
+"central-broward-park-lauderhill": [
+"26.14009",
+"-80.19869"
+],
+"docklands-stadium-melbourne": [
+"-37.8164",
+"144.9475"
+],
+"greenfield-stadium-thiruvananthapuram": [
+"8.571581",
+"76.884327"
+],
+"madhavrao-scindia-cricket-stadium-gwalior": [
+"26.234722",
+"78.125457"
+],
+"moses-mabhida-stadium-durban": [
+"-29.828809",
+"31.030396"
+],
+"nehru-stadium-margao": [
+"15.289313",
+"73.962414"
+],
+"rangiri-dambulla-international-stadium-dambulla": [
+"7.859539",
+"80.634013"
+],
+"shaheed-veer-narayan-singh-stadium-raipur": [
+"21.203488",
+"81.823978"
+],
+"sher-i-kashmir-stadium-srinagar": [
+"34.072108",
+"74.834727"
+],
+"stadium-australia-sydney": [
+"-33.847074",
+"151.063427"
+],
+"wellington-regional-stadium-wellington": [
+"-41.273077",
+"174.78586"
+],
+"racecourse-grafton": [
+"-29.67690",
+"152.92742"
+],
+"racecourse-wollongong": [
+"-34.425",
+"150.893"
+],
+"racecourse-maryborough": [
+"-25.5403",
+"152.7021"
+],
+"marton-park-marton": [
+"-40.0665",
+"175.3776"
+],
+"montgomery-cricket-club-ground-sahiwal": [
+"30.6445",
+"73.1010"
+]
+}

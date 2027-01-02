@@ -1,0 +1,18 @@
+GROUND = dict(half=130, field='altered', fine=True, field_note='The field is the main arena of the Brisbane Showgrounds today, with an earth track round the grass.',
+  ring_note='The line follows the rail on the outer side of the earth track.',
+  pitch_note='The grass of the arena shows no square, so no pitch is drawn.',
+  ring=m((-8.0,59.7),(3.4,59.5),(14.9,57.9),(26.1,54.5),(36.6,49.0),(46.2,41.8),(54.9,33.3),(61.8,23.2),(66.7,11.9),(67.9,-0.4),(68.5,-12.4),(66.7,-24.2),(63.4,-35.6),(57.3,-45.7),(49.1,-53.9),(40.7,-61.1),(32.8,-68.5),(23.2,-73.5),(13.3,-77.9),(3.1,-82.2),(-8.0,-85.6),(-19.4,-84.4),(-31.0,-83.2),(-42.3,-79.8),(-53.0,-74.3),(-62.4,-66.8),(-70.8,-58.1),(-77.1,-47.6),(-81.6,-36.3),(-84.6,-24.5),(-84.9,-12.4),(-83.4,-0.4),(-78.4,10.5),(-70.2,19.3),(-61.8,26.7),(-54.2,33.8),(-46.8,41.1),(-39.0,48.6),(-29.9,55.2),(-19.1,58.0)),
+  features=[
+    f('stand', px((135,625),(435,355),(505,435),(205,710)), 9, 'John MacDonald Stand', OSM + "'John McDonald Stand'"),
+    f('stand', px((105,735),(210,750),(172,885),(78,870)), 9, "The Members' Stand", OSM + "'RNA Members Stand'"),
+    f('stand', px((28,990),(145,930),(260,1155),(150,1210)), 9, 'Ernest Baynes Stand', OSM + "'Ernest Baynes Stand'"),
+    f('stand', px((485,370),(640,290),(750,235),(890,240),(1040,300),(1180,420),(1280,565),(1130,640),(1040,520),(950,450),(840,410),(750,400),(640,415),(540,450)), 6, 'Machinery Hill Stands', W + 'Brisbane_Showgrounds'),
+    f('building', px((1152,725),(1225,690),(1225,880),(1165,1005),(1125,975),(1148,900)), 6),
+    f('building', m((34,162),(80,155),(70,90),(24,98)), 9),
+    f('trees', px((795,150)), 18),
+    f('trees', px((1190,340),(1380,380),(1480,330)), 18, line=True),
+    f('railway', m((-330,-97),(-200,-48),(-130,5),(-75,62),(-20,118),(20,165)), name='The Exhibition railway line', src=W + 'Brisbane_Showgrounds', line=True),
+    f('other', m((-165,-12)), name='Exhibition station', src=OSM + "'Exhibition'"),
+    f('road', m((-240,-195),(-100,-137),(-20,-103),(95,-57),(240,10)), name='Gregory Terrace', src=ESRI + "'Gregory Ter'", line=True),
+    f('other', m((34,-125)), name='John Reid Pavilion', src=OSM + "'John Reid Pavilion'"),
+    f('other', m((-290,180)), name='Bowen Park', src=ESRI + "'Bowen Park'")])

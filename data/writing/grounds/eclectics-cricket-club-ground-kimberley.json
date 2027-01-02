@@ -1,0 +1,65 @@
+{
+ "description": {
+  "text": "Kimberley had the first electric street lights in the Southern Hemisphere, and the Eclectics' ground had some firsts of its own. The first match for the Currie Cup was played here in 1890. South Africa's second rugby international, against a British team, followed in August 1891. Read's cricketers came three times in 1892, and MCC in December 1909. The field has gone now, under a swimming pool and a parade ground.",
+  "sources": [
+   "https://www.kimberley.org.za/today-in-kimberleys-history-08-april/",
+   "https://www.kimberley.org.za/tag/eclectic-cricket-club/",
+   "https://en.wikipedia.org/wiki/Kimberley,_Northern_Cape",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Eclectics' ground",
+    "https://www.kimberley.org.za/today-in-kimberleys-history-08-april/"
+   ],
+   [
+    "Kimberley",
+    "https://en.wikipedia.org/wiki/Kimberley,_Northern_Cape"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "water",
+   "name": "The Karen Muir swimming pool",
+   "ll": "-28.742510,24.772984",
+   "feature": "f1",
+   "text": "Karen Muir was born and brought up in Kimberley. She broke the world record for the 110 yards backstroke at Blackpool in August 1965, when she was twelve, and the town gave its big pool her name.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Karen_Muir",
+    "https://www.kimberley.org.za/today-in-kimberleys-history-08-april/"
+   ],
+   "photo": {
+    "title": "Karen Muir 1967.jpg",
+    "caption": "Karen Muir in 1967"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The parade ground",
+   "ll": "-28.742826,24.772493",
+   "feature": "f5",
+   "text": "The other part of the cricket field. Regiment Way is the road beside it.",
+   "basis": "source",
+   "sources": [
+    "https://www.kimberley.org.za/today-in-kimberleys-history-08-april/",
+    "Esri World Topo Map: 'Regiment Way'"
+   ]
+  },
+  {
+   "kind": "railway",
+   "name": "The railway line",
+   "ll": "-28.741382,24.773824",
+   "feature": "f8",
+   "text": "The railway from the Cape reached Kimberley in 1885, three years before the first English cricketers came out to South Africa.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Kimberley,_Northern_Cape"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,93 @@
+{
+ "description": {
+  "text": "Alfred Mynn, the great fast bowler of the 1830s, lived at Bearsted and liked beef and beer at the White Horse after a game on this green. On 29 April 1929 P. F. Warner brought an eleven here to play the South Africans, in the first days of their tour, with Frank Woolley, Patsy Hendren and Lord Tennyson in it, and the villagers saw 199 and 117 for 7 in a one-day draw. Old houses, the inn and a row of oast houses stand about the edge, and the field falls three metres from one side to the other.",
+  "sources": [
+   "https://www.pressreader.com/uk/kent-messenger-maidstone/20161028/282836485627093",
+   "https://en.wikipedia.org/wiki/Bearsted",
+   "https://i.imgci.com/db/ARCHIVE/1920S/1929/RSA_IN_ENG/RSA_WARNER-XI_29APR1929.html",
+   "https://en.wikipedia.org/wiki/Alfred_Mynn",
+   "Esri World Topo Map: 'The Green'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the White Horse",
+    "https://www.pressreader.com/uk/kent-messenger-maidstone/20161028/282836485627093"
+   ],
+   [
+    "the oast houses",
+    "https://commons.wikimedia.org/wiki/File:The_Oasts,_The_Green,_Bearsted,_Kent_-_geograph.org.uk_-_681762.jpg"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The White Horse Inn",
+   "ll": "51.274604,0.579176",
+   "feature": "f2",
+   "text": "Alfred Mynn was well over six feet tall and weighed more than twenty-one stone. This was the inn he came to after a match.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://www.pressreader.com/uk/kent-messenger-maidstone/20161028/282836485627093",
+    "https://en.wikipedia.org/wiki/Alfred_Mynn"
+   ],
+   "photo": {
+    "title": "White Horse, Bearsted - geograph.org.uk - 4152013.jpg",
+    "caption": "The White Horse in September 2014"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The village sign",
+   "ll": "51.274030,0.579700",
+   "feature": null,
+   "text": "The cricketer in the tall hat on the sign is Alfred Mynn, with his bat and a wicket of two stumps.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://www.pressreader.com/uk/kent-messenger-maidstone/20161028/282836485627093"
+   ],
+   "photo": {
+    "title": "The village sign at Bearsted - geograph.org.uk - 6616487.jpg",
+    "caption": "The sign in September 2020"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Oasts",
+   "ll": "51.272910,0.581300",
+   "feature": null,
+   "text": "Hops were dried in tall kilns like these when Kent grew them for the brewers. Six of the cones stand in a row below the green.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Oast_house",
+    "Esri World Topo Map: 'The Oasts'"
+   ],
+   "photo": {
+    "title": "The Oasts, The Green, Bearsted, Kent - geograph.org.uk - 681762.jpg",
+    "caption": "The kilns in February 2008"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The pond",
+   "ll": "51.273850,0.578900",
+   "feature": null,
+   "text": "A small pond with reeds and a willow lies in the corner of the green by Yeoman Lane.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Yeoman Lane'"
+   ],
+   "photo": {
+    "title": "Pond on the green, Bearsted - geograph.org.uk - 3043454.jpg",
+    "caption": "The pond in July 2012"
+   }
+  }
+ ],
+ "notes": []
+}

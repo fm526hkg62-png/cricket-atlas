@@ -1,0 +1,20 @@
+GROUND = dict(half=130, field='present', ring_note='The line follows the foot of the bank in the north, the front of the buildings in the west and the trees in the south-east. No rope is out.',
+  fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
+  square=m((-33,21),(21,10),(17,-16),(-38,1)), bearing=15.5, within=3,
+  note='The worn strips of the square can be seen. ' + MID,
+  ends=[('Mote Avenue End', 15.5), ('West Park Road End', 195.5)], ends_source=W + 'Mote_Park_(cricket_ground)',
+  ends_note='Mote Avenue runs along the northern side of the park.',
+  ring=m((-15,77),(5,77),(25,70),(44,60),(57,45),(64,25),(64,2),(60,-18),(52,-34),(40,-50),(25,-64),(5,-75),(-20,-80),(-44,-74),(-60,-62),(-72,-45),(-79,-26),(-80,-8),(-74,15),(-69,33),(-61,48),(-48,62),(-32,71)),
+  features=[
+    f('pavilion', m((-98,5),(-90,34),(-73,32),(-80,8)), 9, 'The pavilion', OS10 + "'Pav'"),
+    f('building', m((-86,60),(-70,58),(-67,40),(-84,38)), 6),
+    f('building', m((-62,54),(-58,64),(-38,74),(-34,70)), 4),
+    f('building', m((-88,-3),(-83,-3),(-81,-22),(-86,-22)), 4),
+    f('bank', m((-22,86),(5,86),(30,78),(42,66),(34,72),(5,80),(-22,80))),
+    f('trees', m((62,65),(85,70),(125,48),(125,62),(75,80),(55,75)), 18),
+    f('trees', m((70,0),(85,5),(85,-35),(68,-35)), 9),
+    f('trees', m((10,-80),(35,-62),(60,-38),(80,-60),(75,-100),(55,-95),(10,-95)), 18),
+    f('trees', m((-85,98),(-60,98),(-50,82),(-70,75)), 18),
+    f('trees', m((-105,-20),(-82,-52),(-75,-80),(-82,-110),(-105,-100)), 18),
+    f('road', m((-72,250),(-108,110),(-122,30),(-112,-60),(-106,-200)), name='Willow Way', src=ESRI + "'Willow Way'", line=True),
+    f('road', m((-72,240),(20,222),(140,205),(258,192)), name='Mote Avenue', src=ESRI + "'Mote Avenue'", line=True)])

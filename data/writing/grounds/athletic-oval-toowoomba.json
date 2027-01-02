@@ -1,0 +1,79 @@
+{
+ "description": {
+  "text": "Athletic Oval is in the northern streets of Toowoomba, a city on the crest of the Great Dividing Range and about 700 metres above the sea. Trees stand all along the Jellicoe Street side, and Toowoomba State High School has been the neighbour since the early 1960s. Seven touring teams played here between December 1894 and December 1963. Andrew Stoddart's were first, against eighteen men of Toowoomba, whose last wicket fell to the last ball of the day. The air is cool up here, and a pullover goes in the bag.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toowoomba",
+   "https://en.wikipedia.org/wiki/Toowoomba_State_High_School",
+   "https://historyoutthere.com/2025/11/28/toowoombas-historic-matches-against-england-a-cricket-legacy/",
+   "Esri World Topo Map: 'Jellicoe St'",
+   "OpenStreetMap: 'Toowoomba State High School'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Toowoomba State High School",
+    "OpenStreetMap: 'Toowoomba State High School'"
+   ],
+   [
+    "Jellicoe Street",
+    "Esri World Topo Map: 'Jellicoe St'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees on Jellicoe Street",
+   "ll": "-27.547244,151.965070",
+   "feature": "f5",
+   "text": "A thick row of trees grows along the road, just outside the boundary.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Jellicoe St'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Toowoomba State High School",
+   "ll": "-27.545488,151.965849",
+   "feature": "f10",
+   "text": "The school was founded in 1919 and moved to this side of the city over two years, 1961 and 1962. MCC were here in November 1962, as it settled in.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toowoomba_State_High_School",
+    "OpenStreetMap: 'Toowoomba State High School'",
+    "Atlas records: matches.csv"
+   ]
+  },
+  {
+   "kind": "hills",
+   "name": "Mount Lofty",
+   "ll": "-27.544057,151.970674",
+   "feature": null,
+   "text": "Toowoomba climbs to the edge of the range here, and beyond it the ground drops towards the coast.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toowoomba",
+    "photo"
+   ],
+   "photo": {
+    "title": "NEToowoomba.JPG",
+    "caption": "The city seen from Mount Lofty"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The eighteen of 1894",
+   "ll": "-27.546481,151.965242",
+   "feature": null,
+   "text": "England let Toowoomba have eighteen men in December 1894. They passed the English total and were all out to the last ball of the second day, so the match was drawn.",
+   "basis": "source",
+   "sources": [
+    "https://historyoutthere.com/2025/11/28/toowoombas-historic-matches-against-england-a-cricket-legacy/",
+    "Atlas records: matches.csv"
+   ]
+  }
+ ],
+ "notes": []
+}

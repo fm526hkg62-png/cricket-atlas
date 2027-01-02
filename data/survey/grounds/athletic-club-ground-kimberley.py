@@ -1,0 +1,16 @@
+GROUND = dict(half=110, field='lost', field_note='A diamond cutting factory took the place of the ground in 1989.',
+  pitch_note='The old ground is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-37,87),(-18,87),(-15,21),(-36,22)), 9),
+    f('building', m((-37,19),(-8,18),(-8,-7),(-37,-11)), 9),
+    f('building', m((-33,-11),(-12,-11),(-9,-73),(-31,-70)), 9),
+    f('building', m((2,73),(25,69),(27,18),(6,18)), 9),
+    f('building', m((6,18),(32,18),(34,-21),(7,-22)), 9),
+    f('building', m((8,-22),(29,-22),(31,-72),(10,-78)), 9),
+    f('trees', m((-55,80),(-40,82),(-40,25),(-55,25)), 18),
+    f('trees', m((-52,-12),(-37,-10),(-36,-60),(-50,-58)), 18),
+    f('railway', m((30,300),(33,200),(36,100),(60,0),(96,-72),(156,-120),(240,-198),(300,-240)), line=True),
+    f('other', m((8,281)), name='Kimberley Transport Museum', src=OSM + "'Kimberley Transport Museum'"),
+    f('road', m((-300,70),(-235,92),(-105,108),(50,125),(260,155),(300,195)), name='De Beers Terrace', src=ESRI + "'De Beers Ter'", line=True),
+    f('road', m((-108,300),(-112,170),(-125,0),(-130,-100),(-150,-200),(-145,-300)), name='Quinn Street', src=ESRI + "'Quinn St'", line=True),
+    f('road', m((-280,-90),(-130,-100),(-38,-110)), name='Villiers Street', src=ESRI + "'Villiers St'", line=True)])

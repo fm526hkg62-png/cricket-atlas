@@ -1,0 +1,22 @@
+GROUND = dict(half=130, field='present', ring_note='The line follows the edge of the grass in front of the seats.',
+  fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
+  square=m((-42,2),(33,24),(40,3),(-33,-20)), bearing=160.0, within=2,
+  note='The mown and worn strips of the square can be seen. ' + MID,
+  ends=[('Stuart Broad End', 160), ('Radcliffe Road End', 340)], ends_source=W + 'Trent_Bridge',
+  ends_note='Radcliffe Road runs behind the northern stands. The other end was called the Pavilion End until 2023, and the pavilion stands there.',
+  ring=m((0,71),(20,75),(39,75),(46,68),(50,54),(56,37),(63,18),(70,2),(72,-15),(70,-30),(62,-44),(48,-56),(30,-66),(6,-74),(-10,-65),(-25,-54),(-45,-40),(-65,-25),(-78,-12),(-85,5),(-87,25),(-82,34),(-60,45),(-40,58),(-20,67)),
+  features=[
+    f('pavilion', m((4,-79),(44,-65),(58,-73),(55,-90),(12,-103),(5,-94)), 18, 'The pavilion', OSM + "'Members Pavilion'"),
+    f('building', m((-82,58),(-72,84),(-45,92),(-12,112),(26,112),(32,98),(30,79),(-12,70),(-40,62),(-78,41)), 20),
+    f('stand', m((59,87),(71,90),(94,20),(74,7),(66,20),(52,62),(47,76)), 18, 'Fox Road Stand', W + 'Trent_Bridge'),
+    f('stand', m((-82,-17),(-76,-21),(0,-83),(0,-98),(-8,-108),(-20,-98),(-88,-32)), 20, 'Bridgford Road Stand', W + 'Trent_Bridge'),
+    f('building', m((-106,58),(-88,56),(-91,20),(-86,0),(-80,-12),(-88,-20),(-100,-6),(-106,20)), 9),
+    f('building', m((74,2),(98,2),(98,-28),(88,-32),(78,-28),(76,-12)), 9),
+    f('building', m((52,-60),(74,-42),(82,-36),(88,-50),(64,-76),(56,-72)), 9),
+    f('building', m((31,96),(40,100),(50,97),(52,82),(32,86)), 9),
+    f('road', m((-180,62),(-100,82),(0,112),(100,150),(258,196)), name='Radcliffe Road', src=ESRI + "'Radcliffe Road'", line=True),
+    f('road', m((40,215),(80,125),(105,50),(125,0),(132,-25)), name='Fox Road', src=ESRI + "'Fox Road'", line=True),
+    f('road', m((132,-25),(95,-80),(25,-145)), name='Hound Road', src=ESRI + "'Hound Road'", line=True),
+    f('road', m((-155,-3),(-60,-75),(0,-130),(130,-258)), name='Bridgford Road', src=ESRI + "'Bridgford Road'", line=True),
+    f('road', m((-205,95),(-172,40),(-158,-30),(-170,-110),(-240,-258)), name='Loughborough Road', src=ESRI + "'Loughborough Road'", line=True),
+    f('water', m((-258,165),(-235,210),(-225,258)), name='River Trent', src=W + 'Trent_Bridge', line=True)])

@@ -1,0 +1,100 @@
+{
+ "description": {
+  "text": "Cradock lies in the upper valley of the Great Fish River, in the wide brown country of the Karoo, with bare hills beyond the water. Lord Hawke's side came in February 1896, a week before the first Test, and MCC stopped here ten years later. Both games were drawn, and the players of 1906 were on their way from Queenstown to Grahamstown. Nothing found says where in the town the Standard club played, and the pin marks the likeliest large field.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nxuba",
+   "Atlas records: matches.csv, tests.csv",
+   "Esri World Imagery (aerial): trees, water and open ground only"
+  ],
+  "names": [
+   [
+    "the Great Fish River",
+    "https://en.wikipedia.org/wiki/Nxuba"
+   ],
+   [
+    "Cradock",
+    "https://en.wikipedia.org/wiki/Nxuba"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "church",
+   "name": "The Dutch Reformed church",
+   "ll": "-32.169290,25.617500",
+   "feature": null,
+   "text": "The Moederkerk of Cradock, built in 1868. It was designed after St Martin-in-the-Fields in Trafalgar Square, London.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Nxuba",
+    "https://en.wikipedia.org/wiki/Dutch_Reformed_Church,_Cradock",
+    "OpenStreetMap: 'NG Kerk'"
+   ],
+   "photo": {
+    "title": "NG kerk Cradock syaansig.jpg",
+    "caption": "The church from the side, 2012"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Schreiner House",
+   "ll": "-32.173480,25.617870",
+   "feature": null,
+   "text": "Olive Schreiner, who wrote The Story of an African Farm, lived here as a girl. Her brother came to Cradock in 1867 as headmaster. The house is a museum of her life now.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Nxuba",
+    "https://en.wikipedia.org/wiki/Olive_Schreiner"
+   ],
+   "photo": {
+    "title": "Olive Schreiner House Cradock-001.jpg",
+    "caption": "The house in Cross Street, 2012"
+   }
+  },
+  {
+   "kind": "hills",
+   "name": "Oukop",
+   "ll": "-32.160300,25.605800",
+   "feature": null,
+   "text": "One of the dry, stony hills that stand round the town. The Great Fish River runs between it and the field.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://www.wikidata.org/wiki/Q31700199",
+    "Esri World Topo Map: 'Great Fish'"
+   ],
+   "photo": {
+    "title": "View of Cradock, Eastern Cape, South Africa.jpg",
+    "caption": "Cradock and its hills, 1992"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The Great Fish River",
+   "ll": "-32.175760,25.616720",
+   "feature": null,
+   "text": "Cradock was founded as a military post on this river after the war of 1811 and 1812 with the Xhosa. Since 1975 a tunnel 83 kilometres long has brought it water from the Orange River.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nxuba",
+    "OpenStreetMap: 'Great Fish River'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Cradock Primary School",
+   "ll": "-32.160336,25.617973",
+   "feature": "f8",
+   "text": "The school stands beside the field. The nearest streets are Deary Avenue and Queen Street.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Cradock Primary School'",
+    "Esri World Topo Map: 'Deary Ave'",
+    "Esri World Topo Map: 'Queen St'"
+   ]
+  }
+ ],
+ "notes": []
+}

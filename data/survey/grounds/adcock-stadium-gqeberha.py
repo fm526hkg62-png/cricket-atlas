@@ -1,0 +1,15 @@
+GROUND = dict(half=110, field='altered', field_note='The field is marked for rugby today.',
+  ring_note='Only the lines of a rugby pitch can be made out between the fences, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen on the field, and no source found says how the pitch lay.',
+  features=[
+    f('building', m((-71,-18),(-63,-12),(-58,-18),(-52,-17),(-3,-68),(0,-77),(-7,-82),(-17,-72)), 9),
+    f('building', m((33,68),(41,76),(85,33),(78,24)), 6),
+    f('floodlight', m((38,67)), 25), f('floodlight', m((77,28)), 25),
+    f('wall', m((-78,13),(2,95),(108,-10),(30,-95)), 2, line=True),
+    f('building', m((48,-89),(55,-96),(76,-78),(72,-70)), 5),
+    f('building', m((-110,-90),(-103,-95),(-85,-76),(-95,-68)), 5),
+    f('building', m((-8,-95),(20,-120),(15,-126),(-12,-100)), 5),
+    f('building', m((145,-180),(190,-145),(200,-180),(160,-200)), 20),
+    f('trees', m((52,-103),(85,-62),(110,-35)), 18, line=True),
+    f('road', m((39,-300),(102,-216),(165,-15),(240,63),(300,126)), name='Lindsay Road', src=ESRI + "'Lindsay Rd'", line=True),
+    f('other', m((-190,-265)), name='Livingstone Hospital', src=ESRI + "'Livingstone Hospital'")])

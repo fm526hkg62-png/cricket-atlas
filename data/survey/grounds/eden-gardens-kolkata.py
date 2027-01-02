@@ -1,0 +1,15 @@
+GROUND = dict(pin=(88.34328, 22.564623), half=110, field='present',
+  flat='The land lies within a few metres of level; what lines there were followed trees and blocks of houses.',
+  square=px((610,735),(795,630),(905,830),(725,935)), bearing=150.5, within=3,
+  note='The strips of the square can be seen. ' + MID,
+  ends=[('Pavilion End', 150.5), ('High Court End', 330.5)], ends_source=W + 'Eden_Gardens',
+  ends_note='The High Court stands to the north of the ground, so the Pavilion End is the other.',
+  ring=px((270,760),(280,660),(312,560),(367,465),(442,387),(522,333),(590,303),(680,285),(760,281),(860,288),(960,314),(1050,360),(1130,427),(1190,502),(1230,590),(1248,680),(1250,770),(1240,870),(1210,960),(1160,1045),(1100,1110),(1020,1170),(930,1215),(840,1245),(750,1254),(650,1248),(560,1223),(470,1173),(390,1105),(335,1020),(295,930),(275,840)),
+  features=[
+    f('building', m((-71,-3),(-121,5),(-118,60),(-80,105),(-30,120),(30,122),(75,100),(110,50),(72,36),(45,61),(5,70),(-30,66),(-60,40)), 30),
+    f('building', m((72,36),(110,50),(130,20),(128,-20),(110,-65),(92,-88),(56,-54),(70,-25),(75,5)), 30),
+    f('building', m((-71,-6),(-121,3),(-110,-60),(-98,-72),(-60,-105),(0,-125),(18,-125),(18,-74),(-5,-75),(-40,-64),(-60,-42)), 30),
+    f('building', m((25,-95),(65,-78),(80,-95),(30,-118)), 5),
+    f('water', m((-123,92),(-180,30),(-251,-40)), name='The lake in Eden Gardens', src=ESRI + "'Eden Garden Park'", line=True),
+    f('water', m((-320,320)), name='The Hooghly River', src=W + 'Hooghly_River'),
+    f('floodlight', m((-4,138),), 55), f('floodlight', m((-119,52),), 55), f('floodlight', m((138,-49),), 55), f('floodlight', m((-7,-123),), 55)])

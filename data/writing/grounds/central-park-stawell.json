@@ -1,0 +1,154 @@
+{
+ "description": {
+  "text": "Fielders at Central Park stand on a sprinters' track, for the Stawell Gift is run across this grass every Easter. The land was set aside for cricket in the 1860s, close to the gold diggings. A timber grandstand went up in time for the races of 1899, a year after Andrew Stoddart's team had played here. Archie MacLaren's men came in January 1902. The next touring side, the Pakistanis, arrived eighty years later, almost to the day, and the railway station across the road was still there to meet them.",
+  "sources": [
+   "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
+   "https://vhd.heritagecouncil.vic.gov.au/places/112358/download-report",
+   "https://en.wikipedia.org/wiki/Stawell_Gift",
+   "https://en.wikipedia.org/wiki/Stawell,_Victoria",
+   "OpenStreetMap: 'Stawell'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Central Park",
+    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report"
+   ],
+   [
+    "the grandstand",
+    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The grandstand of 1899",
+   "ll": "-37.058058,142.774841",
+   "feature": "f1",
+   "text": "A Stawell builder, A. H. Barnes, put it up in three months for £593. It was restored in 1990, with the rows of timber seats kept.",
+   "basis": "photo",
+   "sources": [
+    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
+    "photo"
+   ],
+   "photo": {
+    "title": "Stawell Central Park No 1. Grandstand 001.JPG",
+    "caption": "The grandstand in April 2015"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The memorial gates",
+   "ll": "-37.057777,142.774723",
+   "feature": null,
+   "text": "Kay and Company cast these in their Stawell foundry for the fifty-seven men of the town who volunteered for the Boer War. The Premier of Victoria unveiled them in 1903.",
+   "basis": "photo",
+   "sources": [
+    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
+    "photo"
+   ],
+   "photo": {
+    "title": "Stawell Central Park Memorial Gates 001.JPG",
+    "caption": "The gates on Main Street in April 2015"
+   }
+  },
+  {
+   "kind": "scoreboard",
+   "name": "The scoreboard",
+   "ll": "-37.058585,142.773400",
+   "feature": null,
+   "text": "The board is made for running as well as cricket, with columns for the handicap and the place of each runner.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Stawell Central Park Scoreboard.JPG",
+    "caption": "The scoreboard in April 2015, two days after the Easter races",
+    "crop": [
+     0.1,
+     0.1,
+     1,
+     0.95
+    ]
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The track of the Stawell Gift",
+   "ll": "-37.058700,142.774500",
+   "feature": null,
+   "text": "The Gift has been run since 1878 and came to this field in 1898. The final is over 120 metres of grass, slightly uphill, with the faster runners starting farther back.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stawell_Gift",
+    "https://vhd.heritagecouncil.vic.gov.au/places/112358/download-report",
+    "photo"
+   ],
+   "photo": {
+    "title": "Stawell Central Park 002.JPG",
+    "caption": "The lanes still marked on the grass in April 2015"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Jack Donaldson memorial",
+   "ll": "-37.057890,142.774813",
+   "feature": null,
+   "text": "A granite memorial to Jack Donaldson, a professional sprinter who held world records from 100 to 400 yards. He was favourite for the Gift in 1906, lost a yard for a false start and was narrowly beaten.",
+   "basis": "photo",
+   "sources": [
+    "https://vhd.heritagecouncil.vic.gov.au/places/2048/download-report",
+    "https://en.wikipedia.org/wiki/Jack_Donaldson_(athlete)",
+    "photo"
+   ],
+   "photo": {
+    "title": "Stawell Central Park Jack Donaldson Memorial.JPG",
+    "caption": "The memorial in April 2015"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "Stawell railway station",
+   "ll": "-37.059339,142.773418",
+   "feature": "f11",
+   "text": "The line from Ararat runs along this side of the park, and the station is across the road from the boundary.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Stawell'",
+    "Esri World Topo Map: 'Stawell Ararat'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Stawell Railway Station 2025.jpg",
+    "caption": "The station from its northern side in December 2025"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "Cato Park Lake",
+   "ll": "-37.059366,142.777151",
+   "feature": "f13",
+   "text": "A small lake with willows on its banks, in the park of the same name.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Cato Park Lake'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Cato Park Stawell Victoria Australia.jpg",
+    "caption": "Cato Park in autumn"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "slope",
+   "text": "The Stawell Gift is run on this grass over 120 metres, and the track is described as rising on a slight gradient.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stawell_Gift"
+   ]
+  }
+ ]
+}

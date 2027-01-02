@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='lost', field_note='A shopping centre, opened after the last games of 1989, covers the field today.',
+  pitch_note='The field is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-58,22),(-2,-20),(-4,-30),(-64,8)), 9),
+    f('building', m((-5,-30),(44,36),(56,28),(8,-40)), 18),
+    f('building', m((40,42),(62,68),(80,54),(58,28)), 18),
+    f('building', m((-76,54),(8,128),(42,112),(-30,42)), 18),
+    f('building', m((17,-33),(28,-39),(67,16),(56,26)), 9),
+    f('building', m((31,-52),(44,-61),(107,31),(100,39),(90,28),(70,5)), 18),
+    f('building', m((35,110),(42,104),(102,76),(95,66)), 18),
+    f('building', m((-94,36),(-78,48),(-28,20),(-44,6),(-66,8)), 18),
+    f('other', m((15,45)), name='Priory Meadow Shopping Centre', src=ESRI + "'Priory Meadow Shopping Centre'"),
+    f('road', m((45,-68),(110,15),(148,110),(212,255)), name="Queen's Road", src=ESRI + "'Queens Road'", line=True),
+    f('road', m((-125,258),(-85,205),(0,145),(112,82)), name='South Terrace', src=ESRI + "'South Terrace'", line=True),
+    f('road', m((-105,40),(-10,-35),(42,-68)), name='Station Road', src=ESRI + "'Station Road'", line=True),
+    f('road', m((-140,45),(-85,120),(-28,172)), name='Devonshire Road', src=ESRI + "'Devonshire Road'", line=True)])

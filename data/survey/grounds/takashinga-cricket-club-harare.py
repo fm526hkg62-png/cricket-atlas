@@ -1,0 +1,16 @@
+GROUND = dict(half=110, field='present', ring_note='The mown grass runs on to the north and under the trees on the east without a clear line, so no boundary is drawn.',
+  square=m((-18,-14),(-5,-11),(-1,-37),(-12,-40)), bearing=167, within=3,
+  note='Two strips can be seen side by side. ' + MID, ends=[],
+  features=[
+    f('trees', m((-62,110),(-50,105),(-52,60),(-68,40),(-72,70)), 18),
+    f('trees', m((90,62),(75,45),(65,30),(55,0),(45,-35),(32,-62),(40,-70),(52,-62),(65,-30),(75,0),(88,30),(98,55)), 18),
+    f('building', m((-88,42),(-72,40),(-68,65),(-80,68)), 5),
+    f('building', m((-64,-74),(-60,-71),(-54,-76),(-56,-80)), 4),
+    f('building', m((-48,-87),(-41,-87),(-38,-93),(-47,-93)), 4),
+    f('building', m((31,-90),(33,-92),(41,-85),(39,-82)), 4),
+    f('building', m((-42,-100),(-25,-105),(-23,-118),(-38,-120)), 5),
+    f('building', m((-98,-78),(-88,-68),(-80,-72),(-75,-90),(-95,-98)), 5),
+    f('trees', m((-100,-150),(-20,-120),(0,-130),(30,-160),(-20,-195),(-70,-200)), 18),
+    f('other', m((120,122)), name='Salvation Army', src=OSM + "'Salvation Army'"),
+    f('road', m((-300,192),(-120,150),(60,105),(215,62),(300,40)), line=True),
+    f('road', m((-120,150),(-180,-75),(-105,-145),(40,-300)), name='51st Street', src=ESRI + "'51st Street'", line=True)])

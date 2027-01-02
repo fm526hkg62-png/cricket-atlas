@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='present',
+  pitch_note='The school has two squares today, one on each side of the small building in the middle of the field, set at different angles, and it is not recorded on which of them the touring side played, so no pitch line is drawn.',
+  features=[
+    f('building', m((0,-43),(16,-36),(20,-46),(3,-54)), 5),
+    f('other', m((-22,17),(-4,20),(6,0),(-16,-8))),
+    f('other', m((7,-96),(22,-96),(26,-113),(12,-117))),
+    f('building', m((16,112),(26,110),(45,62),(32,60)), 9),
+    f('trees', m((44,-22),(56,-22),(56,-36),(45,-36)), 9),
+    f('trees', m((-115,45),(-100,60),(-92,40),(-100,22),(-115,25)), 9),
+    f('other', m((-138,-58),(-86,-42),(-54,-134),(-112,-152))),
+    f('other', m((-105,-12),(-82,-4),(-78,-30),(-98,-32))),
+    f('building', m((-108,150),(-55,160),(-52,100),(-88,88)), 9),
+    f('other', m((50,120)), name='Christ College', src=ESRI + "'Christ College'"),
+    f('water', m((130,258),(160,160),(195,80),(258,0)), name='River Usk', src=W + 'Brecon', line=True),
+    f('road', m((-215,80),(-150,125),(-90,165),(0,212),(95,250)), name='Orchard Street and Bridge Street', src=ESRI + "'Orchard Street', 'Bridge Street'", line=True),
+    f('road', m((100,250),(150,165),(200,90)), name='Dinas Road', src=ESRI + "'Dinas Road'", line=True)])

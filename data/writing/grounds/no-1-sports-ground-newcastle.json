@@ -1,0 +1,95 @@
+{
+ "description": {
+  "text": "Horses raced on this land for some forty years before the city engineer, J. F. Shine, designed a cricket field for it in 1921, as large as the Sydney Cricket Ground. It opened in September 1922, and old trees now shade the grass along Parry Street and Union Street. Touring teams played 31 games on it between December 1928 and October 1997, most of them against Northern New South Wales. The coal harbour is to the north and the surf to the south-east, near enough for a swim after stumps.",
+  "sources": [
+   "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/",
+   "https://en.wikipedia.org/wiki/Newcastle_Number_1_Sports_Ground",
+   "Esri World Topo Map: 'Parry St'",
+   "Esri World Topo Map: 'Union St'",
+   "https://en.wikipedia.org/wiki/Newcastle,_New_South_Wales",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "J. F. Shine",
+    "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/"
+   ],
+   [
+    "Parry Street",
+    "Esri World Topo Map: 'Parry St'"
+   ],
+   [
+    "Union Street",
+    "Esri World Topo Map: 'Union St'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees on Union Street",
+   "ll": "-32.932108,151.764222",
+   "feature": "f8",
+   "text": "Large trees grow along the pavement and throw their shade over the grass outside the boundary.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Union St'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The old racecourse",
+   "ll": "-32.931900,151.761500",
+   "feature": null,
+   "text": "The Newcastle Racing Club leased this land from the Australian Agricultural Company in 1865. Its racecourse stayed until the early 1900s.",
+   "basis": "source",
+   "sources": [
+    "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/"
+   ],
+   "gone": true
+  },
+  {
+   "kind": "now",
+   "name": "The living map of 1951",
+   "ll": "-32.931500,151.763300",
+   "feature": null,
+   "text": "On 25 April 1951 six thousand schoolchildren stood on this field in the shape of Australia.",
+   "basis": "source",
+   "sources": [
+    "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "No. 2 Sportsground",
+   "ll": "-32.930487,151.761622",
+   "feature": "f19",
+   "text": "Newcastle's second sports ground is the neighbour here. Both are in National Park, which covers about fifty acres.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'No. 2 Sportsground'",
+    "https://newcastleweekly.com.au/upgrade-to-mark-no-1-sportsgrounds-maiden-century/",
+    "https://en.wikipedia.org/wiki/Newcastle_Number_1_Sports_Ground"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "Newcastle Harbour",
+   "ll": "-32.921120,151.788110",
+   "feature": null,
+   "text": "The Hunter River comes out to the sea here. No harbour in the world sends away more coal.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Newcastle,_New_South_Wales",
+    "OpenStreetMap: 'Newcastle Harbour'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Newcastle from the air - panoramio.jpg",
+    "caption": "The city, the harbour and the long beach to the north, from the air"
+   }
+  }
+ ],
+ "notes": []
+}

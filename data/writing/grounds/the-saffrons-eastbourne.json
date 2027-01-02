@@ -1,0 +1,94 @@
+{
+ "description": {
+  "text": "The clock tower of Eastbourne Town Hall is close by, and the sea a few streets away. Cricket began at the Saffrons in 1884, on land of the Duke of Devonshire, and the Australians were the first tourists in May 1896. In August 1921 Archie MacLaren, who was 49, picked and captained an England XI that beat the Australians here by 28 runs, and no side had beaten them before. The last seven of the twenty touring matches, between 1969 and 1978, were all against Derrick Robins's own eleven.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Saffrons",
+   "https://en.wikipedia.org/wiki/Eastbourne_Town_Hall",
+   "https://en.wikipedia.org/wiki/Archie_MacLaren",
+   "https://www.pitchcare.com/blogs/news/south-coast-s-spice-of-life",
+   "Esri World Topo Map: 'The Saffrons'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Eastbourne Town Hall",
+    "https://en.wikipedia.org/wiki/Eastbourne_Town_Hall"
+   ],
+   [
+    "the Saffrons",
+    "Esri World Topo Map: 'The Saffrons'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Eastbourne Town Hall",
+   "ll": "50.766706,0.277804",
+   "feature": "f11",
+   "text": "Lord Edward Cavendish laid the foundation stone on 9 October 1884, the year the Saffrons was first used. The clock tower is close enough for the football club to call this side the Bell End.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Eastbourne_Town_Hall",
+    "https://en.wikipedia.org/wiki/The_Saffrons"
+   ],
+   "photo": {
+    "title": "Eastbourne Town Hall from Saffron Road - geograph.org.uk - 2241629.jpg",
+    "caption": "The town hall from Saffrons Road in January 2011"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The football ground",
+   "ll": "50.766420,0.276180",
+   "feature": null,
+   "text": "Eastbourne's footballers have played here since 1886. A movable fence used to stand between the two games and was put up or taken down as the season required. The cricket field was then shifted a little to make room for a fixed one.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/The_Saffrons"
+   ],
+   "photo": {
+    "title": "Saffrons - Eastbourne Town Football Club - geograph.org.uk - 1379763.jpg",
+    "caption": "The football pitch in September 2007"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The entrance lodge",
+   "ll": "50.766006,0.276984",
+   "feature": null,
+   "text": "The turnstiles here were built in 1914, burnt in February 2004 and put back before the next season began. The year stands in large figures over the gate.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/The_Saffrons"
+   ],
+   "photo": {
+    "title": "Entrance to The Saffrons - geograph.org.uk - 1909030.jpg",
+    "caption": "The entrance in June 2010"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "slope",
+   "text": "The groundstaff speak of a fall of about six feet from one side of the ground to the other.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/south-coast-s-spice-of-life"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2019,
+   "text": "Part of the square was laid again in the autumn of 2018. By July 2019 fifty-five tonnes of Surrey loam had gone on to the ground, and the man in charge found distinctly more bounce in it than the year before.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/south-coast-s-spice-of-life"
+   ]
+  }
+ ]
+}

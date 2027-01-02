@@ -1,0 +1,15 @@
+GROUND = dict(half=110, field='present', ring_note='A paler circle about 45 metres from the middle can be seen, which is the inner circle of the field. The boundary itself cannot be made out.',
+  square=m((-8,9),(10,14),(13,-17),(-5,-16)), bearing=173.5, within=3,
+  note='Two pitches can be seen side by side, one under a cover, and a sightscreen stands at either end in the same line. ' + MID, ends=[],
+  features=[
+    f('building', m((-79,-47),(-64,-38),(-42,-62),(-54,-74)), 9),
+    f('sightscreen', m((-18,70),(0,72)), 4, line=True),
+    f('sightscreen', m((-4,-79),(18,-77)), 4, line=True),
+    f('trees', m((32,55),(38,55),(55,35),(70,20),(66,14),(50,28),(34,45)), 8),
+    f('trees', m((12,72),(22,75),(30,65),(26,56),(14,60)), 8),
+    f('trees', m((70,8),(82,0),(80,-10),(70,-8)), 8),
+    f('building', m((17,115),(45,130),(43,100),(18,108)), 5),
+    f('building', m((-70,190),(-35,215),(-22,210),(-5,175),(-35,145)), 5),
+    f('building', m((-35,-212),(35,-218),(38,-262),(-35,-262)), 5),
+    f('road', m((-138,-270),(-36,-198),(3,-153),(120,-54),(210,18),(300,93)), name='Gumede Street', src=ESRI + "'Gumede St'", line=True),
+    f('road', m((141,282),(300,114)), name='Vundla Drive', src=ESRI + "'Vundla Dr'", line=True)])

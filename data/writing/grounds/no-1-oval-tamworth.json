@@ -1,0 +1,67 @@
+{
+ "description": {
+  "text": "The Peel River runs just behind No 1 Oval, under a long line of trees, with the shops of Tamworth on the other side of Kable Avenue. In 1888, the year that Arthur Shrewsbury's team beat twenty-two men of the town, Tamworth became the first place in Australia to light its streets by electricity. Ivo Bligh's side had come in December 1882, for a match that was abandoned. MCC were next, in February 1963, and needed no extra light to win by ten wickets.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tamworth,_New_South_Wales",
+   "Esri World Topo Map: 'Peel'",
+   "Esri World Topo Map: 'Kable Ave'",
+   "https://en.wikipedia.org/wiki/Peel_River_(New_South_Wales)",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Peel River",
+    "Esri World Topo Map: 'Peel'"
+   ],
+   [
+    "Kable Avenue",
+    "Esri World Topo Map: 'Kable Ave'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "water",
+   "name": "The Peel River",
+   "ll": "-31.092590,150.927240",
+   "feature": "f13",
+   "text": "John Oxley came down this valley in 1818 and named the river after Robert Peel. He wrote that it would be impossible to find a finer country.",
+   "basis": "aerial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tamworth,_New_South_Wales",
+    "https://en.wikipedia.org/wiki/Peel_River_(New_South_Wales)",
+    "Esri World Topo Map: 'Peel'",
+    "aerial"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The first electric street lights",
+   "ll": "-31.090900,150.929900",
+   "feature": null,
+   "text": "Tamworth switched on electric street lights in 1888, the first place in Australia to have them, and is known for it as the First Town of Lights.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tamworth,_New_South_Wales",
+    "photo"
+   ],
+   "photo": {
+    "title": "Map of electric street lighting in Tamworth NSW, 1888.jpg",
+    "caption": "The lamps and cables of 1888, with the river below the town"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "Bicentennial Park",
+   "ll": "-31.093698,150.929867",
+   "feature": "f14",
+   "text": "Lawns and tall trees carry on down the river bank from the oval.",
+   "basis": "aerial",
+   "sources": [
+    "Esri World Topo Map: 'Bicentennial Park'",
+    "aerial"
+   ]
+  }
+ ],
+ "notes": []
+}

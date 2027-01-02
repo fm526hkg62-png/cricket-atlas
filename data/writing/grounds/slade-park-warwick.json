@@ -1,0 +1,65 @@
+{
+ "description": {
+  "text": "Slade Park fills a whole block of Warwick's street grid, with a few large trees at its corners. The town is a market for the farms of the Darling Downs, and the Condamine River comes out of its banks here now and then. MCC came in December 1928, in the week after the first Test in Brisbane, and beat Queensland Country by an innings. The Indians of 1947 and MCC again in 1970 were the other two visitors. The field tilts a little, so a push towards the low side is worth running.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Warwick,_Queensland",
+   "Esri World Topo Map: 'Wood St'",
+   "Esri World Topo Map: 'Canning St'",
+   "Atlas survey: slope",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Slade Park",
+    "https://en.wikipedia.org/wiki/Aberfoyle,_Warwick"
+   ],
+   [
+    "the Condamine River",
+    "https://en.wikipedia.org/wiki/Warwick,_Queensland"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The corner trees",
+   "ll": "-28.221895,152.036393",
+   "feature": "f5",
+   "text": "Large trees grow beside Canning Street, where the grass outside the boundary is in shade for part of the day.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Canning St'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Aberfoyle",
+   "ll": "-28.220400,152.034600",
+   "feature": null,
+   "text": "A timber house with wide verandas, built on Wood Street in 1910 for a dentist, Peter Affleck. It is a listed building of Queensland now.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aberfoyle,_Warwick",
+    "photo"
+   ],
+   "photo": {
+    "title": "Aberfoyle, 35 Wood Street, Warwick, 2015 01.JPG",
+    "caption": "Aberfoyle in June 2015"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The line south",
+   "ll": "-28.223483,152.036823",
+   "feature": "f10",
+   "text": "The South Western Railway bends through the next streets on its way out of Warwick.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'South Western Railway'",
+    "aerial"
+   ]
+  }
+ ],
+ "notes": []
+}

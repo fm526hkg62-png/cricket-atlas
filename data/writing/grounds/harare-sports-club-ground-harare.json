@@ -1,0 +1,95 @@
+{
+ "description": {
+  "text": "Jacaranda trees stand round this ground in the heart of Harare, with the presidential palace on one side and the Royal Harare Golf Club on another. The city is on a plateau nearly 5,000 feet up, and the air is cool and dry for the tropics. Cricketers have met here since 1900, when it was the Salisbury Sports Club. Zimbabwe played their first Test on the field in October 1992, against India, and won a Test for the first time here in February 1995, against Pakistan.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+   "https://en.wikipedia.org/wiki/Harare",
+   "Esri World Topo Map: 'Royal Harare Golf Club'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Royal Harare Golf Club",
+    "Esri World Topo Map: 'Royal Harare Golf Club'"
+   ],
+   [
+    "the presidential palace",
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club"
+   ],
+   [
+    "the Salisbury Sports Club",
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "-17.813379,31.050806",
+   "feature": "f3",
+   "text": "The gabled pavilion is the old heart of the club. Its bar is the Centurion, with wooden tables outside, and the family of the writer Liam Brickhill have their usual place at one of them.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "https://www.espncricinfo.com/print/story/1214960"
+   ]
+  },
+  {
+   "kind": "stand",
+   "name": "Castle Corner",
+   "ll": "-17.814674,31.050527",
+   "feature": "f5",
+   "text": "The stand at the corner by the road, with the livelier of the ground's two bars. It is for people who like some noise with their cricket.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "OpenStreetMap: 'Castle Corner'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Royal Harare Golf Club",
+   "ll": "-17.812539,31.049202",
+   "feature": "f11",
+   "text": "The course begins behind the pavilion side of the ground, over a belt of trees. The cricket club has its own tennis, squash and rugby as well.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "OpenStreetMap: 'Royal Harare Golf Club'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The jacarandas",
+   "ll": "-17.814798,31.051702",
+   "feature": "f8",
+   "text": "Jacarandas and other big trees stand along Josiah Tongogara Avenue, on this side of the ground. In the picture one of their kind is in flower in the middle of the city.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "aerial",
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "Esri World Topo Map: 'Josiah Tongogara Avenue'"
+   ],
+   "photo": {
+    "title": "2006 Harare Zimbabwe 279073454.jpg",
+    "caption": "A jacaranda in Harare, 2006"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "State House",
+   "ll": "-17.812090,31.058000",
+   "feature": null,
+   "text": "The official residence of the President of Zimbabwe. It was built in 1910 in the Cape Dutch style, and was called Government House until the country had its independence.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harare_Sports_Club",
+    "OpenStreetMap: 'State House'",
+    "https://en.wikipedia.org/wiki/State_House,_Harare"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,179 @@
+{
+ "description": {
+  "text": "Two old pavilions with green iron roofs, the Members' and the Ladies', look out over the grass from between the big white stands of the Sydney Cricket Ground. Soldiers of the garrison opened the field in February 1854, and the park around it has Moreton Bay figs planted by a mayor of the city. Lord Harris's side came in January 1879. In all 107 tours have played here, and 31 of them ended here, with the clock on the Members' roof to tell them how long was left.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+   "Esri World Topo Map: 'Moore Park'",
+   "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground,_during_the_2017-18_Ashes-2.jpg",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Members' Pavilion",
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground"
+   ],
+   [
+    "the Ladies' Pavilion",
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground"
+   ],
+   [
+    "Moreton Bay figs",
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The Members' Pavilion",
+   "ll": "-33.890993,151.224094",
+   "feature": "f7",
+   "text": "Rebuilt in 1886 with a clock tower, and roofed in iron that is painted green. The home side and the visitors both still dress here.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+    "photo"
+   ],
+   "photo": {
+    "title": "Sydney Cricket Ground, during the 2017-18 Ashes-2.jpg",
+    "caption": "The green roofs of the two old pavilions during the Ashes Test of January 2018",
+    "crop": [
+     0,
+     0.35,
+     0.72,
+     0.95
+    ]
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The Ladies' Pavilion",
+   "ll": "-33.891334,151.223826",
+   "feature": "f6",
+   "text": "Opened in 1896 as the Ladies' Stand. In the same year a concrete track for cyclists was laid round the inside of the boundary, and it stayed until 1920.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+    "photo"
+   ],
+   "photo": {
+    "title": "Cricket at the Sydney Cricket Ground, 12 December 1903.jpg",
+    "caption": "The second day of the first Test, 12 December 1903. The two old pavilions are on the far side, to the left",
+    "crop": [
+     0,
+     0,
+     0.62,
+     1
+    ]
+   }
+  },
+  {
+   "kind": "hills",
+   "name": "The Hill",
+   "ll": "-33.892534,151.225381",
+   "feature": "f3",
+   "text": "Until 1991 this was a bare slope of grass. A spectator known as Yabba made his name here with remarks shouted at the players, and he has a bronze statue in the Victor Trumper Stand, which covered the place in 2008.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Yabba",
+    "photo"
+   ],
+   "gone": true,
+   "photo": {
+    "title": "Test Match, 1930 (8415569553).jpg",
+    "caption": "The Hill and the concrete scoreboard behind it, in a photograph dated 1930"
+   }
+  },
+  {
+   "kind": "scoreboard",
+   "name": "Ned Gregory's scoreboard",
+   "ll": "-33.892750,151.225600",
+   "feature": null,
+   "text": "Ned Gregory, who looked after the ground, built a scoreboard here in the 1890s that was praised as one of the wonders of the cricket world. Oysters were sold beneath it. It was closed in 1924.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Ned_Gregory",
+    "photo"
+   ],
+   "gone": true,
+   "photo": {
+    "title": "Scg scoreboard 1900.jpg",
+    "caption": "The board in about January 1901, with New South Wales all out for 918"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The Moreton Bay figs",
+   "ll": "-33.890700,151.222700",
+   "feature": null,
+   "text": "Charles Moore, mayor of Sydney in the 1860s, planted Moreton Bay figs across the common that now carries his name. Some of them are still growing in Moore Park.",
+   "basis": "aerial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Moore_Park,_New_South_Wales",
+    "aerial",
+    "Esri World Topo Map: 'Moore Park'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Albert Cotter Bridge",
+   "ll": "-33.890050,151.220600",
+   "feature": null,
+   "text": "A footbridge over Anzac Parade, opened in time for the World Cup of 2015. It is named after Tibby Cotter, an Australian Test cricketer who was killed at Beersheba on 31 October 1917.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Cotter_Bridge",
+    "https://en.wikipedia.org/wiki/Tibby_Cotter"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The old Sydney Showground",
+   "ll": "-33.893333,151.226944",
+   "feature": null,
+   "text": "Sydney held its Royal Easter Show next door from 1882 until 1997. In the late 1970s World Series Cricket, which could not have the cricket ground, played on the showground instead.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Showground_(Moore_Park)",
+    "photo"
+   ],
+   "gone": true,
+   "photo": {
+    "title": "Highland Gathering, New Year's Day, Sydney Showground, 1 January 1937 - photographer Sam Hood (11656633936).jpg",
+    "caption": "A Highland gathering on the showground, New Year's Day 1937"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The square is Bulli soil, a volcanic clay from the foot of the Illawarra escarpment, south of Sydney. Tom Parker, the curator, said in 2006 that about 65 per cent of it was clay, and that it had been used here \"since day one\".",
+   "year": 2006,
+   "sources": [
+    "https://www.espncricinfo.com/story/_/id/263042"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "Tom Parker, the curator, said in 2006 that the clay \"makes the pitch set hard and provides true bounce\". He added that by the fourth day, and certainly on the fifth, \"it will break up and take spin\".",
+   "year": 2006,
+   "sources": [
+    "https://www.espncricinfo.com/story/_/id/263042"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "Ian Peebles, the former England bowler, wrote in 1960 of \"a perfect wicket, beautiful light, a spacious and smooth outfield\".",
+   "year": 1960,
+   "sources": [
+    "https://www.espncricinfo.com/story/1960-peebles-on-australian-cricket-grounds-67716"
+   ]
+  }
+ ]
+}

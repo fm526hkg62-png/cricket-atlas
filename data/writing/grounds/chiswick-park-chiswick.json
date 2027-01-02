@@ -1,0 +1,55 @@
+{
+ "description": {
+  "text": "\"The pretty ground of the Chiswick Park Club\", one reporter called it, when C. I. Thornton brought an eleven here to play the Australians on 2 and 3 July 1886. The heat was oppressive, Prince Christian came to watch, and W. Bruce made 106. There were still orchards and meadows by the river, and the trains ran past one side of the field as they do today. A primary school, flats and the houses of Grove Park stand on the grass now.",
+  "sources": [
+   "https://archive.acscricket.com/cricket/1886/287",
+   "https://en.wikipedia.org/wiki/Dukes_Meadows",
+   "https://en.wikipedia.org/wiki/Chiswick_railway_station",
+   "Esri World Topo Map: 'Grove Park Primary School'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Grove Park Primary School",
+    "Esri World Topo Map: 'Grove Park Primary School'"
+   ],
+   [
+    "the railway",
+    "https://en.wikipedia.org/wiki/Chiswick_railway_station"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "Grove Park Primary School",
+   "ll": "51.484580,-0.271274",
+   "feature": "f1",
+   "text": "The school stands in the middle of what was the cricket field of Chiswick Park, with flats and houses round it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Grove Park Primary School'"
+   ]
+  },
+  {
+   "kind": "railway",
+   "name": "The railway",
+   "ll": "51.483916,-0.272727",
+   "feature": "f10",
+   "text": "The line through Chiswick opened in 1849, so trains were already going by when the Australians played. Grove Park Terrace still crosses it on the level.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Chiswick_railway_station",
+    "Esri World Topo Map: 'Grove Park Terrace'"
+   ],
+   "photo": {
+    "title": "Level Crossing on Grove Park Terrace - geograph.org.uk - 1850288.jpg",
+    "caption": "The level crossing in May 2010"
+   }
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='altered', field_note='The field is marked out for football today, and no cricket square can be seen.',
+  pitch_note='No plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('other', m((-88,0),(14,0),(14,-60),(-88,-60))),
+    f('other', m((-88,-62),(2,-62),(2,-122),(-88,-122))),
+    f('other', m((0,-60)), name='Site of a pavilion', src=OS10 + "'Pav.'"),
+    f('building', m((0,-220),(35,-215),(36,-228),(2,-236)), 5),
+    f('trees', m((-95,18),(-50,10),(12,10),(16,60),(60,64),(55,110),(-20,125),(-60,75)), 6),
+    f('trees', m((60,64),(112,62)), 9, line=True),
+    f('trees', m((-102,10),(-112,-20),(-112,-80),(-118,-125)), 9, line=True),
+    f('trees', m((95,-60),(88,-110),(80,-170)), 9, line=True),
+    f('building', m((74,98),(82,98),(84,72),(74,72)), 6),
+    f('building', m((110,-12),(122,-12),(122,-28),(110,-28)), 6),
+    f('road', m((45,210),(-20,125),(-90,45),(-118,0),(-128,-60),(-122,-160),(-100,-250)), line=True),
+    f('road', m((180,140),(165,60),(162,-100),(155,-170)), name='Greystones Road', src=ESRI + "'Greystones Road'", line=True),
+    f('water', m((38,258),(-20,190),(-105,95),(-145,30),(-150,-60),(-130,-180),(-112,-258),(-198,-258),(-215,-130),(-218,-10),(-200,65),(-150,150),(-60,258)), name='River Trent', src=ESRI + "'River Trent'")])

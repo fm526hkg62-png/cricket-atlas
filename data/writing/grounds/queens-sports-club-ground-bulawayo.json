@@ -1,0 +1,87 @@
+{
+ "description": {
+  "text": "A long line of wattle trees shades the grass at Queens, and the public have the best of the shade. The ground is just to the north of the middle of Bulawayo, a city laid out with streets wide enough to turn an ox wagon in. Sri Lanka played the first Test here in October 1994. Two years later England were held to a draw on the same field, and when the last ball was bowled the scores were level. No Test had ever finished that way before.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queens_Sports_Club",
+   "https://www.espncricinfo.com/print/story/135660",
+   "https://en.wikipedia.org/wiki/Bulawayo",
+   "https://en.wikipedia.org/wiki/Tied_Test",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Queens Sports Club",
+    "https://en.wikipedia.org/wiki/Queens_Sports_Club"
+   ],
+   [
+    "the wattle trees",
+    "https://www.espncricinfo.com/print/story/135660"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The wattle trees",
+   "ll": "-20.145334,28.589709",
+   "feature": "f3",
+   "text": "The bank on this side is nearly all in the shade of these trees. Steven Price, writing for Cricinfo, found that spectators were free to sit on the grass or in the stands beneath the branches.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.espncricinfo.com/print/story/135660"
+   ]
+  },
+  {
+   "kind": "stand",
+   "name": "The big stand",
+   "ll": "-20.145108,28.588274",
+   "feature": "f6",
+   "text": "This is the noisy side. Steven Price called it \"the most noisy, colourful and enthusiastic part of the ground\", and added that nobody in it gave the visiting players any trouble.",
+   "basis": "source",
+   "sources": [
+    "https://www.espncricinfo.com/print/story/135660"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Airport End",
+   "ll": "-20.144431,28.588915",
+   "feature": "f1",
+   "text": "The road out to the airport passes here, and the end is named after it. The suburb behind is North End.",
+   "basis": "source",
+   "sources": [
+    "https://www.espncricinfo.com/print/story/135660"
+   ]
+  },
+  {
+   "kind": "railway",
+   "name": "Bulawayo station",
+   "ll": "-20.161220,28.572700",
+   "feature": null,
+   "text": "Garratts, steam engines with a boiler slung between two sets of wheels, were still at work here in July 1992, when this picture was taken. Cecil Rhodes's own railway coach is kept in the museum beside the station.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Bulawayo_Railway_Museum",
+    "OpenStreetMap: 'Bulawayo'"
+   ],
+   "photo": {
+    "title": "0311 BulawayoZimbabwe 19920729.jpg",
+    "caption": "Garratt engines at Bulawayo, July 1992"
+   }
+  },
+  {
+   "kind": "scoreboard",
+   "name": "The scorers' box",
+   "ll": "-20.145785,28.588915",
+   "feature": "f2",
+   "text": "During a match between Eastern Province and Rhodesia in 1954-55, lightning struck the electrical equipment and the scorers' box filled with smoke and sparks. No source found says where the box stood.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Queens_Sports_Club"
+   ]
+  }
+ ],
+ "notes": []
+}
