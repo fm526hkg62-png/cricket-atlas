@@ -1,6 +1,6 @@
 """The weather lane's own: data/weather/<id>.json (usual wind and air, climate) for every ground whose records have been fetched, and site/data/days/<id>.csv (match days).
 build.py then puts them into air.csv and into the surveys.
-Raw answers: ATLAS_WEATHER, one file a request, named <ground>_<from>_<to>.json. usage: air.py [years, default 2020-2024]
+Raw answers: ATLAS_WEATHER, one file a request, named <ground>_<from>_<to>.json. usage: air.py
 
 Open-Meteo gives a whole answer at one fixed offset from Greenwich, so a summer hour in England is an hour out as it comes.
 GRID says how fine the records are: found by wind_grid.py, which asks for the same hours model by model and sees which one the plain answer equals.
@@ -10,7 +10,8 @@ from zoneinfo import ZoneInfo
 import numpy as np
 from geo import HERE, ROOT
 from build import WEATHER, build, dump
-RAW = os.environ.get('ATLAS_WEATHER', '/home/user/w/wx'); DATA = os.path.join(ROOT, 'site/data'); HOURS = range(9, 20); GRID = 9
+from wind_fetch import U, YEARS, full, groups, months, points, runs
+RAW = os.environ.get('ATLAS_WEATHER', '/home/user/w/wx'); GROUPS = groups(); DATA = os.path.join(ROOT, 'site/data'); HOURS = range(9, 20); GRID = 9
 rd = lambda f: list(csv.DictReader(open(os.path.join(DATA, f), newline='', encoding='utf-8')))
 
 def offset(day, zone, memo={}):
@@ -42,56 +43,72 @@ def hours(raw, zone):
         old = a, v
     return o
 
-def usual_wind(H):
+def usual(i):
+    """the answers that hold a ground's usual weather: its own five years, or those of the ground it shares a grid point with, their temperatures put right for the height
+    (the service itself takes 0.65 degrees off for each 100 m between its grid and the ground)"""
+    own = full(i)
+    if os.path.exists(own): return [json.load(open(own))], set(range(1, 13))
+    p = points()
+    if i not in p: return [], set()
+    host = GROUPS[tuple(p[i][:2])]; k = host[0]; dz = p[k][2] - p[i][2]; ms = set(range(1, 13)) if os.path.exists(full(k)) else set().union(*(months(j) for j in host))
+    F = [full(k)] if os.path.exists(full(k)) else [f'{U}{k}_{a}_{b}.json' for a, b in runs(ms)]
+    if not all(map(os.path.exists, F)): return [], set()
+    o = [json.load(open(f)) for f in F]
+    for r in o:
+        for v in ('temperature_2m', 'dew_point_2m'): r['hourly'][v] = [x if x is None else x + .0065 * dz for x in r['hourly'][v]]
+    return o, ms
+
+def usual_wind(H, ms):
     acc = collections.defaultdict(list)
     for (d, h), v in H.items():
         if h in HOURS and v[0] is not None and v[1] is not None: acc[d.month, h].append(v[:2])
     out = {}
-    for m in range(1, 13):
+    for m in sorted(ms):
         out[str(m)] = {'hours': {}}
         for h in HOURS:
             a = np.array(acc[m, h]); s = a[:, 0]; t = np.radians(a[:, 1]); e, n = (s * np.sin(t)).mean(), (s * np.cos(t)).mean()
             out[str(m)]['hours'][str(h)] = [round(math.degrees(math.atan2(e, n))) % 360, round(float(s.mean()), 1), round(float(math.hypot(e, n) / s.mean()), 2)]
     return out
 
-def usual_air(H):
+def usual_air(H, ms):
     """mean temperature, relative humidity and cloud cover for each month and local hour"""
     acc = collections.defaultdict(list)
     for (d, h), v in H.items():
         if h in HOURS and None not in v[2:3] + v[4:6]: acc[d.month, h].append((v[2], v[4], v[5]))
     f = lambda q: [round(float(q[0]), 1), round(float(q[1])), round(float(q[2]))]
-    return {str(m): {'hours': {str(h): f(np.mean(acc[m, h], axis=0)) for h in HOURS}} for m in range(1, 13)}
+    return {str(m): {'hours': {str(h): f(np.mean(acc[m, h], axis=0)) for h in HOURS}} for m in sorted(ms)}
 
-def climate(raw, zone):
+def climate(raws, H, ms, zone):
     """monthly means of the day's highest and lowest record, and of the dew point at 15:00"""
     days = collections.defaultdict(list); dew = collections.defaultdict(list)
-    for a, v in records(raw, zone):
+    for a, v in (q for raw in raws for q in records(raw, zone)):
         if v[2] is not None: days[a.date()].append(v[2])
-    for (d, h), v in hours(raw, zone).items():
+    for (d, h), v in H.items():
         if h == 15 and v[3] is not None: dew[d.month].append(v[3])
     hi, lo = collections.defaultdict(list), collections.defaultdict(list)
     for d, v in days.items():
-        if len(v) >= 23: hi[d.month].append(max(v)); lo[d.month].append(min(v))
-    f = lambda q: [round(float(np.mean(q[m])), 1) for m in range(1, 13)]
-    return f(hi) + f(lo) + f(dew)
+        if len(v) >= 23 and d.year in YEARS: hi[d.month].append(max(v)); lo[d.month].append(min(v))
+    return {k: {str(m): round(float(np.mean(q[m])), 1) for m in sorted(ms)} for k, q in (('tmax', hi), ('tmin', lo), ('dew', dew))}
 
 def games():
     g = [(m['id'], m['ground_id'], m['start_date'], m['end_date'] or m['start_date']) for m in rd('matches.csv') + rd('internationals.csv')]
     return g + [(f"{t['tour_id']}-T{t['no']}", t['ground_id'], t['start_date'], t['end_date'] or t['start_date']) for t in rd('tests.csv')]
 
 if __name__ == '__main__':
-    years = sys.argv[1] if len(sys.argv) > 1 else '2020-2024'; a, b = years.split('-'); Z = json.load(open(os.path.join(HERE, 'zones.json'))); n = miss = k = 0
-    os.makedirs(WEATHER, exist_ok=True); os.makedirs(os.path.join(DATA, 'days'), exist_ok=True); by = collections.defaultdict(list)
+    years = '2020-2024'; Z = json.load(open(os.path.join(HERE, 'zones.json'))); n = miss = k = 0
+    os.makedirs(WEATHER, exist_ok=True); os.makedirs(os.path.join(DATA, 'days'), exist_ok=True); by = collections.defaultdict(list); files = collections.defaultdict(list)
     for x in sorted(games()): by[x[1]].append(x)
+    for f in glob.glob(os.path.join(RAW, '*.json')):
+        q = os.path.basename(f)[:-5].split('_')
+        if len(q) == 3 and not (q[1].endswith('-01-01') and q[2].endswith('-12-31')): files[q[0]].append(f)
     for i, z in Z.items():
-        f = os.path.join(RAW, f'{i}_{a}-01-01_{b}-12-31.json')
-        if os.path.exists(f):
-            raw = json.load(open(f)); H = hours(raw, z); c = climate(raw, z); k += 1
-            dump(os.path.join(WEATHER, i + '.json'), {'years': years, 'wind': {'years': years, 'grid_km': GRID, 'months': usual_wind(H)}, 'air': {'years': years, 'grid_km': GRID, 'months': usual_air(H)},
-                 'climate': {q: {str(m + 1): c[12 * p + m] for m in range(12)} for p, q in enumerate(('tmax', 'tmin', 'dew'))}})
+        raws, ms = usual(i)
+        if raws:
+            H = {}; k += 1
+            for r in raws: H.update({q: v for q, v in hours(r, z).items() if q[0].year in YEARS})
+            dump(os.path.join(WEATHER, i + '.json'), {'years': years, 'wind': {'years': years, 'grid_km': GRID, 'months': usual_wind(H, ms)}, 'air': {'years': years, 'grid_km': GRID, 'months': usual_air(H, ms)}, 'climate': climate(raws, H, ms, z)})
         H = {}
-        for f in glob.glob(os.path.join(RAW, i + '_*.json')):
-            if not f.endswith('-12-31.json') or '-01-01_' not in f: H.update(hours(json.load(open(f)), z))
+        for f in files[i]: H.update(hours(json.load(open(f)), z))
         if not H: continue
         out = []
         for m, _, p, q in by[i]:
