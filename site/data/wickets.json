@@ -1,0 +1,2142 @@
+{
+ "made": "2027-01-02",
+ "from": 2001,
+ "countries": {
+  "Australia": {
+   "test": {
+    "matches": 124,
+    "wickets": 3842,
+    "spin": 874,
+    "pace": 2938,
+    "unknown": 30
+   },
+   "first_class": {
+    "matches": 228,
+    "wickets": 7153,
+    "spin": 1320,
+    "pace": 5611,
+    "unknown": 222
+   }
+  },
+  "Bangladesh": {
+   "test": {
+    "matches": 69,
+    "wickets": 2108,
+    "spin": 1307,
+    "pace": 801,
+    "unknown": 0
+   }
+  },
+  "Canada": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 32,
+    "spin": 13,
+    "pace": 18,
+    "unknown": 1
+   }
+  },
+  "England": {
+   "test": {
+    "matches": 151,
+    "wickets": 4874,
+    "spin": 974,
+    "pace": 3898,
+    "unknown": 2
+   },
+   "first_class": {
+    "matches": 1447,
+    "wickets": 42787,
+    "spin": 8576,
+    "pace": 33735,
+    "unknown": 476
+   }
+  },
+  "Hong Kong": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 27,
+    "spin": 8,
+    "pace": 19,
+    "unknown": 0
+   }
+  },
+  "India": {
+   "test": {
+    "matches": 99,
+    "wickets": 3024,
+    "spin": 1886,
+    "pace": 1138,
+    "unknown": 0
+   }
+  },
+  "Ireland": {
+   "test": {
+    "matches": 1,
+    "wickets": 32,
+    "spin": 4,
+    "pace": 28,
+    "unknown": 0
+   },
+   "first_class": {
+    "matches": 2,
+    "wickets": 56,
+    "spin": 17,
+    "pace": 39,
+    "unknown": 0
+   }
+  },
+  "Kenya": {
+   "first_class": {
+    "matches": 4,
+    "wickets": 126,
+    "spin": 51,
+    "pace": 60,
+    "unknown": 15
+   }
+  },
+  "Namibia": {
+   "first_class": {
+    "matches": 3,
+    "wickets": 91,
+    "spin": 32,
+    "pace": 53,
+    "unknown": 6
+   }
+  },
+  "New Zealand": {
+   "test": {
+    "matches": 85,
+    "wickets": 2633,
+    "spin": 522,
+    "pace": 2108,
+    "unknown": 3
+   },
+   "first_class": {
+    "matches": 355,
+    "wickets": 10793,
+    "spin": 2670,
+    "pace": 7823,
+    "unknown": 300
+   }
+  },
+  "Northern Ireland": {
+   "test": {
+    "matches": 2,
+    "wickets": 61,
+    "spin": 12,
+    "pace": 47,
+    "unknown": 2
+   }
+  },
+  "Pakistan": {
+   "test": {
+    "matches": 38,
+    "wickets": 1144,
+    "spin": 556,
+    "pace": 578,
+    "unknown": 10
+   }
+  },
+  "Papua New Guinea": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 40,
+    "spin": 18,
+    "pace": 18,
+    "unknown": 4
+   }
+  },
+  "Scotland": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 5,
+    "spin": 1,
+    "pace": 4,
+    "unknown": 0
+   }
+  },
+  "South Africa": {
+   "test": {
+    "matches": 102,
+    "wickets": 3288,
+    "spin": 613,
+    "pace": 2671,
+    "unknown": 4
+   },
+   "first_class": {
+    "matches": 1,
+    "wickets": 33,
+    "spin": 13,
+    "pace": 15,
+    "unknown": 5
+   }
+  },
+  "Sri Lanka": {
+   "test": {
+    "matches": 89,
+    "wickets": 2743,
+    "spin": 1743,
+    "pace": 996,
+    "unknown": 4
+   },
+   "first_class": {
+    "matches": 134,
+    "wickets": 3599,
+    "spin": 1908,
+    "pace": 757,
+    "unknown": 934
+   }
+  },
+  "United Arab Emirates": {
+   "test": {
+    "matches": 31,
+    "wickets": 987,
+    "spin": 553,
+    "pace": 426,
+    "unknown": 8
+   },
+   "first_class": {
+    "matches": 2,
+    "wickets": 78,
+    "spin": 29,
+    "pace": 43,
+    "unknown": 6
+   }
+  },
+  "Wales": {
+   "test": {
+    "matches": 3,
+    "wickets": 89,
+    "spin": 30,
+    "pace": 59,
+    "unknown": 0
+   },
+   "first_class": {
+    "matches": 83,
+    "wickets": 2454,
+    "spin": 473,
+    "pace": 1945,
+    "unknown": 36
+   }
+  },
+  "West Indies": {
+   "test": {
+    "matches": 86,
+    "wickets": 2700,
+    "spin": 844,
+    "pace": 1850,
+    "unknown": 6
+   }
+  },
+  "Zimbabwe": {
+   "test": {
+    "matches": 31,
+    "wickets": 976,
+    "spin": 395,
+    "pace": 578,
+    "unknown": 3
+   }
+  }
+ },
+ "grounds": {
+  "adelaide-oval-adelaide": {
+   "test": {
+    "matches": 22,
+    "wickets": 693,
+    "spin": 173,
+    "pace": 517,
+    "unknown": 3,
+    "first": "2004-11-26",
+    "last": "2026-12-21"
+   },
+   "first_class": {
+    "matches": 29,
+    "wickets": 982,
+    "spin": 168,
+    "pace": 795,
+    "unknown": 19,
+    "first": "2017-10-27",
+    "last": "2026-12-06"
+   }
+  },
+  "aigburth-liverpool": {
+   "first_class": {
+    "matches": 3,
+    "wickets": 112,
+    "spin": 26,
+    "pace": 86,
+    "unknown": 0,
+    "first": "2014-07-13",
+    "last": "2021-09-24"
+   }
+  },
+  "allan-border-field-brisbane": {
+   "first_class": {
+    "matches": 11,
+    "wickets": 309,
+    "spin": 43,
+    "pace": 253,
+    "unknown": 13,
+    "first": "2017-11-13",
+    "last": "2026-03-08"
+   }
+  },
+  "antigua-recreation-ground-st-johns": {
+   "test": {
+    "matches": 5,
+    "wickets": 139,
+    "spin": 47,
+    "pace": 92,
+    "unknown": 0,
+    "first": "2003-05-09",
+    "last": "2009-02-19"
+   }
+  },
+  "arnos-vale-stadium-kingstown": {
+   "test": {
+    "matches": 2,
+    "wickets": 65,
+    "spin": 33,
+    "pace": 32,
+    "unknown": 0,
+    "first": "2009-07-09",
+    "last": "2014-09-09"
+   }
+  },
+  "arun-jaitley-stadium-new-delhi": {
+   "test": {
+    "matches": 8,
+    "wickets": 243,
+    "spin": 161,
+    "pace": 82,
+    "unknown": 0,
+    "first": "2007-11-22",
+    "last": "2025-10-14"
+   }
+  },
+  "arundel-castle-arundel": {
+   "first_class": {
+    "matches": 7,
+    "wickets": 154,
+    "spin": 47,
+    "pace": 107,
+    "unknown": 0,
+    "first": "2014-06-16",
+    "last": "2020-08-25"
+   }
+  },
+  "asgiriya-stadium-kandy": {
+   "test": {
+    "matches": 3,
+    "wickets": 89,
+    "spin": 37,
+    "pace": 52,
+    "unknown": 0,
+    "first": "2006-04-03",
+    "last": "2007-12-05"
+   }
+  },
+  "assam-cricket-association-stadium-guwahati": {
+   "test": {
+    "matches": 1,
+    "wickets": 35,
+    "spin": 24,
+    "pace": 11,
+    "unknown": 0,
+    "first": "2025-11-22",
+    "last": "2025-11-26"
+   }
+  },
+  "bangabandhu-national-stadium-dhaka": {
+   "test": {
+    "matches": 2,
+    "wickets": 61,
+    "spin": 18,
+    "pace": 43,
+    "unknown": 0,
+    "first": "2003-10-21",
+    "last": "2004-12-13"
+   }
+  },
+  "bankstown-oval-sydney": {
+   "first_class": {
+    "matches": 2,
+    "wickets": 51,
+    "spin": 10,
+    "pace": 41,
+    "unknown": 0,
+    "first": "2020-02-24",
+    "last": "2022-03-18"
+   }
+  },
+  "basin-reserve-wellington": {
+   "test": {
+    "matches": 29,
+    "wickets": 875,
+    "spin": 182,
+    "pace": 691,
+    "unknown": 2,
+    "first": "2004-03-26",
+    "last": "2026-11-23"
+   },
+   "first_class": {
+    "matches": 45,
+    "wickets": 1362,
+    "spin": 261,
+    "pace": 1098,
+    "unknown": 3,
+    "first": "2013-02-20",
+    "last": "2026-03-20"
+   }
+  },
+  "bay-oval-mount-maunganui": {
+   "test": {
+    "matches": 6,
+    "wickets": 196,
+    "spin": 50,
+    "pace": 146,
+    "unknown": 0,
+    "first": "2019-11-21",
+    "last": "2025-12-22"
+   },
+   "first_class": {
+    "matches": 17,
+    "wickets": 526,
+    "spin": 150,
+    "pace": 359,
+    "unknown": 17,
+    "first": "2015-04-01",
+    "last": "2026-12-09"
+   }
+  },
+  "bellerive-oval-hobart": {
+   "test": {
+    "matches": 8,
+    "wickets": 247,
+    "spin": 47,
+    "pace": 200,
+    "unknown": 0,
+    "first": "2005-11-17",
+    "last": "2022-01-16"
+   },
+   "first_class": {
+    "matches": 33,
+    "wickets": 1080,
+    "spin": 108,
+    "pace": 902,
+    "unknown": 70,
+    "first": "2018-02-16",
+    "last": "2026-11-01"
+   }
+  },
+  "bert-sutcliffe-oval-lincoln": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 36,
+    "spin": 24,
+    "pace": 12,
+    "unknown": 0,
+    "first": "2022-04-12",
+    "last": "2022-04-15"
+   }
+  },
+  "brabourne-stadium-mumbai": {
+   "test": {
+    "matches": 1,
+    "wickets": 28,
+    "spin": 18,
+    "pace": 10,
+    "unknown": 0,
+    "first": "2009-12-02",
+    "last": "2009-12-06"
+   }
+  },
+  "brian-lara-cricket-academy-san-fernando": {
+   "test": {
+    "matches": 1,
+    "wickets": 40,
+    "spin": 0,
+    "pace": 40,
+    "unknown": 0,
+    "first": "2026-07-25",
+    "last": "2026-07-28"
+   }
+  },
+  "brunton-memorial-ground-radlett": {
+   "first_class": {
+    "matches": 3,
+    "wickets": 94,
+    "spin": 17,
+    "pace": 72,
+    "unknown": 5,
+    "first": "2019-06-16",
+    "last": "2020-08-24"
+   }
+  },
+  "castle-park-colchester": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 37,
+    "spin": 18,
+    "pace": 15,
+    "unknown": 4,
+    "first": "2014-07-13",
+    "last": "2014-07-16"
+   }
+  },
+  "cazalys-stadium-cairns": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 25,
+    "spin": 11,
+    "pace": 9,
+    "unknown": 5,
+    "first": "2017-12-03",
+    "last": "2017-12-06"
+   }
+  },
+  "centurion-park-centurion": {
+   "test": {
+    "matches": 22,
+    "wickets": 708,
+    "spin": 73,
+    "pace": 635,
+    "unknown": 0,
+    "first": "2005-03-11",
+    "last": "2026-12-29"
+   }
+  },
+  "cobham-oval-whangarei": {
+   "first_class": {
+    "matches": 14,
+    "wickets": 370,
+    "spin": 136,
+    "pace": 214,
+    "unknown": 20,
+    "first": "2013-12-04",
+    "last": "2025-12-16"
+   }
+  },
+  "colin-maiden-park-auckland": {
+   "first_class": {
+    "matches": 8,
+    "wickets": 235,
+    "spin": 73,
+    "pace": 154,
+    "unknown": 8,
+    "first": "2015-02-06",
+    "last": "2023-03-08"
+   }
+  },
+  "college-ground-cheltenham": {
+   "first_class": {
+    "matches": 22,
+    "wickets": 699,
+    "spin": 118,
+    "pace": 540,
+    "unknown": 41,
+    "first": "2014-07-14",
+    "last": "2026-08-23"
+   }
+  },
+  "colombo-cricket-club-ground-colombo": {
+   "first_class": {
+    "matches": 13,
+    "wickets": 383,
+    "spin": 243,
+    "pace": 58,
+    "unknown": 82,
+    "first": "2024-12-27",
+    "last": "2026-03-15"
+   }
+  },
+  "colts-cricket-club-ground-colombo": {
+   "first_class": {
+    "matches": 15,
+    "wickets": 403,
+    "spin": 189,
+    "pace": 109,
+    "unknown": 105,
+    "first": "2024-12-27",
+    "last": "2026-03-22"
+   }
+  },
+  "county-ground-beckenham": {
+   "first_class": {
+    "matches": 5,
+    "wickets": 127,
+    "spin": 32,
+    "pace": 95,
+    "unknown": 0,
+    "first": "2016-09-06",
+    "last": "2026-05-18"
+   }
+  },
+  "county-ground-bristol": {
+   "first_class": {
+    "matches": 64,
+    "wickets": 1781,
+    "spin": 311,
+    "pace": 1391,
+    "unknown": 79,
+    "first": "2014-04-13",
+    "last": "2026-09-18"
+   }
+  },
+  "county-ground-chelmsford": {
+   "first_class": {
+    "matches": 85,
+    "wickets": 2598,
+    "spin": 719,
+    "pace": 1860,
+    "unknown": 19,
+    "first": "2014-04-13",
+    "last": "2026-09-16"
+   }
+  },
+  "county-ground-derby": {
+   "first_class": {
+    "matches": 70,
+    "wickets": 1935,
+    "spin": 344,
+    "pace": 1569,
+    "unknown": 22,
+    "first": "2014-04-20",
+    "last": "2026-09-11"
+   }
+  },
+  "county-ground-hove": {
+   "first_class": {
+    "matches": 79,
+    "wickets": 2364,
+    "spin": 512,
+    "pace": 1837,
+    "unknown": 15,
+    "first": "2014-04-06",
+    "last": "2026-09-18"
+   }
+  },
+  "county-ground-northampton": {
+   "first_class": {
+    "matches": 85,
+    "wickets": 2588,
+    "spin": 496,
+    "pace": 2068,
+    "unknown": 24,
+    "first": "2014-04-13",
+    "last": "2026-09-18"
+   }
+  },
+  "county-ground-taunton": {
+   "first_class": {
+    "matches": 84,
+    "wickets": 2538,
+    "spin": 800,
+    "pace": 1720,
+    "unknown": 18,
+    "first": "2014-04-13",
+    "last": "2026-09-27"
+   }
+  },
+  "darren-sammy-cricket-ground-rodney-bay": {
+   "test": {
+    "matches": 8,
+    "wickets": 261,
+    "spin": 57,
+    "pace": 204,
+    "unknown": 0,
+    "first": "2006-06-10",
+    "last": "2022-06-27"
+   }
+  },
+  "de-soysa-stadium-moratuwa": {
+   "first_class": {
+    "matches": 5,
+    "wickets": 132,
+    "spin": 85,
+    "pace": 27,
+    "unknown": 20,
+    "first": "2025-01-18",
+    "last": "2025-02-16"
+   }
+  },
+  "dr-y-s-rajasekhara-reddy-international-cricket-stadium-visakhapatnam": {
+   "test": {
+    "matches": 3,
+    "wickets": 109,
+    "spin": 71,
+    "pace": 38,
+    "unknown": 0,
+    "first": "2016-11-17",
+    "last": "2024-02-05"
+   }
+  },
+  "drummoyne-oval-sydney": {
+   "first_class": {
+    "matches": 3,
+    "wickets": 89,
+    "spin": 25,
+    "pace": 62,
+    "unknown": 2,
+    "first": "2019-10-18",
+    "last": "2022-10-21"
+   }
+  },
+  "dubai-international-cricket-stadium-dubai": {
+   "test": {
+    "matches": 13,
+    "wickets": 410,
+    "spin": 245,
+    "pace": 162,
+    "unknown": 3,
+    "first": "2010-11-12",
+    "last": "2018-11-27"
+   },
+   "first_class": {
+    "matches": 1,
+    "wickets": 39,
+    "spin": 7,
+    "pace": 32,
+    "unknown": 0,
+    "first": "2017-11-29",
+    "last": "2017-12-01"
+   }
+  },
+  "eden-gardens-kolkata": {
+   "test": {
+    "matches": 10,
+    "wickets": 304,
+    "spin": 130,
+    "pace": 174,
+    "unknown": 0,
+    "first": "2004-11-28",
+    "last": "2025-11-16"
+   }
+  },
+  "eden-park-auckland": {
+   "test": {
+    "matches": 5,
+    "wickets": 171,
+    "spin": 26,
+    "pace": 145,
+    "unknown": 0,
+    "first": "2004-03-18",
+    "last": "2018-03-26"
+   }
+  },
+  "eden-park-outer-oval-auckland": {
+   "first_class": {
+    "matches": 53,
+    "wickets": 1620,
+    "spin": 430,
+    "pace": 1134,
+    "unknown": 56,
+    "first": "2012-11-10",
+    "last": "2026-12-09"
+   }
+  },
+  "edgbaston-cricket-ground-birmingham": {
+   "test": {
+    "matches": 20,
+    "wickets": 625,
+    "spin": 145,
+    "pace": 480,
+    "unknown": 0,
+    "first": "2003-07-24",
+    "last": "2026-09-12"
+   },
+   "first_class": {
+    "matches": 89,
+    "wickets": 2547,
+    "spin": 496,
+    "pace": 2027,
+    "unknown": 24,
+    "first": "2014-04-13",
+    "last": "2026-09-26"
+   }
+  },
+  "fitzherbert-park-palmerston-north": {
+   "first_class": {
+    "matches": 7,
+    "wickets": 206,
+    "spin": 56,
+    "pace": 142,
+    "unknown": 8,
+    "first": "2022-03-20",
+    "last": "2026-11-22"
+   }
+  },
+  "ftz-sports-complex-katunayake": {
+   "first_class": {
+    "matches": 3,
+    "wickets": 100,
+    "spin": 29,
+    "pace": 8,
+    "unknown": 63,
+    "first": "2024-12-27",
+    "last": "2025-02-09"
+   }
+  },
+  "gaddafi-stadium-lahore": {
+   "test": {
+    "matches": 6,
+    "wickets": 169,
+    "spin": 86,
+    "pace": 83,
+    "unknown": 0,
+    "first": "2003-10-17",
+    "last": "2025-10-15"
+   }
+  },
+  "galle-international-stadium-galle": {
+   "test": {
+    "matches": 40,
+    "wickets": 1278,
+    "spin": 876,
+    "pace": 399,
+    "unknown": 3,
+    "first": "2004-03-08",
+    "last": "2026-08-19"
+   },
+   "first_class": {
+    "matches": 11,
+    "wickets": 270,
+    "spin": 117,
+    "pace": 60,
+    "unknown": 93,
+    "first": "2025-02-23",
+    "last": "2026-03-30"
+   }
+  },
+  "glenelg-oval-adelaide": {
+   "first_class": {
+    "matches": 3,
+    "wickets": 85,
+    "spin": 23,
+    "pace": 62,
+    "unknown": 0,
+    "first": "2018-03-14",
+    "last": "2020-11-11"
+   }
+  },
+  "grace-road-leicester": {
+   "first_class": {
+    "matches": 83,
+    "wickets": 2321,
+    "spin": 390,
+    "pace": 1918,
+    "unknown": 13,
+    "first": "2014-04-27",
+    "last": "2026-09-18"
+   }
+  },
+  "great-barrier-reef-arena-mackay": {
+   "test": {
+    "matches": 1,
+    "wickets": 30,
+    "spin": 5,
+    "pace": 25,
+    "unknown": 0,
+    "first": "2026-08-22",
+    "last": "2026-08-23"
+   },
+   "first_class": {
+    "matches": 1,
+    "wickets": 29,
+    "spin": 8,
+    "pace": 21,
+    "unknown": 0,
+    "first": "2023-10-14",
+    "last": "2023-10-17"
+   }
+  },
+  "green-park-stadium-kanpur": {
+   "test": {
+    "matches": 6,
+    "wickets": 185,
+    "spin": 117,
+    "pace": 68,
+    "unknown": 0,
+    "first": "2004-11-20",
+    "last": "2024-10-01"
+   }
+  },
+  "hagley-oval-christchurch": {
+   "test": {
+    "matches": 16,
+    "wickets": 512,
+    "spin": 47,
+    "pace": 465,
+    "unknown": 0,
+    "first": "2014-12-26",
+    "last": "2026-12-01"
+   },
+   "first_class": {
+    "matches": 32,
+    "wickets": 975,
+    "spin": 173,
+    "pace": 766,
+    "unknown": 36,
+    "first": "2013-02-20",
+    "last": "2026-12-17"
+   }
+  },
+  "hambantota-stadium-hambantota": {
+   "first_class": {
+    "matches": 8,
+    "wickets": 188,
+    "spin": 89,
+    "pace": 34,
+    "unknown": 65,
+    "first": "2025-01-10",
+    "last": "2026-01-11"
+   }
+  },
+  "harare-sports-club-ground-harare": {
+   "test": {
+    "matches": 15,
+    "wickets": 488,
+    "spin": 191,
+    "pace": 297,
+    "unknown": 0,
+    "first": "2005-08-07",
+    "last": "2026-06-30"
+   }
+  },
+  "harry-barker-reserve-gisborne": {
+   "first_class": {
+    "matches": 2,
+    "wickets": 51,
+    "spin": 11,
+    "pace": 39,
+    "unknown": 1,
+    "first": "2012-11-17",
+    "last": "2014-02-02"
+   }
+  },
+  "headingley-cricket-ground-leeds": {
+   "test": {
+    "matches": 19,
+    "wickets": 630,
+    "spin": 99,
+    "pace": 531,
+    "unknown": 0,
+    "first": "2003-08-21",
+    "last": "2026-08-21"
+   },
+   "first_class": {
+    "matches": 64,
+    "wickets": 1850,
+    "spin": 339,
+    "pace": 1511,
+    "unknown": 0,
+    "first": "2014-04-20",
+    "last": "2026-09-18"
+   }
+  },
+  "himachal-pradesh-cricket-association-stadium-dharamshala": {
+   "test": {
+    "matches": 2,
+    "wickets": 60,
+    "spin": 43,
+    "pace": 17,
+    "unknown": 0,
+    "first": "2017-03-25",
+    "last": "2024-03-09"
+   }
+  },
+  "holkar-stadium-indore": {
+   "test": {
+    "matches": 3,
+    "wickets": 80,
+    "spin": 54,
+    "pace": 26,
+    "unknown": 0,
+    "first": "2016-10-08",
+    "last": "2023-03-03"
+   }
+  },
+  "icc-academy-ground-dubai": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 39,
+    "spin": 22,
+    "pace": 11,
+    "unknown": 6,
+    "first": "2015-11-11",
+    "last": "2015-11-14"
+   }
+  },
+  "inderjit-singh-bindra-stadium-mohali": {
+   "test": {
+    "matches": 9,
+    "wickets": 274,
+    "spin": 148,
+    "pace": 126,
+    "unknown": 0,
+    "first": "2003-10-16",
+    "last": "2022-03-06"
+   }
+  },
+  "iqbal-stadium-faisalabad": {
+   "test": {
+    "matches": 3,
+    "wickets": 92,
+    "spin": 25,
+    "pace": 67,
+    "unknown": 0,
+    "first": "2003-10-24",
+    "last": "2006-01-25"
+   }
+  },
+  "jsca-international-stadium-complex-ranchi": {
+   "test": {
+    "matches": 3,
+    "wickets": 86,
+    "spin": 56,
+    "pace": 30,
+    "unknown": 0,
+    "first": "2017-03-16",
+    "last": "2024-02-26"
+   }
+  },
+  "junction-oval-melbourne": {
+   "first_class": {
+    "matches": 19,
+    "wickets": 582,
+    "spin": 149,
+    "pace": 426,
+    "unknown": 7,
+    "first": "2019-02-23",
+    "last": "2026-10-10"
+   }
+  },
+  "karen-rolton-oval-adelaide": {
+   "first_class": {
+    "matches": 15,
+    "wickets": 427,
+    "spin": 98,
+    "pace": 318,
+    "unknown": 11,
+    "first": "2019-03-20",
+    "last": "2026-03-08"
+   }
+  },
+  "kensington-oval-bridgetown": {
+   "test": {
+    "matches": 14,
+    "wickets": 458,
+    "spin": 123,
+    "pace": 332,
+    "unknown": 3,
+    "first": "2005-04-21",
+    "last": "2025-06-27"
+   }
+  },
+  "khan-shaheb-osman-ali-stadium-fatullah": {
+   "test": {
+    "matches": 2,
+    "wickets": 50,
+    "spin": 38,
+    "pace": 12,
+    "unknown": 0,
+    "first": "2006-04-09",
+    "last": "2015-06-14"
+   }
+  },
+  "kingsmead-cricket-ground-durban": {
+   "test": {
+    "matches": 16,
+    "wickets": 526,
+    "spin": 145,
+    "pace": 380,
+    "unknown": 1,
+    "first": "2002-12-26",
+    "last": "2026-10-13"
+   }
+  },
+  "lancaster-park-christchurch": {
+   "test": {
+    "matches": 2,
+    "wickets": 63,
+    "spin": 21,
+    "pace": 42,
+    "unknown": 0,
+    "first": "2005-03-10",
+    "last": "2006-12-09"
+   }
+  },
+  "lavington-sports-ground-albury": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 28,
+    "spin": 7,
+    "pace": 21,
+    "unknown": 0,
+    "first": "2023-03-02",
+    "last": "2023-03-04"
+   }
+  },
+  "lords-london": {
+   "test": {
+    "matches": 42,
+    "wickets": 1390,
+    "spin": 247,
+    "pace": 1143,
+    "unknown": 0,
+    "first": "2005-07-21",
+    "last": "2026-08-30"
+   },
+   "first_class": {
+    "matches": 70,
+    "wickets": 2172,
+    "spin": 330,
+    "pace": 1752,
+    "unknown": 90,
+    "first": "2014-06-29",
+    "last": "2026-09-26"
+   }
+  },
+  "m-a-aziz-stadium-chittagong": {
+   "test": {
+    "matches": 2,
+    "wickets": 57,
+    "spin": 30,
+    "pace": 27,
+    "unknown": 0,
+    "first": "2003-10-29",
+    "last": "2004-10-29"
+   }
+  },
+  "m-a-chidambaram-stadium-chennai": {
+   "test": {
+    "matches": 8,
+    "wickets": 256,
+    "spin": 168,
+    "pace": 88,
+    "unknown": 0,
+    "first": "2004-10-14",
+    "last": "2024-09-22"
+   }
+  },
+  "m-chinnaswamy-stadium-bangalore": {
+   "test": {
+    "matches": 9,
+    "wickets": 265,
+    "spin": 128,
+    "pace": 137,
+    "unknown": 0,
+    "first": "2001-12-19",
+    "last": "2024-10-20"
+   }
+  },
+  "maharashtra-cricket-association-stadium-pune": {
+   "test": {
+    "matches": 3,
+    "wickets": 103,
+    "spin": 80,
+    "pace": 23,
+    "unknown": 0,
+    "first": "2017-02-23",
+    "last": "2024-10-26"
+   }
+  },
+  "malahide-cricket-club-ground-dublin": {
+   "test": {
+    "matches": 1,
+    "wickets": 32,
+    "spin": 4,
+    "pace": 28,
+    "unknown": 0,
+    "first": "2018-05-11",
+    "last": "2018-05-15"
+   },
+   "first_class": {
+    "matches": 1,
+    "wickets": 26,
+    "spin": 8,
+    "pace": 18,
+    "unknown": 0,
+    "first": "2017-08-15",
+    "last": "2017-08-18"
+   }
+  },
+  "mangaung-oval-bloemfontein": {
+   "test": {
+    "matches": 2,
+    "wickets": 52,
+    "spin": 7,
+    "pace": 45,
+    "unknown": 0,
+    "first": "2008-11-19",
+    "last": "2017-10-08"
+   }
+  },
+  "manuka-oval-canberra": {
+   "test": {
+    "matches": 1,
+    "wickets": 27,
+    "spin": 2,
+    "pace": 23,
+    "unknown": 2,
+    "first": "2019-02-01",
+    "last": "2019-02-04"
+   }
+  },
+  "marrara-stadium-darwin": {
+   "test": {
+    "matches": 2,
+    "wickets": 56,
+    "spin": 15,
+    "pace": 41,
+    "unknown": 0,
+    "first": "2003-07-18",
+    "last": "2026-08-16"
+   }
+  },
+  "mclean-park-napier": {
+   "test": {
+    "matches": 4,
+    "wickets": 114,
+    "spin": 39,
+    "pace": 74,
+    "unknown": 1,
+    "first": "2008-03-22",
+    "last": "2012-01-28"
+   },
+   "first_class": {
+    "matches": 28,
+    "wickets": 901,
+    "spin": 226,
+    "pace": 658,
+    "unknown": 17,
+    "first": "2012-11-26",
+    "last": "2026-12-18"
+   }
+  },
+  "melbourne-cricket-ground-melbourne": {
+   "test": {
+    "matches": 23,
+    "wickets": 724,
+    "spin": 150,
+    "pace": 567,
+    "unknown": 7,
+    "first": "2002-12-26",
+    "last": "2026-12-30"
+   },
+   "first_class": {
+    "matches": 16,
+    "wickets": 505,
+    "spin": 91,
+    "pace": 406,
+    "unknown": 8,
+    "first": "2017-11-13",
+    "last": "2026-12-05"
+   }
+  },
+  "merchant-taylors-school-northwood": {
+   "first_class": {
+    "matches": 10,
+    "wickets": 339,
+    "spin": 31,
+    "pace": 279,
+    "unknown": 29,
+    "first": "2015-07-11",
+    "last": "2026-09-04"
+   }
+  },
+  "molyneux-park-alexandra": {
+   "first_class": {
+    "matches": 8,
+    "wickets": 229,
+    "spin": 93,
+    "pace": 136,
+    "unknown": 0,
+    "first": "2017-11-24",
+    "last": "2025-03-16"
+   }
+  },
+  "multan-cricket-stadium-multan": {
+   "test": {
+    "matches": 8,
+    "wickets": 281,
+    "spin": 165,
+    "pace": 116,
+    "unknown": 0,
+    "first": "2003-09-03",
+    "last": "2025-01-27"
+   }
+  },
+  "narendra-modi-stadium-ahmedabad": {
+   "test": {
+    "matches": 9,
+    "wickets": 250,
+    "spin": 162,
+    "pace": 88,
+    "unknown": 0,
+    "first": "2005-12-18",
+    "last": "2025-10-04"
+   }
+  },
+  "national-cricket-stadium-st-georges": {
+   "test": {
+    "matches": 4,
+    "wickets": 131,
+    "spin": 38,
+    "pace": 91,
+    "unknown": 2,
+    "first": "2009-07-17",
+    "last": "2025-07-06"
+   }
+  },
+  "national-stadium-karachi": {
+   "test": {
+    "matches": 9,
+    "wickets": 270,
+    "spin": 144,
+    "pace": 126,
+    "unknown": 0,
+    "first": "2006-01-29",
+    "last": "2023-01-06"
+   }
+  },
+  "nelson-park-napier": {
+   "first_class": {
+    "matches": 5,
+    "wickets": 149,
+    "spin": 46,
+    "pace": 97,
+    "unknown": 6,
+    "first": "2012-11-04",
+    "last": "2016-11-25"
+   }
+  },
+  "new-road-worcester": {
+   "first_class": {
+    "matches": 82,
+    "wickets": 2497,
+    "spin": 396,
+    "pace": 2086,
+    "unknown": 15,
+    "first": "2014-04-13",
+    "last": "2026-09-26"
+   }
+  },
+  "new-wanderers-stadium-johannesburg": {
+   "test": {
+    "matches": 21,
+    "wickets": 733,
+    "spin": 88,
+    "pace": 644,
+    "unknown": 1,
+    "first": "2003-12-12",
+    "last": "2026-12-20"
+   }
+  },
+  "newlands-cricket-ground-cape-town": {
+   "test": {
+    "matches": 27,
+    "wickets": 837,
+    "spin": 173,
+    "pace": 664,
+    "unknown": 0,
+    "first": "2003-01-02",
+    "last": "2026-10-31"
+   }
+  },
+  "nondescripts-cricket-club-ground-colombo": {
+   "first_class": {
+    "matches": 10,
+    "wickets": 259,
+    "spin": 135,
+    "pace": 70,
+    "unknown": 54,
+    "first": "2025-01-03",
+    "last": "2026-03-22"
+   }
+  },
+  "north-marine-road-ground-scarborough": {
+   "first_class": {
+    "matches": 23,
+    "wickets": 708,
+    "spin": 150,
+    "pace": 555,
+    "unknown": 3,
+    "first": "2014-07-19",
+    "last": "2026-08-30"
+   }
+  },
+  "old-trafford-cricket-ground-manchester": {
+   "test": {
+    "matches": 16,
+    "wickets": 493,
+    "spin": 127,
+    "pace": 365,
+    "unknown": 1,
+    "first": "2006-07-27",
+    "last": "2025-07-27"
+   },
+   "first_class": {
+    "matches": 69,
+    "wickets": 1937,
+    "spin": 543,
+    "pace": 1385,
+    "unknown": 9,
+    "first": "2014-04-20",
+    "last": "2026-09-27"
+   }
+  },
+  "paikiasothy-saravanamuttu-stadium-colombo": {
+   "test": {
+    "matches": 13,
+    "wickets": 424,
+    "spin": 233,
+    "pace": 191,
+    "unknown": 0,
+    "first": "2005-09-20",
+    "last": "2019-08-26"
+   },
+   "first_class": {
+    "matches": 9,
+    "wickets": 233,
+    "spin": 134,
+    "pace": 48,
+    "unknown": 51,
+    "first": "2024-12-27",
+    "last": "2026-01-11"
+   }
+  },
+  "pallekele-international-cricket-stadium-pallekele": {
+   "test": {
+    "matches": 9,
+    "wickets": 255,
+    "spin": 153,
+    "pace": 102,
+    "unknown": 0,
+    "first": "2010-12-01",
+    "last": "2021-05-03"
+   },
+   "first_class": {
+    "matches": 3,
+    "wickets": 55,
+    "spin": 27,
+    "pace": 12,
+    "unknown": 16,
+    "first": "2026-03-13",
+    "last": "2026-03-30"
+   }
+  },
+  "penrhyn-avenue-colwyn-bay": {
+   "first_class": {
+    "matches": 5,
+    "wickets": 162,
+    "spin": 33,
+    "pace": 127,
+    "unknown": 2,
+    "first": "2014-07-06",
+    "last": "2019-08-20"
+   }
+  },
+  "perth-stadium-perth": {
+   "test": {
+    "matches": 7,
+    "wickets": 233,
+    "spin": 47,
+    "pace": 185,
+    "unknown": 1,
+    "first": "2018-12-14",
+    "last": "2026-12-13"
+   },
+   "first_class": {
+    "matches": 1,
+    "wickets": 36,
+    "spin": 11,
+    "pace": 23,
+    "unknown": 2,
+    "first": "2026-11-23",
+    "last": "2026-11-26"
+   }
+  },
+  "police-park-ground-colombo": {
+   "first_class": {
+    "matches": 6,
+    "wickets": 174,
+    "spin": 122,
+    "pace": 16,
+    "unknown": 36,
+    "first": "2025-01-03",
+    "last": "2025-03-02"
+   }
+  },
+  "providence-stadium-providence": {
+   "test": {
+    "matches": 3,
+    "wickets": 113,
+    "spin": 45,
+    "pace": 68,
+    "unknown": 0,
+    "first": "2008-03-22",
+    "last": "2024-08-17"
+   }
+  },
+  "pukekura-park-new-plymouth": {
+   "first_class": {
+    "matches": 2,
+    "wickets": 57,
+    "spin": 15,
+    "pace": 42,
+    "unknown": 0,
+    "first": "2015-02-15",
+    "last": "2015-03-11"
+   }
+  },
+  "queens-park-chesterfield": {
+   "first_class": {
+    "matches": 10,
+    "wickets": 324,
+    "spin": 79,
+    "pace": 245,
+    "unknown": 0,
+    "first": "2014-07-07",
+    "last": "2026-06-21"
+   }
+  },
+  "queens-park-invercargill": {
+   "first_class": {
+    "matches": 4,
+    "wickets": 88,
+    "spin": 26,
+    "pace": 62,
+    "unknown": 0,
+    "first": "2015-02-06",
+    "last": "2021-03-21"
+   }
+  },
+  "queens-park-oval-port-of-spain": {
+   "test": {
+    "matches": 10,
+    "wickets": 269,
+    "spin": 117,
+    "pace": 152,
+    "unknown": 0,
+    "first": "2008-04-03",
+    "last": "2026-08-05"
+   }
+  },
+  "queens-sports-club-ground-bulawayo": {
+   "test": {
+    "matches": 16,
+    "wickets": 488,
+    "spin": 204,
+    "pace": 281,
+    "unknown": 3,
+    "first": "2003-11-12",
+    "last": "2025-08-09"
+   }
+  },
+  "queenstown-events-centre-queenstown": {
+   "first_class": {
+    "matches": 3,
+    "wickets": 91,
+    "spin": 12,
+    "pace": 76,
+    "unknown": 3,
+    "first": "2013-01-31",
+    "last": "2016-02-08"
+   }
+  },
+  "r-premadasa-stadium-colombo": {
+   "test": {
+    "matches": 4,
+    "wickets": 116,
+    "spin": 74,
+    "pace": 42,
+    "unknown": 0,
+    "first": "2005-09-12",
+    "last": "2017-07-18"
+   },
+   "first_class": {
+    "matches": 3,
+    "wickets": 59,
+    "spin": 32,
+    "pace": 17,
+    "unknown": 10,
+    "first": "2025-03-05",
+    "last": "2026-03-30"
+   }
+  },
+  "rajiv-gandhi-international-cricket-stadium-hyderabad": {
+   "test": {
+    "matches": 6,
+    "wickets": 181,
+    "spin": 121,
+    "pace": 60,
+    "unknown": 0,
+    "first": "2010-11-12",
+    "last": "2024-01-28"
+   }
+  },
+  "rangiri-dambulla-international-stadium-dambulla": {
+   "first_class": {
+    "matches": 2,
+    "wickets": 64,
+    "spin": 45,
+    "pace": 6,
+    "unknown": 13,
+    "first": "2026-01-16",
+    "last": "2026-03-08"
+   }
+  },
+  "rawalpindi-cricket-stadium-rawalpindi": {
+   "test": {
+    "matches": 12,
+    "wickets": 332,
+    "spin": 136,
+    "pace": 186,
+    "unknown": 10,
+    "first": "2004-04-13",
+    "last": "2026-11-20"
+   }
+  },
+  "riverside-ground-chester-le-street": {
+   "test": {
+    "matches": 5,
+    "wickets": 151,
+    "spin": 28,
+    "pace": 123,
+    "unknown": 0,
+    "first": "2005-06-03",
+    "last": "2016-05-30"
+   },
+   "first_class": {
+    "matches": 85,
+    "wickets": 2573,
+    "spin": 300,
+    "pace": 2254,
+    "unknown": 19,
+    "first": "2014-04-20",
+    "last": "2026-09-18"
+   }
+  },
+  "rose-bowl-southampton": {
+   "test": {
+    "matches": 7,
+    "wickets": 193,
+    "spin": 46,
+    "pace": 147,
+    "unknown": 0,
+    "first": "2011-06-16",
+    "last": "2021-06-23"
+   },
+   "first_class": {
+    "matches": 82,
+    "wickets": 2365,
+    "spin": 587,
+    "pace": 1767,
+    "unknown": 11,
+    "first": "2014-04-06",
+    "last": "2026-09-26"
+   }
+  },
+  "sabina-park-kingston": {
+   "test": {
+    "matches": 15,
+    "wickets": 527,
+    "spin": 145,
+    "pace": 381,
+    "unknown": 1,
+    "first": "2006-06-30",
+    "last": "2025-07-14"
+   }
+  },
+  "saurashtra-cricket-association-stadium-rajkot": {
+   "test": {
+    "matches": 3,
+    "wickets": 88,
+    "spin": 64,
+    "pace": 24,
+    "unknown": 0,
+    "first": "2016-11-09",
+    "last": "2024-02-18"
+   }
+  },
+  "saxton-oval-nelson": {
+   "first_class": {
+    "matches": 19,
+    "wickets": 556,
+    "spin": 136,
+    "pace": 416,
+    "unknown": 4,
+    "first": "2013-02-20",
+    "last": "2024-11-22"
+   }
+  },
+  "seddon-park-hamilton": {
+   "test": {
+    "matches": 16,
+    "wickets": 493,
+    "spin": 106,
+    "pace": 387,
+    "unknown": 0,
+    "first": "2008-03-05",
+    "last": "2024-12-17"
+   },
+   "first_class": {
+    "matches": 28,
+    "wickets": 913,
+    "spin": 216,
+    "pace": 672,
+    "unknown": 25,
+    "first": "2012-11-04",
+    "last": "2026-11-21"
+   }
+  },
+  "senwes-park-potchefstroom": {
+   "test": {
+    "matches": 1,
+    "wickets": 26,
+    "spin": 10,
+    "pace": 16,
+    "unknown": 0,
+    "first": "2017-09-28",
+    "last": "2017-10-02"
+   }
+  },
+  "shaheed-chandu-stadium-bogra": {
+   "test": {
+    "matches": 1,
+    "wickets": 30,
+    "spin": 14,
+    "pace": 16,
+    "unknown": 0,
+    "first": "2006-03-08",
+    "last": "2006-03-11"
+   }
+  },
+  "sharjah-cricket-stadium-sharjah": {
+   "test": {
+    "matches": 5,
+    "wickets": 165,
+    "spin": 90,
+    "pace": 75,
+    "unknown": 0,
+    "first": "2011-11-03",
+    "last": "2016-11-03"
+   }
+  },
+  "sheikh-abu-naser-stadium-khulna": {
+   "test": {
+    "matches": 3,
+    "wickets": 93,
+    "spin": 60,
+    "pace": 33,
+    "unknown": 0,
+    "first": "2012-11-21",
+    "last": "2015-05-02"
+   }
+  },
+  "sheikh-zayed-cricket-stadium-abu-dhabi": {
+   "test": {
+    "matches": 13,
+    "wickets": 412,
+    "spin": 218,
+    "pace": 189,
+    "unknown": 5,
+    "first": "2010-11-20",
+    "last": "2018-12-07"
+   }
+  },
+  "sher-e-bangla-national-cricket-stadium-mirpur": {
+   "test": {
+    "matches": 29,
+    "wickets": 882,
+    "spin": 552,
+    "pace": 330,
+    "unknown": 0,
+    "first": "2007-05-25",
+    "last": "2026-10-31"
+   }
+  },
+  "singhalese-sports-club-cricket-ground-colombo": {
+   "test": {
+    "matches": 20,
+    "wickets": 581,
+    "spin": 370,
+    "pace": 210,
+    "unknown": 1,
+    "first": "2003-12-18",
+    "last": "2026-08-27"
+   },
+   "first_class": {
+    "matches": 5,
+    "wickets": 141,
+    "spin": 67,
+    "pace": 56,
+    "unknown": 18,
+    "first": "2024-12-27",
+    "last": "2025-12-14"
+   }
+  },
+  "sir-vivian-richards-stadium-st-johns": {
+   "test": {
+    "matches": 15,
+    "wickets": 425,
+    "spin": 94,
+    "pace": 331,
+    "unknown": 0,
+    "first": "2008-05-30",
+    "last": "2026-07-07"
+   }
+  },
+  "sophia-gardens-cardiff": {
+   "test": {
+    "matches": 3,
+    "wickets": 89,
+    "spin": 30,
+    "pace": 59,
+    "unknown": 0,
+    "first": "2009-07-08",
+    "last": "2015-07-11"
+   },
+   "first_class": {
+    "matches": 74,
+    "wickets": 2175,
+    "spin": 419,
+    "pace": 1725,
+    "unknown": 31,
+    "first": "2014-04-20",
+    "last": "2026-09-27"
+   }
+  },
+  "st-georges-park-gqeberha": {
+   "test": {
+    "matches": 13,
+    "wickets": 406,
+    "spin": 117,
+    "pace": 287,
+    "unknown": 2,
+    "first": "2007-01-19",
+    "last": "2026-10-22"
+   }
+  },
+  "st-helens-swansea": {
+   "first_class": {
+    "matches": 3,
+    "wickets": 84,
+    "spin": 15,
+    "pace": 69,
+    "unknown": 0,
+    "first": "2015-08-06",
+    "last": "2019-06-14"
+   }
+  },
+  "st-lawrence-ground-canterbury": {
+   "first_class": {
+    "matches": 73,
+    "wickets": 2103,
+    "spin": 361,
+    "pace": 1728,
+    "unknown": 14,
+    "first": "2014-04-20",
+    "last": "2026-09-26"
+   }
+  },
+  "stanley-park-blackpool": {
+   "first_class": {
+    "matches": 4,
+    "wickets": 141,
+    "spin": 36,
+    "pace": 103,
+    "unknown": 2,
+    "first": "2023-07-10",
+    "last": "2026-06-14"
+   }
+  },
+  "stormont-belfast": {
+   "test": {
+    "matches": 2,
+    "wickets": 61,
+    "spin": 12,
+    "pace": 47,
+    "unknown": 2,
+    "first": "2024-07-25",
+    "last": "2026-05-29"
+   }
+  },
+  "sydney-cricket-ground-sydney": {
+   "test": {
+    "matches": 25,
+    "wickets": 733,
+    "spin": 223,
+    "pace": 501,
+    "unknown": 9,
+    "first": "2003-01-02",
+    "last": "2026-01-08"
+   },
+   "first_class": {
+    "matches": 19,
+    "wickets": 585,
+    "spin": 150,
+    "pace": 412,
+    "unknown": 23,
+    "first": "2018-02-24",
+    "last": "2026-12-06"
+   }
+  },
+  "sylhet-international-cricket-stadium-sylhet": {
+   "test": {
+    "matches": 7,
+    "wickets": 248,
+    "spin": 142,
+    "pace": 106,
+    "unknown": 0,
+    "first": "2018-11-03",
+    "last": "2026-11-09"
+   }
+  },
+  "the-gabba-brisbane": {
+   "test": {
+    "matches": 22,
+    "wickets": 657,
+    "spin": 128,
+    "pace": 526,
+    "unknown": 3,
+    "first": "2003-12-04",
+    "last": "2025-12-07"
+   },
+   "first_class": {
+    "matches": 25,
+    "wickets": 787,
+    "spin": 99,
+    "pace": 662,
+    "unknown": 26,
+    "first": "2018-10-16",
+    "last": "2026-11-14"
+   }
+  },
+  "the-oval-london": {
+   "test": {
+    "matches": 24,
+    "wickets": 774,
+    "spin": 166,
+    "pace": 608,
+    "unknown": 0,
+    "first": "2003-09-04",
+    "last": "2026-06-21"
+   },
+   "first_class": {
+    "matches": 75,
+    "wickets": 2182,
+    "spin": 451,
+    "pace": 1718,
+    "unknown": 13,
+    "first": "2014-05-11",
+    "last": "2026-09-18"
+   }
+  },
+  "tony-ireland-stadium-townsville": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 34,
+    "spin": 3,
+    "pace": 26,
+    "unknown": 5,
+    "first": "2016-01-31",
+    "last": "2016-02-03"
+   }
+  },
+  "traeger-park-alice-springs": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 36,
+    "spin": 17,
+    "pace": 19,
+    "unknown": 0,
+    "first": "2017-03-26",
+    "last": "2017-03-30"
+   }
+  },
+  "trafalgar-road-ground-southport": {
+   "first_class": {
+    "matches": 7,
+    "wickets": 204,
+    "spin": 53,
+    "pace": 151,
+    "unknown": 0,
+    "first": "2016-07-16",
+    "last": "2026-05-18"
+   }
+  },
+  "trent-bridge-nottingham": {
+   "test": {
+    "matches": 18,
+    "wickets": 618,
+    "spin": 116,
+    "pace": 501,
+    "unknown": 1,
+    "first": "2003-08-14",
+    "last": "2026-06-29"
+   },
+   "first_class": {
+    "matches": 88,
+    "wickets": 2754,
+    "spin": 490,
+    "pace": 2257,
+    "unknown": 7,
+    "first": "2014-04-27",
+    "last": "2026-09-26"
+   }
+  },
+  "university-of-otago-oval-dunedin": {
+   "test": {
+    "matches": 7,
+    "wickets": 209,
+    "spin": 51,
+    "pace": 158,
+    "unknown": 0,
+    "first": "2008-01-04",
+    "last": "2017-03-12"
+   },
+   "first_class": {
+    "matches": 49,
+    "wickets": 1500,
+    "spin": 360,
+    "pace": 1073,
+    "unknown": 67,
+    "first": "2012-11-12",
+    "last": "2026-12-17"
+   }
+  },
+  "uxbridge-cricket-club-ground-uxbridge": {
+   "first_class": {
+    "matches": 2,
+    "wickets": 48,
+    "spin": 4,
+    "pace": 44,
+    "unknown": 0,
+    "first": "2015-06-21",
+    "last": "2017-09-15"
+   }
+  },
+  "vidarbha-cricket-association-ground-nagpur": {
+   "test": {
+    "matches": 1,
+    "wickets": 29,
+    "spin": 7,
+    "pace": 22,
+    "unknown": 0,
+    "first": "2006-03-01",
+    "last": "2006-03-05"
+   }
+  },
+  "vidarbha-cricket-association-stadium-nagpur": {
+   "test": {
+    "matches": 7,
+    "wickets": 208,
+    "spin": 135,
+    "pace": 73,
+    "unknown": 0,
+    "first": "2008-11-06",
+    "last": "2023-02-11"
+   }
+  },
+  "waca-ground-perth": {
+   "test": {
+    "matches": 13,
+    "wickets": 442,
+    "spin": 84,
+    "pace": 353,
+    "unknown": 5,
+    "first": "2003-10-09",
+    "last": "2017-12-18"
+   },
+   "first_class": {
+    "matches": 33,
+    "wickets": 1097,
+    "spin": 199,
+    "pace": 878,
+    "unknown": 20,
+    "first": "2018-02-08",
+    "last": "2026-10-22"
+   }
+  },
+  "wankhede-stadium-mumbai": {
+   "test": {
+    "matches": 7,
+    "wickets": 240,
+    "spin": 199,
+    "pace": 41,
+    "unknown": 0,
+    "first": "2004-11-03",
+    "last": "2024-11-03"
+   }
+  },
+  "warner-park-stadium-basseterre": {
+   "test": {
+    "matches": 3,
+    "wickets": 80,
+    "spin": 38,
+    "pace": 42,
+    "unknown": 0,
+    "first": "2006-06-22",
+    "last": "2011-05-24"
+   }
+  },
+  "welagedara-stadium-kurunegala": {
+   "first_class": {
+    "matches": 10,
+    "wickets": 223,
+    "spin": 93,
+    "pace": 79,
+    "unknown": 51,
+    "first": "2025-01-03",
+    "last": "2026-02-07"
+   }
+  },
+  "wellington-regional-stadium-wellington": {
+   "first_class": {
+    "matches": 1,
+    "wickets": 28,
+    "spin": 7,
+    "pace": 21,
+    "unknown": 0,
+    "first": "2017-03-06",
+    "last": "2017-03-09"
+   }
+  },
+  "windsor-park-roseau": {
+   "test": {
+    "matches": 6,
+    "wickets": 192,
+    "spin": 107,
+    "pace": 85,
+    "unknown": 0,
+    "first": "2011-07-06",
+    "last": "2023-07-14"
+   }
+  },
+  "woodbridge-road-guildford": {
+   "first_class": {
+    "matches": 6,
+    "wickets": 180,
+    "spin": 27,
+    "pace": 153,
+    "unknown": 0,
+    "first": "2014-07-20",
+    "last": "2019-06-13"
+   }
+  },
+  "zohur-ahmed-chowdhury-stadium-chittagong": {
+   "test": {
+    "matches": 23,
+    "wickets": 687,
+    "spin": 453,
+    "pace": 234,
+    "unknown": 0,
+    "first": "2006-02-28",
+    "last": "2025-04-30"
+   }
+  }
+ }
+}
