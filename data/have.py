@@ -9,7 +9,8 @@ for name, folder, end in kinds:
     ids = sorted(p.stem for p in (ROOT / 'site/data' / folder).glob('*.' + end))
     out.append(f"export const {name} = new Set({json.dumps(ids)});")
     print(name, len(ids))
-out.append(f"export const KEY = {str((ROOT / 'site/data/reading-key.json').exists()).lower()};")
+for name, path in [('KEY', 'reading-key.json'), ('WICKETS', 'wickets.json')]:
+    out.append(f"export const {name} = {str((ROOT / 'site/data' / path).exists()).lower()};")
 # Each journey with the line for its card: the ship, the miles and the ways of travel, the longest first.
 lines = {}
 for p in sorted((ROOT / 'site/data/journeys').glob('*.json')):

@@ -1,5 +1,5 @@
-// Down at a ground: the survey and its four views. What is drawn on the map is in survey.js; this is the panel beside it and the readings.
-import { SURVEYS, SPOTS, DAYS, RELIEF, KEY } from './have.js';
+// Down at a ground: the survey and its five views. What is drawn on the map is in survey.js; this is the panel beside it and the readings.
+import { SURVEYS, SPOTS, DAYS, RELIEF, KEY, WICKETS } from './have.js';
 import { loadCSV } from './csv.js';
 import { apart, bearing, both, eight, eightern, four, inside, line, off, slant, step, toRing, wrap, yards } from './geo.js';
 import { shaded } from './shade.js';
@@ -12,11 +12,12 @@ import { away, button, el, sources } from './dom.js';
 import { creditHeights, heightCredit, loadAir, spaceborne } from './climate.js';
 import { clock, dayAt } from './sun.js';
 import { mph as strength, swingPanel } from './swing.js';
+import { counted, scorebooks, written } from './pitch.js';
 
 const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)');
 const file = path => new URL(`../data/${path}`, import.meta.url);
 
-export const VIEWS = { light: 'Light and breeze', shape: 'Shape', rope: 'Beyond the rope', matches: 'Matches' };
+export const VIEWS = { light: 'Light and breeze', shape: 'Shape', pitch: 'Pitch', rope: 'Beyond the rope', matches: 'Matches' };
 const FAMOUS = ['melbourne-cricket-ground-melbourne', 'lords-london', 'eden-gardens-kolkata', 'the-oval-london', 'adelaide-oval-adelaide', 'newlands-cape-town'];
 const UNSURE = 10; // a pitch line known only within more degrees than this is drawn as a fan, and nothing is measured against it
 const START = 600, END = 1140, MPH = 0.621371; // play is looked for between 10:00 and 19:00
@@ -53,7 +54,7 @@ async function daysOf(id) {
 const surveyOf = id => json(`surveys/${id}.json`);
 // Fetched as soon as a card opens, so that they are here before the flight is over.
 export function prepare(id) {
-  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes()]);
+  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes(), WICKETS ? json('wickets.json').catch(e => { console.error(e); return null; }) : null]);
 }
 
 /* ---------- Coming and going ---------- */
@@ -71,8 +72,8 @@ export async function enter(g, want = {}, jump = false) {
   let found;
   try { found = await prepare(g.id); } catch (e) { console.error(e); if (s === mine) told.failed(); return; }
   if (s !== mine) return;
-  const [survey, spots, air, key, days] = found;
-  Object.assign(s, { survey, pitch: survey.pitch?.within <= UNSURE ? survey.pitch : null, spots: spots?.spots ?? [], notes: spots?.notes ?? [], tz: air?.tz || 'UTC', key: key.entries ?? [], wind: days, cache: new Map() });
+  const [survey, spots, air, key, days, , wickets] = found;
+  Object.assign(s, { survey, pitch: survey.pitch?.within <= UNSURE ? survey.pitch : null, spots: spots?.spots ?? [], notes: spots?.notes ?? [], unread: !spots && SPOTS.has(g.id), wickets, tz: air?.tz || 'UTC', key: key.entries ?? [], wind: days, cache: new Map() });
   s.geo = openSurvey(survey, !jump && !calm.matches, survey.drawn_level ?? Math.min(19, Math.max(17, +g.imagery_max_zoom || 19))); s.here = true;
   s.days = dayList(); choose(want);
   hush(true);
@@ -113,7 +114,7 @@ function choose(want) {
 
 export const where = () => !s ? {} : { view: s.view, day: s.view === 'light' && s.day ? s.day.id : '', time: s.view === 'light' && s.day ? clock(s.time) : '', with: s.view === 'shape' ? s.other : '', spot: s.view === 'rope' && s.spot ? String(s.spot) : '' };
 
-/* ---------- The four views ---------- */
+/* ---------- The five views ---------- */
 
 function mark() { for (const b of $('surveyViews').children) b.setAttribute('aria-pressed', String(b.dataset.view === s.view)); }
 
@@ -131,7 +132,7 @@ function show(view) {
 function draw() {
   document.body.dataset.view = s.view; mark();
   const body = $('surveyBody');
-  body.replaceChildren(...{ light: lightPanel, shape: shapePanel, rope: ropePanel, matches: () => [] }[s.view]());
+  body.replaceChildren(...{ light: lightPanel, shape: shapePanel, pitch: pitchPanel, rope: ropePanel, matches: () => [] }[s.view]());
   body.scrollTop = 0;
   if (s.view === 'matches') $('card').scrollTop = $('cardBody').scrollTop = 0; // the card itself scrolls on a desktop, its body on a phone
 }
@@ -151,7 +152,7 @@ const name = (text, cls, at, more) => ({ el: el('span', text, cls), at, ...more 
 function marksNow() {
   const { survey, geo, view } = s, out = [], r = geo.radius;
   for (const [d, t] of [[0, 'N'], [90, 'E'], [180, 'S'], [270, 'W']]) out.push(name(t, d ? 'compass' : 'compass north', at(d, r * (d ? 1 : 1) + r * 0.115)));
-  if (view === 'light' || view === 'rope') for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60), { dodge: true }));
+  if (['light', 'pitch', 'rope'].includes(view)) for (const e of survey.pitch?.ends ?? []) out.push(name(e.name, 'end near', at(e.towards, geo.ring ? Math.max(24, reachOf(e.towards) * 0.78) : 60), { dodge: true }));
   if (view === 'light') {
     const d = daySun();
     if (d.rise !== null) for (const [t, w, by] of [[d.rise, 'Sunrise', -20], [d.set, 'Sunset', 20]]) out.push(name(`${w} ${clock(t)}`, 'sunmark near', at(nightward(d, t, by), r * 0.82), { dodge: true }));
@@ -162,7 +163,7 @@ function marksNow() {
     for (const [deg, m] of [[p, a], [p + 180, b], [p + 90, c], [p + 270, d]]) out.push(name(`${yards(m)} yd`, 'length near', at(deg, m * 0.66), { dodge: true }));
   }
   if (view === 'shape' && s.other && geo.ghost) { const top = geo.ghost.reduce((m, q) => q[1] > m[1] ? q : m); out.push(name(short(ground(s.other)), 'ghostname', geo.flat.from(top), { dodge: true })); }
-  if (view !== 'matches') for (const x of s.spots) {
+  if (!['matches', 'pitch'].includes(view)) for (const x of s.spots) {
     const b = button(String(x.n), 'spot', () => openSpot(x.n)), far = Math.hypot(...metresOf(x.at));
     b.setAttribute('aria-label', `${x.n}: ${x.name}`); b.setAttribute('aria-pressed', String(view === 'rope' && s.spot === x.n)); b.append(el('small', off(far)));
     if (view !== 'rope') b.classList.add('quiet');
@@ -383,7 +384,7 @@ function notes(...about) {
 }
 
 function keyBox(...about) {
-  const list = about.length ? s.key.filter(k => about.includes(k.about)) : s.key.filter(k => !['slope', 'into-wind'].includes(k.about));
+  const list = about.length ? s.key.filter(k => about.includes(k.about)) : s.key.filter(k => !['slope', 'into-wind', 'pitch'].includes(k.about));
   const box = el('details', '', 'howto'); if (!list.length) { box.hidden = true; return box; }
   box.append(el('summary', 'How to read this'));
   for (const k of list) { const p = el('p'); p.append(el('strong', k.title), ' ', k.text, ' ', ...sources(k.sources)); box.append(p); }
@@ -394,6 +395,15 @@ const LINZ = 'Contains data from Toitū Te Whenua Land Information New Zealand a
 function credit() {
   const w = windNow(), grid = !w ? 0 : w.own ? s.day.date < '2017' ? 25 : 9 : s.survey.wind.grid_km; // the archive's finer grid begins with 2017
   return el('p', [w && `Wind is the district’s, 10 m up over open country${grid ? `, from records on a grid of about ${grid} km` : ''}. It cannot show what one line of trees does.`, laser() && LINZ].filter(Boolean).join(' '), 'fine');
+}
+
+/* ---------- Pitch ---------- */
+
+function pitchPanel() {
+  const box = el('dl', '', 'readings lead');
+  s.ui = { now: {} };
+  reading(box, 'Line', null, ...pitchWords());
+  return [box, ...written(s.notes, s.unread, counted(s.g, s.wickets)), ...scorebooks(s.g, s.wickets), keyBox('pitch')];
 }
 
 /* ---------- Shape ---------- */
