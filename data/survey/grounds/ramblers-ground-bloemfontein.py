@@ -1,0 +1,17 @@
+GROUND = dict(half=110, field='altered', field_note='Shops and garages stand on the edges of the old field. What is left is a strip of rough grass.',
+  ring_note='The edge of the old field is built over, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen on the grass that is left, and no source found says how the pitch lay.',
+  features=[
+    f('other', m((-30,62),(40,50),(48,42),(16,-97),(-62,-80),(-55,-30),(-45,20))),
+    f('building', m((-80,93),(-69,105),(-28,97),(-37,72),(-77,80)), 9),
+    f('building', m((-72,50),(-60,58),(-46,56),(-45,35),(-70,42)), 5),
+    f('building', m((-88,28),(-75,35),(-55,32),(-47,18),(-50,-10),(-62,-2),(-93,3)), 9),
+    f('building', m((-100,-32),(-85,-30),(-75,0),(-63,-8),(-68,-45),(-100,-42)), 9),
+    f('building', m((-108,-88),(-98,-76),(-48,-90),(-30,-92),(15,-101),(45,-115),(70,-155),(28,-145),(-110,-125)), 9),
+    f('building', m((45,-118),(68,-152),(100,15),(75,16),(68,-45),(58,-75)), 9),
+    f('building', m((45,25),(50,23),(18,-105),(12,-104)), 5),
+    f('building', m((62,45),(70,110),(128,98),(112,25),(75,30)), 5),
+    f('other', m((-23,22)), name='Ramblers Sports Club', src=OSM + "'Ramblers Sports Club'"),
+    f('road', m((-40,300),(-65,175),(-110,-25),(-140,-130),(-175,-300)), name='Aliwall Street', src=ESRI + "'Aliwall St'", line=True),
+    f('road', m((-300,-95),(-140,-132),(100,-185),(300,-240)), name='Zastron Street', src=ESRI + "'Zastron St'", line=True),
+    f('road', m((175,265),(160,120),(100,-185),(60,-290)), name='West Burger Street', src=ESRI + "'West Burger St'", line=True)])
