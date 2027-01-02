@@ -1,0 +1,61 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Dakota Drive",
+   "at": [
+    31.017042,
+    -17.84193
+   ],
+   "feature": "f11",
+   "text": "Anson, Avro and Valiant, which are the names of aeroplanes too, have their roads here with the Dakota.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Dakota Drive'",
+    "Esri World Topo Map: 'Anson Road'",
+    "Esri World Topo Map: 'Avro Road'",
+    "Esri World Topo Map: 'Valiant Road'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees along Sunrise Road",
+   "at": [
+    31.017589,
+    -17.843936
+   ],
+   "feature": "f7",
+   "text": "A screen of trees along the edge of the field. The club and the road have the same name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Sunrise Road'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "Belvedere Airport",
+   "at": [
+    31.006,
+    -17.84031
+   ],
+   "feature": null,
+   "text": "The city's first aerodrome was laid out for training pilots of the Royal Air Force. It was given up because the runway pointed the wrong way, and aeroplanes had to come in through a gap in the Warren Hills.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Robert_Gabriel_Mugabe_International_Airport",
+    "OpenStreetMap: 'Belvedere'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,39 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "The rugby field",
+   "at": [
+    25.574239,
+    -33.922124
+   ],
+   "feature": "f5",
+   "text": "Rugby posts and white lines have taken the place of the cricket square.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Livingstone Hospital",
+   "at": [
+    25.571016,
+    -33.924423
+   ],
+   "feature": "f12",
+   "text": "The hospital begins on the far side of the next playing field.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Livingstone Hospital'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

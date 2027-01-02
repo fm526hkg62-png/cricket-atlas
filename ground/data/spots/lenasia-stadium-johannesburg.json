@@ -1,0 +1,69 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "at": [
+    27.83116,
+    -26.314448
+   ],
+   "feature": "f1",
+   "text": "The picture was taken late in the day at a game of the Lenasia Premier League, between the Crescent Hawks and the Cavalier Cats.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:2011_GM_LPL.jpg",
+    "https://en.wikipedia.org/wiki/Lenasia"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lenasia-stadium-johannesburg-1.jpg",
+    "caption": "A league game at Lenasia",
+    "author": "WaseemLT",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2011_GM_LPL.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees on Hummingbird Avenue",
+   "at": [
+    27.831681,
+    -26.314679
+   ],
+   "feature": "f9",
+   "text": "Penguin Avenue, Sparrow Avenue and Kingfisher Street are just behind it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Hummingbird Ave'",
+    "Esri World Topo Map: 'Penguin Ave'",
+    "Esri World Topo Map: 'Sparrow Ave'",
+    "Esri World Topo Map: 'Kingfisher St'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "Robin Street",
+   "at": [
+    27.830719,
+    -26.316669
+   ],
+   "feature": "f12",
+   "text": "The name of the suburb is thought to be made of Lenz and Asia. A Captain Lenz once owned the land. Gandhi led protests at the railway station, and lived on a farm outside the place from 1910.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Robin St'",
+    "https://en.wikipedia.org/wiki/Lenasia"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

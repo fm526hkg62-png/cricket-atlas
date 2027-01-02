@@ -1,0 +1,65 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees across the road",
+   "at": [
+    29.225415,
+    -25.94292
+   ],
+   "feature": "f7",
+   "text": "A dark wood between the road and the bare brown earth.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The sports field",
+   "at": [
+    29.22478,
+    -25.942163
+   ],
+   "feature": "f1",
+   "text": "It is about the size of a football pitch, with a light on a pole at one side.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "railway",
+   "name": "The coal trains",
+   "at": [
+    29.13514,
+    -25.90126
+   ],
+   "feature": null,
+   "text": "The Landau colliery had its own electric engines, and two of them are in the picture with a load of coal on the line from Clewer. Winston Churchill hid in a mine near Witbank when he escaped from the Boers in 1899.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Anglo_Coal-Landau_Colliery_Class_E38%27s_Nbr%27s_1_%26_3._(32225742365).jpg",
+    "https://en.wikipedia.org/wiki/Witbank",
+    "https://en.wikipedia.org/wiki/Winston_Churchill"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "landau-recreation-club-witbank-3.jpg",
+    "caption": "Two of the Landau colliery's engines",
+    "author": "Bob Adams from Amanzimtoti, South Africa",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anglo_Coal-Landau_Colliery_Class_E38%27s_Nbr%27s_1_%26_3._(32225742365).jpg"
+   }
+  }
+ ],
+ "notes": []
+}

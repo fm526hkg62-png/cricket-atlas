@@ -1412,9 +1412,12 @@
   ]
  },
  "athletic-oval-toowoomba": {
-  "text": "Toowoomba is a cool, leafy city on the very edge of the high ground west of Brisbane, where the land drops away to the coast. This old ground is in its northern streets, with rows of trees along the boundary. Touring sides came up here seven times between 1894 and 1963.",
+  "text": "Toowoomba is a cool, leafy city on the very edge of the high ground west of Brisbane, where the land drops away to the coast. This old ground is in Arthur Street, with the trees of Queens Park just to the west. It has been a home of rugby league since 1919, and a stadium for that game stands on it now. The last touring cricketers in the atlas's list came in December 1963.",
   "sources": [
    "https://en.wikipedia.org/wiki/Toowoomba",
+   "https://en.wikipedia.org/wiki/Clive_Berghofer_Stadium",
+   "https://monumentaustralia.org.au/themes/culture/sport/display/92738-centenary-of-rugby-league",
+   "Atlas records: matches.csv",
    "map",
    "aerial"
   ]
@@ -4318,16 +4321,6 @@
    "aerial"
   ]
  },
- "pratten-park-ashfield": {
-  "text": "Large dark trees and red-roofed bungalows look over the white fence at Pratten Park, in the inner western suburbs of Sydney. A small old grandstand and some wooden seats go round a very green outfield. For anyone with an upstairs window in the right street, a ticket is hardly needed.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Pratten_Park",
-   "https://en.wikipedia.org/wiki/Ashfield,_New_South_Wales",
-   "map",
-   "aerial",
-   "photo"
-  ]
- },
  "prince-of-wales-stadium-cheltenham": {
   "text": "A bright red running track goes round the grass here, on the northern side of Cheltenham. Pittville Park, with its lake and lawns, begins just across the road, and the long edge of the Cotswolds shows to the east. Athletes use the place now, but a touring side played one game here in 1981.",
   "sources": [
@@ -6227,6 +6220,35 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Montgomery_Cricket_Club_Ground",
    "https://en.wikipedia.org/wiki/Sahiwal",
+   "map",
+   "aerial"
+  ]
+ },
+ "newcastle-cricket-ground-nsw": {
+  "text": "W. G. Grace made 54 here in February 1892 in front of three thousand people, and rain put an end to the game next day. The ground lay in Cooks Hill, on land of the Australian Agricultural Company, which ended the lease in 1912 and later sold the field in building lots. Rows of houses stand on it now, round a small oval garden in the middle of Corlette Street.",
+  "sources": [
+   "https://www.newcastleherald.com.au/story/4441352/when-grace-amazed/",
+   "https://lachlanwetherall.com/2017/02/newcastle-cricket-ground/",
+   "map",
+   "aerial"
+  ]
+ },
+ "hammond-park-ashfield": {
+  "text": "This small park in the inner west of Sydney opened in March 1885, when Alfred Shaw's touring team came to play eighteen juniors. The pavilion was not finished, and the pitch was matting laid over concrete. Trees now close in the field on every side, with Frederick Street along its south-eastern side and tiled roofs all round.",
+  "sources": [
+   "https://archive.acscricket.com/cricket/1885/81/",
+   "https://archive.acscricket.com/cricket/1885/83/",
+   "https://www.innerwest.nsw.gov.au/explore/parks-sport-and-recreation/sporting-grounds/hammond-park",
+   "map",
+   "aerial"
+  ]
+ },
+ "old-cobham-oval-whangarei": {
+  "text": "Northland's cricketers played here for forty years, until the land was sold and a large shop was built on it. The ground opened in February 1961 with a visit from the M.C.C. team, and the Pakistanis came on Boxing Day in 1964. The new Cobham Oval is about 300 metres to the south.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cobham_Oval",
+   "https://www.nzherald.co.nz/northern-advocate/sport/cobham-oval-brings-back-old-memories/KYL6A4GCBEZMK7FWUCHS7ZX654",
+   "Atlas records: matches.csv",
    "map",
    "aerial"
   ]

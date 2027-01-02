@@ -1,0 +1,40 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The bush",
+   "at": [
+    31.042474,
+    -29.788742
+   ],
+   "feature": "f4",
+   "text": "Dense trees up to the very edge of the field at this end. The houses start again on the other side of them.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The sea",
+   "at": [
+    31.051,
+    -29.789
+   ],
+   "feature": null,
+   "text": "The Indian Ocean is just beyond the motorway and the golf course. Rocket Hut Beach, along this shore, is a place for fishermen, and had shark attacks in 1947 and 1954.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Beachwood'",
+    "https://en.wikipedia.org/wiki/Durban_North"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

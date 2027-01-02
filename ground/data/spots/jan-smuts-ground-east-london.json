@@ -1,0 +1,59 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Buffalo City Stadium",
+   "at": [
+    27.906541,
+    -33.008142
+   ],
+   "feature": "f4",
+   "text": "The home of Border rugby. It was called after Basil Kenyon, a South African captain of 1951, and was one of the grounds for the World Cup of 1995.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Buffalo_City_Stadium"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The running track",
+   "at": [
+    27.905024,
+    -33.007265
+   ],
+   "feature": "f1",
+   "text": "The long stand on Recreation Road looks out over the running track. The name of the road is older than the name of the ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Recreation Rd'",
+    "https://en.wikipedia.org/wiki/Jan_Smuts_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Buffalo Metro Inner City High School",
+   "at": [
+    27.903737,
+    -33.006281
+   ],
+   "feature": "f8",
+   "text": "The school across Graham Road from the trees.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Buffalo Metro Inner City High School'",
+    "Esri World Topo Map: 'Graham Rd'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

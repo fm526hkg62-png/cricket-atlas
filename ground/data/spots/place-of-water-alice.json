@@ -1,0 +1,69 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees",
+   "at": [
+    26.834667,
+    -32.773307
+   ],
+   "feature": "f2",
+   "text": "The water of the name may be the Tyhume, which comes down past Alice from the forests of Hogsback. No source found explains it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Tyhume_River"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Lovedale",
+   "at": [
+    26.839,
+    -32.775
+   ],
+   "feature": null,
+   "text": "Scottish missionaries came here in 1824 with a printing press, and made the first books in Xhosa on it. Sol Plaatje's novel Mhudi was published by the Lovedale Press in 1930.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lovedale_(South_Africa)",
+    "https://en.wikipedia.org/wiki/Lovedale_Press"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "hills",
+   "name": "The bank",
+   "at": [
+    26.834179,
+    -32.774131
+   ],
+   "feature": "f1",
+   "text": "A grass bank goes round one side of the oval. The ground falls from one side of the field to the other, and Atherton drove his first fours down the hill.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/db/ARCHIVE/1999-2000/ENG_IN_RSA/SCORECARDS/ENG_COMB-EP-BOR-XI_16DEC1999_BBB-COMMS.html"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "The writer of Cricinfo's ball-by-ball account of England's game in December 1999 called it \"a grassy but loose pitch\", and expected it to be low and slow after a dry spell.",
+   "sources": [
+    "https://i.imgci.com/db/ARCHIVE/1999-2000/ENG_IN_RSA/SCORECARDS/ENG_COMB-EP-BOR-XI_16DEC1999_BBB-COMMS.html"
+   ],
+   "kind": "reputation",
+   "year": 1999
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Government House",
+   "at": [
+    28.230495,
+    -25.738553
+   ],
+   "feature": "f8",
+   "text": "The house of the Transvaal's governor, built between 1902 and 1906. The Union Buildings, where the government of the country sits, went up a few years after it.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Government House Pretoria'",
+    "https://en.wikipedia.org/wiki/Government_House,_Pretoria",
+    "https://en.wikipedia.org/wiki/Union_Buildings"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The jacarandas",
+   "at": [
+    28.23065,
+    -25.7389
+   ],
+   "feature": null,
+   "text": "Purple blossom comes out on these trees each October. Pretoria has about 70,000 of them, and is called the Jacaranda City.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Pretoria"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The presidential golf course",
+   "at": [
+    28.234146,
+    -25.741082
+   ],
+   "feature": "f10",
+   "text": "A course of nine holes, with a helicopter pad on it, for the use of presidents and their guests.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Bryntirion Golf Course'",
+    "https://en.wikipedia.org/wiki/Bryntirion_Estate"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Mahlamba Ndlopfu",
+   "at": [
+    28.22667,
+    -25.73778
+   ],
+   "feature": null,
+   "text": "The house was built in 1940 for Jan Smuts, and was called Libertas. Nelson Mandela gave it the present name, which means the new dawn in Tsonga.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mahlamba_Ndlopfu"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

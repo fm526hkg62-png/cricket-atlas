@@ -1,0 +1,58 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The forest",
+   "at": [
+    26.144203,
+    -32.636276
+   ],
+   "feature": "f6",
+   "text": "Dark trees cover the whole of the hillside behind the field, and the ground begins to climb at the boundary.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees by the stream",
+   "at": [
+    26.144023,
+    -32.637867
+   ],
+   "feature": "f4",
+   "text": "They stand between the field and the mill. English and Scottish settlers came to this district in 1820, and the town of Bedford was named for an English duke.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://thegreatkaroo.com/listing/spring_grove_mill_bedford",
+    "https://en.wikipedia.org/wiki/Bedford,_South_Africa"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The mill",
+   "at": [
+    26.143065,
+    -32.63791
+   ],
+   "feature": "f9",
+   "text": "Spring Grove Mill. It was built about 1840, and is older than the town of Bedford.",
+   "basis": "source",
+   "sources": [
+    "https://thegreatkaroo.com/listing/spring_grove_mill_bedford"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}
