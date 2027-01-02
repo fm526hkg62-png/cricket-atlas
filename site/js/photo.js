@@ -36,8 +36,8 @@ function zoom(factor, px = stage().clientWidth / 2, py = stage().clientHeight / 
   draw();
 }
 
-export function openViewer(g) {
-  image().src = `img/photos/${g.photo_file}`;
+export function openViewer(g, folder = 'img/photos/') {
+  image().src = folder + g.photo_file;
   image().alt = g.photo_caption || g.name;
   $('viewerCredit').replaceChildren(`${g.name}. `, creditFor(g));
   Object.assign(view, { scale: 1, x: 0, y: 0 });

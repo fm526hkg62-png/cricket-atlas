@@ -1,0 +1,139 @@
+{
+ "description": {
+  "text": "The St Lawrence Ground lies beside the Old Dover Road on the way out of Canterbury, with the cathedral under a mile away. It opened in 1847 and has been the home of Canterbury Week ever since. The Chiesman Pavilion of 1900 and the Frank Woolley Stand of 1927 are side by side, looking across a field that the Australians first saw in August 1882; touring sides have played 99 matches against county and other home teams on it. For many years a lime tree grew inside the boundary, and fielders simply had to run round it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Lawrence_Ground",
+   "https://en.wikipedia.org/wiki/Canterbury_Cricket_Week",
+   "https://en.wikipedia.org/wiki/St_Lawrence_Lime",
+   "https://en.wikipedia.org/wiki/Canterbury_Cathedral",
+   "Esri World Topo Map: 'Old Dover Road'",
+   "Esri World Topo Map: 'Canterbury'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Old Dover Road",
+    "Esri World Topo Map: 'Old Dover Road'"
+   ],
+   [
+    "Canterbury Cathedral",
+    "https://en.wikipedia.org/wiki/Canterbury_Cathedral"
+   ],
+   [
+    "the Chiesman Pavilion and the Frank Woolley Stand",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground"
+   ],
+   [
+    "the St Lawrence Lime",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Lime"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The Old Dover Road",
+   "ll": "51.268278,1.093058",
+   "feature": "f15",
+   "text": "This road follows the line the Romans laid between Dover and Canterbury. The cricket field beside it, open since 1847, was in the Middle Ages the land of a leper hospital, St Lawrence's, which gave it its name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground",
+    "Esri World Topo Map: 'Old Dover Road'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The St Lawrence Lime",
+   "ll": "51.267600,1.092750",
+   "feature": null,
+   "text": "A lime tree about 90 feet tall stood inside the boundary, and a ball that struck it counted four. Four men are known to have cleared it before a gale snapped it in January 2005. Its successor grows close by.",
+   "basis": "source",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Lime",
+    "https://www.espncricinfo.com/story/more-than-just-a-tree-617855"
+   ],
+   "gone": true,
+   "photo": {
+    "title": "St Lawrence Lime.jpg",
+    "caption": "The old lime inside the boundary in August 2003"
+   }
+  },
+  {
+   "kind": "marquee",
+   "name": "The Canterbury Week tents",
+   "ll": "51.266700,1.092200",
+   "feature": "f9",
+   "text": "White tents go up on this side for Canterbury Week. When the ground was new the week was the only cricket played on it, and for the rest of the year it went back to being pasture.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground"
+   ],
+   "photo": {
+    "title": "Canterbury Cricket.JPG",
+    "caption": "Tents and trees at the South Africans' match in August 2003, with the old lime on the left"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The Les Ames Stand",
+   "ll": "51.266684,1.091697",
+   "feature": "f6",
+   "text": "Built in 1890 and known as the Iron Stand until it was given the name of Les Ames, the Kent and England wicketkeeper. It is the oldest building on the ground, and in the First World War the army stabled horses in it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground"
+   ]
+  },
+  {
+   "kind": "pavilion",
+   "name": "The Chiesman Pavilion",
+   "ll": "51.268040,1.090820",
+   "feature": "f3",
+   "text": "The pavilion opened in 1900. A painting of Kent against Lancashire in 1906, with Colin Blythe bowling from this end, hung in it until 1999 and is now in the Pavilion at Lord's.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/St_Lawrence_Ground"
+   ],
+   "photo": {
+    "title": "St Lawrence Ground.JPG",
+    "caption": "Kent v Hampshire in front of the pavilion, 31 July 2008"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "slope",
+   "text": "Brian Fitch, once the groundsman here, measured the fall from the Les Ames Stand to the pavilion at nearly twelve feet, which is steeper than at Lord's. It helps to carry the rain away, but after a heavy fall it puts the square at risk.",
+   "sources": [
+    "https://pitchcare.com/blogs/news/kent-ccc-cricket-s-canterbury-tale"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "In September 2008 Kent agreed to dig up the square and lay it again, three pitches each winter for five years.",
+   "year": 2008,
+   "sources": [
+    "https://www.kentonline.co.uk/kent/sport/new-square-to-be-laid-at-st-lawr-a44255/"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "KentOnline wrote in September 2008 that players and supporters had complained in recent years of slow and predictable pitches, though they had improved that summer.",
+   "year": 2008,
+   "sources": [
+    "https://www.kentonline.co.uk/kent/sport/new-square-to-be-laid-at-st-lawr-a44255/"
+   ]
+  }
+ ]
+}
