@@ -719,9 +719,9 @@
 "before": 11.9
 },
 "antelope-ground-southampton": {
-"height": 14.5,
+"height": 10.6,
 "source": "terrain",
-"before": 14.5
+"before": 10.7
 },
 "aorangi-oval-timaru": {
 "height": 60.7,
@@ -1771,9 +1771,9 @@
 "before": 23.1
 },
 "jw-hobbs-ground-norbury": {
-"height": 41.2,
+"height": 37.7,
 "source": "terrain",
-"before": 41.3
+"before": 37.7
 },
 "kadirana-cricket-ground-gampaha": {
 "height": 8.0,
