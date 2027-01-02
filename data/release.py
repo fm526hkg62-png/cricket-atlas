@@ -6,7 +6,8 @@ Eight threads push to `ground`, so at any moment it holds grounds and tours that
 - the page (index.html, css, js, vendor, fonts) from `ground`;
 - the records (matches, tests, tours, scores, weather, photographs) from `main`, as they are live;
 - surveys, spots, match days, relief, shapes, descriptions and journeys only of the grounds and tours in data/released.json;
-- the usual temperature and damp of the air only of those grounds and of the grounds on those tours; heights and time zones of every ground;
+- heights and time zones of every ground: of the released ones as they are, of the others as last audited (`air` in data/released.json names that commit);
+- the usual temperature and damp of the air only of the released grounds and of the grounds on those tours;
 - the scripts and notes in data/ and the README as they are.
 It prints the commit, which no branch holds until it is pushed: git push origin <commit>:refs/heads/release"""
 import csv, io, json, os, shutil, subprocess, sys, tempfile
@@ -57,6 +58,13 @@ subprocess.run([sys.executable, new / 'data/texts.py', '--write', G], check=True
 
 on = {r['ground_id'] for n in ['matches.csv', 'tests.csv'] for r in csv.DictReader(open(G / 'data' / n, newline='')) if r['tour_id'] in tours}
 head = list(air[0])
+old = {r['ground_id']: r for r in csv.DictReader(io.StringIO(git('show', f"{go['air']}:site/data/air.csv").decode()))}
+for i, r in enumerate(air):
+    was_ = old.get(r['ground_id'])
+    if r['ground_id'] in grounds or not was_: continue
+    # A height that has moved since was measured otherwise then: from Copernicus, outside England and New Zealand.
+    if was_['height'] != r['height'] and not was_.get('height_from'): was_['height_from'] = 'copernicus' if was_['height'] else ''
+    air[i] = {**r, **was_}
 for r in air:
     if r['ground_id'] not in grounds | on:
         for k in head:

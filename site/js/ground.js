@@ -9,7 +9,7 @@ import { fingerprint, shapes } from './marks.js';
 import { creditFor, openViewer } from './photo.js';
 import { dates, testId, testName } from './tours.js';
 import { away, button, el, sources } from './dom.js';
-import { creditHeights, heightCredit, loadAir, spaceborne } from './climate.js';
+import { heightCredit, heightFrom, loadAir } from './climate.js';
 import { clock, dayAt } from './sun.js';
 import { mph as strength, swingPanel } from './swing.js';
 import { scorebooks, written } from './pitch.js';
@@ -398,10 +398,9 @@ function keyBox(...about) {
   return box;
 }
 
-const LINZ = 'Contains data from Toitū Te Whenua Land Information New Zealand and Taranaki Regional Council, CC BY 4.0.';
 function credit() {
   const w = windNow(), grid = !w ? 0 : w.own ? s.day.date < '2017' ? 25 : 9 : s.survey.wind.grid_km; // the archive's finer grid begins with 2017
-  return el('p', [w && `Wind is the district’s, 10 m up over open country${grid ? `, from records on a grid of about ${grid} km` : ''}. It cannot show what one line of trees does.`, laser() && LINZ].filter(Boolean).join(' '), 'fine');
+  return el('p', [w && `Wind is the district’s, 10 m up over open country${grid ? `, from records on a grid of about ${grid} km` : ''}. It cannot show what one line of trees does.`].filter(Boolean).join(' '), 'fine');
 }
 
 /* ---------- Pitch ---------- */
@@ -444,13 +443,13 @@ function shapePanel() {
     const how = laser() || d.basis === 'measured' ? 'Measured by laser from the air' : 'On record';
     reading(box, 'Slope', null, flatField(d) ? `The field is level, to within ${metre(Math.max(0.1, d.drop_across_field))} from one side to the other.` : `The field falls ${metre(d.drop_across_field)} from the ${eight(d.towards + 180)} to the ${eight(d.towards)}.${more}`, linked(how, d.source));
   } else reading(box, 'Slope', null, v.slope_note || 'No slope is on record for this field.', '');
-  if (v.height != null) reading(box, 'Height', null, `${Math.round(v.height).toLocaleString('en-GB')} m above the sea.`, spaceborne(s.g.country) ? 'Measured from space' : 'Measured by laser from the air');
+  if (v.height != null) reading(box, 'Height', null, `${Math.round(v.height).toLocaleString('en-GB')} m above the sea.`, heightFrom(s.g) === 'copernicus' ? 'Measured from space' : 'Measured by laser from the air');
   out.push(box);
   if (!v.boundary) out[0].classList.add('short');
-  return [v.boundary ? comparer() : '', lie(), ...out, ...notes('slope'), keyBox('slope'), laser() ? el('p', LINZ, 'fine') : v.height != null ? heightCredit(s.g.country) : ''];
+  return [v.boundary ? comparer() : '', lie(), ...out, ...notes('slope'), keyBox('slope'), v.height != null ? heightCredit([s.g], RELIEF.has(s.g.id)) : ''];
 }
-// The open heights of New Zealand are worked out from map contours: no lines are drawn from them.
-const trust = () => s.g.country === 'New Zealand' ? 'soft' : spaceborne(s.g.country) ? 'coarse' : 'fine';
+// Lines are drawn from the open tiles in England only, which hold laser heights. Those of New Zealand are worked out from map contours: shading and no lines. Everywhere else the lines are the surveyor's, from Copernicus.
+const trust = () => s.g.country === 'New Zealand' ? 'soft' : heightFrom(s.g) === 'terrain' ? 'fine' : 'coarse';
 const way = (m, from) => Math.abs(m) < 0.05 ? `level from ${from}` : `${metre(m)} from ${from}`;
 const metre = m => `${(+m).toFixed(1)} m`;
 
@@ -473,7 +472,7 @@ function lieSays(box, { every, level }) {
   const kept = s.geo.ring ? ' and none is drawn on the field' : '';
   if (level) { box.textContent = 'The land round this ground is level to within a few metres, so there are no lines to draw. The tilted view is drawn flat.'; return; }
   if (trust() === 'coarse' && !every) { box.textContent = 'The heights here are too coarse to draw, and the tilted view is flat.'; return; }
-  box.replaceChildren(trust() === 'coarse' ? `A contour line for every ${every} m of height. The heights here were measured from space and are coarse, so the lines give only the broad lie of the land${kept}, and the tilted view is drawn flat. ` : every ? `A contour line for every ${every} m of height. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
+  box.replaceChildren(trust() === 'coarse' ? `A contour line for every ${every} m of height. The lines come from heights measured from space, which are coarse, so they give only the broad lie of the land${kept}, and the tilted view is drawn flat. ` : every ? `A contour line for every ${every} m of height. ${s.survey.slope || !s.geo.ring ? '' : 'None is drawn on the field, where the survey is too coarse. '}` : 'Shading only: the open survey here is filled in between the contours of a map, so it shows the broad lie of the land and nothing finer. ');
   if (trust() === 'coarse') return;
   const credit = el('span'); credit.innerHTML = 'Terrain: '; credit.append(away('Mapzen and its sources', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md')); box.append(credit);
 }
