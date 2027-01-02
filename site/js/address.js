@@ -9,6 +9,7 @@ const MOVED = {
   'centennial-park-marton': 'marton-park-marton',
   'central-provinces-gymkhana-ground-nagpur': 'vidarbha-cricket-association-ground-nagpur',
   'amar-singh-club-ground-srinagar': 'sher-i-kashmir-stadium-srinagar',
+  'pratten-park-ashfield': 'hammond-park-ashfield',
 };
 
 export function address(open) {
