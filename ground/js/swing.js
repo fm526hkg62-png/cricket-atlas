@@ -27,8 +27,10 @@ export const thinner = height => 1 - (1 - 2.25577e-5 * height) ** 5.25588;
 
 /* ---------- The words ---------- */
 
+// from is null where the usual wind of an hour has no usual direction.
 export function endWords(end, from, speed, left) {
   if (speed < BREATH) return 'Hardly a breath of wind.';
+  if (from === null) return speed < COUNTS ? 'A light breeze from no settled quarter, too light to count on.' : 'At this hour the wind has no usual quarter, so neither end can be read.';
   if (speed < COUNTS) return `A light breeze from the ${eight(from)}, too light to count on.`;
   const { head, leg, at } = windFrom(end, from, speed, left), out = [], bat = left ? 'left' : 'right', most = Math.abs(leg) < COUNTS && (at < 15 || at > 345 || apart(at, 180) < 15);
   if (head >= COUNTS) out.push(most ? 'Into the wind, which blows straight down the pitch into the bowler’s face.' : 'Into the wind.');
@@ -43,13 +45,13 @@ export const RINGED = 'Stands ring this field, so the breeze in the middle is li
 
 // day: { 9: { from, speed, temp, damp }, … }. sea: { bearing, km } or nothing, and named: true where and when a source tells of a sea breeze. usual: the average of a month, which smooths a change out, and not the record of one day.
 export function peakWords(day, bearing, sea, usual) {
-  const on = HOURS.filter(h => day[h]), out = [], is = usual ? 'is' : 'was', does = (now, then) => usual ? `usually ${now}` : then, top = (list, f) => list.reduce((m, h) => m === null || f(h) > f(m) ? h : m, null);
-  if (bearing !== null && on.length) {
-    const across = h => Math.abs(day[h].speed * Math.sin((day[h].from - bearing) * rad)), h = top(on, across);
+  const on = HOURS.filter(h => day[h]), set = on.filter(h => day[h].from !== null), out = [], is = usual ? 'is' : 'was', does = (now, then) => usual ? `usually ${now}` : then, top = (list, f) => list.reduce((m, h) => m === null || f(h) > f(m) ? h : m, null);
+  if (bearing !== null && set.length) {
+    const across = h => Math.abs(day[h].speed * Math.sin((day[h].from - bearing) * rad)), h = top(set, across);
     if (across(h) >= COUNTS) out.push(`The cross-breeze ${is} strongest at about ${oclock(h)}, at ${mph(across(h))} mph.`);
   }
   // The breeze turns and freshens: 40 degrees round and at least 4 km/h stronger inside two hours, or four in the usual figures.
-  const span = usual ? 4 : 2, turn = on.find(h => day[h - span] && apart(day[h].from, day[h - span].from) >= 40 && day[h].speed >= day[h - span].speed + 4 && day[h].speed >= COUNTS);
+  const span = usual ? 4 : 2, turn = set.find(h => set.includes(h - span) && apart(day[h].from, day[h - span].from) >= 40 && day[h].speed >= day[h - span].speed + 4 && day[h].speed >= COUNTS);
   if (turn) {
     const to = eight(day[turn].from), when = `by about ${oclock(turn)}`, side = sea ? apart(day[turn].from, sea.bearing) : 180;
     // Where a source tells of it, any wind from the seaward half will do: the Fremantle Doctor comes from well to the south of the nearest shore.
@@ -71,7 +73,8 @@ let left = false; // the batsman chosen holds from ground to ground
 // ends: [{ name: 'the Pavilion End', towards }] or none. day, height, sea: as above. bearing: of the pitch, or null. why: the key's entry on bowling into the wind, if it has one.
 // enclosed: stands ring the field. go(minutes): the visitor pressed the strip at that time.
 // Returns the box and two ways to move it: at(hour) for the words, and head(minutes) for the marker on the strip.
-export function swingPanel({ ends, day, usual, height, sea, bearing, why, enclosed, go }) {
+// instead: what stands in for the records of a match day that has none.
+export function swingPanel({ ends, day, usual, instead, height, sea, bearing, why, enclosed, go }) {
   const box = el('section', '', 'swing'), rows = [], air = el('p', airWords(height ?? 0), 'swingAir'), top = el('div', '', 'swingTop'), chart = el('div', '', 'dayStrip');
   const read = Boolean(ends.length);
   let hour = 14, from = 0;
@@ -89,13 +92,13 @@ export function swingPanel({ ends, day, usual, height, sea, bearing, why, enclos
     whose = el('div', '', 'pair'); whose.setAttribute('role', 'group'); whose.setAttribute('aria-label', 'Show the day from this end');
     ends.forEach((e, i) => { const b = button(e.name.replace(/^the /, '').replace(/^./, c => c.toUpperCase()), '', () => { from = i; for (const x of whose.children) x.setAttribute('aria-pressed', String(x === b)); draw(); }); b.setAttribute('aria-pressed', String(!i)); whose.append(b); });
   }
-  box.append(top, ...(enclosed ? [el('p', RINGED)] : []), ...(read ? [list] : []), ...(air.textContent ? [air] : []), ...(read ? [label] : []), ...(whose ? [whose] : []), chart, peaks);
+  box.append(top, ...(instead ? [el('p', instead)] : []), ...(enclosed ? [el('p', RINGED)] : []), ...(read ? [list] : []), ...(air.textContent ? [air] : []), ...(read ? [label] : []), ...(whose ? [whose] : []), chart, peaks);
 
   function say() {
     const x = day[hour];
     for (const [e, dd] of rows) {
       dd.replaceChildren(x ? endWords(e.towards, x.from, x.speed, left) : 'No wind is on file for this hour.');
-      if (why && x && x.speed >= COUNTS && windFrom(e.towards, x.from, x.speed, left).head >= COUNTS) { const small = el('small', ` ${why.text} `); small.append(...sources(why.sources)); dd.append(small); }
+      if (why && x && x.from !== null && x.speed >= COUNTS && windFrom(e.towards, x.from, x.speed, left).head >= COUNTS) { const small = el('small', ` ${why.text} `); small.append(...sources(why.sources)); dd.append(small); }
     }
     // What is the same from both ends is said once.
     const same = rows.length === 2 && rows[0][1].textContent === rows[1][1].textContent;
@@ -110,7 +113,7 @@ export function swingPanel({ ends, day, usual, height, sea, bearing, why, enclos
 
   function draw() {
     const tracks = [];
-    if (read) tracks.push({ name: 'Cross-breeze', tall: 56, of: h => day[h] ? windFrom(ends[from].towards, day[h].from, day[h].speed, left).leg : null, bars: true, says: v => Math.abs(v) < 1 ? 'none' : `${mph(Math.abs(v))} mph` });
+    if (read) tracks.push({ name: 'Cross-breeze', tall: 56, of: h => day[h] && day[h].from !== null ? windFrom(ends[from].towards, day[h].from, day[h].speed, left).leg : null, bars: true, says: v => Math.abs(v) < 1 ? 'none' : `${mph(Math.abs(v))} mph` });
     const warm = v => `${Math.round(v)}°`, some = k => HOURS.some(h => day[h]?.[k] != null);
     if (some('temp')) tracks.push({ name: 'Temperature', tall: 30, of: h => day[h]?.temp ?? null, says: warm, least: 3 });
     if (some('damp')) tracks.push({ name: 'Humidity', tall: 30, of: h => day[h]?.damp ?? null, says: v => `${Math.round(v)}%`, range: [0, 100] });

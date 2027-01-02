@@ -294,17 +294,18 @@ function swing() {
   for (let h = 9; h <= 19; h++) { const x = w.at(h), a = own ? ['t', 'h'].map(k => figure(own[k + pad(h)])) : usual?.[h] ?? [null, null]; if (x && h * 60 <= +s.ui.slider.max) day[h] = { from: x[0], speed: x[1], temp: a[0], damp: a[1] }; }
   if (!Object.keys(day).length) return null;
   const p = s.pitch, ends = p ? [p.bearing, p.bearing + 180].map(b => ({ name: endAt(b), towards: wrap(p.ends?.find(e => apart(e.towards, b) < 45)?.towards ?? b) })) : [];
-  return swingPanel({ ends, day, usual: !own, height: s.survey.height, sea: s.survey.sea && { ...s.survey.sea, named: seaBreeze(month) }, bearing: p?.bearing ?? null, why: s.key.find(k => k.about === 'into-wind'), enclosed: s.survey.enclosed === true, go: m => { stopDay(); s.time = Math.max(START, Math.min(+s.ui.slider.max, m)); sunNow(); told.changed(false); } });
+  return swingPanel({ ends, day, usual: !own, instead: !own && s.day.game ? `Read from the usual wind and air of ${MONTHS[month - 1]}, not from the records of this day.` : '', height: s.survey.height, sea: s.survey.sea && { ...s.survey.sea, named: seaBreeze(month) }, bearing: p?.bearing ?? null, why: s.key.find(k => k.about === 'into-wind'), enclosed: s.survey.enclosed === true, go: m => { stopDay(); s.time = Math.max(START, Math.min(+s.ui.slider.max, m)); sunNow(); told.changed(false); } });
 }
 
 // Is a sea breeze on record at this ground in this month?
 const seaBreeze = month => s.notes.some(n => n.sea_breeze?.months?.includes(month));
 
+const SETTLED = 0.2; // below this the winds of an hour blew from all round, and their mean direction says nothing
 // The wind of the chosen day by the hour: that day's own where it is on file, the usual one for the month where it is not.
 function windNow() {
   const own = s.day.game && s.wind.get(s.day.date), month = +s.day.date.slice(5, 7), usual = s.survey.wind?.months?.[month]?.hours;
   if (own) { const at = h => own['d' + pad(h)] === '' || own['d' + pad(h)] === undefined ? null : [+own['d' + pad(h)], +own['s' + pad(h)], 1]; return { at, own: true }; }
-  return usual ? { at: h => usual[h] ?? null, own: false, month } : null;
+  return usual ? { at: h => usual[h] ? [usual[h][2] < SETTLED ? null : usual[h][0], usual[h][1], usual[h][2]] : null, own: false, month } : null;
 }
 
 const hourOf = t => Math.max(9, Math.min(19, t));
@@ -313,15 +314,14 @@ function windWords(h) {
   const w = windNow(), x = w?.at(h);
   if (!x) return ['No wind is on file for this day.', ''];
   const [from, speed, steady] = x, mph = strength(speed);
-  const basis = document.createDocumentFragment();
+  const basis = document.createDocumentFragment(), when = w.own ? `At ${pad(h)}:00` : `At ${pad(h)}:00 in ${MONTHS[w.month - 1]}`;
+  // The usual wind never stands for the wind of a match day: what is missing is said beside it, and at the head of the swing readout.
   if (w.own) basis.append('Worked out from the weather records of the day. ');
-  else {
-    const day = s.day.date, own = s.day.game;
-    basis.append(`Usual for the month. ${own ? day < '1940' ? 'No wind is on record for the day itself. ' : 'The wind of the day itself is not on file. ' : ''}`);
-  }
+  else basis.append(!s.day.game ? 'Usual for the month. ' : `${s.day.date < '1940' ? 'No wind is on record for the day itself.' : 'The wind records for this day are not in yet.'} This is the usual wind of the month. `);
   basis.append(away('Weather data by Open-Meteo.com', 'https://open-meteo.com/'));
-  if (mph < 1) return [`At ${pad(h)}:00 the air is almost still.`, basis];
-  let text = `At ${pad(h)}:00 it blows from the ${eight(from)} at ${mph} mph.`;
+  if (mph < 1) return [`${when} the air ${w.own ? 'was' : 'is usually'} almost still.`, basis];
+  if (from === null) return [`${when} it blows at about ${mph} mph, from no settled quarter.`, basis];
+  let text = `${when} it ${w.own ? 'blew' : 'usually blows'} from the ${eight(from)} at ${mph} mph.`;
   if (!w.own && steady < 0.35) text += ' It shifts a good deal from day to day.';
   return [text, basis];
 }
@@ -343,7 +343,7 @@ function sunNow() {
   sunWords(); light(d.at(s.time), path(d)); sunMark();
   // Between two hours the streaks turn from one wind to the next.
   const w = windNow(), t = hourOf(s.time / 60), a = w?.at(Math.floor(t)), b = w?.at(Math.min(19, Math.floor(t) + 1)) ?? a;
-  if (!a || flying || isLanding()) return blow(null);
+  if (!a || a[0] === null || b[0] === null || flying || isLanding()) return blow(null);
   const u = t - Math.floor(t), v = x => step(x[0], x[1]), [p, q] = [v(a), v(b)], from = bearing([p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u]);
   blow({ flat: s.geo.flat, radius: s.geo.radius, from, speed: (a[1] + (b[1] - a[1]) * u) * MPH, steady: a[2] ?? 1 });
 }
