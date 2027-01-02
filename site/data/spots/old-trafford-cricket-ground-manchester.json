@@ -1,0 +1,141 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "railway",
+   "name": "The tram stop",
+   "at": [
+    -2.284409,
+    53.456766
+   ],
+   "feature": "f17",
+   "text": "This was a railway station called Warwick Road until the trams took over the line, and it had its present name from them.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Altrincham_Line",
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "stand",
+   "name": "The Media and Players Centre",
+   "at": [
+    -2.28637,
+    53.455607
+   ],
+   "feature": "f3",
+   "text": "It opened in September 2012, as red as the Point. Until then the press and the broadcasters had been housed in two stands at opposite ends of the ground.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
+    "https://commons.wikimedia.org/wiki/File:Old_Trafford_Players_and_Media_Centre.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "old-trafford-cricket-ground-manchester-2.jpg",
+    "caption": "The Media and Players Centre in July 2013",
+    "author": "Mark Percy",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Old_Trafford_Players_and_Media_Centre.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The Point",
+   "at": [
+    -2.288067,
+    53.456881
+   ],
+   "feature": "f2",
+   "text": "A red box raised above the seats, put up during the rebuilding that followed the loss of Test matches in 2009. It cost £12 million and is hired out for conferences.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
+    "https://commons.wikimedia.org/wiki/File:Lancashire_County_Cricket_Club_-_The_Point_-_geograph.org.uk_-_2430561.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "old-trafford-cricket-ground-manchester-3.jpg",
+    "caption": "The Point in May 2011",
+    "author": "BatAndBall",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lancashire_County_Cricket_Club_-_The_Point_-_geograph.org.uk_-_2430561.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "pavilion",
+   "name": "The Pavilion",
+   "at": [
+    -2.287185,
+    53.457255
+   ],
+   "feature": "f1",
+   "text": "For more than a century the pitches ran across the front of it, and members watched from the side. The square was turned in the winter of 2010, so they now sit behind the bowler's arm.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
+    "https://commons.wikimedia.org/wiki/File:Enlarged_pavilion_at_Old_Trafford_geograph-3720447-by-Anthony-ONeil.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "old-trafford-cricket-ground-manchester-4.jpg",
+    "caption": "The Pavilion in September 2013",
+    "author": "Anthony O'Neil",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Enlarged_pavilion_at_Old_Trafford_geograph-3720447-by-Anthony-ONeil.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "Trafford Town Hall",
+   "at": [
+    -2.287465,
+    53.458514
+   ],
+   "feature": null,
+   "text": "The clock tower that shows over the stands is 108 feet high and belongs to the town hall on Talbot Road. It was opened on 16 September 1933, when Stretford became a borough.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trafford_Town_Hall",
+    "https://commons.wikimedia.org/wiki/File:Clock_tower,_Trafford_Town_Hall_-_geograph.org.uk_-_4117837.jpg",
+    "Esri World Topo Map: 'Talbot Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "old-trafford-cricket-ground-manchester-5.jpg",
+    "caption": "The clock tower over the stand in August 2014",
+    "author": "Christine Johnstone",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clock_tower,_Trafford_Town_Hall_-_geograph.org.uk_-_4117837.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "light",
+   "text": "Until the winter of 2010 the pitches here ran east and west, which was very unusual. They were turned to north and south, and one reason was that the low evening sun had been interfering with matches.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1899,
+   "text": "The magazine Cricket wrote in July 1899 that \"the wickets at Old Trafford have the reputation of being among the best in the world\".",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1899/293"
+   ]
+  }
+ ]
+}

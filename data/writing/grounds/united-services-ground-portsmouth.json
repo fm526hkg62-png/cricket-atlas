@@ -1,0 +1,89 @@
+{
+ "description": {
+  "text": "The tide once ran in over this ground and turned a watermill, and the ground took its present shape after old defence works were pulled down in the 1870s. Cambridge men past and present beat the Australians here by twenty runs in August 1882, in the first big match. Eleven years later the Australians came back and made 843, which was then a record. Hampshire were here most summers until 2000. The field belongs to the Crown, and sailors, soldiers and airmen had their own matches against the tourists.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the inlet and the watermill",
+    "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "railway",
+   "name": "The harbour line",
+   "ll": "50.796700,-1.097600",
+   "feature": "f9",
+   "text": "Trains for Portsmouth Harbour pass at one end, which is called the Railway End. A row of trees hid them from the batsmen, and there was trouble when the trees were cut down.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground",
+    "https://en.wikipedia.org/wiki/Portsmouth_Harbour_railway_station"
+   ]
+  },
+  {
+   "kind": "stand",
+   "name": "The stand by Park Road",
+   "ll": "50.796790,-1.097102",
+   "feature": null,
+   "text": "Its seats get most use in winter, for the Royal Navy play their rugby on the same field.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground"
+   ],
+   "photo": {
+    "title": "Stand, United Services Recreation Ground - geograph.org.uk - 4411943.jpg",
+    "caption": "The stand in February 2015"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Number 1, Gunwharf Quays",
+   "ll": "50.795419,-1.103419",
+   "feature": null,
+   "text": "This tower of flats was finished in 2008, with 29 floors. It is 98 metres high, and Portsmouth calls it the Lipstick for its shape.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/East_Side_Plaza_Portsmouth",
+    "photo"
+   ],
+   "photo": {
+    "title": "Park Road - geograph.org.uk - 815738.jpg",
+    "caption": "The tower going up, from Park Road, in May 2008"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The old gymnasium",
+   "ll": "50.794701,-1.098873",
+   "feature": null,
+   "text": "The listed gymnasium of HMS Temeraire, a naval shore station, stands on Burnaby Road. The list gives its later use as squash courts.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Old_Gymnasium,_HMS_Temeraire.jpg",
+    "photo",
+    "Esri World Topo Map: 'Burnaby Road'"
+   ],
+   "photo": {
+    "title": "Old Gymnasium, HMS Temeraire.jpg",
+    "caption": "The old gymnasium in April 2023"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1999,
+   "text": "Hampshire did not bring a match to Portsmouth in 1999. The pitch had been badly reported on, and the county feared that it would lose points if it played on a poor one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "description": {
+  "text": "This was W. G. Grace's ground in his fifties, when the Crystal Palace Company paid him to run its London County club. The great glass building stood on the hill above, and Waterhouse Hawkins's dinosaurs of 1854 were a walk away beside the lake. The Australians played nine games here from 1880 to 1905, and in May 1896 they put out C. E. de Trafford's eleven for 39. The palace burned in 1936, the pavilion was pulled down in 1960, and the field is plain parkland now.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crystal_Palace_Park_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Crystal_Palace_Park",
+   "https://en.wikipedia.org/wiki/London_County_Cricket_Club",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the dinosaurs",
+    "https://en.wikipedia.org/wiki/Crystal_Palace_Park"
+   ],
+   [
+    "the Crystal Palace",
+    "https://en.wikipedia.org/wiki/Crystal_Palace_Park_Cricket_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "51.420703,-0.064934",
+   "feature": "f2",
+   "text": "The ground kept its pavilion long after the cricket had gone. It was pulled down in 1960.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crystal_Palace_Park_Cricket_Ground",
+    "Esri World Topo Map: 'Crystal Palace Park'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The bell of the Naval Volunteers",
+   "ll": "51.421710,-0.064800",
+   "feature": null,
+   "text": "The Royal Naval Volunteer Reserve trained in the park in the First World War and ruined the pitch. This bell, under a shingled roof, is their memorial.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crystal_Palace_Park_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Crystal_Palace_Park",
+    "photo"
+   ],
+   "photo": {
+    "title": "RNVR Trophy War Memorial, Crystal Palace Park (geograph 4356656).jpg",
+    "caption": "The bell in February 2015"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "Crystal Palace Playground",
+   "ll": "51.420317,-0.064894",
+   "feature": "f1",
+   "text": "Children have the corner nearest the old pavilion now.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "aerial"
+   ],
+   "photo": {
+    "title": "Dinosaur playground, Crystal Palace Park - geograph.org.uk - 7182017.jpg",
+    "caption": "The playground in April 2022"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The field today",
+   "ll": "51.420850,-0.063400",
+   "feature": null,
+   "text": "Tennis courts came in 1921 and football after them. Today the grass is open, with the television mast of Crystal Palace, 219 metres high, on the hill where the palace stood.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crystal_Palace_Park_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Crystal_Palace_transmitting_station",
+    "photo"
+   ],
+   "photo": {
+    "title": "Crystal Palace Park & Transmitter 2025-04-24.jpg",
+    "caption": "The park and the mast in April 2025"
+   }
+  }
+ ],
+ "notes": []
+}

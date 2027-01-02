@@ -1,0 +1,73 @@
+{
+ "description": {
+  "text": "Touring sides came here in April to get the sea voyage out of their legs, under the long wooded edge of the North Downs. The West Indians of 1928 and 1933 did so, and the South Africans of 1935 began their tour at Reigate. H. D. G. Leveson-Gower brought a stronger team in June 1924 and beat the South Africans by three wickets. The club dates from 1852. Its name comes from a house of Augustinian canons founded before 1240, which Henry VIII gave to William Howard and which has been a school since 1948.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reigate_Priory_Cricket_Club_Ground",
+   "https://en.wikipedia.org/wiki/Reigate_Priory",
+   "https://en.wikipedia.org/wiki/Reigate",
+   "https://commons.wikimedia.org/wiki/File:Reigate_Priory_Cricket_Pavilion_-_geograph.org.uk_-_1091939.jpg",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the North Downs",
+    "https://en.wikipedia.org/wiki/Reigate"
+   ],
+   [
+    "Reigate Priory",
+    "https://en.wikipedia.org/wiki/Reigate_Priory"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "51.237050,-0.212261",
+   "feature": "f1",
+   "text": "Built in 1929, in time for three of the five touring teams who came here. It has dormer windows in a steep tiled roof and a white balcony.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Reigate_Priory_Cricket_Pavilion_-_geograph.org.uk_-_1091939.jpg",
+    "photo"
+   ],
+   "photo": {
+    "title": "Reigate Priory Cricket Pavilion - geograph.org.uk - 4048595.jpg",
+    "caption": "The pavilion in June 2014"
+   }
+  },
+  {
+   "kind": "hills",
+   "name": "The North Downs",
+   "ll": "51.252000,-0.215000",
+   "feature": null,
+   "text": "Reigate Hill rises to 771 feet and Colley Hill to 722, and a good part of both belongs to the National Trust. An old brick wall runs along the foot of the view.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Reigate",
+    "photo"
+   ],
+   "photo": {
+    "title": "Reigate Priory Cricket Ground - geograph.org.uk - 1091935.jpg",
+    "caption": "The Downs behind a match in September 2008"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Browne's Lodge",
+   "ll": "51.238610,-0.211600",
+   "feature": null,
+   "text": "A tall red brick house on West Street, with chimneys at both ends.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'West Street'"
+   ],
+   "photo": {
+    "title": "Browne's Lodge, West Street, Reigate - geograph.org.uk - 592997.jpg",
+    "caption": "Browne's Lodge in October 2007"
+   }
+  }
+ ],
+ "notes": []
+}

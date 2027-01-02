@@ -1,0 +1,115 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "pavilion",
+   "name": "Fenner's Pavilion",
+   "at": [
+    0.132437,
+    52.200704
+   ],
+   "feature": "f1",
+   "text": "The first pavilion was a wooden one forty feet long, painted blue, and was up by the summer of 1856. This one is a good deal plainer, with a balcony the whole width of the front.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenner's",
+    "https://commons.wikimedia.org/wiki/File:Fenner%27s_Cricket_Ground,_the_pavilion_-_geograph.org.uk_-_2161274.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "fenners-cambridge-1.jpg",
+    "caption": "The pavilion in November 2010, with Hughes Hall behind",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fenner%27s_Cricket_Ground,_the_pavilion_-_geograph.org.uk_-_2161274.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The groundsman's hut",
+   "at": [
+    0.133258,
+    52.199581
+   ],
+   "feature": null,
+   "text": "Walter Watts had charge of this field and its running track for thirty-six years. In 1897 the Jubilee Book found him \"as full of vigour as he was a quarter of a century ago\".",
+   "basis": "source",
+   "sources": [
+    "https://archive.org/details/cu31924031254406",
+    "https://commons.wikimedia.org/wiki/File:Fenner%27s_Cricket_Ground,_the_groundsman%27s_hut_-_geograph.org.uk_-_5328893.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "fenners-cambridge-2.jpg",
+    "caption": "The groundsman's hut in March 2017",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fenner%27s_Cricket_Ground,_the_groundsman%27s_hut_-_geograph.org.uk_-_5328893.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "church",
+   "name": "Our Lady and the English Martyrs",
+   "at": [
+    0.127348,
+    52.198768
+   ],
+   "feature": null,
+   "text": "At 214 feet this is the tallest spire in Cambridge. The church was finished in 1890, and Yolande Lyne-Stephens, who had once been a ballet dancer, offered £70,000 to build it.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Our_Lady_and_the_English_Martyrs_Church",
+    "https://commons.wikimedia.org/wiki/File:Fenner%27s,_taking_the_field_-_geograph.org.uk_-_3398044.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "fenners-cambridge-3.jpg",
+    "caption": "Taking the field in April 2013, with the spire beyond",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fenner%27s,_taking_the_field_-_geograph.org.uk_-_3398044.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Hughes Hall",
+   "at": [
+    0.131332,
+    52.20073
+   ],
+   "feature": "f3",
+   "text": "This Cambridge college looks straight over the ground. In August 2024 the university sold it land on the edge of the field, and a petition was got up against building there.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenner's",
+    "https://commons.wikimedia.org/wiki/File:Hughes_Hall,_Cambridge_University_-_geograph.org.uk_-_6669323.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "fenners-cambridge-4.jpg",
+    "caption": "Hughes Hall in January 2019",
+    "author": "Christopher Hilton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hughes_Hall,_Cambridge_University_-_geograph.org.uk_-_6669323.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1897,
+   "text": "The Jubilee Book of Cricket said in 1897 that the turf was so close, smooth and level that \"the wickets might be pitched anywhere without previous notice to the groundman\", and would last a three-day match without wearing.",
+   "sources": [
+    "https://archive.org/details/cu31924031254406"
+   ]
+  }
+ ]
+}

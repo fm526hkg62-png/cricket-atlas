@@ -1,0 +1,88 @@
+{
+ "description": {
+  "text": "The Australians came to this village field on the edge of Bedford in June 1964, straight from the second Test, and beat the Minor Counties by an innings and 26 runs. The first match on record here was in 1941, when a Bedford side met London Counties. Big trees stand close round the field, with the tower of St Mary's Church over them and Goldington Green across the road. Bedfordshire used it for their championship games from 1967 until 2003.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Goldington_Bury",
+   "https://en.wikipedia.org/wiki/Goldington",
+   "Esri World Topo Map: 'St Mary's Church'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "St Mary's Church",
+    "Esri World Topo Map: 'St Mary's Church'"
+   ],
+   [
+    "Goldington Green",
+    "https://en.wikipedia.org/wiki/Goldington"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "Bedford Cricket Club's pavilion",
+   "ll": "52.145645,-0.428661",
+   "feature": "f1",
+   "text": "A low brick building with a tiled roof, and tall trees close behind it.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "aerial"
+   ],
+   "photo": {
+    "title": "Bedford Cricket Club pavilion, Goldington, Bedfordshire.jpg",
+    "caption": "The pavilion in February 2008"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "St Mary's Church",
+   "ll": "52.146937,-0.428479",
+   "feature": "f12",
+   "text": "The parish registers go back to 1559. A road beside it is called Vicars Walk.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Goldington",
+    "photo"
+   ],
+   "photo": {
+    "title": "Goldington Parish Church, St Mary's - geograph.org.uk - 1074688.jpg",
+    "caption": "St Mary's in December 2008"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees round the field",
+   "ll": "52.144950,-0.426900",
+   "feature": null,
+   "text": "Old trees stand close round most of the field. In winter the gulls have it to themselves.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "aerial"
+   ],
+   "photo": {
+    "title": "Bedford Cricket Club ground, Goldington, Bedfordshire.jpg",
+    "caption": "Gulls on the outfield in December 2008"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Goldington Green",
+   "ll": "52.143460,-0.430400",
+   "feature": null,
+   "text": "The village green is the biggest open space in this part of Bedford.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Goldington",
+    "photo"
+   ],
+   "photo": {
+    "title": "Goldington green - geograph.org.uk - 493148.jpg",
+    "caption": "The green in July 2007"
+   }
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,78 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The Cricket Field Stand",
+   "at": [
+    -2.231241,
+    53.789208
+   ],
+   "feature": "f3",
+   "text": "The football club named it after the older game next door. It was first roofed in 1914, and it holds about 4,000 people.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turf_Moor",
+    "https://commons.wikimedia.org/wiki/File:Burnley_Cricket_Ground_-_geograph.org.uk_-_3920606.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "turf-moor-cricket-ground-burnley-1.jpg",
+    "caption": "The cricket field and the stand in April 2014",
+    "author": "Peter Moore",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Burnley_Cricket_Ground_-_geograph.org.uk_-_3920606.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Franciscan Convent",
+   "at": [
+    -2.234167,
+    53.788768
+   ],
+   "feature": null,
+   "text": "The convent and its chapel stand next to St Mary's, with a statue in a niche at the corner.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Franciscan_Convent,_Burnley_-_geograph.org.uk_-_4506162.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "turf-moor-cricket-ground-burnley-2.jpg",
+    "caption": "The convent in May 2015",
+    "author": "Len Williams",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Franciscan_Convent,_Burnley_-_geograph.org.uk_-_4506162.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "church",
+   "name": "St Mary's Church",
+   "at": [
+    -2.235,
+    53.78863
+   ],
+   "feature": null,
+   "text": "A big stone church for the Catholics of the town, on Yorkshire Street.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:St_Mary%27s_RC_Church,_Burnley_-_geograph.org.uk_-_779606.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "turf-moor-cricket-ground-burnley-3.jpg",
+    "caption": "St Mary's in April 2008",
+    "author": "Alexander P Kapp",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_RC_Church,_Burnley_-_geograph.org.uk_-_779606.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

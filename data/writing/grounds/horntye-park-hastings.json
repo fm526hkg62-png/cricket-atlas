@@ -1,0 +1,81 @@
+{
+ "description": {
+  "text": "Hastings lost its old Central Recreation Ground to a shopping centre in 1996, and the cricketers were sent up the hill to Horntye. There had been sport on the site in the 1880s and allotments after 1919. The pavilion was opened in 2000, in time for Sussex to play the Zimbabweans here that May, and the Zimbabweans won by eight wickets. Rain washed out the whole of Sussex's match with Essex in 2008. The cricket club played its last game here in September 2021 and moved away.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Central Recreation Ground",
+    "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex"
+   ],
+   [
+    "the pavilion",
+    "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "50.861168,0.562853",
+   "feature": null,
+   "text": "The pavilion of 2000 has a pale green roof that sweeps down almost to the grass, with the scoreboard set into the top.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex",
+    "photo"
+   ],
+   "photo": {
+    "title": "Summerfields Cricket Pavilion - geograph.org.uk - 2892924.jpg",
+    "caption": "The pavilion in April 2012"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "St Paul's Church of England School",
+   "ll": "50.862438,0.564497",
+   "feature": "f7",
+   "text": "The school stands just beyond the car park. This land was known as Summerfields before the cricketers came.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex",
+    "photo"
+   ],
+   "photo": {
+    "title": "St Primary's Church Primary School, Summerfields - geograph.org.uk - 2892909.jpg",
+    "caption": "The school gate in April 2012"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "Summerfields Woods",
+   "ll": "50.861086,0.566544",
+   "feature": null,
+   "text": "The path into the woods starts by the edge of the ground.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Summerfields Woods, Hastings - geograph.org.uk - 2892940.jpg",
+    "caption": "The path in April 2012"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "St Peter's Church",
+   "ll": "50.860802,0.561534",
+   "feature": "f8",
+   "text": "The church is over Bohemia Road, in a part of town that is called Bohemia too.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'St Peter's Church'",
+    "Esri World Topo Map: 'Bohemia Road'"
+   ]
+  }
+ ],
+ "notes": []
+}

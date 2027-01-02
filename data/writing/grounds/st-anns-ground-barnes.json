@@ -1,0 +1,98 @@
+{
+ "description": {
+  "text": "The Lyric Club played its cricket in the grounds of St Ann's House, a short step from the river at Barnes. In July 1890 it beat the Australians by 96 runs on a pitch that had been relaid the winter before, and then gave them dinner. The house and its grounds were built over early in the 1900s. One of the new streets is Lyric Road. Another is Nassau Road, and the middle of the old field is somewhere among its back gardens.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Ann's_Ground",
+   "https://archive.acscricket.com/cricket/1890/349",
+   "Esri World Topo Map: 'Lyric Road'",
+   "Esri World Topo Map: 'Nassau Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "St Ann's House",
+    "https://en.wikipedia.org/wiki/St_Ann's_Ground"
+   ],
+   [
+    "Lyric Road and Nassau Road",
+    "Esri World Topo Map: 'Lyric Road'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "Lyric Road",
+   "ll": "51.475106,-0.249344",
+   "feature": null,
+   "text": "The street of brick houses has the same name as the club that played cricket here in 1890.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/St_Ann's_Ground",
+    "Esri World Topo Map: 'Lyric Road'"
+   ],
+   "photo": {
+    "title": "Lyric Rd, Barnes - geograph.org.uk - 2111547.jpg",
+    "caption": "Lyric Road in August 2010"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "Nassau Road",
+   "ll": "51.475994,-0.248734",
+   "feature": null,
+   "text": "Gabled houses behind low brick walls, with their back gardens on the old field.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Nassau Road'"
+   ],
+   "photo": {
+    "title": "Nassau Rd, Barnes - geograph.org.uk - 2111537.jpg",
+    "caption": "Nassau Road in August 2010"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "St Ann's House",
+   "ll": "51.474442,-0.249675",
+   "feature": "f14",
+   "text": "The big house stood about here, by the map of its day. It was built over in the early years of the 20th century.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Ann's_Ground",
+    "Ordnance Survey six-inch, second edition: 'St. Anns'"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "The River Thames",
+   "ll": "51.476578,-0.250020",
+   "feature": "f13",
+   "text": "Barnes Bridge, just upstream, has carried the railway over the river since 1849.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barnes_Railway_Bridge",
+    "Esri World Topo Map: 'River Thames'",
+    "photo"
+   ],
+   "photo": {
+    "title": "Barnes Bridge - geograph.org.uk - 2111550.jpg",
+    "caption": "The river and Barnes Bridge in August 2010"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1890,
+   "text": "Cricket magazine reported in August 1890 that the ground had been relaid during the winter and \"bumped a good deal at times\". It said that the fast bowling \"frequently got up very dangerously\".",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1890/349"
+   ]
+  }
+ ]
+}

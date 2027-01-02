@@ -1,0 +1,72 @@
+{
+ "description": {
+  "text": "Kettering station is so close that a batsman could be out and on a train before the next man was in. Northamptonshire brought 65 first-class matches here from 1923 to 1971, and the Indians of June 1932 beat them by ten wickets. Worse followed the next summer, when Yorkshire had them out for 27 and George Macaulay took seven for 9. The field is long and narrow, between the railway and Lake Avenue, with trees down both sides.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Town_Ground,_Kettering",
+   "https://en.wikipedia.org/wiki/Kettering_railway_station",
+   "Esri World Topo Map: 'Lake Avenue'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Kettering station",
+    "https://en.wikipedia.org/wiki/Kettering_railway_station"
+   ],
+   [
+    "Lake Avenue",
+    "Esri World Topo Map: 'Lake Avenue'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "railway",
+   "name": "Kettering railway station",
+   "ll": "52.393599,-0.731929",
+   "feature": "f13",
+   "text": "The Midland Railway opened it in May 1857, and its architect, Charles Driver, gave the platform some particularly fine cast-iron work.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kettering_railway_station",
+    "photo"
+   ],
+   "photo": {
+    "title": "Kettering station, exterior 2001 - geograph.org.uk - 5439620.jpg",
+    "caption": "The station front in July 2001"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The main line",
+   "ll": "52.392404,-0.732108",
+   "feature": "f11",
+   "text": "The Midland main line runs past the ground, and was worked by steam for most of its county days.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Kettering_railway_station"
+   ],
+   "photo": {
+    "title": "Kettering geograph-2730705-by-Ben-Brooksbank.jpg",
+    "caption": "A steam train at Kettering in March 1955"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees by Lake Avenue",
+   "ll": "52.392350,-0.735401",
+   "feature": "f14",
+   "text": "A row of tall trees stands on the grass between the cricket and the road.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Lake Avenue'"
+   ],
+   "photo": {
+    "title": "Line of trees by Lake Avenue, Kettering - geograph.org.uk - 6624033.jpg",
+    "caption": "The trees in October 2020"
+   }
+  }
+ ],
+ "notes": []
+}

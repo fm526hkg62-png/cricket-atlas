@@ -1,0 +1,92 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "Bute Park",
+   "at": [
+    -3.188295,
+    51.488773
+   ],
+   "feature": "f14",
+   "text": "Andrew Pettigrew, head gardener to the third Marquess of Bute, laid out this park from 1873. His trees are the ones that stand up behind the far seats.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bute_Park",
+    "https://commons.wikimedia.org/wiki/File:Cardiff,_County_Cricket_at_Sophia_Gardens_-_geograph.org.uk_-_7229076.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "sophia-gardens-cardiff-1.jpg",
+    "caption": "Glamorgan at home in July 2022, with the trees beyond",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cardiff,_County_Cricket_at_Sophia_Gardens_-_geograph.org.uk_-_7229076.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "water",
+   "name": "The River Taff",
+   "at": [
+    -3.189913,
+    51.487927
+   ],
+   "feature": "f11",
+   "text": "The river goes by just behind the stands and gives its name to one end. A footbridge of 1999 crosses it into Bute Park.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sophia_Gardens_(cricket_ground)",
+    "https://en.wikipedia.org/wiki/Sophia_Gardens",
+    "Esri World Topo Map: 'River Taff'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The national sports centre",
+   "at": [
+    -3.190402,
+    51.486118
+   ],
+   "feature": "f9",
+   "text": "Opened in October 1971 and named by Princess Anne the next June, this is the home of several Welsh sporting bodies. Maps still call it the Welsh Institute of Sport.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sport_Wales_National_Centre",
+    "Esri World Topo Map: 'Welsh Institute of Sport'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "The walk to the gates",
+   "at": [
+    -3.192012,
+    51.486335
+   ],
+   "feature": null,
+   "text": "Trees and hedges line the road called Sophia Gardens, which runs past the back of the stands.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Sophia_Gardens_-_geograph.org.uk_-_7631561.jpg",
+    "Esri World Topo Map: 'Sophia Gardens'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "sophia-gardens-cardiff-4.jpg",
+    "caption": "The road past the stands in October 2023",
+    "author": "Colin Prosser",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sophia_Gardens_-_geograph.org.uk_-_7631561.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

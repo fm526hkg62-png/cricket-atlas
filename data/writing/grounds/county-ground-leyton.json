@@ -1,0 +1,62 @@
+{
+ "description": {
+  "text": "Essex bought this field from the cricket-loving Lord Lyttelton in 1886, left it in 1933 and came back for twenty more summers from 1957. Richard Creed laid it out and designed the wooden pavilion that stands beside Crawley Road. Percy Holmes and Herbert Sutcliffe of Yorkshire put on 555 for the first wicket here in June 1932, a record for any wicket, and then waited while the scorers settled whether it was 554. Trevor Bailey of Essex called Leyton \"our ugliest ground\", but allowed it \"a certain gnarled charm\".",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leyton_Cricket_Ground",
+   "Esri World Topo Map: 'Crawley Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the pavilion",
+    "https://en.wikipedia.org/wiki/Leyton_Cricket_Ground"
+   ],
+   [
+    "Crawley Road",
+    "Esri World Topo Map: 'Crawley Road'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "51.566925,-0.011621",
+   "feature": "f1",
+   "text": "Frank Gillingham sat on this balcony in 1927, with the New Zealanders playing, and gave the first broadcast commentary on a cricket match. He had been curate of Leyton, and had batted for Essex.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leyton_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Frank_Gillingham",
+    "photo"
+   ],
+   "photo": {
+    "title": "Leyton County Cricket Ground.jpg",
+    "caption": "The pavilion in November 2022"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "High Road Leyton",
+   "ll": "51.567222,-0.009480",
+   "feature": "f10",
+   "text": "A tank by the name of Julian was put on show at the ground in March 1918, to sell war bonds to the people of Leyton.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leyton_Cricket_Ground",
+    "Esri World Topo Map: 'High Road Leyton'"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1919,
+   "text": "The Memorial Biography of W. G. Grace, published in 1919, looked back to the seven wickets he took for 44 at Leyton in the 1890s, \"on the easiest batting wicket in the country\".",
+   "sources": [
+    "https://archive.org/details/memorialbiograph00maryuoft"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "description": {
+  "text": "Francis Fenner leased a cherry orchard from Gonville and Caius College in 1846, made a cricket ground of it and let it to the university two years later. Hughes Hall looks over the pavilion roof, and the spire of the Roman Catholic church shows above the houses. The Australians of 1882 were the first tourists, and the undergraduates beat them by six wickets. The groundsmen here were the first to mow a field in stripes, a habit that has gone round the world. The Jubilee Book of Cricket called it in 1897 \"a prince among cricket-grounds\".",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fenner's",
+   "https://en.wikipedia.org/wiki/Our_Lady_and_the_English_Martyrs_Church",
+   "https://archive.org/details/cu31924031254406",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the cherry orchard and Gonville and Caius College",
+    "https://en.wikipedia.org/wiki/Fenner's"
+   ],
+   [
+    "Hughes Hall",
+    "https://commons.wikimedia.org/wiki/File:Hughes_Hall,_Cambridge_University_-_geograph.org.uk_-_6669323.jpg"
+   ],
+   [
+    "the spire of the Roman Catholic church",
+    "https://en.wikipedia.org/wiki/Our_Lady_and_the_English_Martyrs_Church"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "Fenner's Pavilion",
+   "ll": "52.200704,0.132437",
+   "feature": "f1",
+   "text": "The first pavilion was a wooden one forty feet long, painted blue, and was up by the summer of 1856. This one is a good deal plainer, with a balcony the whole width of the front.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenner's",
+    "photo"
+   ],
+   "photo": {
+    "title": "Fenner's Cricket Ground, the pavilion - geograph.org.uk - 2161274.jpg",
+    "caption": "The pavilion in November 2010, with Hughes Hall behind"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Hughes Hall",
+   "ll": "52.200697,0.131337",
+   "feature": "f3",
+   "text": "This Cambridge college looks straight over the ground. In August 2024 the university sold it land on the edge of the field, and a petition was got up against building there.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fenner's",
+    "photo"
+   ],
+   "photo": {
+    "title": "Hughes Hall, Cambridge University - geograph.org.uk - 6669323.jpg",
+    "caption": "Hughes Hall in January 2019"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "Our Lady and the English Martyrs",
+   "ll": "52.198768,0.127348",
+   "feature": null,
+   "text": "At 214 feet this is the tallest spire in Cambridge. The church was finished in 1890, and Yolande Lyne-Stephens, who had once been a ballet dancer, offered £70,000 to build it.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Our_Lady_and_the_English_Martyrs_Church",
+    "photo"
+   ],
+   "photo": {
+    "title": "Fenner's, taking the field - geograph.org.uk - 3398044.jpg",
+    "caption": "Taking the field in April 2013, with the spire beyond"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The groundsman's hut",
+   "ll": "52.199581,0.133258",
+   "feature": null,
+   "text": "Walter Watts had charge of this field and its running track for thirty-six years. In 1897 the Jubilee Book found him \"as full of vigour as he was a quarter of a century ago\".",
+   "basis": "source",
+   "sources": [
+    "https://archive.org/details/cu31924031254406",
+    "photo"
+   ],
+   "photo": {
+    "title": "Fenner's Cricket Ground, the groundsman's hut - geograph.org.uk - 5328893.jpg",
+    "caption": "The groundsman's hut in March 2017"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1897,
+   "text": "The Jubilee Book of Cricket said in 1897 that the turf was so close, smooth and level that \"the wickets might be pitched anywhere without previous notice to the groundman\", and would last a three-day match without wearing.",
+   "sources": [
+    "https://archive.org/details/cu31924031254406"
+   ]
+  }
+ ]
+}

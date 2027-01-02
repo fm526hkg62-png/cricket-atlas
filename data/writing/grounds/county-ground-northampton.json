@@ -1,0 +1,81 @@
+{
+ "description": {
+  "text": "Northamptonshire have played here since 1886, and for 97 years they shared the field with a football club. The two had separate addresses, Wantage Road for the cricket and Abington Avenue for the football, and the cricket side was left without a stand so that the outfield could run on. The Australians of 1905 were the first tourists, and won by an innings and 329 runs. Bangladesh had their great day here in the World Cup of 1999, when they beat Pakistan by 62 runs. Abington Park, with its lakes and bandstand, is close enough for a walk at lunch.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Northampton",
+   "https://en.wikipedia.org/wiki/Abington_Park",
+   "Esri World Topo Map: 'Wantage Road'",
+   "Esri World Topo Map: 'Abington Avenue'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Wantage Road and Abington Avenue",
+    "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Northampton"
+   ],
+   [
+    "Abington Park, its lakes and bandstand",
+    "https://en.wikipedia.org/wiki/Abington_Park"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The football ground",
+   "ll": "52.249230,-0.871200",
+   "feature": null,
+   "text": "Northampton Town played on this side of the field from 1897 to 1994, with stands on three sides only. In February 1970 George Best scored six goals here for Manchester United.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Northampton",
+    "photo",
+    "Esri World Topo Map: 'Abington Avenue'"
+   ],
+   "photo": {
+    "title": "Northampton Town FC playing at the County Ground - geograph.org.uk - 1225354.jpg",
+    "caption": "Northampton Town playing here in May 1981"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "Park Avenue Methodist Church",
+   "ll": "52.249897,-0.869427",
+   "feature": "f14",
+   "text": "A red brick church on the corner, with a square tower and a thin spire on top of it.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Park Avenue Methodist Church'"
+   ],
+   "photo": {
+    "title": "Park Avenue Methodist Church, Northampton - geograph.org.uk - 4028060.jpg",
+    "caption": "The church in May 2014"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The bandstand in Abington Park",
+   "ll": "52.246501,-0.868314",
+   "feature": "f15",
+   "text": "The park covers the lost village of Abington, which was cleared in the late 17th century when the Thursby family enlarged their manor house. The bandstand takes anything from brass bands to jazz.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abington_Park",
+    "aerial"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 2005,
+   "text": "In the last championship match of 2005 here, Northamptonshire's spin bowlers Jason Brown and Monty Panesar took all twenty of the wickets. Wikipedia's article on the ground says it is known for favouring spinners.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Northampton"
+   ]
+  }
+ ]
+}

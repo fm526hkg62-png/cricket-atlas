@@ -1,0 +1,87 @@
+{
+ "description": {
+  "text": "Christ College was founded by Henry VIII in 1541, on the site of a Dominican friary that he had closed three years before, and its pupils still use the friars' chapel and refectory. Cricket is first recorded on its field in 1888, against Llandovery College. The West Indians came in July 1991 to play the Minor Counties of Wales, and won by 204 runs, with 82 for Brian Lara. The River Usk runs close by, and there are wooded hills all round.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christ_College,_Brecon",
+   "Esri World Topo Map: 'River Usk'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the friary, its chapel and refectory",
+    "https://en.wikipedia.org/wiki/Christ_College,_Brecon"
+   ],
+   [
+    "the River Usk",
+    "Esri World Topo Map: 'River Usk'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "51.944552,-3.395880",
+   "feature": null,
+   "text": "A black and white pavilion at the foot of the hills. There are two squares on the field, and no record says which of them the West Indians used.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "aerial"
+   ],
+   "photo": {
+    "title": "Cricket pavilion - geograph.org.uk - 4731284.jpg",
+    "caption": "The pavilion across the field in June 2014"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "The chapel",
+   "ll": "51.946447,-3.395211",
+   "feature": null,
+   "text": "Friars built this about 1240, and the school has used it since 1541. Its nave has lost its roof. The lead and the slates were sold in 1660.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Christ_College,_Brecon",
+    "photo"
+   ],
+   "photo": {
+    "title": "Christ College Chapel - geograph.org.uk - 4731302.jpg",
+    "caption": "The chapel in June 2014"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Christ College",
+   "ll": "51.946108,-3.395248",
+   "feature": "f10",
+   "text": "With the closing of Ruthin School in July 2026, this became the oldest school in Wales.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Christ_College,_Brecon",
+    "photo"
+   ],
+   "photo": {
+    "title": "Christ College playing fields - geograph.org.uk - 5349985.jpg",
+    "caption": "The school from its playing fields in April 2017"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The River Usk",
+   "ll": "51.946149,-3.393274",
+   "feature": "f11",
+   "text": "The river goes by just below the school, between green banks.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'River Usk'"
+   ],
+   "photo": {
+    "title": "River Usk south of Dinas Road, Brecon - geograph.org.uk - 3123051.jpg",
+    "caption": "The Usk in May 2011"
+   }
+  }
+ ],
+ "notes": []
+}

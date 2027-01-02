@@ -1,0 +1,75 @@
+{
+ "description": {
+  "text": "The BBC took over the land of Old Farm at Motspur Park for a sports ground, with a long white clubhouse that had a turret on the roof. Learie Constantine brought a team here for the West Indians' third game of 1950, and the match was drawn. The West Indians were back in April 1957. Trains pass on one side, the Beverley Brook runs beyond them, and three great gasholders by the shops can be seen from a long way off. The sports ground was sold in 2005, and the grass is long where the pitch was.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Motspur_Park",
+   "https://en.wikipedia.org/wiki/Motspur_Park_railway_station",
+   "https://mertonhistoricalsociety.org.uk/motspur-park-and-west-barnes-memories-1920-to-1947-collections-recollections/",
+   "https://commons.wikimedia.org/wiki/File:Motspur_Park,_Former_BBC_Sports_Ground_Clubhouse_-_geograph.org.uk_-_675634.jpg",
+   "Esri World Topo Map: 'Beverley Brook'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the clubhouse",
+    "https://commons.wikimedia.org/wiki/File:Motspur_Park,_Former_BBC_Sports_Ground_Clubhouse_-_geograph.org.uk_-_675634.jpg"
+   ],
+   [
+    "the gasholders",
+    "https://en.wikipedia.org/wiki/Motspur_Park"
+   ],
+   [
+    "the Beverley Brook",
+    "https://en.wikipedia.org/wiki/Motspur_Park"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The clubhouse",
+   "ll": "51.391329,-0.243576",
+   "feature": "f1",
+   "text": "The BBC's clubhouse was out of use by 2008. The ground had been sold three years before, to a developer who wanted a leisure and fitness centre.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Motspur_Park,_Former_BBC_Sports_Ground_Clubhouse_-_geograph.org.uk_-_675634.jpg",
+    "photo"
+   ],
+   "photo": {
+    "title": "Motspur Park, Former BBC Sports Ground Clubhouse - geograph.org.uk - 675634.jpg",
+    "caption": "The clubhouse in January 2008"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The Beverley Brook",
+   "ll": "51.391458,-0.240501",
+   "feature": "f12",
+   "text": "The brook runs north from here to the Thames near Barnes. It is only a few feet wide at this point, between wooden banks.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Beverley Brook'"
+   ],
+   "photo": {
+    "title": "Beverley Brook in Motspur Park - geograph.org.uk - 689497.jpg",
+    "caption": "The brook in January 2008"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The railway",
+   "ll": "51.391262,-0.241144",
+   "feature": "f11",
+   "text": "Trains ran past this field from 1859, and had nowhere to stop until Motspur Park was given a station in 1925.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motspur_Park_railway_station",
+    "aerial"
+   ]
+  }
+ ],
+ "notes": []
+}

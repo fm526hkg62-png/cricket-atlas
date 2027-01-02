@@ -1,0 +1,105 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "church",
+   "name": "The chapel",
+   "at": [
+    -3.395211,
+    51.946447
+   ],
+   "feature": null,
+   "text": "Friars built this about 1240, and the school has used it since 1541. Its nave has lost its roof. The lead and the slates were sold in 1660.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Christ_College,_Brecon",
+    "https://commons.wikimedia.org/wiki/File:Christ_College_Chapel_-_geograph.org.uk_-_4731302.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "christ-college-brecon-1.jpg",
+    "caption": "The chapel in June 2014",
+    "author": "Alan Hughes",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christ_College_Chapel_-_geograph.org.uk_-_4731302.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Christ College",
+   "at": [
+    -3.395248,
+    51.946108
+   ],
+   "feature": "f10",
+   "text": "With the closing of Ruthin School in July 2026, this became the oldest school in Wales.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Christ_College,_Brecon",
+    "https://commons.wikimedia.org/wiki/File:Christ_College_playing_fields_-_geograph.org.uk_-_5349985.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "christ-college-brecon-2.jpg",
+    "caption": "The school from its playing fields in April 2017",
+    "author": "Gordon Hatton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christ_College_playing_fields_-_geograph.org.uk_-_5349985.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "The River Usk",
+   "at": [
+    -3.393373,
+    51.946079
+   ],
+   "feature": "f11",
+   "text": "The river goes by just below the school, between green banks.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:River_Usk_south_of_Dinas_Road,_Brecon_-_geograph.org.uk_-_3123051.jpg",
+    "Esri World Topo Map: 'River Usk'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "christ-college-brecon-3.jpg",
+    "caption": "The Usk in May 2011",
+    "author": "Jaggery",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:River_Usk_south_of_Dinas_Road,_Brecon_-_geograph.org.uk_-_3123051.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -3.39588,
+    51.944552
+   ],
+   "feature": null,
+   "text": "A black and white pavilion at the foot of the hills. There are two squares on the field, and no record says which of them the West Indians used.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Cricket_pavilion_-_geograph.org.uk_-_4731284.jpg",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "christ-college-brecon-4.jpg",
+    "caption": "The pavilion across the field in June 2014",
+    "author": "Alan Hughes",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cricket_pavilion_-_geograph.org.uk_-_4731284.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

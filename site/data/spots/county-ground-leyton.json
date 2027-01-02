@@ -1,0 +1,59 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "High Road Leyton",
+   "at": [
+    -0.00948,
+    51.567222
+   ],
+   "feature": "f10",
+   "text": "A tank by the name of Julian was put on show at the ground in March 1918, to sell war bonds to the people of Leyton.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leyton_Cricket_Ground",
+    "Esri World Topo Map: 'High Road Leyton'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -0.011621,
+    51.566925
+   ],
+   "feature": "f1",
+   "text": "Frank Gillingham sat on this balcony in 1927, with the New Zealanders playing, and gave the first broadcast commentary on a cricket match. He had been curate of Leyton, and had batted for Essex.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leyton_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Frank_Gillingham",
+    "https://commons.wikimedia.org/wiki/File:Leyton_County_Cricket_Ground.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "county-ground-leyton-2.jpg",
+    "caption": "The pavilion in November 2022",
+    "author": "Matt Brown",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leyton_County_Cricket_Ground.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1919,
+   "text": "The Memorial Biography of W. G. Grace, published in 1919, looked back to the seven wickets he took for 44 at Leyton in the 1890s, \"on the easiest batting wicket in the country\".",
+   "sources": [
+    "https://archive.org/details/memorialbiograph00maryuoft"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "description": {
+  "text": "Two West Indian teams and one from India took their first cricket of an English tour, or near it, on this private field in the last week of April. It belongs to Pelsham, a country house south of Peasmarsh, among farms and small woods a few miles from Rye. H. D. G. Leveson-Gower raised the side of 1928, and T. Gilbert Scott those of 1932 and 1933. None of the three games was finished. Daffodils come up in the rough grass at the edge, and Marlpit Shaw and other small woods close in the field.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peasmarsh",
+   "https://commons.wikimedia.org/wiki/File:Cricket_Ground,_Pelsham_-_geograph.org.uk_-_400215.jpg",
+   "Esri World Topo Map: 'Pelsham'",
+   "Esri World Topo Map: 'Marlpit Shaw'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Pelsham",
+    "Esri World Topo Map: 'Pelsham'"
+   ],
+   [
+    "Marlpit Shaw",
+    "Esri World Topo Map: 'Marlpit Shaw'"
+   ],
+   [
+    "Peasmarsh and Rye",
+    "https://en.wikipedia.org/wiki/Peasmarsh"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Pelsham",
+   "ll": "50.956738,0.674222",
+   "feature": "f3",
+   "text": "The house and a few farms round it make up the whole settlement. The cricket field lies just outside its garden.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Cricket_Ground,_Pelsham_-_geograph.org.uk_-_400215.jpg",
+    "photo",
+    "aerial",
+    "Esri World Topo Map: 'Pelsham'"
+   ],
+   "photo": {
+    "title": "Cricket Ground, Pelsham - geograph.org.uk - 400215.jpg",
+    "caption": "The cricket field in April 2007"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The gates to Pelsham",
+   "ll": "50.959721,0.676224",
+   "feature": null,
+   "text": "Two brick piers with stone balls on top, and a drive going in under the trees.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Gates to Pelsham - geograph.org.uk - 4070643.jpg",
+    "caption": "The gates in July 2014"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The pond by Tillingham Lane",
+   "ll": "50.958665,0.675167",
+   "feature": null,
+   "text": "A dark pond under the trees, a few steps from the lane.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Tillingham Lane'"
+   ],
+   "photo": {
+    "title": "Pond by Tillingham Lane - geograph.org.uk - 6784405.jpg",
+    "caption": "The pond in September 2020"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "Marlpit Shaw",
+   "ll": "50.959234,0.674451",
+   "feature": "f5",
+   "text": "A shaw is a strip of woodland, a few yards wide, left along the side of a field. This one has the name of an old marl pit.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Marlpit Shaw'",
+    "https://en.wikipedia.org/wiki/Shaw_(woodland)"
+   ]
+  }
+ ],
+ "notes": []
+}

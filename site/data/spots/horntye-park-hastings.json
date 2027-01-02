@@ -1,0 +1,97 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "St Paul's Church of England School",
+   "at": [
+    0.564497,
+    50.862438
+   ],
+   "feature": "f7",
+   "text": "The school stands just beyond the car park. This land was known as Summerfields before the cricketers came.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex",
+    "https://commons.wikimedia.org/wiki/File:St_Primary%27s_Church_Primary_School,_Summerfields_-_geograph.org.uk_-_2892909.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "horntye-park-hastings-1.jpg",
+    "caption": "The school gate in April 2012",
+    "author": "David Anstiss",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Primary%27s_Church_Primary_School,_Summerfields_-_geograph.org.uk_-_2892909.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "Summerfields Woods",
+   "at": [
+    0.566544,
+    50.861086
+   ],
+   "feature": null,
+   "text": "The path into the woods starts by the edge of the ground.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Summerfields_Woods,_Hastings_-_geograph.org.uk_-_2892940.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "horntye-park-hastings-2.jpg",
+    "caption": "The path in April 2012",
+    "author": "David Anstiss",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Summerfields_Woods,_Hastings_-_geograph.org.uk_-_2892940.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "church",
+   "name": "St Peter's Church",
+   "at": [
+    0.561534,
+    50.860802
+   ],
+   "feature": "f8",
+   "text": "The church is over Bohemia Road, in a part of town that is called Bohemia too.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'St Peter's Church'",
+    "Esri World Topo Map: 'Bohemia Road'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    0.562853,
+    50.861168
+   ],
+   "feature": null,
+   "text": "The pavilion of 2000 has a pale green roof that sweeps down almost to the grass, with the scoreboard set into the top.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex",
+    "https://commons.wikimedia.org/wiki/File:Summerfields_Cricket_Pavilion_-_geograph.org.uk_-_2892924.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "horntye-park-hastings-4.jpg",
+    "caption": "The pavilion in April 2012",
+    "author": "David Anstiss",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Summerfields_Cricket_Pavilion_-_geograph.org.uk_-_2892924.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

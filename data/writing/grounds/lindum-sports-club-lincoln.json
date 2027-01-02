@@ -1,0 +1,84 @@
+{
+ "description": {
+  "text": "The first match on record here was in 1861, when a Lincolnshire side met the All England Eleven. It is a wide green lawn up on the hill, with the back gardens of Mainwaring Road and The Grove over the fence. The Indians of 1932 beat the Eastern Counties by an innings here in three days of June. The New Zealanders of 1969 came between their first and second Tests, and beat the Minor Counties by 106 runs in the only first-class match the ground has had.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lindum_Sports_Club_Ground",
+   "Esri World Topo Map: 'Mainwaring Road'",
+   "Esri World Topo Map: 'The Grove'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Mainwaring Road and The Grove",
+    "Esri World Topo Map: 'Mainwaring Road'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "ll": "53.237690,-0.528894",
+   "feature": "f3",
+   "text": "White slatted screens on wheels stand at both ends, with garden trees and chimneys behind them.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "aerial"
+   ],
+   "photo": {
+    "title": "Lindum Sports Field - geograph.org.uk - 3253573.jpg",
+    "caption": "The field in June 2010"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The way in",
+   "ll": "53.237610,-0.529100",
+   "feature": null,
+   "text": "The sports ground is at the end of a street of red brick villas, with just room to park.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Lindum Sports Association - geograph.org.uk - 1005114.jpg",
+    "caption": "The end of the street in October 2008"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The hockey pitch",
+   "ll": "53.237261,-0.528746",
+   "feature": "f5",
+   "text": "Lincoln's hockey players moved back here after this artificial pitch was laid in 2013. They had played on the grass until the 1980s.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lindum_Sports_Club_Ground",
+    "photo"
+   ],
+   "photo": {
+    "title": "Lindum sports field in Lincoln - geograph.org.uk - 3728192.jpg",
+    "caption": "The new pitch in November 2013"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Mainwaring Road",
+   "ll": "53.239709,-0.527935",
+   "feature": null,
+   "text": "Good-sized houses behind fences and hedges, whose gardens end at the boundary.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "aerial",
+    "Esri World Topo Map: 'Mainwaring Road'"
+   ],
+   "photo": {
+    "title": "Mainwaring Road, Lincoln - geograph.org.uk - 3197629.jpg",
+    "caption": "Mainwaring Road in October 2012"
+   }
+  }
+ ],
+ "notes": []
+}

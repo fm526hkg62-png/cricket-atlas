@@ -1,0 +1,83 @@
+{
+ "description": {
+  "text": "Rose Brothers made the machines that wrapped the country's chocolates, and it is said that Cadbury's Roses were named after them. This was the firm's sports ground, on the flat land where the River Trent bends round the north end of Gainsborough. An All England Eleven had played here as early as 1851. The New Zealanders met the Minor Counties on it twice, in June 1931 and September 1937, drew the first and won the second by seven wickets. The firm's work went to Leeds in 1987, and though the field is still used for sport the cricket has gone.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rose_Brothers_Ground",
+   "https://en.wikipedia.org/wiki/Cadbury_Roses",
+   "Esri World Topo Map: 'River Trent'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the River Trent",
+    "Esri World Topo Map: 'River Trent'"
+   ],
+   [
+    "Rose Brothers",
+    "https://en.wikipedia.org/wiki/Rose_Brothers_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "water",
+   "name": "The River Trent",
+   "ll": "53.411762,-0.790448",
+   "feature": "f13",
+   "text": "The tide comes up this far from the Humber. On the highest tides a wave called the Aegir runs up the river to Gainsborough, and further down it can be five feet tall.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trent_Aegir",
+    "photo",
+    "Esri World Topo Map: 'River Trent'"
+   ],
+   "photo": {
+    "title": "River Trent - geograph.org.uk - 1017328.jpg",
+    "caption": "The Trent at Morton in October 2008"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "53.410961,-0.788700",
+   "feature": "f3",
+   "text": "The map of the 1950s marks a pavilion on this spot. Nothing stands there now.",
+   "basis": "map",
+   "gone": true,
+   "sources": [
+    "Ordnance Survey 1:10,560, 1950s: 'Pav.'"
+   ]
+  },
+  {
+   "kind": "church",
+   "name": "St Paul's, Morton",
+   "ll": "53.413742,-0.783127",
+   "feature": null,
+   "text": "The church of the village next door is built of pale stone, with four pinnacles on the tower.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "St Paul's church, Morton - geograph.org.uk - 4471066.jpg",
+    "caption": "St Paul's in May 2015"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "North Warren Allotments",
+   "ll": "53.407640,-0.788600",
+   "feature": null,
+   "text": "Gainsborough's gardeners have their allotments behind this gate.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "North Warren Allotments - geograph.org.uk - 1017109.jpg",
+    "caption": "The gate in October 2008"
+   }
+  }
+ ],
+ "notes": []
+}

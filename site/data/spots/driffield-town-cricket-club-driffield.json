@@ -1,0 +1,78 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "scoreboard",
+   "name": "The scoreboard",
+   "at": [
+    -0.446212,
+    54.002846
+   ],
+   "feature": null,
+   "text": "The black scoreboard stands beside the pavilion, and both of them look across the whole length of the field.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Scoreboard_at_Drffield_Town_Cricket_Club_-_geograph.org.uk_-_2413489.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "driffield-town-cricket-club-driffield-1.jpg",
+    "caption": "The scoreboard and pavilion in May 2011",
+    "author": "peter robinson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Scoreboard_at_Drffield_Town_Cricket_Club_-_geograph.org.uk_-_2413489.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "King's Mill",
+   "at": [
+    -0.4515,
+    54.00332
+   ],
+   "feature": null,
+   "text": "White buildings among old trees, at the end of the road that is named after them.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:King%27s_Mill,_Driffield_-_geograph.org.uk_-_784412.jpg",
+    "Esri World Topo Map: 'King's Mill Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "driffield-town-cricket-club-driffield-2.jpg",
+    "caption": "King's Mill in April 2008",
+    "author": "Paul Glazzard",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:King%27s_Mill,_Driffield_-_geograph.org.uk_-_784412.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The stand",
+   "at": [
+    -0.445876,
+    54.003649
+   ],
+   "feature": null,
+   "text": "Long wooden benches rise in steps under a tin roof.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Stand_at_Driffield_Town_Cricket_Club_-_geograph.org.uk_-_2413501.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "driffield-town-cricket-club-driffield-3.jpg",
+    "caption": "The stand in May 2011",
+    "author": "peter robinson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stand_at_Driffield_Town_Cricket_Club_-_geograph.org.uk_-_2413501.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

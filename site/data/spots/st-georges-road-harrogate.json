@@ -1,0 +1,105 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The gap on Kenilworth Avenue",
+   "at": [
+    -1.538124,
+    53.978203
+   ],
+   "feature": null,
+   "text": "Anyone passing between two gardens here has a view right over the field.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Cricket_Ground_-_viewed_from_Kenilworth_Avenue_-_geograph.org.uk_-_5076822.jpg",
+    "Esri World Topo Map: 'Kenilworth Avenue'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-georges-road-harrogate-1.jpg",
+    "caption": "The view from Kenilworth Avenue in August 2016",
+    "author": "Betty Longbottom",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cricket_Ground_-_viewed_from_Kenilworth_Avenue_-_geograph.org.uk_-_5076822.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -1.539594,
+    53.978077
+   ],
+   "feature": "f1",
+   "text": "The new pavilion was opened in 2011, close to where the old one had stood.",
+   "basis": "source",
+   "sources": [
+    "https://yorkshireccc.com/news/throwback-thursday-harrogate",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The old pavilion",
+   "at": [
+    -1.5396,
+    53.97798
+   ],
+   "feature": null,
+   "text": "The white wooden pavilion went up in 1897 and was burnt by arsonists in May 2008. Its bare roof timbers stood over the field that summer.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Harrogate_Cricket_Club_-_geograph.org.uk_-_1261381.jpg",
+    "https://commons.wikimedia.org/wiki/File:Cricket_Pavilion_-_Harrogate_Cricket_Club_-_Leadhall_Drive_-_geograph.org.uk_-_859344.jpg"
+   ],
+   "gone": true,
+   "photo": {
+    "file": "st-georges-road-harrogate-3.jpg",
+    "caption": "What the fire left, in June 2008",
+    "author": "Betty Longbottom",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cricket_Pavilion_-_Harrogate_Cricket_Club_-_Leadhall_Drive_-_geograph.org.uk_-_859344.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The drive from West End Avenue",
+   "at": [
+    -1.540399,
+    53.979292
+   ],
+   "feature": null,
+   "text": "The way in curves round the top of the field, with a white rail along it.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:West_End_Avenue_entrance_-_geograph.org.uk_-_6204554.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-georges-road-harrogate-4.jpg",
+    "caption": "The drive in September 2018",
+    "author": "DS Pugh",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:West_End_Avenue_entrance_-_geograph.org.uk_-_6204554.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "wind",
+   "text": "Players met Australians here in September 1902 in such a wind that the bails would not stay on. Cricket magazine reported that they were kept in position, at times, \"by the help of a little clay\".",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1902/402"
+   ]
+  }
+ ]
+}

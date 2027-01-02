@@ -1,0 +1,89 @@
+{
+ "description": {
+  "text": "Men from the locomotive works started the Crewe Alexandra cricket club in 1866 and named it after Princess Alexandra. This oval was theirs, opened in 1877 beside the Royal Hotel and a few steps from the station. It is the likeliest place for the game of July 1880, when eighteen of Crewe held the Australians to a draw. England's footballers beat Wales 5-1 here in February 1888. The railway took the ground back in 1898, to make the station bigger, and Rail House stands on part of it now.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+   "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
+   "https://commons.wikimedia.org/wiki/File:The_Royal_Hotel,_Crewe_-_geograph.org.uk_-_5441675.jpg",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Royal Hotel",
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground"
+   ],
+   [
+    "the station",
+    "https://en.wikipedia.org/wiki/Crewe_railway_station"
+   ],
+   [
+    "Rail House",
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "Rail House",
+   "ll": "53.088803,-2.435798",
+   "feature": null,
+   "text": "This tall block of offices stands on part of the old oval. There had been one stand, a hundred feet long, on the western side.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+    "photo"
+   ],
+   "photo": {
+    "title": "Rail House, Crewe - geograph.org.uk - 3510832.jpg",
+    "caption": "Rail House in June 2013"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Royal Hotel",
+   "ll": "53.088961,-2.437022",
+   "feature": null,
+   "text": "The ground was called the Royal Hotel Recreation Ground when it opened in 1877. The hotel is still on Nantwich Road, all red brick and gables.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+    "photo"
+   ],
+   "photo": {
+    "title": "The Royal Hotel, Crewe - geograph.org.uk - 5441675.jpg",
+    "caption": "The Royal Hotel in June 2017"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Gresty Road",
+   "ll": "53.087523,-2.435836",
+   "feature": "f9",
+   "text": "The football club that the cricketers started in 1877 went its own way in 1891. It has played next door since 1906, and part of its ground is on the old oval.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+    "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
+    "photo"
+   ],
+   "photo": {
+    "title": "South Stand and pitch - Gresty Road ground of Crewe Alexandra - geograph.org.uk - 3280551.jpg",
+    "caption": "The south stand in August 2012"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The station",
+   "ll": "53.088472,-2.434606",
+   "feature": "f12",
+   "text": "The station was opened in 1837 and has been growing ever since. In 1898 it grew over the cricketers' field.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crewe_railway_station",
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground"
+   ]
+  }
+ ],
+ "notes": []
+}

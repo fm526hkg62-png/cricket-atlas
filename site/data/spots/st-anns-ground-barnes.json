@@ -1,0 +1,110 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "St Ann's House",
+   "at": [
+    -0.249675,
+    51.474442
+   ],
+   "feature": "f14",
+   "text": "The big house stood about here, by the map of its day. It was built over in the early years of the 20th century.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Ann's_Ground",
+    "Ordnance Survey six-inch, second edition: 'St. Anns'"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "Lyric Road",
+   "at": [
+    -0.249344,
+    51.475106
+   ],
+   "feature": null,
+   "text": "The street of brick houses has the same name as the club that played cricket here in 1890.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Lyric_Rd,_Barnes_-_geograph.org.uk_-_2111547.jpg",
+    "https://en.wikipedia.org/wiki/St_Ann's_Ground",
+    "Esri World Topo Map: 'Lyric Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-anns-ground-barnes-2.jpg",
+    "caption": "Lyric Road in August 2010",
+    "author": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lyric_Rd,_Barnes_-_geograph.org.uk_-_2111547.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "Nassau Road",
+   "at": [
+    -0.248734,
+    51.475994
+   ],
+   "feature": null,
+   "text": "Gabled houses behind low brick walls, with their back gardens on the old field.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Nassau_Rd,_Barnes_-_geograph.org.uk_-_2111537.jpg",
+    "Esri World Topo Map: 'Nassau Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-anns-ground-barnes-3.jpg",
+    "caption": "Nassau Road in August 2010",
+    "author": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nassau_Rd,_Barnes_-_geograph.org.uk_-_2111537.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "The River Thames",
+   "at": [
+    -0.25002,
+    51.476578
+   ],
+   "feature": "f13",
+   "text": "Barnes Bridge, just upstream, has carried the railway over the river since 1849.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barnes_Railway_Bridge",
+    "Esri World Topo Map: 'River Thames'",
+    "https://commons.wikimedia.org/wiki/File:Barnes_Bridge_-_geograph.org.uk_-_2111550.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "st-anns-ground-barnes-4.jpg",
+    "caption": "The river and Barnes Bridge in August 2010",
+    "author": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Barnes_Bridge_-_geograph.org.uk_-_2111550.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1890,
+   "text": "Cricket magazine reported in August 1890 that the ground had been relaid during the winter and \"bumped a good deal at times\". It said that the fast bowling \"frequently got up very dangerously\".",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1890/349"
+   ]
+  }
+ ]
+}

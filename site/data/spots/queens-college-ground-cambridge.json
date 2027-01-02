@@ -1,0 +1,96 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "now",
+   "name": "Selwyn Road",
+   "at": [
+    0.102044,
+    52.195554
+   ],
+   "feature": null,
+   "text": "A long terrace of pale Cambridge brick runs down one side.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Selwyn_Rd_-_geograph.org.uk_-_4059794.jpg",
+    "Esri World Topo Map: 'Selwyn Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "queens-college-ground-cambridge-1.jpg",
+    "caption": "Selwyn Road in May 2014",
+    "author": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Selwyn_Rd_-_geograph.org.uk_-_4059794.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Downing College Sports Ground",
+   "at": [
+    0.101883,
+    52.194874
+   ],
+   "feature": "f12",
+   "text": "The colleges have kept a good many of their playing fields on this side of the city. Downing's is the nearest to the old one.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Downing College Sports Ground'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "now",
+   "name": "The stink pipe",
+   "at": [
+    0.100883,
+    52.195756
+   ],
+   "feature": null,
+   "text": "The tall iron column is a stink pipe, which lets the gas out of the sewer well above people's heads.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Selwyn_Road_and_a_stinkpipe_-_geograph.org.uk_-_6539675.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "queens-college-ground-cambridge-3.jpg",
+    "caption": "The pipe in July 2020",
+    "author": "John Sutton",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Selwyn_Road_and_a_stinkpipe_-_geograph.org.uk_-_6539675.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "now",
+   "name": "Grantchester Road",
+   "at": [
+    0.1003,
+    52.19671
+   ],
+   "feature": null,
+   "text": "Houses with hedges and front gardens line the road along the edge of the old field.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Housing_in_Grantchester_Road_-_geograph.org.uk_-_1048932.jpg",
+    "Esri World Topo Map: 'Grantchester Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "queens-college-ground-cambridge-4.jpg",
+    "caption": "Houses on the road in October 2008",
+    "author": "Sebastian Ballard",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Housing_in_Grantchester_Road_-_geograph.org.uk_-_1048932.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

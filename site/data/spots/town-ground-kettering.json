@@ -1,0 +1,80 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "railway",
+   "name": "Kettering railway station",
+   "at": [
+    -0.731929,
+    52.393599
+   ],
+   "feature": "f13",
+   "text": "The Midland Railway opened it in May 1857, and its architect, Charles Driver, gave the platform some particularly fine cast-iron work.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kettering_railway_station",
+    "https://commons.wikimedia.org/wiki/File:Kettering_station,_exterior_2001_-_geograph.org.uk_-_5439620.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-ground-kettering-1.jpg",
+    "caption": "The station front in July 2001",
+    "author": "Ben Brooksbank",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kettering_station,_exterior_2001_-_geograph.org.uk_-_5439620.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "The main line",
+   "at": [
+    -0.732185,
+    52.392388
+   ],
+   "feature": "f11",
+   "text": "The Midland main line runs past the ground, and was worked by steam for most of its county days.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Kettering_geograph-2730705-by-Ben-Brooksbank.jpg",
+    "https://en.wikipedia.org/wiki/Kettering_railway_station"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-ground-kettering-2.jpg",
+    "caption": "A steam train at Kettering in March 1955",
+    "author": "Ben Brooksbank",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kettering_geograph-2730705-by-Ben-Brooksbank.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "trees",
+   "name": "The trees by Lake Avenue",
+   "at": [
+    -0.735156,
+    52.39231
+   ],
+   "feature": "f14",
+   "text": "A row of tall trees stands on the grass between the cricket and the road.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Line_of_trees_by_Lake_Avenue,_Kettering_-_geograph.org.uk_-_6624033.jpg",
+    "Esri World Topo Map: 'Lake Avenue'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "town-ground-kettering-3.jpg",
+    "caption": "The trees in October 2020",
+    "author": "Jonathan Thacker",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Line_of_trees_by_Lake_Avenue,_Kettering_-_geograph.org.uk_-_6624033.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

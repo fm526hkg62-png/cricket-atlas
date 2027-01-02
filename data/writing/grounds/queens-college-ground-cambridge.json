@@ -1,0 +1,88 @@
+{
+ "description": {
+  "text": "The Australians called on Queens' College in May 1890, and the result has not been found. A map of about 1901 shows the college's cricket ground on this corner, where Grantchester Road leaves Barton Road, and it may have been here by then. The college itself is the better part of a mile off, astride the River Cam, and was founded in 1448. Houses with long gardens have taken the field. There are still playing fields behind them, and Downing College has the nearest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queens'_College,_Cambridge",
+   "https://maps.nls.uk/geo/explore/",
+   "Esri World Topo Map: 'Barton Road'",
+   "Esri World Topo Map: 'Grantchester Road'",
+   "Esri World Topo Map: 'Downing College Sports Ground'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Barton Road and Grantchester Road",
+    "Esri World Topo Map: 'Barton Road'"
+   ],
+   [
+    "Downing College's ground",
+    "Esri World Topo Map: 'Downing College Sports Ground'"
+   ],
+   [
+    "Queens' College",
+    "https://en.wikipedia.org/wiki/Queens'_College,_Cambridge"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "Grantchester Road",
+   "ll": "52.196710,0.100300",
+   "feature": null,
+   "text": "Houses with hedges and front gardens line the road along the edge of the old field.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Grantchester Road'"
+   ],
+   "photo": {
+    "title": "Housing in Grantchester Road - geograph.org.uk - 1048932.jpg",
+    "caption": "Houses on the road in October 2008"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "Selwyn Road",
+   "ll": "52.195554,0.102044",
+   "feature": null,
+   "text": "A long terrace of pale Cambridge brick runs down one side.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Selwyn Road'"
+   ],
+   "photo": {
+    "title": "Selwyn Rd - geograph.org.uk - 4059794.jpg",
+    "caption": "Selwyn Road in May 2014"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The stink pipe",
+   "ll": "52.195756,0.100883",
+   "feature": null,
+   "text": "The tall iron column is a stink pipe, which lets the gas out of the sewer well above people's heads.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Selwyn Road and a stinkpipe - geograph.org.uk - 6539675.jpg",
+    "caption": "The pipe in July 2020"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Downing College Sports Ground",
+   "ll": "52.194874,0.101883",
+   "feature": "f12",
+   "text": "The colleges have kept a good many of their playing fields on this side of the city. Downing's is the nearest to the old one.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Downing College Sports Ground'"
+   ]
+  }
+ ],
+ "notes": []
+}

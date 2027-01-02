@@ -1,0 +1,105 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The trees round the field",
+   "at": [
+    -0.4269,
+    52.14495
+   ],
+   "feature": null,
+   "text": "Old trees stand close round most of the field. In winter the gulls have it to themselves.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Bedford_Cricket_Club_ground,_Goldington,_Bedfordshire.jpg",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "goldington-bury-bedford-1.jpg",
+    "caption": "Gulls on the outfield in December 2008",
+    "author": "M J Richardson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bedford_Cricket_Club_ground,_Goldington,_Bedfordshire.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Goldington Green",
+   "at": [
+    -0.4304,
+    52.14346
+   ],
+   "feature": null,
+   "text": "The village green is the biggest open space in this part of Bedford.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Goldington",
+    "https://commons.wikimedia.org/wiki/File:Goldington_green_-_geograph.org.uk_-_493148.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "goldington-bury-bedford-2.jpg",
+    "caption": "The green in July 2007",
+    "author": "Shaun Ferguson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Goldington_green_-_geograph.org.uk_-_493148.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "Bedford Cricket Club's pavilion",
+   "at": [
+    -0.428669,
+    52.145661
+   ],
+   "feature": "f1",
+   "text": "A low brick building with a tiled roof, and tall trees close behind it.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Bedford_Cricket_Club_pavilion,_Goldington,_Bedfordshire.jpg",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "goldington-bury-bedford-3.jpg",
+    "caption": "The pavilion in February 2008",
+    "author": "Dennis simpson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bedford_Cricket_Club_pavilion,_Goldington,_Bedfordshire.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "church",
+   "name": "St Mary's Church",
+   "at": [
+    -0.428479,
+    52.146937
+   ],
+   "feature": "f12",
+   "text": "The parish registers go back to 1559. A road beside it is called Vicars Walk.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Goldington",
+    "https://commons.wikimedia.org/wiki/File:Goldington_Parish_Church,_St_Mary%27s_-_geograph.org.uk_-_1074688.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "goldington-bury-bedford-4.jpg",
+    "caption": "St Mary's in December 2008",
+    "author": "M J Richardson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Goldington_Parish_Church,_St_Mary%27s_-_geograph.org.uk_-_1074688.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

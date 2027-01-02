@@ -1,0 +1,98 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "Marlpit Shaw",
+   "at": [
+    0.674451,
+    50.959234
+   ],
+   "feature": "f5",
+   "text": "A shaw is a strip of woodland, a few yards wide, left along the side of a field. This one has the name of an old marl pit.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Marlpit Shaw'",
+    "https://en.wikipedia.org/wiki/Shaw_(woodland)"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The gates to Pelsham",
+   "at": [
+    0.676224,
+    50.959721
+   ],
+   "feature": null,
+   "text": "Two brick piers with stone balls on top, and a drive going in under the trees.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Gates_to_Pelsham_-_geograph.org.uk_-_4070643.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "pelsham-peasmarsh-2.jpg",
+    "caption": "The gates in July 2014",
+    "author": "Robin Webster",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gates_to_Pelsham_-_geograph.org.uk_-_4070643.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "The pond by Tillingham Lane",
+   "at": [
+    0.675167,
+    50.958665
+   ],
+   "feature": null,
+   "text": "A dark pond under the trees, a few steps from the lane.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Pond_by_Tillingham_Lane_-_geograph.org.uk_-_6784405.jpg",
+    "Esri World Topo Map: 'Tillingham Lane'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "pelsham-peasmarsh-3.jpg",
+    "caption": "The pond in September 2020",
+    "author": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pond_by_Tillingham_Lane_-_geograph.org.uk_-_6784405.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "Pelsham",
+   "at": [
+    0.674222,
+    50.956738
+   ],
+   "feature": "f3",
+   "text": "The house and a few farms round it make up the whole settlement. The cricket field lies just outside its garden.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Cricket_Ground,_Pelsham_-_geograph.org.uk_-_400215.jpg",
+    "aerial",
+    "Esri World Topo Map: 'Pelsham'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "pelsham-peasmarsh-4.jpg",
+    "caption": "The cricket field in April 2007",
+    "author": "Simon Carey",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cricket_Ground,_Pelsham_-_geograph.org.uk_-_400215.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

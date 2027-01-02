@@ -1,0 +1,71 @@
+{
+ "description": {
+  "text": "Driffield is called the capital of the Yorkshire Wolds, and this is the town's recreation ground as well as its cricket field. The New Zealanders finished their English tour here, on a Sunday in September 1969. They beat a side from the Cricketers' Association, the players' own body, by 23 runs. There is a white pavilion with a clock, a small covered stand, and a white rail round the grass. King's Mill Road goes by on the town side.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Driffield",
+   "https://en.wikipedia.org/wiki/Professional_Cricketers'_Association",
+   "Esri World Topo Map: 'King's Mill Road'",
+   "https://commons.wikimedia.org/wiki/File:Scoreboard_at_Drffield_Town_Cricket_Club_-_geograph.org.uk_-_2413489.jpg",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the pavilion with a clock",
+    "https://commons.wikimedia.org/wiki/File:Scoreboard_at_Drffield_Town_Cricket_Club_-_geograph.org.uk_-_2413489.jpg"
+   ],
+   [
+    "King's Mill Road",
+    "Esri World Topo Map: 'King's Mill Road'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "scoreboard",
+   "name": "The scoreboard",
+   "ll": "54.002846,-0.446212",
+   "feature": null,
+   "text": "The black scoreboard stands beside the pavilion, and both of them look across the whole length of the field.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Scoreboard at Drffield Town Cricket Club - geograph.org.uk - 2413489.jpg",
+    "caption": "The scoreboard and pavilion in May 2011"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The stand",
+   "ll": "54.003649,-0.445876",
+   "feature": null,
+   "text": "Long wooden benches rise in steps under a tin roof.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Stand at Driffield Town Cricket Club - geograph.org.uk - 2413501.jpg",
+    "caption": "The stand in May 2011"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "King's Mill",
+   "ll": "54.003320,-0.451500",
+   "feature": null,
+   "text": "White buildings among old trees, at the end of the road that is named after them.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'King's Mill Road'"
+   ],
+   "photo": {
+    "title": "King's Mill, Driffield - geograph.org.uk - 784412.jpg",
+    "caption": "King's Mill in April 2008"
+   }
+  }
+ ],
+ "notes": []
+}

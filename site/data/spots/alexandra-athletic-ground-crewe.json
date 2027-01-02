@@ -1,0 +1,99 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "railway",
+   "name": "The station",
+   "at": [
+    -2.434755,
+    53.088393
+   ],
+   "feature": "f12",
+   "text": "The station was opened in 1837 and has been growing ever since. In 1898 it grew over the cricketers' field.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crewe_railway_station",
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "Gresty Road",
+   "at": [
+    -2.435836,
+    53.087523
+   ],
+   "feature": "f9",
+   "text": "The football club that the cricketers started in 1877 went its own way in 1891. It has played next door since 1906, and part of its ground is on the old oval.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+    "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
+    "https://commons.wikimedia.org/wiki/File:South_Stand_and_pitch_-_Gresty_Road_ground_of_Crewe_Alexandra_-_geograph.org.uk_-_3280551.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "alexandra-athletic-ground-crewe-2.jpg",
+    "caption": "The south stand in August 2012",
+    "author": "Peter Turner",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:South_Stand_and_pitch_-_Gresty_Road_ground_of_Crewe_Alexandra_-_geograph.org.uk_-_3280551.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The Royal Hotel",
+   "at": [
+    -2.437022,
+    53.088961
+   ],
+   "feature": null,
+   "text": "The ground was called the Royal Hotel Recreation Ground when it opened in 1877. The hotel is still on Nantwich Road, all red brick and gables.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+    "https://commons.wikimedia.org/wiki/File:The_Royal_Hotel,_Crewe_-_geograph.org.uk_-_5441675.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "alexandra-athletic-ground-crewe-3.jpg",
+    "caption": "The Royal Hotel in June 2017",
+    "author": "Bill Henderson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Royal_Hotel,_Crewe_-_geograph.org.uk_-_5441675.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "now",
+   "name": "Rail House",
+   "at": [
+    -2.435798,
+    53.088803
+   ],
+   "feature": null,
+   "text": "This tall block of offices stands on part of the old oval. There had been one stand, a hundred feet long, on the western side.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+    "https://commons.wikimedia.org/wiki/File:Rail_House,_Crewe_-_geograph.org.uk_-_3510832.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "alexandra-athletic-ground-crewe-4.jpg",
+    "caption": "Rail House in June 2013",
+    "author": "John Topping",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rail_House,_Crewe_-_geograph.org.uk_-_3510832.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

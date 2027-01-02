@@ -1,0 +1,86 @@
+{
+ "description": {
+  "text": "Glamorgan moved up the Taff from the Arms Park in May 1967, and the Indians were the first visitors. The park is a good deal older than the cricket. Lady Sophia, widow of the second Marquess of Bute, opened it to the town in 1858, after the grounds of Cardiff Castle had been closed. Bute Park lies over the river, and its trees make a long green line above the stands. In July 2009 England and Australia drew here, on the hundredth ground to hold a Test.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sophia_Gardens_(cricket_ground)",
+   "https://en.wikipedia.org/wiki/Sophia_Gardens",
+   "https://en.wikipedia.org/wiki/Bute_Park",
+   "Esri World Topo Map: 'River Taff'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the River Taff",
+    "Esri World Topo Map: 'River Taff'"
+   ],
+   [
+    "Bute Park",
+    "https://en.wikipedia.org/wiki/Bute_Park"
+   ],
+   [
+    "Cardiff Castle",
+    "https://en.wikipedia.org/wiki/Sophia_Gardens"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "Bute Park",
+   "ll": "51.488773,-3.188295",
+   "feature": "f14",
+   "text": "Andrew Pettigrew, head gardener to the third Marquess of Bute, laid out this park from 1873. His trees are the ones that stand up behind the far seats.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bute_Park",
+    "photo"
+   ],
+   "photo": {
+    "title": "Cardiff, County Cricket at Sophia Gardens - geograph.org.uk - 7229076.jpg",
+    "caption": "Glamorgan at home in July 2022, with the trees beyond"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "The River Taff",
+   "ll": "51.487490,-3.190289",
+   "feature": "f11",
+   "text": "The river goes by just behind the stands and gives its name to one end. A footbridge of 1999 crosses it into Bute Park.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sophia_Gardens_(cricket_ground)",
+    "https://en.wikipedia.org/wiki/Sophia_Gardens",
+    "Esri World Topo Map: 'River Taff'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The national sports centre",
+   "ll": "51.486118,-3.190402",
+   "feature": "f9",
+   "text": "Opened in October 1971 and named by Princess Anne the next June, this is the home of several Welsh sporting bodies. Maps still call it the Welsh Institute of Sport.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sport_Wales_National_Centre",
+    "Esri World Topo Map: 'Welsh Institute of Sport'"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The walk to the gates",
+   "ll": "51.486335,-3.192012",
+   "feature": null,
+   "text": "Trees and hedges line the road called Sophia Gardens, which runs past the back of the stands.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Sophia Gardens'"
+   ],
+   "photo": {
+    "title": "Sophia Gardens - geograph.org.uk - 7631561.jpg",
+    "caption": "The road past the stands in October 2023"
+   }
+  }
+ ],
+ "notes": []
+}

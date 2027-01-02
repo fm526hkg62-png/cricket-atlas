@@ -1,0 +1,105 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Mainwaring Road",
+   "at": [
+    -0.527935,
+    53.239709
+   ],
+   "feature": null,
+   "text": "Good-sized houses behind fences and hedges, whose gardens end at the boundary.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Mainwaring_Road,_Lincoln_-_geograph.org.uk_-_3197629.jpg",
+    "aerial",
+    "Esri World Topo Map: 'Mainwaring Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lindum-sports-club-lincoln-1.jpg",
+    "caption": "Mainwaring Road in October 2012",
+    "author": "J.Hannan-Briggs",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mainwaring_Road,_Lincoln_-_geograph.org.uk_-_3197629.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The hockey pitch",
+   "at": [
+    -0.528746,
+    53.237261
+   ],
+   "feature": "f5",
+   "text": "Lincoln's hockey players moved back here after this artificial pitch was laid in 2013. They had played on the grass until the 1980s.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lindum_Sports_Club_Ground",
+    "https://commons.wikimedia.org/wiki/File:Lindum_sports_field_in_Lincoln_-_geograph.org.uk_-_3728192.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lindum-sports-club-lincoln-2.jpg",
+    "caption": "The new pitch in November 2013",
+    "author": "Richard Humphrey",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lindum_sports_field_in_Lincoln_-_geograph.org.uk_-_3728192.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "at": [
+    -0.528894,
+    53.23769
+   ],
+   "feature": "f3",
+   "text": "White slatted screens on wheels stand at both ends, with garden trees and chimneys behind them.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Lindum_Sports_Field_-_geograph.org.uk_-_3253573.jpg",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lindum-sports-club-lincoln-3.jpg",
+    "caption": "The field in June 2010",
+    "author": "Andrew Wilson",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lindum_Sports_Field_-_geograph.org.uk_-_3253573.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "neighbour",
+   "name": "The way in",
+   "at": [
+    -0.5291,
+    53.23761
+   ],
+   "feature": null,
+   "text": "The sports ground is at the end of a street of red brick villas, with just room to park.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Lindum_Sports_Association_-_geograph.org.uk_-_1005114.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "lindum-sports-club-lincoln-4.jpg",
+    "caption": "The end of the street in October 2008",
+    "author": "Michael Trolove",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lindum_Sports_Association_-_geograph.org.uk_-_1005114.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,72 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "water",
+   "name": "The Beverley Brook",
+   "at": [
+    -0.240336,
+    51.39162
+   ],
+   "feature": "f12",
+   "text": "The brook runs north from here to the Thames near Barnes. It is only a few feet wide at this point, between wooden banks.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Beverley_Brook_in_Motspur_Park_-_geograph.org.uk_-_689497.jpg",
+    "Esri World Topo Map: 'Beverley Brook'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "bbc-ground-motspur-park-1.jpg",
+    "caption": "The brook in January 2008",
+    "author": "Nigel Cox",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beverley_Brook_in_Motspur_Park_-_geograph.org.uk_-_689497.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "The railway",
+   "at": [
+    -0.241144,
+    51.391262
+   ],
+   "feature": "f11",
+   "text": "Trains ran past this field from 1859, and had nowhere to stop until Motspur Park was given a station in 1925.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motspur_Park_railway_station",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The clubhouse",
+   "at": [
+    -0.243576,
+    51.391329
+   ],
+   "feature": "f1",
+   "text": "The BBC's clubhouse was out of use by 2008. The ground had been sold three years before, to a developer who wanted a leisure and fitness centre.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Motspur_Park,_Former_BBC_Sports_Ground_Clubhouse_-_geograph.org.uk_-_675634.jpg"
+   ],
+   "gone": true,
+   "photo": {
+    "file": "bbc-ground-motspur-park-3.jpg",
+    "caption": "The clubhouse in January 2008",
+    "author": "Nigel Cox",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Motspur_Park,_Former_BBC_Sports_Ground_Clubhouse_-_geograph.org.uk_-_675634.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

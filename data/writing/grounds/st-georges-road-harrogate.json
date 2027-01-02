@@ -1,0 +1,92 @@
+{
+ "description": {
+  "text": "Eighteen men of Harrogate lost to the Australians by ten wickets in June 1880, and the spa town has been fond of a cricket week ever since. Yorkshire came from 1894 to 1996. Their match with Kent in 1904 was declared void after somebody mended the holes in the pitch overnight, and the teams played on for the rest of the day to please the crowd. The club lost its wooden pavilion of 1897 to arsonists, and opened a new one in 2011. Solid brick houses look over the fences from St Mark's Avenue.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_George's_Road_Cricket_Ground,_Harrogate",
+   "https://yorkshireccc.com/news/throwback-thursday-harrogate",
+   "Esri World Topo Map: 'St Mark's Avenue'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the pavilion of 1897",
+    "https://yorkshireccc.com/news/throwback-thursday-harrogate"
+   ],
+   [
+    "St Mark's Avenue",
+    "Esri World Topo Map: 'St Mark's Avenue'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The old pavilion",
+   "ll": "53.977980,-1.539600",
+   "feature": null,
+   "text": "The white wooden pavilion went up in 1897 and was burnt by arsonists in May 2008. Its bare roof timbers stood over the field that summer.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Harrogate_Cricket_Club_-_geograph.org.uk_-_1261381.jpg",
+    "photo"
+   ],
+   "photo": {
+    "title": "Cricket Pavilion - Harrogate Cricket Club - Leadhall Drive - geograph.org.uk - 859344.jpg",
+    "caption": "What the fire left, in June 2008"
+   }
+  },
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "53.978077,-1.539594",
+   "feature": "f1",
+   "text": "The new pavilion was opened in 2011, close to where the old one had stood.",
+   "basis": "source",
+   "sources": [
+    "https://yorkshireccc.com/news/throwback-thursday-harrogate",
+    "aerial"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The gap on Kenilworth Avenue",
+   "ll": "53.978203,-1.538124",
+   "feature": null,
+   "text": "Anyone passing between two gardens here has a view right over the field.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Kenilworth Avenue'"
+   ],
+   "photo": {
+    "title": "Cricket Ground - viewed from Kenilworth Avenue - geograph.org.uk - 5076822.jpg",
+    "caption": "The view from Kenilworth Avenue in August 2016"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The drive from West End Avenue",
+   "ll": "53.979292,-1.540399",
+   "feature": null,
+   "text": "The way in curves round the top of the field, with a white rail along it.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "West End Avenue entrance - geograph.org.uk - 6204554.jpg",
+    "caption": "The drive in September 2018"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "wind",
+   "text": "Players met Australians here in September 1902 in such a wind that the bails would not stay on. Cricket magazine reported that they were kept in position, at times, \"by the help of a little clay\".",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1902/402"
+   ]
+  }
+ ]
+}

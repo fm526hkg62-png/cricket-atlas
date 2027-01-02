@@ -1,0 +1,96 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "church",
+   "name": "St Paul's, Morton",
+   "at": [
+    -0.783127,
+    53.413742
+   ],
+   "feature": null,
+   "text": "The church of the village next door is built of pale stone, with four pinnacles on the tower.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:St_Paul%27s_church,_Morton_-_geograph.org.uk_-_4471066.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "rose-brothers-ground-gainsborough-1.jpg",
+    "caption": "St Paul's in May 2015",
+    "author": "J. Hannan-Briggs",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_church,_Morton_-_geograph.org.uk_-_4471066.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "North Warren Allotments",
+   "at": [
+    -0.7886,
+    53.40764
+   ],
+   "feature": null,
+   "text": "Gainsborough's gardeners have their allotments behind this gate.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:North_Warren_Allotments_-_geograph.org.uk_-_1017109.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "rose-brothers-ground-gainsborough-2.jpg",
+    "caption": "The gate in October 2008",
+    "author": "Richard Croft",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:North_Warren_Allotments_-_geograph.org.uk_-_1017109.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -0.7887,
+    53.410961
+   ],
+   "feature": "f3",
+   "text": "The map of the 1950s marks a pavilion on this spot. Nothing stands there now.",
+   "basis": "map",
+   "sources": [
+    "Ordnance Survey 1:10,560, 1950s: 'Pav.'"
+   ],
+   "gone": true,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "water",
+   "name": "The River Trent",
+   "at": [
+    -0.79069,
+    53.412011
+   ],
+   "feature": "f13",
+   "text": "The tide comes up this far from the Humber. On the highest tides a wave called the Aegir runs up the river to Gainsborough, and further down it can be five feet tall.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trent_Aegir",
+    "https://commons.wikimedia.org/wiki/File:River_Trent_-_geograph.org.uk_-_1017328.jpg",
+    "Esri World Topo Map: 'River Trent'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "rose-brothers-ground-gainsborough-4.jpg",
+    "caption": "The Trent at Morton in October 2008",
+    "author": "Richard Croft",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:River_Trent_-_geograph.org.uk_-_1017328.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

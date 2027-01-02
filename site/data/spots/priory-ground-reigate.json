@@ -1,0 +1,80 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "Browne's Lodge",
+   "at": [
+    -0.2116,
+    51.23861
+   ],
+   "feature": null,
+   "text": "A tall red brick house on West Street, with chimneys at both ends.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Browne%27s_Lodge,_West_Street,_Reigate_-_geograph.org.uk_-_592997.jpg",
+    "Esri World Topo Map: 'West Street'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "priory-ground-reigate-1.jpg",
+    "caption": "Browne's Lodge in October 2007",
+    "author": "Andrew Hill",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Browne%27s_Lodge,_West_Street,_Reigate_-_geograph.org.uk_-_592997.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "at": [
+    -0.212261,
+    51.23705
+   ],
+   "feature": "f1",
+   "text": "Built in 1929, in time for three of the five touring teams who came here. It has dormer windows in a steep tiled roof and a white balcony.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Reigate_Priory_Cricket_Pavilion_-_geograph.org.uk_-_1091939.jpg",
+    "https://commons.wikimedia.org/wiki/File:Reigate_Priory_Cricket_Pavilion_-_geograph.org.uk_-_4048595.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "priory-ground-reigate-2.jpg",
+    "caption": "The pavilion in June 2014",
+    "author": "Ian Capper",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reigate_Priory_Cricket_Pavilion_-_geograph.org.uk_-_4048595.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "hills",
+   "name": "The North Downs",
+   "at": [
+    -0.215,
+    51.252
+   ],
+   "feature": null,
+   "text": "Reigate Hill rises to 771 feet and Colley Hill to 722, and a good part of both belongs to the National Trust. An old brick wall runs along the foot of the view.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Reigate",
+    "https://commons.wikimedia.org/wiki/File:Reigate_Priory_Cricket_Ground_-_geograph.org.uk_-_1091935.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "priory-ground-reigate-3.jpg",
+    "caption": "The Downs behind a match in September 2008",
+    "author": "Ian Capper",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reigate_Priory_Cricket_Ground_-_geograph.org.uk_-_1091935.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

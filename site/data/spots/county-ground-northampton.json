@@ -1,0 +1,84 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "church",
+   "name": "Park Avenue Methodist Church",
+   "at": [
+    -0.869427,
+    52.249897
+   ],
+   "feature": "f14",
+   "text": "A red brick church on the corner, with a square tower and a thin spire on top of it.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Park_Avenue_Methodist_Church,_Northampton_-_geograph.org.uk_-_4028060.jpg",
+    "Esri World Topo Map: 'Park Avenue Methodist Church'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "county-ground-northampton-1.jpg",
+    "caption": "The church in May 2014",
+    "author": "David Hillas",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Park_Avenue_Methodist_Church,_Northampton_-_geograph.org.uk_-_4028060.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The bandstand in Abington Park",
+   "at": [
+    -0.868314,
+    52.246501
+   ],
+   "feature": "f15",
+   "text": "The park covers the lost village of Abington, which was cleared in the late 17th century when the Thursby family enlarged their manor house. The bandstand takes anything from brass bands to jazz.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abington_Park",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "The football ground",
+   "at": [
+    -0.8712,
+    52.24923
+   ],
+   "feature": null,
+   "text": "Northampton Town played on this side of the field from 1897 to 1994, with stands on three sides only. In February 1970 George Best scored six goals here for Manchester United.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Northampton",
+    "https://commons.wikimedia.org/wiki/File:Northampton_Town_FC_playing_at_the_County_Ground_-_geograph.org.uk_-_1225354.jpg",
+    "Esri World Topo Map: 'Abington Avenue'"
+   ],
+   "gone": true,
+   "photo": {
+    "file": "county-ground-northampton-3.jpg",
+    "caption": "Northampton Town playing here in May 1981",
+    "author": "Steve Daniels",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Northampton_Town_FC_playing_at_the_County_Ground_-_geograph.org.uk_-_1225354.jpg"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 2005,
+   "text": "In the last championship match of 2005 here, Northamptonshire's spin bowlers Jason Brown and Monty Panesar took all twenty of the wickets. Wikipedia's article on the ground says it is known for favouring spinners.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Northampton"
+   ]
+  }
+ ]
+}

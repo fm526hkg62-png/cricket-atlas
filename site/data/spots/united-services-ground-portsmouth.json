@@ -1,0 +1,108 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "stand",
+   "name": "The stand by Park Road",
+   "at": [
+    -1.097102,
+    50.79679
+   ],
+   "feature": null,
+   "text": "Its seats get most use in winter, for the Royal Navy play their rugby on the same field.",
+   "basis": "photo",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Stand,_United_Services_Recreation_Ground_-_geograph.org.uk_-_4411943.jpg",
+    "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "united-services-ground-portsmouth-1.jpg",
+    "caption": "The stand in February 2015",
+    "author": "N Chadwick",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stand,_United_Services_Recreation_Ground_-_geograph.org.uk_-_4411943.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The old gymnasium",
+   "at": [
+    -1.098873,
+    50.794701
+   ],
+   "feature": null,
+   "text": "The listed gymnasium of HMS Temeraire, a naval shore station, stands on Burnaby Road. The list gives its later use as squash courts.",
+   "basis": "source",
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Old_Gymnasium,_HMS_Temeraire.jpg",
+    "Esri World Topo Map: 'Burnaby Road'"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "united-services-ground-portsmouth-2.jpg",
+    "caption": "The old gymnasium in April 2023",
+    "author": "Tim Sheerman-Chase",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Old_Gymnasium,_HMS_Temeraire.jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Number 1, Gunwharf Quays",
+   "at": [
+    -1.103419,
+    50.795419
+   ],
+   "feature": null,
+   "text": "This tower of flats was finished in 2008, with 29 floors. It is 98 metres high, and Portsmouth calls it the Lipstick for its shape.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/East_Side_Plaza_Portsmouth",
+    "https://commons.wikimedia.org/wiki/File:Park_Road_-_geograph.org.uk_-_815738.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "united-services-ground-portsmouth-3.jpg",
+    "caption": "The tower going up, from Park Road, in May 2008",
+    "author": "Keith Edkins",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Park_Road_-_geograph.org.uk_-_815738.jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "railway",
+   "name": "The harbour line",
+   "at": [
+    -1.097654,
+    50.797007
+   ],
+   "feature": "f9",
+   "text": "Trains for Portsmouth Harbour pass at one end, which is called the Railway End. A row of trees hid them from the batsmen, and there was trouble when the trees were cut down.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground",
+    "https://en.wikipedia.org/wiki/Portsmouth_Harbour_railway_station"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1999,
+   "text": "Hampshire did not bring a match to Portsmouth in 1999. The pitch had been badly reported on, and the county feared that it would lose points if it played on a poor one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground"
+   ]
+  }
+ ]
+}

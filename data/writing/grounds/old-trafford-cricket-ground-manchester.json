@@ -1,0 +1,117 @@
+{
+ "description": {
+  "text": "Manchester's cricketers moved on to the de Trafford family's meadows in 1857, when the only way in was a footpath from the railway station. The city has long since closed round them, and the trams stop beside the ground. Rain took the whole of the first day when England and Australia first met here, in July 1884. Jim Laker took nineteen Australian wickets for 90 on the same field in 1956, and no bowler has matched it since. The old Pavilion with its two clock towers has come through all of it, a bomb in 1940 included.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
+   "Esri World Topo Map: 'Talbot Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Pavilion and its two clock towers",
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+   ],
+   [
+    "the tram stop",
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The Pavilion",
+   "ll": "53.457255,-2.287185",
+   "feature": "f1",
+   "text": "For more than a century the pitches ran across the front of it, and members watched from the side. The square was turned in the winter of 2010, so they now sit behind the bowler's arm.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
+    "photo"
+   ],
+   "photo": {
+    "title": "Enlarged pavilion at Old Trafford geograph-3720447-by-Anthony-ONeil.jpg",
+    "caption": "The Pavilion in September 2013"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The Point",
+   "ll": "53.456881,-2.288067",
+   "feature": "f2",
+   "text": "A red box raised above the seats, put up during the rebuilding that followed the loss of Test matches in 2009. It cost £12 million and is hired out for conferences.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
+    "photo"
+   ],
+   "photo": {
+    "title": "Lancashire County Cricket Club - The Point - geograph.org.uk - 2430561.jpg",
+    "caption": "The Point in May 2011"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The Media and Players Centre",
+   "ll": "53.455607,-2.286370",
+   "feature": "f3",
+   "text": "It opened in September 2012, as red as the Point. Until then the press and the broadcasters had been housed in two stands at opposite ends of the ground.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
+    "photo"
+   ],
+   "photo": {
+    "title": "Old Trafford Players and Media Centre.jpg",
+    "caption": "The Media and Players Centre in July 2013"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Trafford Town Hall",
+   "ll": "53.458514,-2.287465",
+   "feature": null,
+   "text": "The clock tower that shows over the stands is 108 feet high and belongs to the town hall on Talbot Road. It was opened on 16 September 1933, when Stretford became a borough.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trafford_Town_Hall",
+    "photo",
+    "Esri World Topo Map: 'Talbot Road'"
+   ],
+   "photo": {
+    "title": "Clock tower, Trafford Town Hall - geograph.org.uk - 4117837.jpg",
+    "caption": "The clock tower over the stand in August 2014"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The tram stop",
+   "ll": "53.456766,-2.284409",
+   "feature": "f17",
+   "text": "This was a railway station called Warwick Road until the trams took over the line, and it had its present name from them.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Altrincham_Line",
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "light",
+   "text": "Until the winter of 2010 the pitches here ran east and west, which was very unusual. They were turned to north and south, and one reason was that the low evening sun had been interfering with matches.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1899,
+   "text": "The magazine Cricket wrote in July 1899 that \"the wickets at Old Trafford have the reputation of being among the best in the world\".",
+   "sources": [
+    "https://archive.acscricket.com/cricket/1899/293"
+   ]
+  }
+ ]
+}

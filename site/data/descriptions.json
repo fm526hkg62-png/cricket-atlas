@@ -29,12 +29,11 @@
   ]
  },
  "old-trafford-cricket-ground-manchester": {
-  "text": "A tram line runs right along the edge of Old Trafford, and the crowd steps off almost at the gate. When the ground was new it was out in open country, reached by a footpath from the station. Manchester has long since grown round it, and an umbrella remains a sensible thing to pack.",
+  "text": "Manchester's cricketers moved on to the de Trafford family's meadows in 1857, when the only way in was a footpath from the railway station. The city has long since closed round them, and the trams stop beside the ground. Rain took the whole of the first day when England and Australia first met here, in July 1884. Jim Laker took nineteen Australian wickets for 90 on the same field in 1956, and no bowler has matched it since. The old Pavilion with its two clock towers has come through all of it, a bomb in 1940 included.",
   "sources": [
    "https://en.wikipedia.org/wiki/Old_Trafford_Cricket_Ground",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'Talbot Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "lords-london": {
@@ -950,13 +949,13 @@
   ]
  },
  "sophia-gardens-cardiff": {
-  "text": "Tall trees stand along the River Taff on one side of this ground, and broad parkland opens out on the other. Cardiff Castle is only a little over half a mile away. Glamorgan came upstream in 1967 from the Arms Park, and the walk through the gardens is reason enough to set off early.",
+  "text": "Glamorgan moved up the Taff from the Arms Park in May 1967, and the Indians were the first visitors. The park is a good deal older than the cricket. Lady Sophia, widow of the second Marquess of Bute, opened it to the town in 1858, after the grounds of Cardiff Castle had been closed. Bute Park lies over the river, and its trees make a long green line above the stands. In July 2009 England and Australia drew here, on the hundredth ground to hold a Test.",
   "sources": [
    "https://en.wikipedia.org/wiki/Sophia_Gardens_(cricket_ground)",
    "https://en.wikipedia.org/wiki/Sophia_Gardens",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Bute_Park",
+   "Esri World Topo Map: 'River Taff'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "rajiv-gandhi-international-cricket-stadium-hyderabad": {
@@ -1321,11 +1320,12 @@
   ]
  },
  "alexandra-athletic-ground-crewe": {
-  "text": "Crewe is a town the railway made, and its lines spread out like a fan beside this spot, a couple of hundred yards from the famous station. The pin is only the probable place of the old athletic ground, where the Australians played in 1880. A football stand and some yards are here now.",
+  "text": "Men from the locomotive works started the Crewe Alexandra cricket club in 1866 and named it after Princess Alexandra. This oval was theirs, opened in 1877 beside the Royal Hotel and a few steps from the station. It is the likeliest place for the game of July 1880, when eighteen of Crewe held the Australians to a draw. England's footballers beat Wales 5-1 here in February 1888. The railway took the ground back in 1898, to make the station bigger, and Rail House stands on part of it now.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Crewe",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Alexandra_Recreation_Ground",
+   "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
+   "https://commons.wikimedia.org/wiki/File:The_Royal_Hotel,_Crewe_-_geograph.org.uk_-_5441675.jpg",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "alexandra-memorial-ground-umzinto": {
@@ -1594,12 +1594,14 @@
   ]
  },
  "bbc-ground-motspur-park": {
-  "text": "Great round gasholders have long stood beside the railway next to this field at Motspur Park, in the south-western suburbs of London. It was the BBC's own sports ground, with a long white clubhouse, and the pin is on the likeliest part. Learie Constantine brought a team here in 1950, and the field has gone to long grass now.",
+  "text": "The BBC took over the land of Old Farm at Motspur Park for a sports ground, with a long white clubhouse that had a turret on the roof. Learie Constantine brought a team here for the West Indians' third game of 1950, and the match was drawn. The West Indians were back in April 1957. Trains pass on one side, the Beverley Brook runs beyond them, and three great gasholders by the shops can be seen from a long way off. The sports ground was sold in 2005, and the grass is long where the pitch was.",
   "sources": [
    "https://en.wikipedia.org/wiki/Motspur_Park",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Motspur_Park_railway_station",
+   "https://mertonhistoricalsociety.org.uk/motspur-park-and-west-barnes-memories-1920-to-1947-collections-recollections/",
+   "https://commons.wikimedia.org/wiki/File:Motspur_Park,_Former_BBC_Sports_Ground_Clubhouse_-_geograph.org.uk_-_675634.jpg",
+   "Esri World Topo Map: 'Beverley Brook'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "bearsted-green": {
@@ -2063,13 +2065,11 @@
   ]
  },
  "christ-college-brecon": {
-  "text": "Old stone gateposts open on to this wide field at Brecon, with a black and white pavilion on the far side and wooded hills above it. The River Usk runs along the eastern side of the school, and the Brecon Beacons rise to the south. Friars lived here before the school began in 1541.",
+  "text": "Christ College was founded by Henry VIII in 1541, on the site of a Dominican friary that he had closed three years before, and its pupils still use the friars' chapel and refectory. Cricket is first recorded on its field in 1888, against Llandovery College. The West Indians came in July 1991 to play the Minor Counties of Wales, and won by 204 runs, with 82 for Brian Lara. The River Usk runs close by, and there are wooded hills all round.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Brecon",
    "https://en.wikipedia.org/wiki/Christ_College,_Brecon",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'River Usk'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "city-lords-grahamstown": {
@@ -2343,22 +2343,21 @@
   ]
  },
  "county-ground-leyton": {
-  "text": "A handsome old pavilion with a steep red roof looks over this field among the terraces of east London. Essex had their home here for many years. Trevor Bailey, who captained them, called it \"our ugliest ground\", but granted it \"a certain gnarled charm\".",
+  "text": "Essex bought this field from the cricket-loving Lord Lyttelton in 1886, left it in 1933 and came back for twenty more summers from 1957. Richard Creed laid it out and designed the wooden pavilion that stands beside Crawley Road. Percy Holmes and Herbert Sutcliffe of Yorkshire put on 555 for the first wicket here in June 1932, a record for any wicket, and then waited while the scorers settled whether it was 554. Trevor Bailey of Essex called Leyton \"our ugliest ground\", but allowed it \"a certain gnarled charm\".",
   "sources": [
    "https://en.wikipedia.org/wiki/Leyton_Cricket_Ground",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'Crawley Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "county-ground-northampton": {
-  "text": "Brick terraces with tall chimneys line two sides of this ground, and the trees of Abington Park begin just beyond the third. For many years a football club shared the field. The park has a lake, an old church and plenty of room for a stroll at lunch.",
+  "text": "Northamptonshire have played here since 1886, and for 97 years they shared the field with a football club. The two had separate addresses, Wantage Road for the cricket and Abington Avenue for the football, and the cricket side was left without a stand so that the outfield could run on. The Australians of 1905 were the first tourists, and won by an innings and 329 runs. Bangladesh had their great day here in the World Cup of 1999, when they beat Pakistan by 62 runs. Abington Park, with its lakes and bandstand, is close enough for a walk at lunch.",
   "sources": [
    "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Northampton",
    "https://en.wikipedia.org/wiki/Abington_Park",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'Wantage Road'",
+   "Esri World Topo Map: 'Abington Avenue'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "county-ground-southampton": {
@@ -2417,13 +2416,12 @@
   ]
  },
  "crystal-palace-park-london": {
-  "text": "The great glass palace stood on the hill above this field, and gabled red villas looked over the trees on the other side. W. G. Grace ran his London County team here in his fifties, with life-size dinosaurs beside the lake a short walk away. The palace burned down in 1936, and this part is open parkland now.",
+  "text": "This was W. G. Grace's ground in his fifties, when the Crystal Palace Company paid him to run its London County club. The great glass building stood on the hill above, and Waterhouse Hawkins's dinosaurs of 1854 were a walk away beside the lake. The Australians played nine games here from 1880 to 1905, and in May 1896 they put out C. E. de Trafford's eleven for 39. The palace burned in 1936, the pavilion was pulled down in 1960, and the field is plain parkland now.",
   "sources": [
    "https://en.wikipedia.org/wiki/Crystal_Palace_Park_Cricket_Ground",
    "https://en.wikipedia.org/wiki/Crystal_Palace_Park",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/London_County_Cricket_Club",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "daly-college-ground-indore": {
@@ -2536,12 +2534,13 @@
   ]
  },
  "driffield-town-cricket-club-driffield": {
-  "text": "A small white pavilion with a clock on top looks across this striped field at Driffield, with a white rail all the way round. The market town calls itself the capital of the Yorkshire Wolds, the long chalk hills that begin just north of it. Clear trout streams come down from them, a rival attraction.",
+  "text": "Driffield is called the capital of the Yorkshire Wolds, and this is the town's recreation ground as well as its cricket field. The New Zealanders finished their English tour here, on a Sunday in September 1969. They beat a side from the Cricketers' Association, the players' own body, by 23 runs. There is a white pavilion with a clock, a small covered stand, and a white rail round the grass. King's Mill Road goes by on the town side.",
   "sources": [
    "https://en.wikipedia.org/wiki/Driffield",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Professional_Cricketers'_Association",
+   "Esri World Topo Map: 'King's Mill Road'",
+   "https://commons.wikimedia.org/wiki/File:Scoreboard_at_Drffield_Town_Cricket_Club_-_geograph.org.uk_-_2413489.jpg",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "drummoyne-oval-sydney": {
@@ -2702,12 +2701,12 @@
   ]
  },
  "fenners-cambridge": {
-  "text": "Cherry trees grew here before the cricketers came in the 1840s. The university's ground is hidden among red-brick houses and college buildings, a short walk from the open grass of Parker's Piece. The season starts in April, when a thick coat is as useful as a scorecard.",
+  "text": "Francis Fenner leased a cherry orchard from Gonville and Caius College in 1846, made a cricket ground of it and let it to the university two years later. Hughes Hall looks over the pavilion roof, and the spire of the Roman Catholic church shows above the houses. The Australians of 1882 were the first tourists, and the undergraduates beat them by six wickets. The groundsmen here were the first to mow a field in stripes, a habit that has gone round the world. The Jubilee Book of Cricket called it in 1897 \"a prince among cricket-grounds\".",
   "sources": [
    "https://en.wikipedia.org/wiki/Fenner's",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Our_Lady_and_the_English_Martyrs_Church",
+   "https://archive.org/details/cu31924031254406",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "field-view-wandsworth": {
@@ -2897,12 +2896,12 @@
   ]
  },
  "goldington-bury-bedford": {
-  "text": "Old oaks and thick woodland stand along the edge of this field, once part of a village and now in the suburbs of Bedford. The church of St Mary is just to the north and there is a wide green on the other side. It has been the town club's home since the 1930s.",
+  "text": "The Australians came to this village field on the edge of Bedford in June 1964, straight from the second Test, and beat the Minor Counties by an innings and 26 runs. The first match on record here was in 1941, when a Bedford side met London Counties. Big trees stand close round the field, with the tower of St Mary's Church over them and Goldington Green across the road. Bedfordshire used it for their championship games from 1967 until 2003.",
   "sources": [
    "https://en.wikipedia.org/wiki/Goldington_Bury",
-   "map",
-   "aerial",
-   "photo"
+   "https://en.wikipedia.org/wiki/Goldington",
+   "Esri World Topo Map: 'St Mary's Church'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "goulburn-sportsground": {
@@ -3076,13 +3075,10 @@
   ]
  },
  "horntye-park-hastings": {
-  "text": "A big pavilion with a pale green roof stands beside this field, on the high ground above Hastings and St Leonards. Terraces of tall seaside houses climb up to it, and the Channel is a little over half a mile below. The town's cricketers moved up the hill in 1996, and gained a view of the weather.",
+  "text": "Hastings lost its old Central Recreation Ground to a shopping centre in 1996, and the cricketers were sent up the hill to Horntye. There had been sport on the site in the 1880s and allotments after 1919. The pavilion was opened in 2000, in time for Sussex to play the Zimbabweans here that May, and the Zimbabweans won by eight wickets. Rain washed out the whole of Sussex's match with Essex in 2008. The cricket club played its last game here in September 2021 and moved away.",
   "sources": [
    "https://en.wikipedia.org/wiki/Horntye_Park_Sports_Complex",
-   "https://en.wikipedia.org/wiki/Hastings",
-   "map",
-   "aerial",
-   "photo"
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "howe-park-singleton": {
@@ -3471,13 +3467,12 @@
   ]
  },
  "lindum-sports-club-lincoln": {
-  "text": "Pretty suburban houses and dark pines look over the fence at this wide lawn, up on the hill at Lincoln. The great cathedral is only a third of a mile away, on the edge where the ground drops steeply to the river. Cricket has been played since 1861, which in this part of Lincoln makes it a new arrival.",
+  "text": "The first match on record here was in 1861, when a Lincolnshire side met the All England Eleven. It is a wide green lawn up on the hill, with the back gardens of Mainwaring Road and The Grove over the fence. The Indians of 1932 beat the Eastern Counties by an innings here in three days of June. The New Zealanders of 1969 came between their first and second Tests, and beat the Minor Counties by 106 runs in the only first-class match the ground has had.",
   "sources": [
    "https://en.wikipedia.org/wiki/Lindum_Sports_Club_Ground",
-   "https://en.wikipedia.org/wiki/Lincoln,_England",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'Mainwaring Road'",
+   "Esri World Topo Map: 'The Grove'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "linthorpe-road-west-middlesbrough": {
@@ -4284,12 +4279,13 @@
   ]
  },
  "pelsham-peasmarsh": {
-  "text": "Daffodils come up along the edge of the pasture here in spring, below a line of oaks and a red-tiled house. This round field is in the garden of a Sussex country house, among steep little farms and woods a few miles from Rye and the sea. The West Indians of 1928 came in April.",
+  "text": "Two West Indian teams and one from India took their first cricket of an English tour, or near it, on this private field in the last week of April. It belongs to Pelsham, a country house south of Peasmarsh, among farms and small woods a few miles from Rye. H. D. G. Leveson-Gower raised the side of 1928, and T. Gilbert Scott those of 1932 and 1933. None of the three games was finished. Daffodils come up in the rough grass at the edge, and Marlpit Shaw and other small woods close in the field.",
   "sources": [
    "https://en.wikipedia.org/wiki/Peasmarsh",
-   "map",
-   "aerial",
-   "photo"
+   "https://commons.wikimedia.org/wiki/File:Cricket_Ground,_Pelsham_-_geograph.org.uk_-_400215.jpg",
+   "Esri World Topo Map: 'Pelsham'",
+   "Esri World Topo Map: 'Marlpit Shaw'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "pen-basson-field-wellington": {
@@ -4454,13 +4450,13 @@
   ]
  },
  "priory-ground-reigate": {
-  "text": "The long wooded slope of the North Downs fills the sky behind this ground, over the old red roofs of Reigate. A mellow brick wall runs along that side, just behind the sightscreen. The priory it is named after became a country house, with its park across the lane, and touring sides liked to begin here in April.",
+  "text": "Touring sides came here in April to get the sea voyage out of their legs, under the long wooded edge of the North Downs. The West Indians of 1928 and 1933 did so, and the South Africans of 1935 began their tour at Reigate. H. D. G. Leveson-Gower brought a stronger team in June 1924 and beat the South Africans by three wickets. The club dates from 1852. Its name comes from a house of Augustinian canons founded before 1240, which Henry VIII gave to William Howard and which has been a school since 1948.",
   "sources": [
    "https://en.wikipedia.org/wiki/Reigate_Priory_Cricket_Club_Ground",
+   "https://en.wikipedia.org/wiki/Reigate_Priory",
    "https://en.wikipedia.org/wiki/Reigate",
-   "map",
-   "aerial",
-   "photo"
+   "https://commons.wikimedia.org/wiki/File:Reigate_Priory_Cricket_Pavilion_-_geograph.org.uk_-_1091939.jpg",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "priory-park-chichester": {
@@ -4557,11 +4553,14 @@
   ]
  },
  "queens-college-ground-cambridge": {
-  "text": "Brick houses with long gardens stand here now, at the corner where the Grantchester road leaves Barton Road, about three-quarters of a mile from the old courts of Queens' College. A map of about 1901 shows the college's cricket ground on this spot, though nobody can say for sure that it was here when the Australians came in May 1890. The playing fields of other colleges still begin just to the south.",
+  "text": "The Australians called on Queens' College in May 1890, and the result has not been found. A map of about 1901 shows the college's cricket ground on this corner, where Grantchester Road leaves Barton Road, and it may have been here by then. The college itself is the better part of a mile off, astride the River Cam, and was founded in 1448. Houses with long gardens have taken the field. There are still playing fields behind them, and Downing College has the nearest.",
   "sources": [
    "https://en.wikipedia.org/wiki/Queens'_College,_Cambridge",
-   "map",
-   "aerial"
+   "https://maps.nls.uk/geo/explore/",
+   "Esri World Topo Map: 'Barton Road'",
+   "Esri World Topo Map: 'Grantchester Road'",
+   "Esri World Topo Map: 'Downing College Sports Ground'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "queens-park-chesterfield": {
@@ -4795,12 +4794,12 @@
   ]
  },
  "rose-brothers-ground-gainsborough": {
-  "text": "The River Trent runs beside this striped green field at the north end of Gainsborough, and just above it makes a sharp bend round flat, marshy ground. Rose Brothers were the firm whose machines wrapped the chocolates that are said to be named after them. The New Zealanders played here in 1931 and 1937, and it is still a sports ground.",
+  "text": "Rose Brothers made the machines that wrapped the country's chocolates, and it is said that Cadbury's Roses were named after them. This was the firm's sports ground, on the flat land where the River Trent bends round the north end of Gainsborough. An All England Eleven had played here as early as 1851. The New Zealanders met the Minor Counties on it twice, in June 1931 and September 1937, drew the first and won the second by seven wickets. The firm's work went to Leeds in 1987, and though the field is still used for sport the cricket has gone.",
   "sources": [
    "https://en.wikipedia.org/wiki/Rose_Brothers_Ground",
    "https://en.wikipedia.org/wiki/Cadbury_Roses",
-   "map",
-   "aerial"
+   "Esri World Topo Map: 'River Trent'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "rose-hall-canje": {
@@ -5152,12 +5151,13 @@
   ]
  },
  "st-anns-ground-barnes": {
-  "text": "The grounds of St Ann's House came down close to the Thames at Barnes, and in 1890 they had one of the smarter cricket fields near London. The Lyric Club beat the Australians here that summer. The house was gone soon after 1900, and red-brick streets with tidy gardens cover the place, one of them called Lyric Road.",
+  "text": "The Lyric Club played its cricket in the grounds of St Ann's House, a short step from the river at Barnes. In July 1890 it beat the Australians by 96 runs on a pitch that had been relaid the winter before, and then gave them dinner. The house and its grounds were built over early in the 1900s. One of the new streets is Lyric Road. Another is Nassau Road, and the middle of the old field is somewhere among its back gardens.",
   "sources": [
    "https://en.wikipedia.org/wiki/St_Ann's_Ground",
-   "https://en.wikipedia.org/wiki/Barnes,_London",
-   "map",
-   "aerial"
+   "https://archive.acscricket.com/cricket/1890/349",
+   "Esri World Topo Map: 'Lyric Road'",
+   "Esri World Topo Map: 'Nassau Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "st-cyprians-school-ground-eastbourne": {
@@ -5171,13 +5171,12 @@
   ]
  },
  "st-georges-road-harrogate": {
-  "text": "Neat gardens and solid houses surround this ground in the southern half of Harrogate, the old Yorkshire spa town. Open country starts only a mile or so to the west. Yorkshire came here each summer until 1996, and it remains a place for a folding chair, a flask and a long quiet afternoon.",
+  "text": "Eighteen men of Harrogate lost to the Australians by ten wickets in June 1880, and the spa town has been fond of a cricket week ever since. Yorkshire came from 1894 to 1996. Their match with Kent in 1904 was declared void after somebody mended the holes in the pitch overnight, and the teams played on for the rest of the day to please the crowd. The club lost its wooden pavilion of 1897 to arsonists, and opened a new one in 2011. Solid brick houses look over the fences from St Mark's Avenue.",
   "sources": [
    "https://en.wikipedia.org/wiki/St_George's_Road_Cricket_Ground,_Harrogate",
-   "https://en.wikipedia.org/wiki/Harrogate",
-   "map",
-   "aerial",
-   "photo"
+   "https://yorkshireccc.com/news/throwback-thursday-harrogate",
+   "Esri World Topo Map: 'St Mark's Avenue'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "st-helens-swansea": {
@@ -5533,12 +5532,12 @@
   ]
  },
  "town-ground-kettering": {
-  "text": "A long narrow field with trees down both sides, this is right beside Kettering station, near enough to hear the announcements. A small brook runs along the other edge. Northamptonshire played here for almost fifty years, and in 1933 Yorkshire had them all out for 27, in good time for an early train.",
+  "text": "Kettering station is so close that a batsman could be out and on a train before the next man was in. Northamptonshire brought 65 first-class matches here from 1923 to 1971, and the Indians of June 1932 beat them by ten wickets. Worse followed the next summer, when Yorkshire had them out for 27 and George Macaulay took seven for 9. The field is long and narrow, between the railway and Lake Avenue, with trees down both sides.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Kettering",
    "https://en.wikipedia.org/wiki/Town_Ground,_Kettering",
-   "map",
-   "aerial"
+   "https://en.wikipedia.org/wiki/Kettering_railway_station",
+   "Esri World Topo Map: 'Lake Avenue'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "town-ground-peterborough": {
@@ -5726,13 +5725,11 @@
   ]
  },
  "turf-moor-cricket-ground-burnley": {
-  "text": "Burnley's famous football ground stands so close to this cricket field that one of its stands fills the whole of one side. The moors show above the rooftops of the old cotton town. The cricket was here first, and the footballers were asked over in 1883, which shows what can come of good manners.",
+  "text": "Cricketers came to Turf Moor in 1843 and had it to themselves for forty years. In 1883 they invited a young football club to use the next field, and gave it £65 to help it settle in. Before the end of that year the two were arguing over who should clean the dressing room. The football ground is the bigger of the two now, and the high back wall of its Cricket Field Stand fills one side of this one. Eighteen of Burnley and District lost to the Australians by an innings here in June 1880.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Burnley",
    "https://en.wikipedia.org/wiki/Turf_Moor",
-   "map",
-   "aerial",
-   "photo"
+   "Esri World Topo Map: 'Turf Moor'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "turney-road-dulwich": {
@@ -5769,12 +5766,10 @@
   ]
  },
  "united-services-ground-portsmouth": {
-  "text": "Trains for the harbour rattle along the northern edge of this ground, on a raised line behind a row of trees. It belongs to the armed forces, and HMS Victory and the naval dockyard are well under a mile away. Hampshire came here every summer until 2000, trains and all.",
+  "text": "The tide once ran in over this ground and turned a watermill, and the ground took its present shape after old defence works were pulled down in the 1870s. Cambridge men past and present beat the Australians here by twenty runs in August 1882, in the first big match. Eleven years later the Australians came back and made 843, which was then a record. Hampshire were here most summers until 2000. The field belongs to the Crown, and sailors, soldiers and airmen had their own matches against the tourists.",
   "sources": [
    "https://en.wikipedia.org/wiki/United_Services_Recreation_Ground",
-   "map",
-   "aerial",
-   "photo"
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
   ]
  },
  "university-oval-sydney": {

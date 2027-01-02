@@ -1,0 +1,69 @@
+{
+ "description": {
+  "text": "Cricketers came to Turf Moor in 1843 and had it to themselves for forty years. In 1883 they invited a young football club to use the next field, and gave it £65 to help it settle in. Before the end of that year the two were arguing over who should clean the dressing room. The football ground is the bigger of the two now, and the high back wall of its Cricket Field Stand fills one side of this one. Eighteen of Burnley and District lost to the Australians by an innings here in June 1880.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turf_Moor",
+   "Esri World Topo Map: 'Turf Moor'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Cricket Field Stand",
+    "https://en.wikipedia.org/wiki/Turf_Moor"
+   ],
+   [
+    "Turf Moor",
+    "https://en.wikipedia.org/wiki/Turf_Moor"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "The Cricket Field Stand",
+   "ll": "53.789208,-2.231241",
+   "feature": "f3",
+   "text": "The football club named it after the older game next door. It was first roofed in 1914, and it holds about 4,000 people.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Turf_Moor",
+    "photo"
+   ],
+   "photo": {
+    "title": "Burnley Cricket Ground - geograph.org.uk - 3920606.jpg",
+    "caption": "The cricket field and the stand in April 2014"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "St Mary's Church",
+   "ll": "53.788630,-2.235000",
+   "feature": null,
+   "text": "A big stone church for the Catholics of the town, on Yorkshire Street.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "St Mary's RC Church, Burnley - geograph.org.uk - 779606.jpg",
+    "caption": "St Mary's in April 2008"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Franciscan Convent",
+   "ll": "53.788768,-2.234167",
+   "feature": null,
+   "text": "The convent and its chapel stand next to St Mary's, with a statue in a niche at the corner.",
+   "basis": "photo",
+   "sources": [
+    "photo"
+   ],
+   "photo": {
+    "title": "Franciscan Convent, Burnley - geograph.org.uk - 4506162.jpg",
+    "caption": "The convent in May 2015"
+   }
+  }
+ ],
+ "notes": []
+}
