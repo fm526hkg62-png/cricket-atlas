@@ -154,6 +154,23 @@ Made by `years.py`; do not edit. Each line with the year from which the routes u
 | Hitchin | Cambridge | 1851 | Royston and Hitchin Railway: "Originally opened in 1851, the Royston and Hitchin Railway built a route between Hitchin and Shepreth." |
 | London | Southend-on-Sea | 1856 | London, Tilbury and Southend line: "Further extensions opened in late 1854 to Horndon, to Leigh-on-Sea on 1 July 1855 and finally to Southend on 1 March 1856." |
 | Brentwood | Southend-on-Sea | 1889 | Southend Victoria railway station: "The line from  to Southend Victoria, including this station, was opened on 1 October 1889." |
+| Reading | Basingstoke | 1848 | Reading–Basingstoke line: "The Reading–Basingstoke line is a railway link between the South West Main Line and the Great Western Main Line, constructed by the Great Western Railway between 1846 and 1848." |
+| Didcot | Winchester | 1885 | Didcot, Newbury and Southampton Railway: "In June 1885 the company estimated that it required £100,000 to complete the line into Southampton, and Winchester and Southampton councils invested £15,000 and £70,000 respectively." |
+| Cheltenham | Andover | 1891 | Midland and South Western Junction Railway: "On 1 August 1891 the company finally completed negotiations to reach the Midland Railway station at Cheltenham station (later Lansdown) and the trains ran throughout at last, with through carriages to Southampton worked by the LSWR from Andover." |
+| Huddersfield | Penistone | 1850 | Penistone line: "The first section of line between  and  was opened on 1 July 1850 by the Lancashire and Yorkshire Railway (L&YR)." |
+| Northampton | Market Harborough | 1859 | Northampton–Market Harborough line: "It opened on 16 February 1859 and finally closed on 16 August 1981." |
+| Canterbury | Folkestone | 1889 | Elham Valley Railway: "* Canterbury South; opened 1 July 1889 as South Canterbury; closed 1 December 1940;" |
+| Salisbury | Poole | 1866 | Salisbury and Dorset Junction Railway: "* Fordingbridge; opened 20 December 1866; closed 4 May 1964;" |
+| Colchester | Cambridge | 1865 | Stour Valley Railway: "After several years of protracted legal disputes, the Great Eastern Railway opened the section from  to Shelford on 1 June 1865 and then the section from Sudbury to Haverhill on 9 August." |
+| Bedford | Northampton | 1872 | Bedford–Northampton line: "Opened in 1872, the intermediate stations closed to passengers in 1962, leaving a small section between Northampton and Piddington station to remain open until 1981 for the purposes of the Ministry of Defence establishment." |
+| Guildford | Horsham | 1865 | Cranleigh line: "Goods facilities had not been constructed by the time the Cranleigh line opened and it was not until 31 October 1865 that the LB&SCR line engineer was instructed to draw up plans for freight depots at the stations." |
+| Swansea | Shrewsbury | 1868 | Heart of Wales line: "North of , the route was opened in stages between 1861 and 1868 by a number of different companies, all backed by the London and North Western Railway (LNWR):" |
+| Hereford | Gloucester | 1855 | Hereford, Ross and Gloucester Railway: "It was opened on 1 June 1855 as a  broad gauge line, it was amalgamated with the Great Western Railway in 1862." |
+| York | Beverley | 1865 | York–Beverley line: "After the opening of the Beverley section in 1865 trains could run through from York to Hull; by 1870 the standard service had also increased to four trains per day; additionally an express train running from Hull and connecting at York for the express to Scot" |
+| Kettering | Cambridge | 1866 | Kettering, Thrapston and Huntingdon Railway: "The Kettering, Thrapston and Huntingdon Railway was an English railway line opened throughout in 1866." |
+| Banbury | Rugby | 1900 | Banbury railway station: "There was a down goods loop north of the station; all of this was to cope with traffic from the Great Central Main Line, which joined at Banbury North Junction in 1900." |
+| March | Lincoln | 1882 | Great Northern and Great Eastern Joint Railway: "Part of the new Lincoln line, between Spalding and Ruskington, about 21 mi, was opened on 6 March 1882." |
+| Birmingham | Cheltenham | 1908 | North Warwickshire Line: "Construction began in September 1905, the line was opened to goods traffic on 9 December 1907, and to passengers on 1 July 1908." |
 
 ## Australia (first leg by rail: 1876)
 
@@ -170,7 +187,7 @@ Made by `years.py`; do not edit. Each line with the year from which the routes u
 | Riverton | Clare | 1918 | Spalding railway line: "The line opened from Riverton to Clare on 5 July 1918, being extended to Spalding on 9 January 1922." |
 | Port Augusta | Adelaide | 1937 | Port Pirie: "In 1937, it became a break-of-gauge station when the broad gauge Adelaide-Redhill line was extended to Port Pirie." |
 | Peterborough | Broken Hill | 1888 | Silverton Tramway: "The first train reached Broken Hill on 6 September 1887, with the line officially opened on 12 January 1888 by the Duke of Manchester." |
-| Adelaide | Dimboola | 1887 | Melbourne–Adelaide rail corridor: "The South Australian main line – the Adelaide-Wolseley line – was connected to the Victorian system at Serviceton in 1887." |
+| Adelaide | Dimboola | 1887-01-19 | Adelaide–Wolseley railway line: "The line opened in stages: on 14 March 1883 from Adelaide to Aldgate, on 28 November 1883 to Nairne, on 1 May 1886 to Bordertown and on 19 January 1887 to Serviceton." |
 | Dimboola | Stawell | 1882 | Dimboola railway station: "It serves the town of Dimboola, and opened on 1 July 1882." |
 | Stawell | Ararat | 1876 | Stawell railway station: "In 1876, the Ararat to Stawell line was completed, and a temporary station was set up just south of the town." |
 | Ararat | Ballarat | 1875 | Ararat railway line: "From Ballarat, the Ararat line was extended further west to Beaufort in 1874, to Ararat in 1875, Stawell in 1876, Murtoa in 1878, Horsham in 1882, Dimboola in 1882, and lastly Nhill and Serviceton in 1887, where it met with the South Australian Railways line f" |
@@ -182,8 +199,8 @@ Made by `years.py`; do not edit. Each line with the year from which the routes u
 | Castlemaine | Dunolly | 1874 | Dunolly railway station: "The railway from Castlemaine, via Maryborough, reached Dunolly on 6 October 1874." |
 | Maryborough | Ballarat | 1875 | Mildura railway line: "The Mildura line was opened from Ballarat to Creswick, Clunes, Maryborough and Dunolly in 1874 and 1875, and extended to St Arnaud in 1878, Donald in 1882, Birchip in 1893, Woomelang in 1899, Ouyen, Red Cliffs and Mildura in 1903, Merbein in 1910 and Yelta in " |
 | Melbourne | Wodonga | 1873 | North East railway line: "Violet Town, Benalla, Wangaratta, Springhurst and Wodonga were reached in 1873, connecting with the New South Wales Government Railways at Albury at a break of gauge in 1883." |
-| Wodonga | Albury | 1883 | History of rail transport in Australia: "In 1883 the first connection with another State's rail system was made when the North East line was completed to the New South Wales Government Railways station at Albury, requiring a break-of-gauge to New South Wales'  standard gauge Main Southern line." |
-| Albury | Wagga Wagga | 1881 | Main Southern railway line: "The Murrumbidgee River Railway Bridge was completed in 1881 and the line was extended to Wagga Wagga, Uranquinty, The Rock, Henty and Albury in 1881." |
+| Wodonga | Albury | 1883-06-14 | History of rail transport in Australia: "In 1883 the first connection with another State's rail system was made when the North East line was completed to the New South Wales Government Railways station at Albury, requiring a break-of-gauge to New South Wales'  standard gauge Main Southern line." |
+| Albury | Wagga Wagga | 1881-02-03 | Albury railway station: "The single line opened from Gerogery to Albury on 3 February 1881." |
 | Wagga Wagga | Junee | 1879 | Wagga Wagga railway station: "The station opened in 1879 as "South Wagga Wagga", after the Main South line was extended from Bomen, 7.5 km to the north, serving as the terminus until the line was extended to Gerogery in 1880." |
 | Junee | Cootamundra | 1878 | Junee railway station: "Junee station opened on 6 July 1878 when the Main South line was extended from Bethungra." |
 | Cootamundra | Yass | 1877 | Cootamundra railway station: "Cootamundra station opened on 1 November 1877 when the Main South line was extended from Harden-Murrumburrah." |
@@ -249,7 +266,7 @@ Made by `years.py`; do not edit. Each line with the year from which the routes u
 | Bulawayo | Harare | 1902 | Gweru: "Railways arrived in Gwelo (Gweru) in 1902." |
 | Warrenton | Klerksdorp | 1906 | Klerksdorp: "In 1906 Veertienstrome line was opened connecting Klerksdorp and Cape Town." |
 | Klerksdorp | Johannesburg | 1897 | Klerksdorp: "The first rail connection was that from Krugersdorp in 1897, the station was built by Netherlands–South African Railway Company and officially opened by President Kruger on the 3 August 1897." |
-| Kimberley | Bloemfontein | 1908 | Kimberley, South Africa: "*St Cyprian's Anglican Cathedral was designed by Arthur Lindley of the firm of Greatbatch, the building of the nave being completed in 1908." |
+| Kimberley | Bloemfontein | 1908 | **check** No sentence found in Petrusburg |
 | Gqeberha | Nxuba | 1881 | No sentence found in Nxuba; Cape Government Railways |
 | Nxuba | De Aar | 1884 | No sentence found in Noupoort; Cape Government Railways; De Aar |
 | Noupoort | Bloemfontein | 1890 | Cape Government Railways: "This line reached Bloemfontein (the capital of the OFS) in 1890, and the first trains operated from Cape Town to Johannesburg in 1892." |
@@ -258,8 +275,9 @@ Made by `years.py`; do not edit. Each line with the year from which the routes u
 | Gqeberha | Graaff-Reinet | 1879 | Graaff-Reinet: "This railway was officially opened on 26 August 1879." |
 | East London | Qonce | 1877 | Qonce: "On 5 May 1877, the Cape Government of Prime Minister John Molteno opened the first railway, connecting the town to East London on the coast and to the Xhosa lands inland and further east." |
 | Ntabozuko | Queenstown | 1880 | Cape Government Railways: "Though frontier wars disrupted construction from time to time, the line reached Queenstown in 1880." |
-| Queenstown | Springfontein | 1892 | Cape Government Railways: "This line reached Bloemfontein (the capital of the OFS) in 1890, and the first trains operated from Cape Town to Johannesburg in 1892." |
-| Molteno | Middelburg | 1892 | Cape Government Railways: "This line reached Bloemfontein (the capital of the OFS) in 1890, and the first trains operated from Cape Town to Johannesburg in 1892." |
+| Queenstown | Burgersdorp | 1885 | Burgersdorp: "The first rail connection to Burgersdorp was opened on 19 March 1885." |
+| Burgersdorp | Springfontein | 1892 | **check** No sentence found in Springfontein |
+| Molteno | Middelburg | 1892 | **check** No sentence found in Steynsburg |
 | Durban | Pietermaritzburg | 1880 | Natal Government Railways: "In 1880, the 10 km line to Isipingo opened." |
 | Pietermaritzburg | Ladysmith | 1886 | Natal Government Railways: "After the line reached Ladysmith in 1886, service northward from Pietermaritzburg began." |
 | Ladysmith | Volksrust | 1891 | Natal Government Railways: "The core line went from Durban to Volksrust, but reached Charlestown (4 km from the border of the South African Republic) in 1891 and was linked to the Witwatersrand in 1895." |
@@ -316,3 +334,6 @@ Made by `years.py`; do not edit. Each line with the year from which the routes u
 | Mathura | Vadodara | 1909 | No sentence found in Mathura–Vadodara section; New Delhi–Mumbai main line |
 | Khandwa | Indore | 1874 | Indore Junction railway station: "The first section Khandwa–Sanawad was opened for traffic on 1.12.1874." |
 | Indore | Ratlam | 1876 | Indore Junction railway station: "The Indore–Ujjain branch line was opened in August 1876 and the line was completed in 1879–80." |
+| Secunderabad | Guntakal | 1929 | Secunderabad–Dhone section: "This line construction was started in 1922 and completed in 1929 as a metre-gauge railway line during British era." |
+| Guntakal | Bengaluru | 1893 | Guntakal Junction railway station: "The metre-gauge Guntakal–Mysore Frontier Railway was opened in 1893." |
+| Jamshedpur | Asansol | 1910 | Tatanagar Junction railway station: "Category:Railway stations in India opened in 1910" |

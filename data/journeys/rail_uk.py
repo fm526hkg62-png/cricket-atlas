@@ -1,5 +1,6 @@
 """The railways of England and Wales that a touring side could use, 1880 to 1959: year open throughout, Wikipedia article the year comes from, towns in order.
-Only towns a line really passes, far enough apart to give its course. Branches that no leg needs are left out."""
+Only towns a line really passes, far enough apart to give its course. Branches that no leg needs are left out.
+A fourth field: {'end': the year it closed to passengers}, or {'slow': n} for a winding single line whose miles count n times when the way is chosen (the writer's judgement)."""
 LINES = [
  (1850, 'East Coast Main Line', 'London|Hatfield, Hertfordshire|Stevenage|Hitchin|Huntingdon|Peterborough|Grantham|Newark-on-Trent|Retford|Doncaster'),
  (1871, 'East Coast Main Line', 'Doncaster|Selby|York'),
@@ -149,4 +150,21 @@ LINES = [
  (1851, 'Royston and Hitchin Railway', 'Hitchin|Royston, Hertfordshire|Cambridge'),
  (1856, 'London, Tilbury and Southend line|London, Tilbury and Southend Railway', 'London|Grays, Essex|Southend-on-Sea'),
  (1889, 'Southend Victoria railway station|Shenfield–Southend line', 'Brentwood, Essex|Billericay|Southend-on-Sea'),
+ (1848, 'Reading–Basingstoke line', 'Reading, Berkshire|Basingstoke'),
+ (1885, 'Didcot, Newbury and Southampton Railway', 'Didcot|Newbury, Berkshire|Winchester'),
+ (1891, 'Midland and South Western Junction Railway', 'Cheltenham|Cirencester|Swindon|Marlborough, Wiltshire|Andover, Hampshire', {'slow': 1.2}),
+ (1850, 'Penistone line', 'Huddersfield|Penistone'),
+ (1859, 'Northampton–Market Harborough line', 'Northampton|Market Harborough'),
+ (1889, 'Elham Valley Railway', 'Canterbury|Elham, Kent|Folkestone', {'end': 1947}),
+ (1866, 'Salisbury and Dorset Junction Railway', 'Salisbury|Fordingbridge|Wimborne Minster|Poole'),
+ (1865, 'Stour Valley Railway', 'Colchester|Sudbury, Suffolk|Haverhill, Suffolk|Cambridge'),
+ (1872, 'Bedford–Northampton line', 'Bedford|Olney, Buckinghamshire|Northampton'),
+ (1865, 'Cranleigh line', 'Guildford|Cranleigh|Horsham', {'slow': 1.2}),
+ (1868, 'Heart of Wales line', 'Swansea|Llandeilo|Llandovery|Llandrindod Wells|Craven Arms|Shrewsbury', {'slow': 1.2}),
+ (1855, 'Hereford, Ross and Gloucester Railway', 'Hereford|Ross-on-Wye|Gloucester'),
+ (1865, 'York–Beverley line', 'York|Market Weighton|Beverley'),
+ (1866, 'Kettering, Thrapston and Huntingdon Railway', 'Kettering|Thrapston|Huntingdon|Cambridge', {'slow': 1.2}),
+ (1900, 'Banbury railway station', 'Banbury|Woodford Halse|Rugby, Warwickshire'),
+ (1882, 'Great Northern and Great Eastern Joint Railway', 'March, Cambridgeshire|Spalding, Lincolnshire|Sleaford|Lincoln, England'),
+ (1908, 'North Warwickshire Line', 'Birmingham|Stratford-upon-Avon|Cheltenham'),
 ]

@@ -35,4 +35,7 @@ LINES = [
  (1909, 'Mathura–Vadodara section|New Delhi–Mumbai main line', 'Mathura|Sawai Madhopur|Kota, Rajasthan|Ratlam|Dahod|Vadodara'),
  (1874, 'Holkar State Railway|Indore Junction railway station|Akola–Ratlam line', 'Khandwa|Mhow|Indore'),
  (1876, 'Indore Junction railway station|Akola–Ratlam line|Rajputana–Malwa Railway', 'Indore|Ratlam'),
+ (1929, 'Secunderabad–Dhone section', 'Secunderabad|Mahbubnagar|Kurnool|Dhone|Guntakal'),
+ (1893, 'Guntakal Junction railway station', 'Guntakal|Anantapur|Hindupur|Bengaluru'),
+ (1910, 'Tatanagar Junction railway station|Asansol–Tatanagar–Kharagpur line', 'Jamshedpur|Adra, Purulia|Asansol'),
 ]

@@ -30,8 +30,10 @@ def leg(ga, gb, date):
     elif mode in ('rail', 'sea'):
         parts = by_land_and_sea(a, b, net, date)
         far = sum(miles(p[3]) for p in parts) / d if parts else 9
-        if not parts or mode == 'rail' and (d < 45 and far > 2.2 or d < 90 and far > 3) and miles(by_road(a, b, date, net)) < far * d * .7: mode, rule, parts = 'road', 23, None
-    elif rule == 12: parts = by_land_and_sea(a, b, 'sa', date, 500)
+        if not parts or mode == 'rail' and (d < 45 and far > 2.2 or d < 100 and far > 3) and miles(by_road(a, b, date, net)) < far * d * .7: mode, rule, parts = 'road', 23, None
+    elif rule == 12:
+        parts = by_land_and_sea(a, b, 'sa', date, 500)
+        if parts and d < 100 and sum(miles(p[3]) for p in parts) > 3 * d: parts = None
     if mode == 'road' and not parts: parts = [('road', '', '', by_road(a, b, date, net))]
     out = []
     for m, n, to, p in parts:
@@ -75,6 +77,6 @@ if __name__ == '__main__':
         if t in RECORD or sys.argv[1:] and not any(w in t for w in sys.argv[1:]): continue
         S = A[t]; L = []
         for a, b in zip(S, S[1:]):
-            if a[3] != b[3]: L.append({'from': a[2], 'to': b[2], **leg(a[3], b[3], b[0]), 'note': APART if t == 'england-in-australia-1887-88' and SIDE.get(a[2], '') != SIDE.get(b[2], '') else '', 'sources': []})
+            if a[3] != b[3]: L.append({'from': a[2], 'to': b[2], **leg(a[3], b[3], b[0]), 'note': APART if t == 'england-in-australia-1887-88' and SIDE.get(a[2]) and SIDE.get(b[2]) and SIDE[a[2]] != SIDE[b[2]] else '', 'sources': []})
         json.dump({'tour': t, 'voyage_out': None, 'voyage_home': None, 'legs': L, 'chapters': chapters(S)}, open(OUT + t + '.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':')); n += 1
     print(n, 'tours written')
