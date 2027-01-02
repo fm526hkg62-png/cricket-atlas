@@ -90,6 +90,6 @@ export function scorebooks(g, file) {
 
 function credit(both) {
   const p = el('p', both ? 'Pace is fast and medium bowling. Run outs are not counted. ' : '', 'fine');
-  p.append(away('Ball-by-ball records from Cricsheet', 'https://cricsheet.org/'), ', ', away('Open Data Commons Attribution Licence', 'https://opendatacommons.org/licenses/by/1-0/'), '.');
+  p.append(away('Ball-by-ball records from Cricsheet', 'https://cricsheet.org/'), ', ', away('Open Data Commons Attribution Licence', 'https://opendatacommons.org/licenses/by/1-0/'), both ? '. Bowling styles mostly from ' : '.', ...(both ? [away('Wikipedia', 'https://en.wikipedia.org/'), '.'] : []));
   return p;
 }
