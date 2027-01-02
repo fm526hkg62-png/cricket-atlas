@@ -1,0 +1,15 @@
+GROUND = dict(half=110, field='altered', field_note='A football field with a running track round it fills the stadium today.',
+  ring_note='The running track covers the edge of the old field, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen inside the track, and no source found says how the pitch lay.',
+  features=[
+    f('building', m((-6,137),(21,132),(45,119),(62,99),(73,77),(79,55),(82,33),(83,13),(61,4),(61,18),(59,33),(55,49),(49,66),(37,83),(21,95),(0,99)), 30),
+    f('building', m((83,7),(82,-13),(79,-35),(73,-57),(62,-79),(45,-99),(21,-112),(-6,-117),(0,-95),(21,-91),(37,-79),(49,-62),(55,-45),(59,-29),(61,-14),(61,-0)), 30),
+    f('building', m((-14,-117),(-41,-112),(-65,-99),(-82,-79),(-93,-57),(-99,-35),(-102,-13),(-103,7),(-67,-0),(-67,-14),(-65,-29),(-61,-45),(-55,-62),(-43,-79),(-27,-91),(-6,-95)), 30),
+    f('building', m((-103,13),(-102,33),(-99,55),(-93,77),(-82,99),(-65,119),(-41,132),(-14,137),(-6,99),(-27,95),(-43,83),(-55,66),(-61,49),(-65,33),(-67,18),(-67,4)), 30),
+    f('trees', m((-110,290),(-20,300),(85,300),(95,180),(50,158),(-60,150),(-115,180)), 18),
+    f('building', m((-65,-218),(15,-222),(22,-260),(-62,-262)), 20),
+    f('railway', m((172,300),(200,120),(212,-60),(228,-200)), line=True),
+    f('water', m((252,300),(264,100),(290,-60)), line=True),
+    f('road', m((-196,300),(-200,228),(-152,124)), name='Sydenhams Road', src=ESRI + "'Sydenhams Road'", line=True),
+    f('road', m((-152,124),(-148,20),(-132,-100),(-104,-300)), line=True),
+    f('road', m((-284,-80),(-180,-116),(-128,-132)), name='Vepery High Road', src=ESRI + "'Vepery High Road'", line=True)])

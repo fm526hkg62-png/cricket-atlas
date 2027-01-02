@@ -1,0 +1,17 @@
+GROUND = dict(half=110, field='altered', field_note='The floor of the stadium is bare earth today, shaped into the banks and bends of a dirt track.',
+  ring_note='The field has been cut up by the track and no edge can be made out, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen, and no source found says how the pitch lay.',
+  features=[
+    f('building', m((3,99),(8,110),(66,91),(63,79)), 6),
+    f('building', m((66,90),(90,82),(105,68),(112,45),(99,40),(98,60),(85,76),(66,80)), 6),
+    f('building', m((90,33),(105,28),(92,-5),(80,-5)), 6),
+    f('building', m((76,-13),(88,-20),(68,-75),(56,-70)), 6),
+    f('building', m((0,-84),(20,-89),(40,-89),(55,-77),(64,-78),(60,-95),(35,-108),(10,-100)), 6),
+    f('building', m((-62,-62),(-36,-70),(-36,-87),(-42,-88),(-70,-85)), 9),
+    f('building', m((-30,-75),(-2,-82),(-8,-105),(-37,-98)), 9),
+    f('building', m((-110,-15),(-99,-15),(-98,-38),(-72,-53),(-72,-68),(-98,-58),(-110,-40)), 6),
+    f('building', m((-83,50),(-70,50),(-92,-10),(-107,-5)), 6),
+    f('building', m((-68,94),(-52,90),(-65,53),(-80,57)), 6),
+    f('railway', m((-188,300),(-220,36),(-268,-300)), line=True),
+    f('road', m((-84,300),(-112,156),(-164,-100),(-200,-260)), name='Municipal Stadium Road', src=ESRI + "'Municipal Stadium Road'", line=True),
+    f('road', m((160,68),(80,-108),(12,-300)), name='Raja Ram Mohan Roy Road', src=ESRI + "'Raja Ram Mohan Roy Road'", line=True)])

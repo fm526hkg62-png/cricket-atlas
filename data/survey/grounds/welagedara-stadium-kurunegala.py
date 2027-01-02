@@ -1,0 +1,17 @@
+GROUND = dict(half=110, level=18, field='present', ring_note='The line follows the fence on the west and the north and the edge of the grass under the trees on the east and the south.',
+  square=m((-9,25),(24,21),(22,-5),(-11,-2)), bearing=7, within=4,
+  note='The earth of the square can be seen, with faint strips across its shorter side. ' + MID,
+  ends=[('City End', 7),('Swimming Pool End', 187)], ends_source=W + 'Welagedara_Stadium',
+  ends_note='A swimming pool can be seen from above just south of the ground.',
+  ring=m((-20,107),(-5,107),(10,105),(30,102),(45,95),(57,85),(62,75),(66,65),(70,55),(73,42),(73,30),(72,18),(70,5),(67,-10),(62,-22),(54,-34),(45,-43),(35,-53),(20,-64),(5,-70),(-12,-70),(-28,-68),(-42,-65),(-53,-55),(-63,-43),(-69,-30),(-71,-15),(-70,0),(-69,15),(-67,30),(-66,45),(-65,58),(-62,69),(-55,79),(-45,90),(-33,102)),
+  features=[
+    f('building', m((-81,31),(-68,32),(-72,-3),(-85,-6)), 6),
+    f('building', m((-80,-62),(-67,-49),(-48,-68),(-60,-80)), 9),
+    f('building', m((-54,-74),(-13,-78),(-11,-93),(-55,-88)), 9),
+    f('building', m((-15,-74),(2,-76),(2,-81),(-14,-81)), 5),
+    f('building', m((44,107),(62,94),(65,90),(50,99)), 5),
+    f('water', m((2,-95),(18,-95),(18,-104),(2,-104))),
+    f('trees', m((66,88),(80,72),(76,58),(78,40),(77,15),(74,0),(68,-18),(60,-34),(47,-48),(35,-59),(20,-72),(30,-95),(75,-60),(110,-50),(110,40),(95,60)), 18),
+    f('other', m((-190,-100),(-160,-40),(-120,-28),(-92,-60),(-95,-180),(-130,-205),(-185,-180)), name='Maliga Ground', src=ESRI + "'Maliga Ground'"),
+    f('water', m((-300,-28),(-236,68),(-132,172),(-100,228),(-72,300),(-300,300))),
+    f('road', m((124,300),(80,268),(12,180),(-84,60),(-164,-12),(-236,-140),(-268,-204)), name='Dambulla Road', src=ESRI + "'Dambulla Road'", line=True)])
