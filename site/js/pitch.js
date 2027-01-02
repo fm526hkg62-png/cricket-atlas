@@ -54,7 +54,7 @@ function tooFew({ one, many }, x) {
 function bars(rows) {
   const box = el('div', '', 'shares'), others = rows.some(([, x]) => shares(x).unknown);
   box.setAttribute('role', 'img');
-  box.setAttribute('aria-label', rows.map(([name, x]) => { const s = shares(x); return `${name}: spin ${some(s.spin, x.spin, x.wickets)}, pace ${some(s.pace, x.pace, x.wickets)} in 100.`; }).join(' '));
+  box.setAttribute('aria-label', rows.map(([name, x]) => { const s = shares(x); return `${name}: spin ${some(s.spin, x.spin, x.wickets)}, pace ${some(s.pace, x.pace, x.wickets)}${s.unknown ? `, both kinds or not known ${s.unknown}` : ''} in 100.`; }).join(' '));
   box.append(el('span'), el('b', 'Spin', 'spin'), el('span', others ? 'Both, or not known' : '', others ? 'unknown' : ''), el('b', 'Pace', 'pace'));
   for (const [name, x] of rows) {
     const s = shares(x), bar = el('i');
