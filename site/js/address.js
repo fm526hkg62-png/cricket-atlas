@@ -8,6 +8,7 @@ const MOVED = {
   'army-sports-ground-rawalpindi': 'pindi-club-ground-rawalpindi',
   'centennial-park-marton': 'marton-park-marton',
   'central-provinces-gymkhana-ground-nagpur': 'vidarbha-cricket-association-ground-nagpur',
+  'amar-singh-club-ground-srinagar': 'sher-i-kashmir-stadium-srinagar',
 };
 
 export function address(open) {
