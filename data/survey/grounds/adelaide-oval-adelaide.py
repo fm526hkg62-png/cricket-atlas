@@ -1,4 +1,4 @@
-GROUND = dict(half=130, field='present',
+GROUND = dict(pin=(138.596111, -34.915556), half=130, slope_why="The height survey is older than today's field, so its fall is not given.", field='present',
   ring_note='The shadow of the Eastern Stand hides the north-east side; there the line follows the curve of the sides that show.',
   pitch_centre=(13,7), bearing=168, within=6, basis='photo', source='https://commons.wikimedia.org/wiki/File:Adelaide_CBD_February_2020.jpg',
   note="No square lay on the field when the aerial picture was taken. The line is worked out from an air photograph of February 2020 that shows the square, set against the light towers and the fence. " + MID,

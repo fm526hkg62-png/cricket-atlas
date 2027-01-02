@@ -132,7 +132,7 @@ adcock-stadium-gqeberha,27,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 aigburth-liverpool,22,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 ajitsinhji-ground-jamnagar,14,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 albert-cricket-ground-melbourne,8,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
-albert-ground-sydney,31,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
+albert-ground-sydney,,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"The ground is built over, so its height can no longer be measured.",
 albert-park-cootamundra,331,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 albert-park-durban,7,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 albert-park-gympie,55,Australia/Brisbane,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
@@ -379,7 +379,7 @@ lithgow-cricket-ground,904,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 llandudno-cricket-ground,2,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 loftus-versfeld-pretoria,1350,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 london-road-sleaford,16,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
-lower-domain-ground-hobart,12,Australia/Hobart,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
+lower-domain-ground-hobart,,Australia/Hobart,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"The ground is built over, so its height can no longer be measured.",
 lowveld-country-club-nelspruit,906,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 loxton-oval,36,Australia/Adelaide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 lucas-lane-hitchin,88,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain

@@ -1,4 +1,4 @@
-GROUND = dict(half=130, field='present',
+GROUND = dict(pin=(144.9475, -37.8164), half=130, slope_why='A roof covers the field, so its fall cannot be measured from the air.', field='present',
   ring_note='The roof hides the two long sides and the north end. The line is drawn from the published size of the field, 160 by 129 metres (Wikipedia), and the corners that show.',
   pitch_note='The pitch is dropped in for cricket, and none lay on the field when the picture was taken, so no pitch is drawn.',
   ring=m((42.0,-81.9),(28.6,-86.0),(14.7,-87.4),(0.9,-85.1),(-11.6,-79.3),(-22.1,-70.9),(-30.5,-61.0),(-37.1,-50.6),(-42.2,-40.1),(-46.4,-29.6),(-50.2,-18.9),(-53.2,-7.6),(-55.1,4.6),(-55.2,17.5),(-52.7,30.7),(-47.1,43.3),(-38.2,54.1),(-26.8,62.2),(-14.0,67.9),(-0.6,72.0),(13.3,73.4),(27.1,71.1),(39.6,65.3),(50.1,56.9),(58.5,47.0),(65.1,36.6),(70.2,26.1),(74.4,15.6),(78.2,4.9),(81.2,-6.4),(83.1,-18.6),(83.2,-31.5),(80.7,-44.7),(75.1,-57.3),(66.2,-68.1),(54.8,-76.2)),

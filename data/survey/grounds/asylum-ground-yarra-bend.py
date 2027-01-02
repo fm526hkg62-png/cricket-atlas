@@ -1,0 +1,7 @@
+GROUND = dict(half=130, field='lost', field_note='The asylum closed in 1925. Courts, a car park and a motorway lie where it stood.',
+  pitch_note='No record found says where among the asylum grounds the field lay, so no pitch is drawn.',
+  features=[
+    f('building', m((18,2),(55,2),(55,-36),(18,-36)), 9), f('building', m((5,-45),(22,-43),(28,-58),(10,-62)), 5), f('building', m((-53,72),(-53,110),(-45,112),(-45,130),(-10,131),(-9,102),(1,102),(3,77),(-10,74)), 9),
+    f('trees', m((-85,60),(-95,20),(-80,-10)), 18, line=True), f('trees', m((5,60),(10,25),(45,25)), 18, line=True), f('trees', m((-50,62),(30,68),(130,80),(300,98)), 18, line=True), f('trees', m((-80,-50),(-85,-90)), 18, line=True), f('trees', m((60,-65),(160,-55),(300,-5)), 18, line=True),
+    f('road', m((-100,328),(-90,250),(-70,60),(-100,10),(-115,-60),(-105,-140),(-75,-225),(-40,-300)), name='Yarra Bend Road', src=ESRI + "'Yarra Bend Rd'", line=True), f('road', m((-70,52),(40,58),(300,95)), name='Fairlea Road', src=ESRI + "'Fairlea Rd'", line=True), f('road', m((-328,-300),(-100,-190),(100,-110),(328,-50)), name='Eastern Freeway', src=ESRI + "'Eastern Fwy'", line=True), f('water', m((-190,328),(-185,230),(-240,120),(-328,50)), line=True),
+    f('other', m((121,5)), name='Fairlea Oval West', src=OSM + "'Fairlea Oval West'"), f('other', m((-157,34)), name='Westfield North Oval', src=OSM + "'Westfield North Oval'"), f('other', m((-30,-60)), name='Fairlea Reserve', src=ESRI + "'Fairlea Reserve'")])
