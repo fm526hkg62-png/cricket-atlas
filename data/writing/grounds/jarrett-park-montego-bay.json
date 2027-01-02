@@ -1,0 +1,64 @@
+{
+ "description": {
+  "text": "A steep, densely wooded hillside rises on the eastern edge of this ground, beyond Cottage Road, with the roofs of Montego Bay below it. The sea is about half a mile off, and Montego Bay railway station, shut since 1992, is on the way. MCC ended their tour of 1948 here with a game against St James, and the Indians were the last touring side to call, in May 2006. Visitors come to the town for the beaches, but the shade of those trees has always been free.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jarrett_Park",
+   "https://en.wikipedia.org/wiki/Montego_Bay_railway_station",
+   "Esri World Topo Map: 'Cottage Road'",
+   "Esri World Topo Map: 'Montego Bay'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Cottage Road",
+    "Esri World Topo Map: 'Cottage Road'"
+   ],
+   [
+    "Montego Bay railway station",
+    "https://en.wikipedia.org/wiki/Montego_Bay_railway_station"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "hills",
+   "name": "The hillside",
+   "ll": "18.469950,-77.914650",
+   "feature": null,
+   "text": "A green hillside begins just across the road. The street that goes up round it is Mount Salem Road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Mount Salem Road'"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Cottage Road",
+   "ll": "18.468072,-77.914689",
+   "feature": "f8",
+   "text": "The land by the field once held a golf course, and the parish council bought it in 1957 for £6,500. The golfers had a clubhouse here, and Cottage Road is named after it.",
+   "basis": "map",
+   "sources": [
+    "aerial",
+    "https://www.jamaicaobserver.com/2018/10/27/mobays-mayor-willie-vernon-purchased-jarrett-park/",
+    "https://en.wikipedia.org/wiki/Jarrett_Park",
+    "Esri World Topo Map: 'Cottage Road'"
+   ]
+  },
+  {
+   "kind": "railway",
+   "name": "Montego Bay railway station",
+   "ll": "18.468583,-77.922029",
+   "feature": null,
+   "text": "Trains from Kingston, 113 miles away, ended their run at a two-storey wooden station here. It opened in 1894, and the last passenger train ran in 1992.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Montego_Bay_railway_station"
+   ],
+   "gone": true
+  }
+ ],
+ "notes": []
+}

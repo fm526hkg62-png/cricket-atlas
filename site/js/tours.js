@@ -31,7 +31,7 @@ export function link(tours, matches, grounds, tests, internationals) {
     t.games = []; t.tests = []; t.internationals = []; t.name = tourName(t); t.year = +t.first_test_date.slice(0, 4);
     t.search = plain([`${t.visitor} in ${t.host} ${t.season}`, t.name, t.opponent, t.year].join(' '));
   }
-  for (const g of grounds) { g.games = []; g.internationals = []; }
+  for (const g of grounds) { g.games = []; g.internationals = []; g.testsHere = []; }
   for (const m of matches) {
     m.tour = byId.get(m.tour_id); m.ground = ground.get(m.ground_id);
     m.tour.games.push(m); m.ground.games.push(m);
@@ -42,7 +42,7 @@ export function link(tours, matches, grounds, tests, internationals) {
     const m = { ...x, tour: byId.get(x.tour_id), ground: ground.get(x.ground_id) };
     m.tour.internationals.push(m); m.ground.internationals.push(m);
   }
-  for (const x of tests) byId.get(x.tour_id).tests.push({ ...x, ground: ground.get(x.ground_id) });
+  for (const x of tests) { const t = byId.get(x.tour_id), g = ground.get(x.ground_id), test = { ...x, ground: g }; t.tests.push(test); g?.testsHere.push([t, test]); }
 }
 
 // The whole phrase wins over loose words, so "Australia in England 2013" does not also bring up "England in Australia".
@@ -75,7 +75,7 @@ export function outside(m) {
 }
 
 function game(m, where, stop, when = '') {
-  const li = el('li'), where_ = el('p');
+  const li = el('li'), where_ = el('p'); li.dataset.match = m.id;
   if (stop) li.append(el('span', stop.tag, `chip ${stop.kind}`));
   li.append(el('strong', m.team_b ? `${m.team_a} v ${m.team_b}` : m.team_a), el('p', dates(m.start_date, m.end_date)), where_);
   if (stop?.type) li.append(el('p', [TYPES[stop.type].one, m.series].filter(Boolean).join(', ') + '.'));

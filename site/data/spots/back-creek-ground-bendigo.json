@@ -1,0 +1,78 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The gum trees",
+   "at": [
+    144.296025,
+    -36.763824
+   ],
+   "feature": "f2",
+   "text": "Gum trees crowd the fence on this side, and some of them lean in almost to the boundary.",
+   "basis": "aerial",
+   "sources": [
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "neighbour",
+   "name": "The Harry Trott Oval",
+   "at": [
+    144.2955,
+    -36.7639
+   ],
+   "feature": null,
+   "text": "Harry Trott, once captain of Australia, turned up unasked at a practice of the Bendigo club in 1902 and wanted to join in. The field is named after him.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Harry_Trott",
+    "OpenStreetMap: 'Harry Trott Oval'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "Back Creek",
+   "at": [
+    144.290574,
+    -36.76344
+   ],
+   "feature": null,
+   "text": "The creek that shares its name with the old ground. It runs down between the two halves of Havlin Street, East and West.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'Back Creek'",
+    "Esri World Topo Map: 'Havlin St E'",
+    "Esri World Topo Map: 'Havlin St W'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 4,
+   "kind": "trees",
+   "name": "The trees of Mundy Street",
+   "at": [
+    144.2929,
+    -36.7636
+   ],
+   "feature": null,
+   "text": "Dense dark trees line both sides of Mundy Street where it comes up to this side of the ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Mundy St'"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}
