@@ -3,7 +3,7 @@ Such a file holds
   LEGS      {('02', '03'): rec('rail', 'Derby', note='...', src=[...])}  the legs on record, by the last part of the two stops' ids; every other leg takes the usual way (build.py)
   OUT, HOME voyage(ship, [ports], depart, arrive, calls=[(port, date)], text, sources) or None
   CHAPTERS  [(name, first stop, last stop, text, [sources])]
-rec(mode, *via): one way all along, by the towns of `via`, each a name of towns.json. rec(parts=[(mode, 'Town where it ends', [towns on the way]), ...]): several ways; the last ends at the ground, its town ''. By sea, where `via` names two or more ports of ocean.py, the way is the lane between them. A fourth item names a railway map of another country than the leg's.
+rec(mode, *via): one way all along, by the towns of `via`, each a name of towns.json. rec(parts=[(mode, 'Town where it ends', [towns on the way]), ...]): several ways; the last ends at the ground, its town ''. By sea, where `via` names two or more ports of ocean.py, the way is the lane between them. A fourth item names the railway map (of routes.py) of another country than the leg's; '' draws straight from town to town.
 The three tours of the pilot were written before this script and are not made by it."""
 import importlib.util, sys; sys.dont_write_bytecode = True
 from build import *
@@ -24,10 +24,13 @@ def voyage(ship, ports, depart='', arrive='', calls=(), text='', src=(), parts=N
         for m, s, w, *more in parts:
             q = [place(x) for x in w]; net, usual = (list(more) + ['', ''])[:2]
             p = sail(w) if m == 'sea' else route(m, [end or q[0]] + q[1:], net, '1999-01-01') if net else q
-            if end: p[0] = end
+            p = unwrap(p)
+            if end: k = round((end[0] - p[0][0]) / 360) * 360; p = [end] + [[round(x + k, 4), y] for x, y in p[1:]]
             end = p[-1]; out.append(dict(mode=m, **({'ship': s} if s else {}), **({'basis': 'usual'} if usual else {}), to=shown(w[-1]), path=p, miles=round(miles(p))))
         o['parts'] = out; o['path'] = [c for i, p in enumerate(out) for c in p['path'][1 if i else 0:]]; o['miles'] = sum(p['miles'] for p in out)
     else: o['path'] = sail(ports); o['miles'] = round(miles(o['path']))
+    for c in o['calls']:                                                          # the same side of the 180th meridian as the line
+        x = min((q for q in o['path']), key=lambda q: abs((q[0] - c['at'][0] + 180) % 360 - 180) + abs(q[1] - c['at'][1]))[0]; c['at'] = [round(c['at'][0] + round((x - c['at'][0]) / 360) * 360, 3), c['at'][1]]
     o.update(text=text, sources=list(src)); return o
 def route(mode, points, net, date):
     """the way through the points, by the railways, ships or roads of the day"""
@@ -42,13 +45,13 @@ def route(mode, points, net, date):
 def record(ga, gb, date, r):
     a, b = pin(ga), pin(gb); net = NET.get(G[ga]['country'], 'wi'); out = []; at = a
     for i, (mode, to, via, *more) in enumerate(r['parts']):
-        last = i == len(r['parts']) - 1; lane = mode == 'sea' and len(via) > 1 and all(any(v in l[:2] for l in ocean.LANES) for v in via); end = b if last else list(ocean.at(via[-1])) if lane else T[to]
+        last = i == len(r['parts']) - 1; lane = mode == 'sea' and len(via) > 1 and all(any(v in l[:2] for l in ocean.LANES) for v in via); end = b if last else list(ocean.at(via[-1])) if lane else place(to)
         if mode == 'air': out.append(dict(mode=mode, to=called(to, date) if to else '', miles=round(hav(at, end)), path=None))
         elif lane:
             p = sail(via); p[0] = list(at) if hav(at, p[0]) < 12 else p[0]
             if last: p.append(list(b))
             end = p[-1]; out.append(dict(mode=mode, to=called(to, date) if to else '', miles=round(miles(p)), path=p))
-        else: p = route(mode, [at] + [T[v] for v in via] + [end], more[0] if more else net, date); out.append(dict(mode=mode, to=called(to, date) if to else '', miles=round(miles(p)), path=p))
+        else: q = [at] + [place(v) for v in via] + [end]; p = [list(c) for c in q] if more == [''] else route(mode, q, more[0] if more else net, date); out.append(dict(mode=mode, to=called(to, date) if to else '', miles=round(miles(p)), path=p))
         at = end
     by = collections.Counter()
     for p in out: by[p['mode']] += p['miles']

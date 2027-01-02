@@ -133,12 +133,19 @@ def roads():
     _of.update(seen)
     for n in _road: _grid.setdefault((int(_at[n][0] // .5), int(_at[n][1] // .5)), []).append(n)
 def near_cell(p): return (round(p[0] / STEP), round(p[1] / STEP))
-def near_road(p, big=400):
+def near_road(p, big=400, around=False):
+    """the nearest points of the map's roads; with `around`, the nearest in each of eight directions as well"""
     roads(); c = (int(p[0] // .5), int(p[1] // .5)); N = []
     for r in (1, 2, 3):
         N = [(hav(p, _at[n]), n) for i in range(-r, r + 1) for j in range(-r, r + 1) for n in _grid.get((c[0] + i, c[1] + j), ()) if _comp[_of[n]] >= big]
         if N: break
-    N.sort(); return N[:6] + [x for x in N[6:200] if x[1] not in _more][:4] if any(n in _more for _, n in N[:6]) else N[:6]
+    N.sort()
+    if around:
+        W = {}
+        for w, n in N:
+            if w < 7: W.setdefault(int((math.degrees(math.atan2(_at[n][1] - p[1], (_at[n][0] - p[0]) * .65)) % 360) // 45), (w, n))
+        return N[:6] + [x for x in W.values() if x not in N[:6] and not wet(p, _at[x[1]], .5)]
+    return N[:6] + [x for x in N[6:200] if x[1] not in _more][:4] if any(n in _more for _, n in N[:6]) else N[:6]
 def thin(p, tol=.009):
     if len(p) < 3: return p
     a, b = p[0], p[-1]; k = math.cos(math.radians(a[1])); dx, dy = (b[0] - a[0]) * k, b[1] - a[1]; L = math.hypot(dx, dy) or 1e-9
@@ -146,24 +153,24 @@ def thin(p, tol=.009):
     m, i = max(d)
     return thin(p[:i + 1], tol)[:-1] + thin(p[i:], tol) if m > tol else [a, b]
 _memo, _land = {}, []
-def wet(a, b):
-    """does a straight line between two points cross more than four miles of water?"""
+def wet(a, b, limit=4):
+    """does a straight line between two points cross more than four (or `limit`) miles of water?"""
     from shapely.geometry import shape, LineString
     from shapely.strtree import STRtree
     if not _land:
         g = [shape(f['geometry']).buffer(.015) for f in json.load(open(os.path.join(HERE, '../../site/data/land.geojson')))['features']]; _land.extend([g, STRtree(g)])
     w = LineString([a, b])
     for i in _land[1].query(w): w = w.difference(_land[0][i])
-    return w.length * 60 > 4
-def by_road(a, b, date, country=''):
+    return w.length * 60 > limit
+def by_road(a, b, date, country='', around=False):
     """points along the main roads from a to b, or a straight line where the two lie close or the map has no road"""
     y = int(date[:4]); d = hav(a, b); shut = tuple(box for box, when in BRIDGES if y < when) if country == 'uk' else ()
-    key = (tuple(a), tuple(b), shut)
+    key = (tuple(a), tuple(b), shut, around)
     if key in _memo: return _memo[key]
-    if key[:1] and (key[1], key[0], shut) in _memo: return _memo[key[1], key[0], shut][::-1]
+    if key[:1] and (key[1], key[0], shut, around) in _memo: return _memo[key[1], key[0], shut, around][::-1]
     out = [list(a), list(b)]
     if d >= 12:
-        big = 20 if country == 'wi' else 400; S, E = near_road(a, big), {n: w for w, n in near_road(b, big)}; best, back, q = {}, {}, []
+        big = 20 if country == 'wi' else 400; S, E = near_road(a, big, around), {n: w for w, n in near_road(b, big, around)}; best, back, q = {}, {}, []
         for w, n in S: best[n] = w * 1.5; heapq.heappush(q, (w * 1.5 + hav(_at[n], b), w * 1.5, n))
         done, goal = set(), None
         while q:
@@ -182,6 +189,9 @@ def by_road(a, b, date, country=''):
             p.append(n); p = thin([list(a)] + [list(_at[x]) for x in p[::-1]] + [list(b)])
             if miles(p) < d * (2.6 if country == 'uk' else 2.2) or shut or wet(a, b): out = p
     if len(out) == 2 and d >= 12 and all(-61.9 < p[0] < -60.9 and 10 < p[1] < 10.9 for p in (a, b)) and (a[1] - 10.5) * (b[1] - 10.5) < 0: out = [list(a), [-61.41, 10.516], list(b)]      # Trinidad: by Chaguanas
+    if not around and d >= 12 and len(out) > 2 and miles(out) > d * 1.5:                # a long way round: the nearest road may lead off on the wrong side
+        o = by_road(a, b, date, country, True)
+        if len(o) > 2 and miles(o) < miles(out) - 2: out = o
     _memo[key] = out
     return out
 # ---- the air
