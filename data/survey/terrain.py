@@ -58,6 +58,12 @@ def detail(c):
     g = np.array([[height(*to_ll(e * 5, m * 5, c)) for e in range(-60, 61)] for m in range(60, -61, -1)]); d = g - gaussian_filter(g, 3)
     return round(float(np.percentile(abs(d), 90)), 2)
 
+def crown(s, high):
+    """how far the middle of the square stands above the edge of the field (the strip 4 to 10 m inside the boundary), in metres"""
+    c = s['centre']; P = Polygon([to_m(q, c) for q in s['boundary']['ring']]); pc = to_m(s['pitch']['centre'], c) if s['pitch'] else (0, 0)
+    mid = lambda g: np.median([high(*to_ll(e, n, c)) for e in range(-120, 121, 3) for n in range(-120, 121, 3) if g.contains(Point(e, n))])
+    return round(float(mid(Point(*pc).buffer(12)) - mid(P.buffer(-4).difference(P.buffer(-10)))), 1)
+
 def country(): return LAND
 
 def survey(i):
@@ -73,6 +79,8 @@ def survey(i):
             pc = s['pitch']['centre']; b = s['pitch']['bearing']
             for name, x in (('drop_end_to_end', b), ('drop_side_to_side', b + 90)):
                 q = k[0] * math.sin(math.radians(x)) + k[1] * math.cos(math.radians(x)); o[name] = rnd(q * (reach(ring, pc, x) + reach(ring, pc, (x + 180) % 360)))
+        up = crown(s, high)
+        if fall < .005 and up >= .3: o['crown'] = up      # level as a whole, but raised in the middle so that the rain runs off
         s['slope'] = {**o, 'basis': 'measured', 'source': source, 'roughness': round(rough, 2)}; s['slope_note'] = ''
     return s, (i, LAND[i], f'falls {fall * 100:.2f} m in 100 towards {to:.0f}, roughness {rough:.2f}', 'laser heights' if source else 'no laser heights',
                'LOOK: a steep field or a wrong pin' if source and fall > .03 else '', '' if not source or g.get('fine') or s['field'] == 'lost' else 'look at the shaded picture, then write fine=True or leave it')

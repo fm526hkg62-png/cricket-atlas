@@ -1,5 +1,6 @@
 # 85 m: https://mcg.org.au/the-stadium/stadium-operations/light-towers
 GROUND = dict(half=125, field='present',
+  fine=True,   # the shaded laser heights (terrain.py shade) show the edge of the field and the banks and stands round it, as the aerial does
   square=px((690,690),(815,688),(820,860),(705,862)), bearing=178.0, within=3,
   note='The strips of the square and the sightscreens north and south of it can be seen. ' + MID,
   ends=[('Shane Warne Stand End', 178), ('Members End', 358)], ends_source=W + 'Melbourne_Cricket_Ground',

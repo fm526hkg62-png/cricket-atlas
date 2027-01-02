@@ -1,4 +1,5 @@
 GROUND = dict(half=110, field='present',
+  fine=True,   # the shaded laser heights (terrain.py shade) show the edge of the field and the banks and stands round it, as the aerial does
   square=px((715,635),(940,635),(940,838),(715,838)), bearing=180.0, within=1,
   note='The strips of the square and the worn ends of its pitches can be seen. ' + MID,
   ends=[("Members' End", 180), ('Gloucester Park End', 0)], ends_source=W + 'WACA_Ground',
