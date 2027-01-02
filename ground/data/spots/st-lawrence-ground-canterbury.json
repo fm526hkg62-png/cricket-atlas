@@ -124,6 +124,24 @@
    "sources": [
     "https://pitchcare.com/blogs/news/kent-ccc-cricket-s-canterbury-tale"
    ]
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "In September 2008 Kent agreed to dig up the square and lay it again, three pitches each winter for five years.",
+   "year": 2008,
+   "sources": [
+    "https://www.kentonline.co.uk/kent/sport/new-square-to-be-laid-at-st-lawr-a44255/"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "KentOnline wrote in September 2008 that players and supporters had complained in recent years of slow and predictable pitches, though they had improved that summer.",
+   "year": 2008,
+   "sources": [
+    "https://www.kentonline.co.uk/kent/sport/new-square-to-be-laid-at-st-lawr-a44255/"
+   ]
   }
  ]
 }

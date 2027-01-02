@@ -100,5 +100,15 @@
    "photo": null
   }
  ],
- "notes": []
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The ground is chalk not far down, and the pitches are dressed with Ongar loam to match what they are built of. One was rebuilt in 2014 by the Sussex groundstaff for the county's matches, and two newer ones are hybrids, the grass stitched through with 3 per cent of artificial fibre.",
+   "year": 2023,
+   "sources": [
+    "https://pitchcare.com/blogs/news/bowled-over-at-arundel-castle-cricket-ground"
+   ]
+  }
+ ]
 }

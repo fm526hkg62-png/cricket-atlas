@@ -162,5 +162,15 @@
    }
   }
  ],
- "notes": []
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The square is of Ongar loam. Each of the six county pitches is a slab of it eight feet wide and twelve inches deep.",
+   "year": 2019,
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/scarborough-cricket-club"
+   ]
+  }
+ ]
 }

@@ -144,6 +144,34 @@
      3
     ]
    }
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The clay of the square comes from the banks of the Harvey River at Waroona, and Roy Abbott, the curator, was already making his pitches of it in the 1960s. ESPNcricinfo wrote in 2012 that it was running out.",
+   "year": 2012,
+   "sources": [
+    "https://www.culburraclay.com.au/home-2/",
+    "https://www.espn.com.au/cricket/story/_/id/22344073/all-happens-waca"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "A news agency reported in August 2006 that the pitch had been criticised in recent seasons for losing its bounce and pace. Cameron Sutherland, the curator, said that the clay in it had dropped by probably 20 per cent since its heyday, with sand in its place.",
+   "year": 2006,
+   "sources": [
+    "https://www.espncricinfo.com/story/has-the-waca-pitch-lost-its-shine-256252"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "Andrew Ramsey, on Cricket Australia's website in November 2024, called the ground \"the formula one circuit of cricket pitches\", for its steep bounce and the way the ball carried through.",
+   "year": 2024,
+   "sources": [
+    "https://www.cricket.com.au/news/4171270"
+   ]
   }
  ]
 }
