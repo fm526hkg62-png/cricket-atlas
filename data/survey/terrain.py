@@ -80,7 +80,7 @@ def survey(i):
             for name, x in (('drop_end_to_end', b), ('drop_side_to_side', b + 90)):
                 q = k[0] * math.sin(math.radians(x)) + k[1] * math.cos(math.radians(x)); o[name] = rnd(q * (reach(ring, pc, x) + reach(ring, pc, (x + 180) % 360)))
         up = crown(s, high)
-        if fall < .005 and up >= .3: o['crown'] = up      # level as a whole, but raised in the middle so that the rain runs off
+        if fall < .001 and up >= .3: o['crown'] = up      # level as a whole, but raised in the middle so that the rain runs off
         s['slope'] = {**o, 'basis': 'measured', 'source': source, 'roughness': round(rough, 2)}; s['slope_note'] = ''
     return s, (i, LAND[i], f'falls {fall * 100:.2f} m in 100 towards {to:.0f}, roughness {rough:.2f}', 'laser heights' if source else 'no laser heights',
                'LOOK: a steep field or a wrong pin' if source and fall > .03 else '', '' if not source or g.get('fine') or s['field'] == 'lost' else 'look at the shaded picture, then write fine=True or leave it')
