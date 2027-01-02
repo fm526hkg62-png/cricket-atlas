@@ -54,7 +54,7 @@ async function daysOf(id) {
 const surveyOf = id => json(`surveys/${id}.json`);
 // Fetched as soon as a card opens, so that they are here before the flight is over.
 export function prepare(id) {
-  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), shapes(), WICKETS ? json('wickets.json').catch(e => { console.error(e); return null; }) : undefined]);
+  return Promise.all([surveyOf(id), SPOTS.has(id) ? json(`spots/${id}.json`).catch(() => null) : null, zone(id), KEY ? json('reading-key.json').catch(() => ({ entries: [] })) : { entries: [] }, daysOf(id), WICKETS ? json('wickets.json').catch(e => { console.error(e); return null; }) : undefined]);
 }
 
 /* ---------- Coming and going ---------- */
@@ -72,7 +72,7 @@ export async function enter(g, want = {}, jump = false) {
   let found;
   try { found = await prepare(g.id); } catch (e) { console.error(e); if (s === mine) told.failed(); return; }
   if (s !== mine) return;
-  const [survey, spots, air, key, days, , wickets] = found;
+  const [survey, spots, air, key, days, wickets] = found;
   Object.assign(s, { survey, pitch: survey.pitch?.within <= UNSURE ? survey.pitch : null, spots: spots?.spots ?? [], notes: spots?.notes ?? [], unread: !spots && SPOTS.has(g.id), wickets, tz: air?.tz || 'UTC', key: key.entries ?? [], wind: days, cache: new Map() });
   s.geo = openSurvey(survey, !jump && !calm.matches, survey.drawn_level ?? Math.min(19, Math.max(17, +g.imagery_max_zoom || 19))); s.here = true;
   s.days = dayList(); choose(want);
@@ -311,9 +311,16 @@ function windNow() {
 
 const hourOf = t => Math.max(9, Math.min(19, t));
 
+// The usual wind is kept for the months of cricket only: those with a game here, and one on either side.
+function noWind() {
+  const month = +s.day.date.slice(5, 7), name = MONTHS[month - 1];
+  if (!s.survey.wind || s.survey.wind.months?.[month]) return 'No wind is on file for this day.';
+  return s.days.some(d => d.game && +d.date.slice(5, 7) === month) ? `The usual wind of ${name} is not on file here.` : `No wind is kept for ${name}, a month in which no touring side played here.`;
+}
+
 function windWords(h) {
   const w = windNow(), x = w?.at(h);
-  if (!x) return ['No wind is on file for this day.', ''];
+  if (!x) return [noWind(), ''];
   const [from, speed, steady] = x, mph = strength(speed);
   const basis = document.createDocumentFragment(), when = w.own ? `At ${pad(h)}:00` : `At ${pad(h)}:00 in ${MONTHS[w.month - 1]}`;
   // The usual wind never stands for the wind of a match day: what is missing is said beside it, and at the head of the swing readout.

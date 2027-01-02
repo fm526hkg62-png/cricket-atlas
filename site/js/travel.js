@@ -26,7 +26,7 @@ export function travelled(t) {
 const measured = points => { const cum = [0]; for (let i = 1; i < points.length; i++) cum.push(cum[i - 1] + Math.hypot(points[i][0] - points[i - 1][0], points[i][1] - points[i - 1][1])); return cum; };
 const at = ([lon, lat]) => mercator({ lon, lat });
 
-// A flight has no path on record: it is drawn as a high arc.
+// A flight has no path on record: it is drawn as a high arc, between the two airports where the file gives them.
 function arc(a, b) {
   const dx = b[0] - a[0], dy = b[1] - a[1], c = [(a[0] + b[0]) / 2 + dy * 0.36, (a[1] + b[1]) / 2 - dx * 0.36];
   return Array.from({ length: 33 }, (_, i) => { const t = i / 32; return [0, 1].map(k => (1 - t) ** 2 * a[k] + 2 * (1 - t) * t * c[k] + t * t * b[k]); });
@@ -38,7 +38,7 @@ function join(trip, j) {
     const l = legOf.get(`${id[i]}>${id[i + 1]}`);
     if (!l || !leg.miles) return leg;
     let start = leg.from;
-    const run = (l.parts?.length ? l.parts : [l]).map((p, k, all) => { const last = k === all.length - 1, points = p.path?.length > 1 ? p.path.map(at) : arc(start, last ? leg.to : at(all[k + 1].path?.[0] ?? [0, 0])); start = points.at(-1); return { mode: p.mode, points, cum: measured(points), to: p.to }; });
+    const run = (l.parts?.length ? l.parts : [l]).map((p, k, all) => { const last = k === all.length - 1, air = p.mode === 'air', points = !air && p.path?.length > 1 ? p.path.map(at) : arc(p.path?.length > 1 ? at(p.path[0]) : start, p.path?.length > 1 ? at(p.path.at(-1)) : last || !all[k + 1].path?.length ? leg.to : at(all[k + 1].path[0])); start = points.at(-1); return { mode: p.mode, points, cum: measured(points), to: p.to }; });
     const whole = run.reduce((sum, p) => sum + p.cum.at(-1), 0); let gone = 0;
     for (const p of run) { p.start = gone / whole; gone += p.cum.at(-1); p.end = gone / whole; }
     return { ...leg, run, miles: l.miles, basis: l.basis, note: l.note ?? '', sources: l.sources ?? [], mode: l.mode };
