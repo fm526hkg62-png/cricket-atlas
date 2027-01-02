@@ -12,7 +12,10 @@
 "bearing": 257,
 "km": 9.3
 },
-"aigburth-liverpool": null,
+"aigburth-liverpool": {
+"bearing": 317,
+"km": 11.5
+},
 "ajitsinhji-ground-jamnagar": {
 "bearing": 0,
 "km": 8.2
@@ -51,7 +54,10 @@
 "km": 11.3
 },
 "amar-singh-club-ground-srinagar": null,
-"antelope-ground-southampton": null,
+"antelope-ground-southampton": {
+"bearing": 146,
+"km": 11.1
+},
 "antigua-recreation-ground-st-johns": {
 "bearing": 298,
 "km": 1.9
@@ -90,7 +96,10 @@
 "back-creek-ground-bendigo": null,
 "bagh-e-jinnah-lahore": null,
 "bahawal-stadium-bahawalpur": null,
-"bairnsdale-city-oval": null,
+"bairnsdale-city-oval": {
+"bearing": 136,
+"km": 17.6
+},
 "bandodkar-ground-panaji": {
 "bearing": 244,
 "km": 2.5
@@ -100,7 +109,10 @@
 "km": 4.0
 },
 "bangabandhu-national-stadium-dhaka": null,
-"bankstown-oval-sydney": null,
+"bankstown-oval-sydney": {
+"bearing": 135,
+"km": 19.1
+},
 "barabati-stadium-cuttack": null,
 "barkatullah-khan-stadium-jodhpur": null,
 "barlow-park-cairns": {
@@ -108,9 +120,15 @@
 "km": 3.5
 },
 "bashundhara-sports-city-dhaka": null,
-"basin-reserve-wellington": null,
+"basin-reserve-wellington": {
+"bearing": 165,
+"km": 3.9
+},
 "bassett-park-roma": null,
-"bat-and-ball-ground-gravesend": null,
+"bat-and-ball-ground-gravesend": {
+"bearing": 71,
+"km": 18.2
+},
 "bath-road-newcastle-upon-tyne": {
 "bearing": 76,
 "km": 11.5
@@ -125,8 +143,14 @@
 "km": 0.8
 },
 "bbc-ground-motspur-park": null,
-"bearsted-green": null,
-"bellerive-oval-hobart": null,
+"bearsted-green": {
+"bearing": 28,
+"km": 21.5
+},
+"bellerive-oval-hobart": {
+"bearing": 105,
+"km": 10.4
+},
 "benares-palace-ground-varanasi": null,
 "benjamins-park-portsmouth-dominica": {
 "bearing": 253,
@@ -142,7 +166,10 @@
 "bksp-no-1-ground-savar": null,
 "bksp-no-3-ground-savar": null,
 "bksp-no-4-ground-savar": null,
-"blacktown-international-sportspark-sydney": null,
+"blacktown-international-sportspark-sydney": {
+"bearing": 101,
+"km": 39.0
+},
 "bodes-ground-wollongong": {
 "bearing": 71,
 "km": 0.7
@@ -196,7 +223,10 @@
 },
 "broughton-cricket-club-ground-salford": null,
 "brsabv-ekana-cricket-stadium-lucknow": null,
-"brumby-hall-scunthorpe": null,
+"brumby-hall-scunthorpe": {
+"bearing": 88,
+"km": 38.0
+},
 "brunton-memorial-ground-radlett": null,
 "buffalo-park-east-london": {
 "bearing": 135,
@@ -303,7 +333,10 @@
 "bearing": 304,
 "km": 7.6
 },
-"cobham-oval-whangarei": null,
+"cobham-oval-whangarei": {
+"bearing": 66,
+"km": 17.0
+},
 "colin-maiden-park-auckland": {
 "bearing": 64,
 "km": 5.5
@@ -339,7 +372,10 @@
 "bearing": 286,
 "km": 9.1
 },
-"county-ground-chelmsford": null,
+"county-ground-chelmsford": {
+"bearing": 150,
+"km": 24.5
+},
 "county-ground-derby": null,
 "county-ground-exeter": {
 "bearing": 150,
@@ -355,7 +391,10 @@
 },
 "county-ground-leyton": null,
 "county-ground-northampton": null,
-"county-ground-southampton": null,
+"county-ground-southampton": {
+"bearing": 145,
+"km": 12.2
+},
 "county-ground-stoke-on-trent": null,
 "county-ground-swindon": null,
 "county-ground-taunton": {
@@ -415,7 +454,10 @@
 "bearing": 85,
 "km": 15.2
 },
-"drummoyne-oval-sydney": null,
+"drummoyne-oval-sydney": {
+"bearing": 87,
+"km": 11.7
+},
 "dubai-international-cricket-stadium-dubai": {
 "bearing": 292,
 "km": 9.5
@@ -438,9 +480,18 @@
 "eastern-oval-ballarat": null,
 "eclectics-cricket-club-ground-kimberley": null,
 "eden-gardens-kolkata": null,
-"eden-park-auckland": null,
-"eden-park-outer-oval-auckland": null,
-"edenside-carlisle": null,
+"eden-park-auckland": {
+"bearing": 207,
+"km": 6.8
+},
+"eden-park-outer-oval-auckland": {
+"bearing": 205,
+"km": 6.8
+},
+"edenside-carlisle": {
+"bearing": 283,
+"km": 21.6
+},
 "edgbaston-cricket-ground-birmingham": null,
 "elders-and-fyffes-new-malden": null,
 "ellis-park-stadium-johannesburg": null,
@@ -488,7 +539,10 @@
 "bearing": 220,
 "km": 0.6
 },
-"ftz-sports-complex-katunayake": null,
+"ftz-sports-complex-katunayake": {
+"bearing": 253,
+"km": 6.7
+},
 "gaddafi-stadium-lahore": null,
 "galle-international-stadium-galle": {
 "bearing": 119,
@@ -501,7 +555,10 @@
 "bearing": 143,
 "km": 11.6
 },
-"garrison-ground-gillingham": null,
+"garrison-ground-gillingham": {
+"bearing": 30,
+"km": 11.3
+},
 "garrison-ground-jabalpur": null,
 "gateshead-international-stadium": {
 "bearing": 61,
@@ -556,7 +613,10 @@
 "bearing": 140,
 "km": 26.5
 },
-"hampshire-hogs-ground-warnford": null,
+"hampshire-hogs-ground-warnford": {
+"bearing": 207,
+"km": 22.1
+},
 "harare-south-country-club-harare": null,
 "harare-sports-club-ground-harare": null,
 "hard-ings-road-keighley": null,
@@ -586,7 +646,10 @@
 },
 "howe-park-singleton": null,
 "hurst-park-east-molesey": null,
-"hutt-recreation-ground-lower-hutt": null,
+"hutt-recreation-ground-lower-hutt": {
+"bearing": 311,
+"km": 13.2
+},
 "ian-healy-oval-brisbane": {
 "bearing": 33,
 "km": 11.2
@@ -689,7 +752,10 @@
 },
 "lavington-sports-ground-albury": null,
 "lenasia-stadium-johannesburg": null,
-"leongatha-recreation-reserve": null,
+"leongatha-recreation-reserve": {
+"bearing": 221,
+"km": 25.9
+},
 "leyland-motors-ground-kingston": null,
 "lichfield-road-stone": null,
 "lilac-hill-park-perth": {
@@ -720,7 +786,10 @@
 "bearing": 78,
 "km": 1.8
 },
-"lower-domain-ground-hobart": null,
+"lower-domain-ground-hobart": {
+"bearing": 103,
+"km": 13.7
+},
 "lowveld-country-club-nelspruit": null,
 "loxton-oval": null,
 "lucas-lane-hitchin": null,
@@ -801,7 +870,10 @@
 "km": 4.0
 },
 "merchant-taylors-school-northwood": null,
-"merrylands-oval-sydney": null,
+"merrylands-oval-sydney": {
+"bearing": 97,
+"km": 25.5
+},
 "merton-college-ground-oxford": null,
 "michelin-ground-stoke-on-trent": null,
 "mildura-city-oval": null,
@@ -817,7 +889,10 @@
 "bearing": 103,
 "km": 0.7
 },
-"mote-park-maidstone": null,
+"mote-park-maidstone": {
+"bearing": 34,
+"km": 23.6
+},
 "motera-b-ground-ahmedabad": null,
 "moti-bagh-stadium-vadodara": null,
 "multan-cricket-stadium-multan": null,
@@ -840,7 +915,10 @@
 "bearing": 251,
 "km": 0.3
 },
-"national-stadium-karachi": null,
+"national-stadium-karachi": {
+"bearing": 205,
+"km": 11.9
+},
 "nda-ground-dehra-dun": null,
 "nda-ground-khadakvasla": null,
 "nehru-stadium-guwahati": null,
@@ -895,7 +973,10 @@
 "officers-club-ground-aldershot": null,
 "officers-club-ground-pretoria": null,
 "old-buckenham-hall-attleborough": null,
-"old-county-ground-brentwood": null,
+"old-county-ground-brentwood": {
+"bearing": 117,
+"km": 24.1
+},
 "old-georgians-sports-club-harare": null,
 "old-hararians-sports-club-harare": null,
 "old-malton-road-malton": {
@@ -971,7 +1052,10 @@
 "police-sports-ground-kirkee": null,
 "poona-club-ground-pune": null,
 "pound-lane-marlow": null,
-"pratten-park-ashfield": null,
+"pratten-park-ashfield": {
+"bearing": 108,
+"km": 13.4
+},
 "prince-of-wales-stadium-cheltenham": null,
 "princes-park-maryborough": null,
 "princes-park-melbourne": {
@@ -1013,7 +1097,10 @@
 },
 "queens-college-ground-cambridge": null,
 "queens-park-chesterfield": null,
-"queens-park-invercargill": null,
+"queens-park-invercargill": {
+"bearing": 252,
+"km": 10.5
+},
 "queens-park-oval-port-of-spain": {
 "bearing": 206,
 "km": 1.3
@@ -1033,7 +1120,10 @@
 "km": 36.2
 },
 "racecourse-ground-northampton": null,
-"racecourse-maryborough": null,
+"racecourse-maryborough": {
+"bearing": 55,
+"km": 26.4
+},
 "racecourse-wollongong": {
 "bearing": 111,
 "km": 1.1
@@ -1093,9 +1183,15 @@
 "bearing": 80,
 "km": 14.1
 },
-"rose-bowl-southampton": null,
+"rose-bowl-southampton": {
+"bearing": 169,
+"km": 10.2
+},
 "rose-brothers-ground-gainsborough": null,
-"rose-hall-canje": null,
+"rose-hall-canje": {
+"bearing": 331,
+"km": 7.8
+},
 "roseworth-terrace-gosforth": {
 "bearing": 87,
 "km": 11.8
@@ -1147,7 +1243,10 @@
 "km": 3.9
 },
 "sector-16-stadium-chandigarh": null,
-"seddon-park-hamilton": null,
+"seddon-park-hamilton": {
+"bearing": 268,
+"km": 37.3
+},
 "selwyn-park-beaudesert": null,
 "senwes-park-potchefstroom": null,
 "settlers-hill-baldivis": {
@@ -1184,9 +1283,15 @@
 "bearing": 85,
 "km": 13.4
 },
-"showground-oval-maryborough": null,
+"showground-oval-maryborough": {
+"bearing": 57,
+"km": 26.7
+},
 "showgrounds-toowoomba": null,
-"simonds-stadium-geelong": null,
+"simonds-stadium-geelong": {
+"bearing": 68,
+"km": 5.8
+},
 "singhalese-sports-club-cricket-ground-colombo": {
 "bearing": 250,
 "km": 2.1
@@ -1247,7 +1352,10 @@
 "bearing": 258,
 "km": 11.1
 },
-"stadium-australia-sydney": null,
+"stadium-australia-sydney": {
+"bearing": 90,
+"km": 19.3
+},
 "stamford-bridge-london": null,
 "standard-cricket-club-ground-cradock": null,
 "stanley-park-blackpool": {
@@ -1258,7 +1366,10 @@
 "bearing": 203,
 "km": 18.1
 },
-"stormont-belfast": null,
+"stormont-belfast": {
+"bearing": 29,
+"km": 9.6
+},
 "strand-ground": {
 "bearing": 244,
 "km": 2.1
@@ -1281,14 +1392,23 @@
 "km": 3.2
 },
 "takashinga-cricket-club-harare": null,
-"tca-ground-hobart": null,
+"tca-ground-hobart": {
+"bearing": 105,
+"km": 14.1
+},
 "temuka-oval-temuka": {
 "bearing": 124,
 "km": 6.0
 },
-"the-circle-hull": null,
+"the-circle-hull": {
+"bearing": 55,
+"km": 20.7
+},
 "the-coppice-oldham": null,
-"the-gabba-brisbane": null,
+"the-gabba-brisbane": {
+"bearing": 25,
+"km": 16.5
+},
 "the-gnoll-neath": {
 "bearing": 217,
 "km": 6.2
@@ -1321,7 +1441,10 @@
 "bearing": 107,
 "km": 20.8
 },
-"town-cricket-club-ground-hull": null,
+"town-cricket-club-ground-hull": {
+"bearing": 55,
+"km": 20.3
+},
 "town-cunderdin": null,
 "town-eshowe": {
 "bearing": 130,
@@ -1347,7 +1470,10 @@
 "km": 0.7
 },
 "town-richmond-new-south-wales": null,
-"town-stanmore": null,
+"town-stanmore": {
+"bearing": 106,
+"km": 9.4
+},
 "town-wellington-nsw": null,
 "town-whyalla": {
 "bearing": 157,
@@ -1355,7 +1481,10 @@
 },
 "town-wongan-hills": null,
 "town-yallourn": null,
-"townfield-lane-oxton": null,
+"townfield-lane-oxton": {
+"bearing": 327,
+"km": 5.6
+},
 "traeger-park-alice-springs": null,
 "trafalgar-park-nelson": {
 "bearing": 6,
@@ -1397,7 +1526,10 @@
 "bearing": 176,
 "km": 4.7
 },
-"university-oval-sydney": null,
+"university-oval-sydney": {
+"bearing": 114,
+"km": 7.9
+},
 "university-stadium-thiruvananthapuram": {
 "bearing": 228,
 "km": 5.6
@@ -1407,7 +1539,10 @@
 "bearing": 189,
 "km": 0.7
 },
-"valentines-park-ilford": null,
+"valentines-park-ilford": {
+"bearing": 100,
+"km": 37.8
+},
 "vansittart-park-mount-gambier": {
 "bearing": 170,
 "km": 24.6
@@ -1458,17 +1593,26 @@
 },
 "wattle-flat-castlemaine": null,
 "welagedara-stadium-kurunegala": null,
-"wellington-regional-stadium-wellington": null,
+"wellington-regional-stadium-wellington": {
+"bearing": 171,
+"km": 6.6
+},
 "wembley-park-cricket-ground": null,
 "west-bridgford-nottingham": null,
 "west-cliff-preston": {
 "bearing": 258,
 "km": 16.4
 },
-"west-oval-geelong": null,
+"west-oval-geelong": {
+"bearing": 79,
+"km": 6.4
+},
 "west-rand-consolidated-mines-krugersdorp": null,
 "western-oval-broken-hill": null,
-"whangarei-high-school-ground": null,
+"whangarei-high-school-ground": {
+"bearing": 72,
+"km": 17.5
+},
 "white-swan-ground-yeadon": null,
 "williamstown-cricket-ground": {
 "bearing": 117,

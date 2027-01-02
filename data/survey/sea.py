@@ -11,7 +11,9 @@ from shapely.affinity import affine_transform
 from shapely.geometry import Point, shape
 from geo import CACHE, HERE, ROOT, SURVEYS, load, per_degree, tile, to_ll, to_m, bearing, untile
 WIDE = 3000
-RIVER = ('bangabandhu-national-stadium-dhaka', 'bashundhara-sports-city-dhaka', 'khan-shaheb-osman-ali-stadium-fatullah', 'sher-e-bangla-national-cricket-stadium-mirpur')   # Natural Earth draws the lower Meghna as sea
+RIVER = ('bangabandhu-national-stadium-dhaka', 'bashundhara-sports-city-dhaka', 'khan-shaheb-osman-ali-stadium-fatullah', 'sher-e-bangla-national-cricket-stadium-mirpur',
+         # the map hides what the aerial shows: a mudflat in the Mahi's mouth, a lagoon behind sandbanks
+         'reliance-stadium-vadodara', 'sheikh-zayed-cricket-stadium-abu-dhabi', 'tolerance-oval-abu-dhabi')   # Natural Earth draws the lower Meghna as sea
 # wide waters behind narrows that Natural Earth counts as ocean: Te Waihora (Lake Ellesmere), the south of the Great Sandy Strait, the backwaters of Kochi, Strangford Lough
 INLAND = ((172.5, -43.8), (153.0, -25.7), (76.3, 9.9), (-5.6, 54.5))
 T = os.path.join(CACHE, 'topo'); os.makedirs(T, exist_ok=True); OCEAN = None
