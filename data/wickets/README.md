@@ -13,6 +13,8 @@ Makes `site/data/wickets.json`: how the wickets credited to bowlers were shared 
 
 To run it again: unpack `tests_json.zip` and `mdms_json.zip` from https://cricsheet.org/downloads/ into `tests/` and `mdms/` of one folder, and set `WK_RAW` to that folder. `mdms` is the whole of the multi-day matches (County Championship, Sheffield Shield, Plunket Shield, Bob Willis Trophy, Major League Tournament, Intercontinental Cup and Shield), so the files of the single competitions are not needed. `python3 count.py 2027-01-02` takes the date for `made`. `bowlers.py` also needs `WK_PEOPLE` (Cricsheet's `people.csv`), `WK_WIKIDATA` (Cricinfo number to Wikidata item and English article) and `WK_DUMP` (the folder of the project's reader of the Wikipedia dump). A new venue name stops `count.py`: add it to `venues.csv`.
 
-Kinds: fast, fast-medium, medium-fast, medium and seam are pace; off break, leg break, left-arm orthodox and left-arm wrist spin are spin. A bowler whose source gives both, or for whom no style was found, is `unknown`.
+Kinds: fast, fast-medium, medium-fast, medium and seam are pace; off break, leg break, left-arm orthodox and left-arm wrist spin are spin. A bowler whose source gives both is `both` in `bowlers.csv`, one for whom no style was found is `unknown`; the site's file counts the two together as `unknown`.
+
+Countries are those of the column `country` in `site/data/grounds.csv`, with two exceptions: the West Indian islands and Guyana are "West Indies", and England and Wales are "England and Wales".
 
 Ball-by-ball records from [Cricsheet](https://cricsheet.org/), under the [Open Data Commons Attribution License](http://opendatacommons.org/licenses/by/1.0/). The raw files are not kept in this repository.

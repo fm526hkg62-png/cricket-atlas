@@ -1,5 +1,6 @@
 """Make bowlers.csv: every bowler with a wicket in the Cricsheet files, his bowling style as a written
-source gives it, and the kind that follows from it (spin, pace, unknown).
+source gives it, and the kind that follows from it: spin, pace, both (the source gives both kinds) or
+unknown (no style found, or none that settles it). In the site's file both and unknown are one figure.
 
     WK_RAW=<unpacked JSON> WK_PEOPLE=<people.csv> WK_WIKIDATA=<wikidata.json> WK_DUMP=<folder of dump.py> python3 bowlers.py
 
@@ -32,7 +33,7 @@ def kind(style):
     if 'slow seam' in s:
         return 'unknown'
     p, q = bool(PACE.search(s)), bool(SPIN.search(s))
-    return 'pace' if p and not q else 'spin' if q and not p else 'unknown'
+    return 'both' if p and q else 'pace' if p else 'spin' if q else 'unknown'
 
 def main():
     n = collections.defaultdict(collections.Counter)

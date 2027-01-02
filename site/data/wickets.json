@@ -8,14 +8,18 @@
     "wickets": 3842,
     "spin": 874,
     "pace": 2938,
-    "unknown": 30
+    "unknown": 30,
+    "first": "2002-12-26",
+    "last": "2026-12-30"
    },
    "first_class": {
     "matches": 228,
     "wickets": 7153,
     "spin": 1320,
     "pace": 5611,
-    "unknown": 222
+    "unknown": 222,
+    "first": "2016-01-31",
+    "last": "2026-12-06"
    }
   },
   "Bangladesh": {
@@ -24,7 +28,9 @@
     "wickets": 2108,
     "spin": 1307,
     "pace": 801,
-    "unknown": 0
+    "unknown": 0,
+    "first": "2003-10-21",
+    "last": "2026-11-09"
    }
   },
   "Canada": {
@@ -33,23 +39,29 @@
     "wickets": 32,
     "spin": 13,
     "pace": 18,
-    "unknown": 1
+    "unknown": 1,
+    "first": "2009-08-14",
+    "last": "2009-08-17"
    }
   },
-  "England": {
+  "England and Wales": {
    "test": {
-    "matches": 151,
-    "wickets": 4874,
-    "spin": 974,
-    "pace": 3898,
-    "unknown": 2
+    "matches": 154,
+    "wickets": 4963,
+    "spin": 1004,
+    "pace": 3957,
+    "unknown": 2,
+    "first": "2003-07-24",
+    "last": "2026-09-12"
    },
    "first_class": {
-    "matches": 1447,
-    "wickets": 42787,
-    "spin": 8576,
-    "pace": 33735,
-    "unknown": 476
+    "matches": 1530,
+    "wickets": 45241,
+    "spin": 9049,
+    "pace": 35680,
+    "unknown": 512,
+    "first": "2014-04-06",
+    "last": "2026-09-27"
    }
   },
   "Hong Kong": {
@@ -58,7 +70,9 @@
     "wickets": 27,
     "spin": 8,
     "pace": 19,
-    "unknown": 0
+    "unknown": 0,
+    "first": "2017-02-10",
+    "last": "2017-02-13"
    }
   },
   "India": {
@@ -67,7 +81,9 @@
     "wickets": 3024,
     "spin": 1886,
     "pace": 1138,
-    "unknown": 0
+    "unknown": 0,
+    "first": "2001-12-19",
+    "last": "2025-11-26"
    }
   },
   "Ireland": {
@@ -76,14 +92,18 @@
     "wickets": 32,
     "spin": 4,
     "pace": 28,
-    "unknown": 0
+    "unknown": 0,
+    "first": "2018-05-11",
+    "last": "2018-05-15"
    },
    "first_class": {
     "matches": 2,
     "wickets": 56,
     "spin": 17,
     "pace": 39,
-    "unknown": 0
+    "unknown": 0,
+    "first": "2013-09-11",
+    "last": "2017-08-18"
    }
   },
   "Kenya": {
@@ -92,7 +112,9 @@
     "wickets": 126,
     "spin": 51,
     "pace": 60,
-    "unknown": 15
+    "unknown": 15,
+    "first": "2007-10-12",
+    "last": "2011-07-31"
    }
   },
   "Namibia": {
@@ -101,7 +123,9 @@
     "wickets": 91,
     "spin": 32,
     "pace": 53,
-    "unknown": 6
+    "unknown": 6,
+    "first": "2012-09-29",
+    "last": "2017-09-18"
    }
   },
   "New Zealand": {
@@ -110,14 +134,18 @@
     "wickets": 2633,
     "spin": 522,
     "pace": 2108,
-    "unknown": 3
+    "unknown": 3,
+    "first": "2004-03-18",
+    "last": "2026-12-01"
    },
    "first_class": {
     "matches": 355,
     "wickets": 10793,
     "spin": 2670,
     "pace": 7823,
-    "unknown": 300
+    "unknown": 300,
+    "first": "2012-10-27",
+    "last": "2026-12-18"
    }
   },
   "Northern Ireland": {
@@ -126,7 +154,9 @@
     "wickets": 61,
     "spin": 12,
     "pace": 47,
-    "unknown": 2
+    "unknown": 2,
+    "first": "2024-07-25",
+    "last": "2026-05-29"
    }
   },
   "Pakistan": {
@@ -135,7 +165,9 @@
     "wickets": 1144,
     "spin": 556,
     "pace": 578,
-    "unknown": 10
+    "unknown": 10,
+    "first": "2003-09-03",
+    "last": "2026-11-20"
    }
   },
   "Papua New Guinea": {
@@ -144,7 +176,9 @@
     "wickets": 40,
     "spin": 18,
     "pace": 18,
-    "unknown": 4
+    "unknown": 4,
+    "first": "2016-10-16",
+    "last": "2016-10-19"
    }
   },
   "Scotland": {
@@ -153,7 +187,9 @@
     "wickets": 5,
     "spin": 1,
     "pace": 4,
-    "unknown": 0
+    "unknown": 0,
+    "first": "2016-08-09",
+    "last": "2016-08-12"
    }
   },
   "South Africa": {
@@ -162,14 +198,18 @@
     "wickets": 3288,
     "spin": 613,
     "pace": 2671,
-    "unknown": 4
+    "unknown": 4,
+    "first": "2002-12-26",
+    "last": "2026-12-29"
    },
    "first_class": {
     "matches": 1,
     "wickets": 33,
     "spin": 13,
     "pace": 15,
-    "unknown": 5
+    "unknown": 5,
+    "first": "2006-12-05",
+    "last": "2006-12-07"
    }
   },
   "Sri Lanka": {
@@ -178,14 +218,18 @@
     "wickets": 2743,
     "spin": 1743,
     "pace": 996,
-    "unknown": 4
+    "unknown": 4,
+    "first": "2003-12-18",
+    "last": "2026-08-27"
    },
    "first_class": {
     "matches": 134,
     "wickets": 3599,
     "spin": 1908,
     "pace": 757,
-    "unknown": 934
+    "unknown": 934,
+    "first": "2024-12-27",
+    "last": "2026-03-30"
    }
   },
   "United Arab Emirates": {
@@ -194,30 +238,18 @@
     "wickets": 987,
     "spin": 553,
     "pace": 426,
-    "unknown": 8
+    "unknown": 8,
+    "first": "2010-11-12",
+    "last": "2018-12-07"
    },
    "first_class": {
     "matches": 2,
     "wickets": 78,
     "spin": 29,
     "pace": 43,
-    "unknown": 6
-   }
-  },
-  "Wales": {
-   "test": {
-    "matches": 3,
-    "wickets": 89,
-    "spin": 30,
-    "pace": 59,
-    "unknown": 0
-   },
-   "first_class": {
-    "matches": 83,
-    "wickets": 2454,
-    "spin": 473,
-    "pace": 1945,
-    "unknown": 36
+    "unknown": 6,
+    "first": "2015-11-11",
+    "last": "2017-12-01"
    }
   },
   "West Indies": {
@@ -226,7 +258,9 @@
     "wickets": 2700,
     "spin": 844,
     "pace": 1850,
-    "unknown": 6
+    "unknown": 6,
+    "first": "2003-05-09",
+    "last": "2026-08-05"
    }
   },
   "Zimbabwe": {
@@ -235,7 +269,9 @@
     "wickets": 976,
     "spin": 395,
     "pace": 578,
-    "unknown": 3
+    "unknown": 3,
+    "first": "2003-11-12",
+    "last": "2026-06-30"
    }
   }
  },

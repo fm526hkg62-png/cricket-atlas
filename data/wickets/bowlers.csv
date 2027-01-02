@@ -31,7 +31,7 @@ d2fcce2f,HMRKB Herath,49178,Q3530604,Slow left arm orthodox,spin,https://en.wiki
 5bb5a915,M Morkel,46538,Q3518308,Right-arm fast,pace,https://en.wikipedia.org/wiki/Morné_Morkel,309,81
 06c2de82,L Gregory,362201,Q6536619,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Lewis_Gregory,0,387
 e62dd25d,K Rabada,550215,Q16225238,Right-arm fast,pace,https://en.wikipedia.org/wiki/Kagiso_Rabada,370,7
-ad212f96,RF Higgins,572199,Q17279350,"Right-arm medium, Right-arm off break",unknown,"https://en.wikipedia.org/wiki/Ryan_Higgins_(cricketer,_born_1995)",0,374
+ad212f96,RF Higgins,572199,Q17279350,"Right-arm medium, Right-arm off break",both,"https://en.wikipedia.org/wiki/Ryan_Higgins_(cricketer,_born_1995)",0,374
 b3544c5d,BA Hutton,469802,Q4962227,Right-arm medium-fast,pace,https://en.wikipedia.org/wiki/Brett_Hutton,0,362
 e087956b,BA Stokes,311158,Q4886521,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Ben_Stokes,252,101
 e0ac7144,OJ Hannon-Dalby,297483,Q7087585,Right-arm medium fast,pace,https://en.wikipedia.org/wiki/Oliver_Hannon-Dalby,0,353
@@ -129,7 +129,7 @@ cad40f5e,BA Carse,596417,Q23887793,Right-arm fast,pace,https://en.wikipedia.org/
 344c6d55,JJ Carson,1145101,Q97969081,Right-arm off break,spin,https://en.wikipedia.org/wiki/Jack_Carson_(cricketer),0,193
 05e0fab5,CS Martin,37700,Q5107353,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Chris_Martin_(cricketer),183,9
 0c2730df,A Kumble,30176,Q2849991,Leg break,spin,https://en.wikipedia.org/wiki/Anil_Kumble,191,0
-56b93d46,BJ Webster,381329,Q19578225,"Right-arm off-break, Right-arm medium",unknown,https://en.wikipedia.org/wiki/Beau_Webster,12,179
+56b93d46,BJ Webster,381329,Q19578225,"Right-arm off-break, Right-arm medium",both,https://en.wikipedia.org/wiki/Beau_Webster,12,179
 5a74e559,CJ White,637969,Q98078872,Right-arm fast-medium,pace,"https://en.wikipedia.org/wiki/Jack_White_(cricketer,_born_1992)",0,190
 aa3c7a7a,CJ Rocchiccioli,1205981,Q108672964,Right-arm off break,spin,https://en.wikipedia.org/wiki/Corey_Rocchiccioli,4,186
 b082d112,MR Quinn,559065,Q21622436,Right-arm medium-fast,pace,https://en.wikipedia.org/wiki/Matt_Quinn,0,190
@@ -341,7 +341,7 @@ dc670143,NJ Dexter,216184,Q3524391,Right arm medium,pace,https://en.wikipedia.or
 b08e58e2,LR Morris,1125317,Q81612928,Right-arm fast,pace,https://en.wikipedia.org/wiki/Lance_Morris,0,84
 c03c6200,DJG Sammy,53115,Q117743,Right-arm medium-fast,pace,https://en.wikipedia.org/wiki/Daren_Sammy,84,0
 d86d276e,W Sahan,1282476,,Slow left-arm orthodox,spin,https://en.wikipedia.org/wiki/Nondescripts_Cricket_Club,0,84
-fa433be6,M Labuschagne,787987,Q18637614,"Right-arm medium-fast, Right-arm leg break",unknown,https://en.wikipedia.org/wiki/Marnus_Labuschagne,15,69
+fa433be6,M Labuschagne,787987,Q18637614,"Right-arm medium-fast, Right-arm leg break",both,https://en.wikipedia.org/wiki/Marnus_Labuschagne,15,69
 1ee08e9a,JA Richardson,774223,Q21622525,Right-arm fast,pace,https://en.wikipedia.org/wiki/Jhye_Richardson,13,70
 51e1ed69,SG Borthwick,310519,Q6827623,Right-arm leg break,spin,https://en.wikipedia.org/wiki/Scott_Borthwick,4,79
 80ad39ac,Hasan Mahmud,926629,Q41864131,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Hasan_Mahmud_(cricketer),57,26
@@ -758,7 +758,7 @@ feead919,SSM Perera,429782,Q27947750,Legbreak,spin,https://en.wikipedia.org/wiki
 7dfb8890,S Muthusamy,535393,Q20981786,Slow left-arm orthodox,spin,https://en.wikipedia.org/wiki/Senuran_Muthusamy,23,0
 8abdf100,CJ Anderson,277662,Q5170329,Left-arm medium-fast,pace,https://en.wikipedia.org/wiki/Corey_Anderson_(cricketer),16,7
 8f938a32,DJ Bell-Drummond,422593,Q5216524,Right-arm medium-fast,pace,https://en.wikipedia.org/wiki/Daniel_Bell-Drummond,0,23
-bd77eb62,A Symonds,7702,Q2723418,"Right-arm medium, Right-arm off break",unknown,https://en.wikipedia.org/wiki/Andrew_Symonds,23,0
+bd77eb62,A Symonds,7702,Q2723418,"Right-arm medium, Right-arm off break",both,https://en.wikipedia.org/wiki/Andrew_Symonds,23,0
 e97aefe2,SI Mahmood,17944,Q3250131,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Sajid_Mahmood,20,3
 ea72c644,Anuk Fernando,568257,,Left-arm medium-fast,pace,https://en.wikipedia.org/wiki/Bloomfield_Cricket_and_Athletic_Club,0,23
 077f83bf,M Abinash,1301914,Q131366931,Right arm offbreak,spin,https://en.wikipedia.org/wiki/Murvin_Abinash,0,22
@@ -931,7 +931,7 @@ fdedb37c,SM Katich,6128,Q7519090,Slow left-arm wrist spin,spin,https://en.wikipe
 9de62878,Shadab Khan,922943,Q24005995,Right-arm leg break,spin,https://en.wikipedia.org/wiki/Shadab_Khan,14,0
 a4094f4a,JM McMillan,37762,,,unknown,,0,14
 b46554ed,S Nishshanka,1301690,,Left-arm medium,pace,https://en.wikipedia.org/wiki/Nondescripts_Cricket_Club,0,14
-c03449e0,GD Elliott,44956,Q5596204,"Right-arm medium, occasional off spin and leg spin",unknown,https://en.wikipedia.org/wiki/Grant_Elliott,4,10
+c03449e0,GD Elliott,44956,Q5596204,"Right-arm medium, occasional off spin and leg spin",both,https://en.wikipedia.org/wiki/Grant_Elliott,4,10
 c3ce33a2,JE Anyon,8923,Q10996319,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/James_Anyon,0,14
 e279fceb,HH Ramanayake,824537,Q45087428,Right-arm medium-fast,pace,https://en.wikipedia.org/wiki/Himesh_Ramanayake,0,14
 0085a7ce,JFA Field,1193544,Q100956935,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Central_Districts_cricket_team,0,13
@@ -952,7 +952,7 @@ ad0b3ffe,AG Bailey,1318301,Q130603025,Right arm medium,pace,https://en.wikipedia
 ae1bd901,PR Adams,43919,Q7149006,Left-arm wrist spin,spin,https://en.wikipedia.org/wiki/Paul_Adams_(cricketer),13,0
 ae9e1240,TC Goodin,589688,Q21285164,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Tony_Goodin,0,13
 ba158afd,Zahid Mahmood,433614,Q21642742,Leg break,spin,https://en.wikipedia.org/wiki/Zahid_Mahmood,13,0
-be4807e3,GM Smith,47483,Q5606273,"Right-arm medium-fast, Right-arm off break",unknown,"https://en.wikipedia.org/wiki/Greg_Smith_(cricketer,_born_1983)",0,13
+be4807e3,GM Smith,47483,Q5606273,"Right-arm medium-fast, Right-arm off break",both,"https://en.wikipedia.org/wiki/Greg_Smith_(cricketer,_born_1983)",0,13
 ccbd3ba9,SS Johnston,1206389,,Right arm Fast medium,pace,https://www.espncricinfo.com/ci/content/player/1206389.html,0,13
 d2babdd5,E Chigumbura,55343,Q3531305,Right-arm medium-fast,pace,https://en.wikipedia.org/wiki/Elton_Chigumbura,13,0
 d346d939,RA Whiteley,288617,Q7369706,Left-arm medium,pace,https://en.wikipedia.org/wiki/Ross_Whiteley,0,13
@@ -1128,7 +1128,7 @@ f64eed39,SL Elstone,298693,Q7436294,Right-arm off break,spin,https://en.wikipedi
 77bf0483,Akeem Jordan,1161669,Q60734267,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Akeem_Jordan_(cricketer),0,8
 7c3c0337,Auqib Nabi,1159732,Q56702420,Right-arm medium,pace,https://en.wikipedia.org/wiki/Auqib_Nabi,0,8
 7ca68967,NA Greenwood,1181708,Q70755036,Right-arm off break,spin,https://en.wikipedia.org/wiki/Nick_Greenwood_(cricketer),0,8
-8d8c24fd,RJ Nicol,38058,Q7340424,"Right-arm medium, Right-arm off break",unknown,https://en.wikipedia.org/wiki/Rob_Nicol,0,8
+8d8c24fd,RJ Nicol,38058,Q7340424,"Right-arm medium, Right-arm off break",both,https://en.wikipedia.org/wiki/Rob_Nicol,0,8
 8e510697,DJ Redfern,258511,Q5214259,Right-arm off break,spin,https://en.wikipedia.org/wiki/Dan_Redfern,0,8
 936cc88c,H Hettiarchchi,1174931,Q74742462,,unknown,,0,8
 943ca0cd,NT Nyamhuri,1409283,Q131562088,Left-arm medium-fast,pace,https://en.wikipedia.org/wiki/Newman_Nyamhuri,8,0
@@ -1386,7 +1386,7 @@ d1f23acb,A Pyecroft,437688,Q59240357,Right-arm medium-fast,pace,https://en.wikip
 d34a2268,MDE Holden,641387,Q29378935,Right-arm off break,spin,https://en.wikipedia.org/wiki/Max_Holden_(cricketer),0,4
 d5b6fe5f,K Piyumal,1393931,,,unknown,,0,4
 d8906a73,Waqar Younis,43543,Q1766640,Right-arm fast,pace,https://en.wikipedia.org/wiki/Waqar_Younis,4,0
-dc36a6a5,AN Kervezee,214695,Q3522194,"Right-arm medium, off-spin",unknown,https://en.wikipedia.org/wiki/Alexei_Kervezee,0,4
+dc36a6a5,AN Kervezee,214695,Q3522194,"Right-arm medium, off-spin",both,https://en.wikipedia.org/wiki/Alexei_Kervezee,0,4
 dcce6f09,DA Warner,219889,Q3018962,Right arm leg break,spin,https://en.wikipedia.org/wiki/David_Warner_(cricketer),4,0
 e0557f7f,DE Bernard,51300,Q5231361,Right-arm medium-fast,pace,https://en.wikipedia.org/wiki/David_Bernard_(cricketer),4,0
 e0d9351c,KG Critchell,1421014,Q130585548,Right-arm fast medium,pace,https://en.wikipedia.org/wiki/Keaton_Critchell,0,4
@@ -1452,7 +1452,7 @@ fc02a2b3,JP Sarro,1181701,Q106727557,Right-arm fast-medium,pace,https://en.wikip
 7795ab76,BW Harmison,15361,Q4885793,Right-arm medium-fast,pace,https://en.wikipedia.org/wiki/Ben_Harmison,0,3
 7a32c1c1,ARI Umeed,470772,Q20714160,Right-arm leg break,spin,https://en.wikipedia.org/wiki/Andrew_Umeed,0,3
 7ee25c46,Raja Adeel,937669,Q21642189,,unknown,,0,3
-86421172,GA Lamb,55562,Q5605870,"Right-arm off break, Right-arm medium",unknown,https://en.wikipedia.org/wiki/Greg_Lamb,3,0
+86421172,GA Lamb,55562,Q5605870,"Right-arm off break, Right-arm medium",both,https://en.wikipedia.org/wiki/Greg_Lamb,3,0
 87464d8c,K Dinesh Shankar,1494905,,,unknown,,0,3
 88c4a8e8,I Opperman,396573,Q23881675,Right-arm off-spin,spin,https://en.wikipedia.org/wiki/Ian_Opperman,0,3
 8d1dad51,A Javid,395086,Q16224446,Right arm off break,spin,https://en.wikipedia.org/wiki/Ateeq_Javid,0,3
@@ -1529,7 +1529,7 @@ fc14c2bb,B Casson,4825,Q4877347,Left-arm unorthodox spin,spin,https://en.wikiped
 3bec338f,HKM de Silva,792587,Q45903341,,unknown,,0,2
 3d4ad40e,BE Street,943417,Q72219229,Right-arm medium,pace,https://en.wikipedia.org/wiki/Bryce_Street,0,2
 3fe2db87,DJ Pattinson,270253,Q5225096,Right arm fast-medium,pace,https://en.wikipedia.org/wiki/Darren_Pattinson,2,0
-400e2d4d,FDM Karunaratne,227772,Q5277807,"Right-arm medium, Right-arm off break",unknown,https://en.wikipedia.org/wiki/Dimuth_Karunaratne,2,0
+400e2d4d,FDM Karunaratne,227772,Q5277807,"Right-arm medium, Right-arm off break",both,https://en.wikipedia.org/wiki/Dimuth_Karunaratne,2,0
 414c497b,AB Holder,1124285,Q43065313,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Andrew_Holder,0,2
 46966c2b,CK Leopard,926717,Q27736402,Right-arm medium,pace,https://en.wikipedia.org/wiki/2016_Under-19_Cricket_World_Cup_squads,0,2
 46e7f6f9,R Ranasinghe,1174243,,,unknown,,0,2
@@ -1550,7 +1550,7 @@ fc14c2bb,B Casson,4825,Q4877347,Left-arm unorthodox spin,spin,https://en.wikiped
 65a2fff5,Mohammad Imran,916727,Q60733985,Right-arm medium,pace,https://en.wikipedia.org/wiki/Mohammad_Imran_Randhawa,2,0
 65cebd5d,K Mishara,1075863,Q61761992,Right-arm off-break,spin,https://en.wikipedia.org/wiki/Kamil_Mishara,0,2
 66162077,J Bishop,1078693,Q28530115,Slow left-arm orthodox,spin,https://en.wikipedia.org/wiki/Joshua_Bishop,2,0
-66c59019,LN Stackpole,1412746,Q138836136,"Right-arm off-break, right-arm medium",unknown,https://en.wikipedia.org/wiki/Lachlan_Stackpole,0,2
+66c59019,LN Stackpole,1412746,Q138836136,"Right-arm off-break, right-arm medium",both,https://en.wikipedia.org/wiki/Lachlan_Stackpole,0,2
 673990db,RP Thattil,429687,Q28967989,Right-arm offbreak,spin,https://en.wikipedia.org/wiki/Roscoe_Thattil,0,2
 6843a783,Shan Masood,233901,Q7487824,Right-arm fast-medium,pace,https://en.wikipedia.org/wiki/Shan_Masood,2,0
 6c15c035,D Sigera,1462331,,Right-arm medium,pace,https://en.wikipedia.org/wiki/Sri_Lanka_national_under-19_cricket_team,0,2
@@ -1663,7 +1663,7 @@ fec50c96,SMA Priyanjan,233802,Q4804561,Right-arm off break,spin,https://en.wikip
 3300d23c,SF Mire,290462,Q18571982,Right-arm medium,pace,https://en.wikipedia.org/wiki/Solomon_Mire,1,0
 33155d1b,IR Bell,9062,Q767692,Right-arm medium,pace,https://en.wikipedia.org/wiki/Ian_Bell,1,0
 36fc8d18,GM Ewing,55419,Q5528136,Right-arm offbreak,spin,https://en.wikipedia.org/wiki/Gavin_Ewing,1,0
-3812d56b,MH Yardy,23523,Q3531222,"Slow left-arm orthodox, Left-arm medium",unknown,https://en.wikipedia.org/wiki/Michael_Yardy,0,1
+3812d56b,MH Yardy,23523,Q3531222,"Slow left-arm orthodox, Left-arm medium",both,https://en.wikipedia.org/wiki/Michael_Yardy,0,1
 39571f64,MPM Weerasinghe,1210081,,,unknown,,0,1
 3a026eb4,Rizwan Cheema,361952,Q7339131,Right arm medium,pace,https://en.wikipedia.org/wiki/Rizwan_Cheema,0,1
 3b572f28,Sikander Zulfiqar,526482,Q22780716,Right-arm fast,pace,https://en.wikipedia.org/wiki/Sikander_Zulfiqar,0,1
@@ -1764,7 +1764,7 @@ b501ed14,AJ Leonard,1205054,,,unknown,,0,1
 b699df47,MP O'Dowd,643197,Q20745123,Right-arm off spin,spin,https://en.wikipedia.org/wiki/Max_O'Dowd,0,1
 b7539620,AP Agathangelou,336594,,,unknown,,0,1
 b8704508,LM Jongwe,541224,Q17541343,Right-arm medium,pace,https://en.wikipedia.org/wiki/Luke_Jongwe,1,0
-b8a55852,BB McCullum,37737,Q3345051,"Right-arm medium, Right-arm off break",unknown,https://en.wikipedia.org/wiki/Brendon_McCullum,1,0
+b8a55852,BB McCullum,37737,Q3345051,"Right-arm medium, Right-arm off break",both,https://en.wikipedia.org/wiki/Brendon_McCullum,1,0
 b8d490fd,AJ Finch,5334,Q4662015,Slow left-arm orthodox,spin,https://en.wikipedia.org/wiki/Aaron_Finch,0,1
 b9c7596f,Hassan Azad,348191,Q29052592,Right-arm off break,spin,https://en.wikipedia.org/wiki/Hassan_Azad,0,1
 bab08c8b,NJ Selman,764311,Q24054014,Right-arm medium,pace,https://en.wikipedia.org/wiki/Nick_Selman,0,1
