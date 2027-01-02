@@ -1,0 +1,162 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "Machinery Hill",
+   "at": [
+    153.032898,
+    -27.449424
+   ],
+   "feature": "f4",
+   "text": "Sideshow booths stood on this rise until 1906, when they were sent across the railway and farm machines took their place. The hill has had the name ever since.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "https://commons.wikimedia.org/wiki/File:Machinery_Hill_Stand,_Ekka,_Brisbane,_2015.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "brisbane-exhibition-ground-brisbane-1.jpg",
+    "caption": "The seats below Machinery Hill in 2015",
+    "author": "Kerry Raymond",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Machinery_Hill_Stand,_Ekka,_Brisbane,_2015.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The Grand Parade",
+   "at": [
+    153.03335,
+    -27.4503
+   ],
+   "feature": null,
+   "text": "At the August show the prize cattle are led round the ring in a Grand Parade. The cricketers of ten touring matches shared the same grass.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "https://commons.wikimedia.org/wiki/File:Cattle_taking_part_in_the_Grand_Parade_at_the_Exhibition,_Brisbane,_1921_(7642240680).jpg",
+    "Atlas records: matches.csv"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "brisbane-exhibition-ground-brisbane-2.jpg",
+    "caption": "Cattle in the ring at the show of 1921",
+    "author": "State Library of Queensland, Australia",
+    "licence": "No known copyright restrictions",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cattle_taking_part_in_the_Grand_Parade_at_the_Exhibition,_Brisbane,_1921_(7642240680).jpg"
+   }
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The Ernest Baynes Stand",
+   "at": [
+    153.031718,
+    -27.450459
+   ],
+   "feature": "f3",
+   "text": "Built in 1922 and 1923 where a grandstand of 1885 had stood. It was full for the Test of 1928, when Don Bradman first played for Australia.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "OpenStreetMap: 'Ernest Baynes Stand'",
+    "https://commons.wikimedia.org/wiki/File:Ernest_Baynes_Stand_at_the_Exhibition_Grounds_in_Brisbane,_1928_(22195662014).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "brisbane-exhibition-ground-brisbane-3.jpg",
+    "caption": "The stand and the crowd at the first Test, 1928",
+    "author": "State Library of Queensland, Australia",
+    "licence": "No known copyright restrictions",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ernest_Baynes_Stand_at_the_Exhibition_Grounds_in_Brisbane,_1928_(22195662014).jpg"
+   }
+  },
+  {
+   "n": 4,
+   "kind": "railway",
+   "name": "Exhibition station",
+   "at": [
+    153.031109,
+    -27.450108
+   ],
+   "feature": "f10",
+   "text": "Opened in 1881, with a siding for livestock, and for most of its life used only at show time. Troop trains left from its platforms in the Second World War.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exhibition_railway_station,_Brisbane",
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "OpenStreetMap: 'Exhibition'",
+    "https://commons.wikimedia.org/wiki/File:Exhibition_Station,_August_1970.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "brisbane-exhibition-ground-brisbane-4.jpg",
+    "caption": "Visitors leaving the train for the show in August 1970",
+    "author": "Queensland Government",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Exhibition_Station,_August_1970.jpg"
+   }
+  },
+  {
+   "n": 5,
+   "kind": "neighbour",
+   "name": "Bowen Park",
+   "at": [
+    153.029844,
+    -27.448376
+   ],
+   "feature": "f13",
+   "text": "The Acclimatisation Society began its gardens here in 1863 and tried out plants for the new colony, mangoes, ginger and sugar cane among them. The first shows were held beside it.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bowen_Park,_Brisbane",
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "Esri World Topo Map: 'Bowen Park'",
+    "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_Queensland_Exhibition_at_Bowen_Park,_Brisbane,_in_1876_(7642220658).jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "brisbane-exhibition-ground-brisbane-5.jpg",
+    "caption": "The Queensland Exhibition at Bowen Park, drawn in 1876",
+    "author": "State Library of Queensland, Australia",
+    "licence": "No known copyright restrictions",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_Queensland_Exhibition_at_Bowen_Park,_Brisbane,_in_1876_(7642220658).jpg"
+   }
+  },
+  {
+   "n": 6,
+   "kind": "stand",
+   "name": "The John MacDonald Stand",
+   "at": [
+    153.032064,
+    -27.449602
+   ],
+   "feature": "f1",
+   "text": "The architect Claude Chambers designed this grandstand in 1906. Soldiers camped on the showground in the Second World War, and the bars underneath it served as their canteens.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brisbane_Showgrounds",
+    "OpenStreetMap: 'John McDonald Stand'",
+    "https://commons.wikimedia.org/wiki/File:John_MacDonald_Stand,_Ekka,_Brisbane,_2015.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "brisbane-exhibition-ground-brisbane-6.jpg",
+    "caption": "The stand from across the ring on a show day in 2015",
+    "author": "Kerry Raymond",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_MacDonald_Stand,_Ekka,_Brisbane,_2015.jpg"
+   }
+  }
+ ],
+ "notes": []
+}

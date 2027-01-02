@@ -1,0 +1,49 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "hills",
+   "name": "The Line of Lode",
+   "at": [
+    141.467294,
+    -31.962147
+   ],
+   "feature": null,
+   "text": "Waste rock from the mines is heaped along the line of ore that runs through the city. Charles Rasp, a boundary rider, staked the first claim on it on 5 September 1883.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Broken_Hill",
+    "https://en.wikipedia.org/wiki/Broken_Hill_ore_deposit",
+    "https://commons.wikimedia.org/wiki/File:BrokenHillMullockHeap.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "western-oval-broken-hill-1.jpg",
+    "caption": "The heaps and the miners' memorial in August 2009",
+    "author": "Mattinbgn",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BrokenHillMullockHeap.JPG"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "now",
+   "name": "The red ground",
+   "at": [
+    141.4507,
+    -31.957
+   ],
+   "feature": null,
+   "text": "Outside the fence the soil is bare and red. Broken Hill has about ten inches of rain in a year.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Broken_Hill"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

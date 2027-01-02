@@ -1,0 +1,68 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The first electric street lights",
+   "at": [
+    150.9299,
+    -31.0909
+   ],
+   "feature": null,
+   "text": "Tamworth switched on electric street lights in 1888, the first place in Australia to have them, and is known for it as the First Town of Lights.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tamworth,_New_South_Wales",
+    "https://commons.wikimedia.org/wiki/File:Map_of_electric_street_lighting_in_Tamworth_NSW,_1888.jpg"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "no-1-oval-tamworth-1.jpg",
+    "caption": "The lamps and cables of 1888, with the river below the town",
+    "author": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "licence_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Map_of_electric_street_lighting_in_Tamworth_NSW,_1888.jpg"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "Bicentennial Park",
+   "at": [
+    150.929867,
+    -31.093698
+   ],
+   "feature": "f14",
+   "text": "Lawns and tall trees carry on down the river bank from the oval.",
+   "basis": "aerial",
+   "sources": [
+    "Esri World Topo Map: 'Bicentennial Park'",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "water",
+   "name": "The Peel River",
+   "at": [
+    150.926941,
+    -31.092742
+   ],
+   "feature": "f13",
+   "text": "John Oxley came down this valley in 1818 and named the river after Robert Peel. He wrote that it would be impossible to find a finer country.",
+   "basis": "aerial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tamworth,_New_South_Wales",
+    "https://en.wikipedia.org/wiki/Peel_River_(New_South_Wales)",
+    "Esri World Topo Map: 'Peel'",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}

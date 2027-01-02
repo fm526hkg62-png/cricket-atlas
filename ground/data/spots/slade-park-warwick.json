@@ -1,0 +1,66 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "trees",
+   "name": "The corner trees",
+   "at": [
+    152.036393,
+    -28.221895
+   ],
+   "feature": "f5",
+   "text": "Large trees grow beside Canning Street, where the grass outside the boundary is in shade for part of the day.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Canning St'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 2,
+   "kind": "railway",
+   "name": "The line south",
+   "at": [
+    152.036823,
+    -28.223483
+   ],
+   "feature": "f10",
+   "text": "The South Western Railway bends through the next streets on its way out of Warwick.",
+   "basis": "map",
+   "sources": [
+    "Esri World Topo Map: 'South Western Railway'",
+    "aerial"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "neighbour",
+   "name": "Aberfoyle",
+   "at": [
+    152.0346,
+    -28.2204
+   ],
+   "feature": null,
+   "text": "A timber house with wide verandas, built on Wood Street in 1910 for a dentist, Peter Affleck. It is a listed building of Queensland now.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aberfoyle,_Warwick",
+    "https://commons.wikimedia.org/wiki/File:Aberfoyle,_35_Wood_Street,_Warwick,_2015_01.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "slade-park-warwick-3.jpg",
+    "caption": "Aberfoyle in June 2015",
+    "author": "Kerry Raymond",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aberfoyle,_35_Wood_Street,_Warwick,_2015_01.JPG"
+   }
+  }
+ ],
+ "notes": []
+}

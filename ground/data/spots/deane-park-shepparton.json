@@ -1,0 +1,65 @@
+{
+ "spots": [
+  {
+   "n": 1,
+   "kind": "neighbour",
+   "name": "The fruit cannery",
+   "at": [
+    145.414105,
+    -36.375784
+   ],
+   "feature": null,
+   "text": "Fruit growers of the Goulburn Valley founded the Shepparton Fruit Preserving Company as a co-operative in 1917.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SPC_Australia",
+    "https://commons.wikimedia.org/wiki/File:Shepparton_SPC_Factory_001.JPG"
+   ],
+   "gone": false,
+   "photo": {
+    "file": "deane-park-shepparton-1.jpg",
+    "caption": "The factory in October 2012",
+    "author": "Mattinbgn ( talk · contribs )",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shepparton_SPC_Factory_001.JPG"
+   }
+  },
+  {
+   "n": 2,
+   "kind": "trees",
+   "name": "The trees on Nixon Street",
+   "at": [
+    145.408385,
+    -36.377611
+   ],
+   "feature": "f8",
+   "text": "A few trees shade the grass between the boundary and Nixon Street.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Nixon St'"
+   ],
+   "gone": false,
+   "photo": null
+  },
+  {
+   "n": 3,
+   "kind": "stand",
+   "name": "The J. G. B. McDonald grandstand",
+   "at": [
+    145.407897,
+    -36.376214
+   ],
+   "feature": "f2",
+   "text": "Built in 1962, in time for the English touring team in December. The one before it had burned down in 1947.",
+   "basis": "source",
+   "sources": [
+    "https://www.sheppnews.com.au/pics-from-the-past/pics-from-the-past-deakin-reserve/"
+   ],
+   "gone": false,
+   "photo": null
+  }
+ ],
+ "notes": []
+}
