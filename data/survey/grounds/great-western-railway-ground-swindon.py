@@ -1,0 +1,16 @@
+GROUND = dict(pin=(-1.7634, 51.5675), half=130, field='lost', field_note='Houses and their gardens cover the sports ground today.',
+  pitch_note='The ground is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((12,42),(30,62),(42,48),(24,30)), 9),
+    f('building', m((45,80),(65,88),(78,70),(56,62)), 9),
+    f('building', m((-70,14),(-58,18),(-28,8),(-5,-2),(-10,-10),(-35,0),(-62,2)), 9),
+    f('building', m((-76,-40),(-60,-36),(-40,-48),(-30,-72),(-38,-78),(-50,-58),(-72,-50)), 9),
+    f('building', m((98,-116),(130,-92),(130,-130),(104,-130)), 9),
+    f('other', m((30,-92),(60,-25),(85,-5),(125,25),(125,5),(70,-70),(40,-105))),
+    f('trees', m((40,-105),(85,-62),(130,-8),(130,-75),(100,-100),(70,-130),(25,-130)), 18),
+    f('road', m((-110,-25),(-75,5),(-40,48)), name='Culverhouse Road', src=ESRI + "'Culverhouse Road'", line=True),
+    f('road', m((-62,0),(-30,-3),(0,-32),(8,-65)), name='Eddleston Road', src=ESRI + "'Eddleston Road'", line=True),
+    f('road', m((40,72),(75,55),(105,42),(98,12),(78,-12),(55,-25)), name='Wheatcroft Way', src=ESRI + "'Wheatcroft Way'", line=True),
+    f('road', m((-258,10),(-160,35),(-95,90),(-40,145),(35,215),(75,255)), name='Shrivenham Road', src=ESRI + "'Shrivenham Road'", line=True),
+    f('road', m((-258,-60),(-200,-105),(-100,-150),(-50,-195),(-10,-258)), name='Ocotal Way', src=ESRI + "'Ocotal Way'", line=True),
+    f('water', m((30,-258),(18,-190),(40,-120),(110,-45),(185,40),(258,68)), line=True)])

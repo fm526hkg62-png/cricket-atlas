@@ -1,0 +1,15 @@
+GROUND = dict(pin=(-3.745833, 53.311389), half=130, field='present', ring_note='The line follows the edge of the mown field: a faint worn line in the west, and elsewhere the walls along the road and before the buildings. No rope is out.',
+  square=m((-25,-3),(-13,14),(13,-2),(1,-20)), bearing=35.5, within=2,
+  note='The worn strips of the square can be seen. ' + MID,
+  ends=[('Penrhyn Avenue End', 35.5), ('The Embankment End', 215.5)], ends_source=W + 'Penrhyn_Avenue',
+  ends_note='Penrhyn Avenue runs along the north-eastern side.',
+  ring=m((-20,71),(-9,68),(5,60),(20,52),(36,42),(52,32),(64,24),(70,16),(63,4),(55,-7),(47,-19),(39,-32),(31,-45),(22,-58),(8,-69),(-5,-68),(-21,-59),(-38,-48),(-55,-38),(-68,-29),(-76,-18),(-75,-6),(-65,8),(-55,22),(-45,37),(-35,52),(-27,64)),
+  features=[
+    f('building', m((53,-11),(72,-20),(58,-36),(56,-49),(45,-55),(32,-48)), 9),
+    f('pavilion', m((20,-62),(31,-50),(42,-56),(28,-74)), 6, 'A pavilion on the map of the 1950s', OS10 + "'Pav'"),
+    f('building', m((-79,32),(-60,27),(-57,22),(-77,28)), 4),
+    f('other', m((70,-35),(98,-3),(129,-26),(108,-60))),
+    f('other', m((-126,4),(-104,36),(-77,16),(-110,-3))),
+    f('trees', m((18,-90),(38,-84),(70,-105),(65,-125),(28,-118)), 9),
+    f('road', m((-170,192),(-95,150),(-40,110),(0,76),(45,48),(100,14),(190,-45)), name='Penrhyn Avenue', src=ESRI + "'Penrhyn Avenue'", line=True),
+    f('road', m((-190,-28),(-130,-52),(-80,-78),(-20,-110),(10,-130)), name='Victor Wilde Drive', src=ESRI + "'Victor Wilde Drive'", line=True)])

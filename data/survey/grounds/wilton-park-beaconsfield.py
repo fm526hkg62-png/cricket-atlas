@@ -1,1 +1,15 @@
-GROUND = dict(skip='The pin is probably on the second field of the club; the survey waits until the pin has been looked at again.')
+GROUND = dict(pin=(-0.62939, 51.60242), half=130, field='present',
+  square=m((-8,13),(26,14),(26,-13),(-8,-13)), bearing=1.0, within=3,
+  note='The worn strips of the square can be seen. ' + MID + ' A second square lies to the east, and which of them was used is not recorded; this is the one on the older half of the ground.', ends=[],
+  features=[
+    f('building', m((-73,0),(-64,1),(-58,-14),(-57,-24),(-63,-23)), 6),
+    f('pavilion', m((73,64),(76,72),(88,66),(86,57)), 5, 'A pavilion on the map of the 1950s', OS10 + "'Pav'"),
+    f('building', m((19,67),(42,65),(42,61),(20,63)), 4),
+    f('other', m((104,4),(130,6),(130,-20),(105,-18))),
+    f('trees', m((-58,-28),(-30,-38),(0,-50),(50,-55),(62,-40),(75,-55),(100,-70),(130,-72),(130,-90),(60,-72),(-15,-56),(-60,-40)), 9),
+    f('trees', m((-105,20),(-80,28),(-48,50),(-30,52),(-25,68),(-58,72),(-75,55),(-95,40)), 9),
+    f('trees', m((-58,100),(-20,128),(20,95),(10,82),(-20,70),(-55,80)), 18),
+    f('trees', m((85,82),(108,80),(105,60),(90,62),(84,72)), 9),
+    f('trees', m((-115,0),(-90,0),(-72,-5),(-60,-28),(-75,-30),(-112,-15)), 9),
+    f('road', m((-165,-15),(-130,-28),(-60,-48),(0,-66),(60,-81),(130,-97),(258,-112)), name='London Road', src=ESRI + "'London Road'", line=True),
+    f('road', m((-165,-6),(-94,10),(-67,23),(-42,46),(-20,68),(11,91),(27,110),(80,145),(258,225)), name='Minerva Way', src=ESRI + "'Minerva Way'", line=True)])

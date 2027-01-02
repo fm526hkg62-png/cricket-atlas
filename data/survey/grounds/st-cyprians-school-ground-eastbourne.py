@@ -1,0 +1,17 @@
+GROUND = dict(pin=(0.2651, 50.7681), half=130, field='present',
+  pitch_note='A mown square can be seen between two football pitches, but not which way its strips run, and no names of the ends have been found.',
+  features=[
+    f('other', m((-12,2),(8,11),(25,-25),(4,-34))),
+    f('building', m((-40,53),(-28,62),(-18,53),(-36,43)), 9),
+    f('building', m((-50,74),(-43,77),(-35,58),(-42,54)), 6),
+    f('building', m((-44,82),(-34,85),(-32,80),(-42,76)), 4),
+    f('building', m((8,98),(16,100),(21,82),(14,79)), 5),
+    f('other', m((-28,86),(4,99),(16,80),(-14,62))),
+    f('building', m((88,12),(115,24),(123,7),(98,-6)), 9),
+    f('building', m((30,110),(50,125),(62,108),(75,88),(82,70),(55,58),(42,80)), 9, 'Gildredge House', OSM + "'Gildredge House'"),
+    f('other', m((-130,-37),(-82,-15),(-46,-102),(-96,-125))),
+    f('trees', m((75,0),(95,-10),(130,0),(130,-75),(40,-105),(-30,-120),(-45,-80),(-38,-58),(-25,-75),(-10,-62),(20,-55),(50,-45),(72,-20)), 18),
+    f('road', m((-240,-215),(-120,-145),(0,-92),(110,-45),(258,-5)), name='Paradise Drive', src=ESRI + "'Paradise Drive'", line=True),
+    f('road', m((-245,118),(-200,20),(-150,-80),(-122,-145)), name='Summerdown Road', src=ESRI + "'Summerdown Road'", line=True),
+    f('other', m((-190,-55)), name='Eastbourne College War Memorial Field', src=ESRI + "'Eastbourne College War Memorial Field'"),
+    f('other', m((160,-220)), name='The Links', src=ESRI + "'The Links'")])

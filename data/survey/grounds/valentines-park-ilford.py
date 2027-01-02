@@ -1,1 +1,21 @@
-GROUND = dict(skip='The pin is on another pitch in the park; the survey waits for the corrected pin.')
+GROUND = dict(pin=(0.06673, 51.56803), half=130, field='present', ring_note='The line follows a worn line round the field in the west and the south, and the edge of the grass in the north and the east. No rope is out.',
+  fine=True,   # the shaded heights were looked at: they show edges finer than 30 m that the aerial shows too
+  square=m((-23,1),(12,18),(25,-8),(-11,-23)), bearing=155.0, within=2,
+  note='The worn strips of the square can be seen. ' + MID, ends=[],
+  ring=m((-15,54),(-2,56),(12,52),(27,49),(39,42),(48,30),(55,17),(61,4),(64,-9),(62,-24),(57,-38),(47,-51),(33,-60),(18,-67),(3,-74),(-11,-81),(-24,-81),(-38,-75),(-50,-67),(-60,-57),(-65,-43),(-70,-29),(-76,-14),(-82,1),(-84,14),(-80,27),(-67,35),(-50,42),(-32,49)),
+  features=[
+    f('pavilion', m((2,62),(4,77),(13,76),(26,70),(24,57)), 9, 'The pavilion', OS10 + "'Pavilion'"),
+    f('building', m((60,98),(68,106),(85,86),(77,80)), 5),
+    f('building', m((80,14),(106,29),(111,20),(85,4)), 5),
+    f('other', m((72,112),(112,130),(130,92),(130,15),(110,50),(95,44),(78,78))),
+    f('other', m((23,86),(58,108),(66,92),(76,80),(42,55)), name='Valentines Park Bowling Club', src=ESRI + "'Valentines Park Bowling Club'"),
+    f('other', m((44,48),(78,66),(97,34),(62,14))),
+    f('sightscreen', m((-38,48),(-32,52)), 4, line=True),
+    f('sightscreen', m((30,-68),(38,-64)), 4, line=True),
+    f('trees', m((-88,20),(-90,40),(-104,35),(-106,0),(-88,-60),(-66,-130),(-45,-130),(-60,-90),(-78,-50),(-86,-10)), 9),
+    f('trees', m((-15,-95),(10,-85),(30,-75),(60,-60),(82,-48),(85,-58),(55,-78),(5,-100),(-20,-120),(-40,-100)), 9),
+    f('trees', m((70,5),(85,0),(100,-28),(88,-38),(75,-20)), 9),
+    f('trees', m((-110,55),(-60,72),(0,105),(20,90),(0,80),(-25,62),(-55,48),(-85,35)), 9),
+    f('road', m((-190,255),(-150,140),(-122,50),(-98,-20),(-72,-90),(-38,-175),(-32,-258)), name='Cranbrook Road', src=ESRI + "'Cranbrook Road'", line=True),
+    f('road', m((-148,70),(-60,118),(75,185)), name='Holcombe Road', src=ESRI + "'Holcombe Road'", line=True),
+    f('water', m((-10,-195),(50,-170),(150,-115),(230,-55),(258,-48),(258,-85),(160,-170),(90,-258),(5,-258)), name='The Lake', src=OS10 + "'The Lake'")])

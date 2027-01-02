@@ -1,0 +1,17 @@
+GROUND = dict(pin=(-0.2377, 52.5778), half=130, field='altered', field_note='The ground is part of a public park today, with trees and a path on the old field. No cricket square can be seen.',
+  pitch_note='No square shows on the field today, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((4,-98),(28,-73),(37,-83),(14,-106)), 9),
+    f('building', m((30,-112),(50,-95),(58,-104),(40,-118)), 9),
+    f('building', m((8,70),(20,86),(42,70),(44,60),(36,54)), 9),
+    f('building', m((40,58),(64,54),(66,46),(62,43),(40,51)), 9),
+    f('building', m((-40,104),(-28,102),(-5,88),(-10,80),(-30,86),(-42,98)), 9),
+    f('trees', m((-98,20),(-85,40),(-62,38),(-60,15),(-72,-2),(-95,0)), 18),
+    f('trees', m((-76,-10),(-62,-5),(-45,-50),(-30,-95),(-45,-98),(-58,-75),(-72,-35)), 18),
+    f('trees', m((32,-18),(42,-10),(58,-18),(60,-32),(50,-40),(38,-28)), 9),
+    f('trees', m((60,-15),(78,-16),(80,-32),(64,-28)), 9),
+    f('road', m((-90,118),(-40,82),(0,52),(50,42),(85,22),(108,-20),(128,-75)), name='Crawthorne Road', src=ESRI + "'Crawthorne Road'", line=True),
+    f('road', m((-75,108),(-78,80),(-70,30)), name='Stanley Road', src=ESRI + "'Stanley Road'", line=True),
+    f('road', m((-85,135),(-130,40),(-180,-90),(-225,-190)), name='Broadway', src=ESRI + "'Broadway'", line=True),
+    f('other', m((-38,-55)), name='Stanley Recreation Ground', src=ESRI + "'Stanley Recreation Ground'"),
+    f('church', m((132,-165),(155,-155),(162,-180),(145,-188)), 18, "St Mary's Church", ESRI + "'St Mary The Virgin Church'")])

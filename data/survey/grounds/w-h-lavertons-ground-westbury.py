@@ -1,0 +1,16 @@
+GROUND = dict(pin=(-2.183, 51.254), half=130, field='present', ring_note='The line follows the edge of the closer mown grass. No rope is out.',
+  square=m((-33,-5),(9,-7),(8,-33),(-34,-32)), bearing=2.3, within=2,
+  note='A covered strip and the worn strips beside it can be seen. ' + MID, ends=[],
+  ring=m((-13,45),(4,43),(20,37),(33,27),(43,13),(49,-3),(51,-20),(49,-37),(43,-53),(33,-67),(20,-78),(4,-85),(-13,-87),(-30,-85),(-46,-78),(-59,-68),(-68,-54),(-71,-38),(-72,-20),(-72,-3),(-67,14),(-58,27),(-46,37),(-30,43)),
+  slope_why='Two height surveys of different detail meet across this field, so its slope is not given.',
+  features=[
+    f('building', m((-113,-5),(-78,3),(-75,-18),(-108,-25)), 9, 'Leighton Recreation Centre', ESRI + "'Leighton Recreation Centre'"),
+    f('building', m((-101,-26),(-90,-23),(-76,-26),(-73,-43),(-88,-45),(-90,-39),(-100,-41)), 6),
+    f('building', m((18,42),(27,44),(29,37),(20,35)), 4),
+    f('other', m((31,-79),(39,-79),(37,-104),(30,-104))),
+    f('other', m((66,-76),(114,-42),(135,-68),(88,-102))),
+    f('building', m((-16,84),(-9,88),(30,118),(32,107),(-5,75)), 9),
+    f('trees', m((-32,76),(-15,80),(-5,68),(22,82),(40,92),(52,88),(48,65),(38,60),(30,48),(12,46),(-8,55)), 9),
+    f('hedge', m((52,80),(80,35),(110,-15),(130,-45)), 4, line=True),
+    f('hedge', m((-75,-106),(-20,-106),(40,-106),(130,-108)), 4, line=True),
+    f('road', m((-258,0),(-180,-60),(-120,-112),(-70,-170),(-50,-258)), name='Wellhead Lane', src=ESRI + "'Wellhead Lane'", line=True)])

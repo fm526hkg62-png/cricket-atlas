@@ -1,1 +1,21 @@
-GROUND = dict(skip='The school has several squares and the pin is probably not on the one used; the survey waits for the corrected pin.')
+GROUND = dict(pin=(-0.43031, 51.63407), half=130, field='present',
+  square=m((-25,7),(22,13),(25,-11),(-21,-18)), bearing=171.5, within=2,
+  note='The worn strips of the square can be seen. ' + MID + ' The school has several squares; this is the one by the pavilion, where Middlesex have played.',
+  ends=[('Lake End', 351.5), ('Benham End', 171.5)], ends_source=W + "Merchant_Taylors'_School,_Northwood",
+  ends_note='The lakes beside the River Colne lie to the north, and none to the south.',
+  features=[
+    f('pavilion', m((-95,-12),(-83,-12),(-81,-29),(-94,-30)), 9, 'The pavilion', OS10 + "'Pavilion'"),
+    f('pavilion', m((4,92),(19,98),(22,91),(6,86)), 5, 'A second pavilion', OS10 + "'Pavilion'"),
+    f('building', m((-130,80),(-112,74),(-112,58),(-130,58)), 9),
+    f('sightscreen', m((-16,63),(3,66)), 4, line=True),
+    f('sightscreen', m((6,-67),(19,-63)), 4, line=True),
+    f('other', m((-60,-78),(-21,-75),(-18,-101),(-58,-104))),
+    f('other', m((114,58),(130,58),(130,22),(118,22))),
+    f('other', m((35,-95),(58,-92),(60,-122),(38,-124))),
+    f('other', m((-42,-108),(-12,-108),(-12,-130),(-42,-130))),
+    f('trees', m((-110,80),(-60,88),(-40,100),(0,96),(0,82),(-40,68),(-85,55),(-112,58)), 18),
+    f('trees', m((20,80),(25,125),(110,130),(112,118),(60,95),(32,80)), 18),
+    f('trees', m((-110,0),(-88,30),(-85,50),(-72,50),(-70,40),(-75,18),(-95,0)), 9),
+    f('trees', m((-68,-45),(-58,-44),(-55,-60),(-65,-66),(-70,-55)), 9),
+    f('trees', m((37,-45),(45,-43),(50,-55),(44,-64),(36,-58)), 9),
+    f('other', m((30,118),(5,250),(80,258),(118,160),(95,120)), name='The running track', src=OS10 + "'Running Track'")])

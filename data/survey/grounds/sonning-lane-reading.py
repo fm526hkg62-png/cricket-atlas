@@ -1,1 +1,17 @@
-GROUND = dict(skip='The pin is probably on the second field of the club; the survey waits until the pin has been looked at again.')
+GROUND = dict(pin=(-0.91142, 51.46565), half=130, field='present', ring_note='The line follows a painted boundary, which shows in the east and the west and fades between.',
+  square=m((-18,-4),(4,15),(18,-3),(-5,-21)), bearing=144.0, within=3,
+  note='The worn strips of the square can be seen. ' + MID + ' The club has a second square to the south-west, and which of them was used is not recorded; this is the larger one, beside the clubhouse.', ends=[],
+  ring=m((-4,64),(12,62),(28,55),(42,46),(54,35),(63,23),(69,9),(70,-5),(67,-18),(60,-30),(49,-40),(36,-48),(21,-55),(5,-59),(-11,-59),(-26,-54),(-38,-45),(-48,-32),(-54,-18),(-58,-4),(-60,11),(-58,26),(-51,40),(-38,52),(-22,60)),
+  features=[
+    f('building', m((-97,48),(-82,46),(-90,4),(-106,8)), 6),
+    f('other', m((-43,76),(-31,68),(-15,93),(-28,101))),
+    f('sightscreen', m((-53,47),(-46,54)), 4, line=True),
+    f('sightscreen', m((28,-56),(35,-61)), 4, line=True),
+    f('other', m((-112,130),(-53,109),(-82,52),(-130,74),(-130,130))),
+    f('other', m((-7,111),(84,83),(98,126),(90,130),(-5,130))),
+    f('trees', m((5,98),(28,82),(45,68),(78,45),(105,25),(128,8),(130,25),(100,42),(65,70),(35,92),(15,103)), 9),
+    f('trees', m((-60,90),(-50,105),(-46,85),(-52,70),(-65,38),(-80,42),(-72,58)), 9),
+    f('trees', m((-45,-112),(-5,-82),(35,-55),(80,-25),(105,-15),(100,-28),(45,-68),(-5,-98),(-35,-125)), 9),
+    f('trees', m((-117,5),(-90,5),(-90,-15),(-115,-15)), 9),
+    f('road', m((-205,-258),(-60,-150),(45,-75),(150,-3),(258,80)), name='Bath Road', src=ESRI + "'Bath Road'", line=True),
+    f('road', m((-188,258),(-198,80),(-208,-80),(-222,-230)), name='Sonning Lane', src=ESRI + "'Sonning Lane'", line=True)])

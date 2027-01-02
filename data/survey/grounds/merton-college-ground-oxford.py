@@ -1,0 +1,17 @@
+GROUND = dict(pin=(-1.2508, 51.7578), half=130, field='lost', field_note='University buildings and their yards cover the ground today.',
+  pitch_note='The ground is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-40,-3),(12,15),(20,-12),(-30,-30)), 9),
+    f('building', m((18,16),(38,22),(54,-14),(28,-20)), 9),
+    f('building', m((-3,-30),(20,-17),(38,-72),(18,-80),(2,-68)), 9),
+    f('building', m((-55,-54),(-46,-50),(-36,-58),(-21,-78),(-21,-88),(-36,-87),(-44,-76),(-54,-64)), 9),
+    f('building', m((4,57),(66,80),(45,128),(-38,128)), 30),
+    f('building', m((0,50),(62,70),(70,60),(66,50),(6,26)), 18),
+    f('building', m((-64,34),(-6,56),(-2,47),(-58,20)), 9),
+    f('building', m((102,-82),(118,-78),(130,-112),(112,-125)), 18),
+    f('other', m((-78,-16),(-50,-12),(-42,-42),(-74,-50))),
+    f('other', m((-5,-92),(50,-86),(88,-82),(96,-135),(-8,-135)), name="Balliol College's sports ground", src=OS10 + "'Balliol College Sports Ground'"),
+    f('other', m((170,110)), name="New College's sports ground", src=ESRI + "'New College Sports Ground'"),
+    f('road', m((-140,95),(-122,58),(-100,0),(-82,-60),(-70,-150),(-62,-258)), name='Mansfield Road', src=ESRI + "'Mansfield Road'", line=True),
+    f('road', m((18,175),(60,90),(88,20),(112,-40),(130,-85),(172,-140)), name='St Cross Road', src=ESRI + "'St Cross Road'", line=True),
+    f('road', m((-258,30),(-140,90),(-20,148),(18,170)), name='South Parks Road', src=ESRI + "'South Parks Road'", line=True)])
