@@ -84,6 +84,31 @@
    "sources": [
     "https://www.iana.org/time-zones"
    ]
+  },
+  {
+   "about": "pitch",
+   "title": "A dry, worn pitch",
+   "text": "As a match goes on the pitch dries, and begins to crack and crumble. The ball grips such a surface better and so turns further, most of all from the rough patches that bowlers' feet have worn.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spin_bowling",
+    "https://en.wikipedia.org/wiki/Glossary_of_cricket_terms"
+   ]
+  },
+  {
+   "about": "pitch",
+   "title": "Drop-in pitches",
+   "text": "A drop-in pitch is prepared away from the middle and set in place for the matches, so that the ground can be used for other sports as well. The first were made in the 1970s for Kerry Packer's World Series Cricket, by John Maley, the curator of the WACA Ground.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cricket_pitch#Drop-in_pitches"
+   ]
+  },
+  {
+   "about": "pitch",
+   "title": "What the wicket shares say",
+   "text": "The shares count which kind of bowler took the wickets in the matches on record, and nothing more. The choice of bowlers, the weather and the time of year play their part as well as the pitch, so a share is best read beside the one for the whole country.",
+   "sources": [
+    "https://cricsheet.org/"
+   ]
   }
  ]
 }
