@@ -450,6 +450,9 @@ canvas.route{position:absolute;left:0;top:0;pointer-events:none}
 .whole{white-space:nowrap}
 #stopBody .brief .best,.brief .best{margin:1px 0 0;font-size:14px;line-height:1.4;color:#47584e}
 .brief .best a{display:inline-block;padding:14px 0;margin:-14px 0}
+/* Several links that may take two lines: each line is as high as a finger needs. */
+#stopBody .brief .best.reports,.brief .best.reports{margin:-11px 0;line-height:44px}
+.brief .reports a{padding:0;margin:0}
 .sky{width:100%;margin:10px 0 6px;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 .sky :is(th,td){padding:4px 6px 4px 0;text-align:left;font-weight:400;white-space:nowrap;border-top:1px solid #cfc9b5}
 .sky thead th{border:0;font-size:13px;color:#47584e;white-space:normal;vertical-align:bottom}

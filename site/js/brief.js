@@ -44,11 +44,25 @@ function fill(box, id) {
 // A name and its figures stay on one line.
 const listed = (pairs = []) => pairs.flatMap(([who, what], i) => [...(i ? [', '] : []), el('span', `${who} ${what}`, 'whole')]);
 
-function score({ innings, toss, umpires, order, source }, card) {
+// The libraries of old newspapers that a score may be read from.
+const LIBRARIES = [[/^https?:\/\/paperspast\.natlib\.govt\.nz\//, 'Papers Past'], [/^https?:\/\/(trove\.nla\.gov\.au\/|nla\.gov\.au\/nla\.news-article)/, 'Trove']];
+const library = url => LIBRARIES.find(([at]) => at.test(url))?.[1];
+
+// "The newspaper report, on Papers Past. A second report." A further report names its library only where that is another one.
+function reports(source, also = []) {
+  const p = el('p', '', 'best reports');
+  [source, ...also].forEach((url, i) => {
+    const on = library(url);
+    p.append(i ? ' ' : '', away(['The newspaper report', 'A second report', 'A third report'][i], url), on && (!i || on !== library(source)) ? `, on ${on}.` : '.');
+  });
+  return p;
+}
+
+function score({ innings, toss, umpires, order, source, also }, card) {
   const ol = el('ol', '', 'innings');
   for (const x of innings) {
     const li = el('li'), top = el('p');
-    top.append(el('strong', x.how === 'forfeited' ? x.side : `${x.side} ${x.total}`), x.how ? `${/^\d/.test(x.how) ? ',' : ''} ${x.how}` : '');
+    top.append(el('strong', x.how === 'forfeited' ? x.side : `${x.side} ${x.total}`), x.how ? `${/^(\d|wickets)/.test(x.how) ? ',' : ''} ${x.how}` : '');
     li.append(top);
     const bat = listed(x.bat), bowl = listed(x.bowl);
     if (bat.length || bowl.length) { const p = el('p', '', 'best'); p.append(...bat, bat.length && bowl.length ? '; ' : '', ...bowl); li.append(p); }
@@ -56,6 +70,7 @@ function score({ innings, toss, umpires, order, source }, card) {
   }
   const more = [order === false && 'The order of the innings is not on record.', toss && `Toss: ${toss}.`, umpires && `Umpires: ${umpires}.`].filter(Boolean).join(' ');
   const out = more ? [ol, el('p', more, 'best')] : [ol];
+  if (library(source)) return [...out, reports(source, also)];
   // Without a scorecard of its own, or with one behind a subscription, the game links to the free card the score was read from.
   if (!card || /cricketarchive\./.test(card)) { const p = el('p', '', 'best'); p.append(away(/acscricket\.com/.test(source) ? 'The printed scorecard' : 'The full scorecard', source)); out.push(p); }
   return out;
