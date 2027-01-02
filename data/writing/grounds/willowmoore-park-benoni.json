@@ -1,0 +1,87 @@
+{
+ "description": {
+  "text": "Willowmoore Park was made on a drained marsh at Benoni, a gold-mining town on the high veld east of Johannesburg. It takes its name from the willows and from a man called Moore, who was one of its founders. MCC first played here in December 1922, and ten tours have opened here since 2006. Denis Compton played the innings of the place in December 1948. He made 300 against North-Eastern Transvaal in a minute over three hours.",
+  "sources": [
+   "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046",
+   "https://en.wikipedia.org/wiki/Willowmoore_Park",
+   "https://en.wikipedia.org/wiki/Denis_Compton",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Benoni",
+    "https://en.wikipedia.org/wiki/Willowmoore_Park"
+   ],
+   [
+    "the drained marsh, the willows and Moore",
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees along Tom Jones Street",
+   "ll": "-26.194782,28.318796",
+   "feature": "f9",
+   "text": "A row of trees shades the bank on the street side. Willows gave the park the first half of its name.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Tom Jones St'",
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046"
+   ]
+  },
+  {
+   "kind": "stand",
+   "name": "The grandstand",
+   "ll": "-26.195206,28.317196",
+   "feature": "f5",
+   "text": "The long stand on the western side. Luke Alfred, writing in 2016, thought it was probably put up in the 1930s. He also admired the archway of the 1920s with the name of the park over it.",
+   "basis": "source",
+   "sources": [
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "Middle Lake",
+   "ll": "-26.180450,28.298220",
+   "feature": null,
+   "text": "One of a chain of lakes through the middle of Benoni. The ground itself was marsh until it was drained, and the water under it is never far down.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046",
+    "OpenStreetMap: 'Middle Lake'"
+   ],
+   "photo": {
+    "title": "Middle lake.JPG",
+    "caption": "Middle Lake"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Harpur Avenue",
+   "ll": "-26.193834,28.318006",
+   "feature": "f12",
+   "text": "The street beside the park. East Rand, a side from the gold-mining towns along this ridge, held MCC to a draw here in December 1922.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Harpur Ave'"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "text": "Luke Alfred wrote for Cricinfo in October 2016 that the water table lies close under the ground, and that this is why the pitches at Benoni have a name for being \"sporty\".",
+   "sources": [
+    "https://www.espncricinfo.com/story/luke-alfred-the-charming-antiquity-of-willowmoore-park-in-benoni-1060046"
+   ],
+   "kind": "reputation",
+   "year": 2016
+  }
+ ]
+}

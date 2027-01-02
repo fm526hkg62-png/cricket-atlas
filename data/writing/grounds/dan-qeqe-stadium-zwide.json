@@ -1,0 +1,62 @@
+{
+ "description": {
+  "text": "Dan Qeqe was a rugby man, and the stadium at Zwide has his name because of what he did for sport in the townships. He and the players of Kwaru, a rugby union open to all, were refused grounds under apartheid, and in the 1970s they made their own. Cricket came too, and the Australians won here by 15 runs in March 1997, and Eastern Province beat the West Indians in December 1998. Thieves and vandals wrecked the stadium after its guards left at the end of 2018. The field is marked for rugby today.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dan_Qeqe",
+   "https://www.dailymaverick.co.za/article/2023-11-07-for-the-love-of-nonracial-rugby-story-of-dan-qeqe/",
+   "https://novanews.co.za/peexpress/?p=3833",
+   "https://www.heraldlive.co.za/news/2019-12-02-dan-qeqe-stadium-lies-in-ruins/",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Dan Qeqe",
+    "https://en.wikipedia.org/wiki/Dan_Qeqe"
+   ],
+   [
+    "Zwide",
+    "Esri World Topo Map: 'Zwide'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "hills",
+   "name": "The banks",
+   "ll": "-33.864451,25.558032",
+   "feature": "f3",
+   "text": "Grass banks for the crowd. The Kwaru men levelled their first field themselves, planted the grass and put up a fence of scrap corrugated iron, and the Daily Maverick says that about 20,000 people came to a cup final there in September 1975.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://www.dailymaverick.co.za/article/2023-11-07-for-the-love-of-nonracial-rugby-story-of-dan-qeqe/"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Ndzondelelo High School",
+   "ll": "-33.862918,25.556627",
+   "feature": "f6",
+   "text": "The school across from the stadium, on Koyana Street. Qeqe's church work left other buildings in the townships, among them two churches he helped to put up.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Ndzondelelo High School'",
+    "Esri World Topo Map: 'Koyana St'",
+    "https://en.wikipedia.org/wiki/Dan_Qeqe"
+   ]
+  },
+  {
+   "kind": "now",
+   "name": "The stadium",
+   "ll": "-33.864307,25.557200",
+   "feature": "f1",
+   "text": "The PE Express reported in January 2024 that R60 million was to be spent on building the stadium again.",
+   "basis": "source",
+   "sources": [
+    "https://novanews.co.za/peexpress/?p=3833"
+   ]
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,91 @@
+{
+ "description": {
+  "text": "The Werneth club plays at the Coppice, on a slope above the cotton streets of Oldham. Eighteen of its men took on the Australians in July 1880, and were beaten so soon, by an innings and 21 runs, that an extra game was got up to fill the time. Within thirty years the town was spinning more cotton than France and Germany put together. The last of it was spun in 1998, and the cricket has gone on. St Thomas's Church is up the road, and a school with a tall clock tower stands beside the ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coppice,_Greater_Manchester",
+   "https://en.wikipedia.org/wiki/Oldham",
+   "Esri World Topo Map: 'Werneth Primary School'",
+   "Esri World Topo Map: 'St Thomas's Church'",
+   "https://commons.wikimedia.org/wiki/File:Werneth_Primary_School_-_geograph.org.uk_-_7441598.jpg",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Coppice",
+    "https://en.wikipedia.org/wiki/Coppice,_Greater_Manchester"
+   ],
+   [
+    "St Thomas's Church",
+    "Esri World Topo Map: 'St Thomas's Church'"
+   ],
+   [
+    "the school with the clock tower",
+    "https://commons.wikimedia.org/wiki/File:Werneth_Primary_School_-_geograph.org.uk_-_7441598.jpg"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "53.532397,-2.120466",
+   "feature": "f2",
+   "text": "The Werneth club's pavilion is long and low, with seats in front of it and a row of sheds and smaller huts beside it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo"
+   ],
+   "photo": {
+    "title": "Werneth Cricket Club - Pavilion (geograph 3080968).jpg",
+    "caption": "The pavilion in August 2012"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Werneth Primary School",
+   "ll": "53.532719,-2.122046",
+   "feature": "f4",
+   "text": "The school beside the ground has a tall clock tower of red brick with a pointed top.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo"
+   ],
+   "photo": {
+    "title": "Werneth Primary School - geograph.org.uk - 7441598.jpg",
+    "caption": "The school and its clock tower in April 2023"
+   }
+  },
+  {
+   "kind": "scoreboard",
+   "name": "The scoreboard",
+   "ll": "53.533670,-2.121110",
+   "feature": null,
+   "text": "A small white house with a red roof, at the foot of the trees on the Wellington Road side.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "Esri World Topo Map: 'Wellington Road'"
+   ],
+   "photo": {
+    "title": "Werneth Cricket Club - Scoreboard - geograph.org.uk - 3080995.jpg",
+    "caption": "The scoreboard in August 2012"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "St Thomas's Church",
+   "ll": "53.534748,-2.122876",
+   "feature": "f11",
+   "text": "The church stands at the top of Coppice Street, with the school of the same name next to it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'St Thomas's Church'",
+    "Esri World Topo Map: 'St Thomas's School'"
+   ]
+  }
+ ],
+ "notes": []
+}

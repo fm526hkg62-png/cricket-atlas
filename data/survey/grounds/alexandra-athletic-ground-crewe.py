@@ -1,0 +1,18 @@
+GROUND = dict(half=130, field='lost', field_note='Offices, car parks and sidings of the railway cover the ground today; it closed in 1898 to make room for the station to grow.',
+  pitch_note='The ground is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-24,76),(4,82),(18,28),(12,20),(-10,22)), 18),
+    f('building', m((-24,18),(18,22),(32,-20),(-20,-32)), 18),
+    f('building', m((-28,98),(18,108),(20,98),(-26,86)), 9),
+    f('building', m((-95,62),(-68,72),(-62,52),(-90,42)), 6),
+    f('building', m((-60,-55),(38,-40),(42,-58),(-56,-72)), 9),
+    f('building', m((-43,-145),(60,-131),(63,-168),(-38,-181)), 18),
+    f('building', m((-70,-75),(-62,-75),(-53,-143),(-62,-144)), 6),
+    f('building', m((46,-61),(51,-60),(62,-130),(55,-131)), 6),
+    f('other', m((-60,-75),(46,-60),(50,-130),(-55,-148)), name='Gresty Road football ground', src=W + 'Gresty_Road'),
+    f('other', m((-52,-2),(-30,20),(-25,-15),(-32,-20),(-52,-12))),
+    f('trees', m((14,90),(26,92),(30,40),(18,38)), 9),
+    f('railway', m((28,258),(30,110),(50,20),(85,-90),(140,-258)), line=True),
+    f('railway', m((50,258),(52,110),(75,20),(110,-90),(170,-258)), line=True),
+    f('road', m((-258,35),(-120,82),(0,112),(120,145),(258,185)), name='Nantwich Road', src=ESRI + "'Nantwich Road'", line=True),
+    f('road', m((-38,112),(-50,50),(-62,0),(-82,-90),(-78,-170),(-62,-258)), name='Gresty Road', src=ESRI + "'Gresty Road'", line=True)])

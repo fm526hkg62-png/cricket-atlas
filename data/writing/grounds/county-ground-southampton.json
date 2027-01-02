@@ -1,0 +1,92 @@
+{
+ "description": {
+  "text": "Houses have covered Hampshire's old ground in Northlands Road since the county played its last season here in 2000. It was opened in May 1885 on eight acres of the Hulse estate, and its pavilion, red tiles and white woodwork, got a new front in 1896. The Australians came first in July of that year. In 1912 Hampshire beat them, with 160 not out from Phil Mead, and had never beaten a touring side before. Touring teams played 72 matches here in all, and John Arlott found in the place \"an air of improvisation, of gradual growth\".",
+  "sources": [
+   "https://en.wikipedia.org/wiki/County_Ground,_Southampton",
+   "https://www.espncricinfo.com/story/farewell-to-northlands-road-94367",
+   "Esri World Topo Map: 'Northlands Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the old pavilion",
+    "https://www.espncricinfo.com/story/farewell-to-northlands-road-94367"
+   ],
+   [
+    "Northlands Road",
+    "Esri World Topo Map: 'Northlands Road'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "now",
+   "name": "Marshall Square",
+   "ll": "50.919839,-1.410171",
+   "feature": "f2",
+   "text": "Hampshire sold the ground to a housebuilder in 1998, and the last first-class match, against Yorkshire, came two summers later. Houses and their gardens cover the field now. One of the streets beside it is called Arlott Court.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/County_Ground,_Southampton",
+    "Esri World Topo Map: 'Marshall Square'",
+    "Esri World Topo Map: 'Arlott Court'"
+   ]
+  },
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "50.919000,-1.410900",
+   "feature": null,
+   "text": "The pavilion was a condition of the lease in 1885. Jack Newman, who bowled for Hampshire, liked to point out the dents in its railings, \"all made by chaps edging my faster ball\".",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/County_Ground,_Southampton",
+    "https://www.espncricinfo.com/story/farewell-to-northlands-road-94367"
+   ]
+  },
+  {
+   "kind": "church",
+   "name": "Southampton Old Cemetery",
+   "ll": "50.920900,-1.412300",
+   "feature": null,
+   "text": "The town opened this in May 1846 on land taken from the Common by Act of Parliament. J. C. Loudon had planned it, and the council then held a competition and used the plan of a local nurseryman.",
+   "basis": "map",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Southampton_Old_Cemetery",
+    "Esri World Topo Map: 'Southampton Old Cemetery'"
+   ],
+   "photo": {
+    "title": "Southampton common February 2012 027.JPG",
+    "caption": "The gates of the cemetery in February 2012"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Banister Court Stadium",
+   "ll": "50.918702,-1.408696",
+   "feature": "f4",
+   "text": "Greyhounds ran here from August 1928, and speedway began that October. Charles Knott, a fishmonger, came to own it, and his son of the same name bowled off-breaks for Hampshire next door. The stadium closed in 1963, and Charles Knott Gardens is on the site.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Banister_Court_Stadium",
+    "https://en.wikipedia.org/wiki/Charles_Knott",
+    "Esri World Topo Map: 'Charles Knott Gardens'"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "year": 1960,
+   "text": "John Arlott, writing in 1960, called the ground a \"friendly invitation to a run-making party\".",
+   "sources": [
+    "https://www.espncricinfo.com/story/farewell-to-northlands-road-94367"
+   ]
+  }
+ ]
+}

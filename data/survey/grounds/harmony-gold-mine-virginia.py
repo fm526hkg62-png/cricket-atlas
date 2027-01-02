@@ -1,0 +1,16 @@
+GROUND = dict(half=110, level=18, field='altered', field_note='The pin is on a field of rough grass at the mine village. A furrow crosses the middle from north to south, and no sign of cricket can be seen on it today.',
+  ring_note='The worn line of a running track can be seen, but no edge of a cricket field, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen on the field, and no source found says how the pitch lay.',
+  features=[
+    f('trees', m((-110,62),(-60,68),(0,68),(60,68),(75,85),(40,98),(-110,110)), 18),
+    f('trees', m((60,62),(75,72),(95,80),(103,60),(85,42),(75,62)), 8),
+    f('bank', m((-78,38),(-78,-22)), 2, line=True),
+    f('trees', m((-60,-68),(-20,-70),(50,-70)), 8, line=True),
+    f('trees', m((90,-2),(105,5),(108,-12),(95,-15)), 8),
+    f('trees', m((82,-50),(95,-45),(92,-62),(82,-65)), 8),
+    f('building', m((160,68),(172,68),(178,30),(205,30),(208,68),(222,68),(222,22),(165,22)), 5),
+    f('building', m((175,22),(212,22),(205,-2),(180,0)), 9),
+    f('water', m((30,-180),(80,-152),(120,-170),(118,-235),(125,-262),(85,-250),(45,-215))),
+    f('road', m((-300,195),(-230,188),(-175,185),(300,120)), name='Van der Stel Place', src=ESRI + "'Van der Stel Pl'", line=True),
+    f('road', m((95,145),(95,85),(135,10),(160,-40),(180,-100),(180,-270)), line=True),
+    f('road', m((180,-108),(-30,-105),(-70,-100),(-95,-50),(-98,60)), line=True)])

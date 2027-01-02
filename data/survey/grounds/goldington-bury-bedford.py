@@ -1,0 +1,18 @@
+GROUND = dict(half=130, field='present',
+  square=m((-30,22),(20,18),(17,-4),(-31,1)), bearing=6.5, within=3,
+  note='The worn strips of the square can be seen, and a strip of matting beside them. ' + MID, ends=[],
+  features=[
+    f('pavilion', m((-57,66),(-50,78),(-46,82),(-28,76),(-28,72),(-44,70),(-52,64)), 6, "Bedford Cricket Club's pavilion", OSM + "'Bedford Cricket Club'"),
+    f('sightscreen', m((0,58),(6,57)), 4, line=True),
+    f('other', m((52,46),(64,48),(68,70),(54,72))),
+    f('building', m((16,130),(34,130),(33,92),(15,91)), 18),
+    f('building', m((-92,-68),(-76,-62),(-72,-80),(-90,-82)), 6),
+    f('trees', m((64,70),(85,70),(105,30),(100,0),(60,0),(60,40)), 18),
+    f('trees', m((58,0),(100,0),(95,-60),(60,-70),(58,-38)), 18),
+    f('trees', m((-28,-50),(-20,-32),(0,-45),(28,-34),(58,-38),(58,-56),(0,-54)), 18),
+    f('trees', m((-90,-45),(-28,-46)), 9, line=True),
+    f('trees', m((-28,84),(15,88),(60,80),(66,92),(36,94),(0,98),(-28,95)), 9),
+    f('trees', m((-82,45),(-80,0),(-92,-35)), 9, line=True),
+    f('church', m((-44,222),(-16,222),(-16,206),(-44,206)), 18, "St Mary's Church", ESRI + "'St Mary's Church'"),
+    f('road', m((-60,255),(-75,130),(-92,20),(-108,-75),(-140,-110)), name='Church Lane', src=ESRI + "'Church Lane'", line=True),
+    f('road', m((-170,-258),(0,-215),(120,-155),(258,-98)), name='Goldington Road', src=ESRI + "'Goldington Road'", line=True)])

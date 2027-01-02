@@ -1,0 +1,18 @@
+GROUND = dict(half=130, field='present',
+  square=m((-30,-12),(-4,2),(5,-20),(-20,-33)), bearing=152.0, within=3,
+  note='The covered pitch and the worn strips beside it can be seen, with a sightscreen at each end. ' + MID,
+  ends=[],
+  features=[
+    f('church', m((-45,82),(-36,100),(-20,108),(0,98),(-5,92),(-26,80),(-34,75)), 18, 'The chapel of Clifton College', OS6 + "'Chapel'"),
+    f('building', m((-112,90),(-97,98),(-76,68),(-90,59)), 18, 'Clifton College', OS10 + "'CLIFTON COLLEGE'"),
+    f('building', m((-105,100),(-60,120),(-40,135),(-30,120),(-45,105),(-98,92)), 18, 'Clifton College', OS10 + "'CLIFTON COLLEGE'"),
+    f('sightscreen', m((-51,46),(-46,50)), 4, line=True),
+    f('sightscreen', m((13,-80),(20,-75)), 4, line=True),
+    f('building', m((18,-98),(24,-90),(44,-98),(38,-108)), 5),
+    f('trees', m((-115,25),(-105,-10),(-85,-45),(-62,-80),(-42,-110),(-25,-130)), 18, line=True),
+    f('trees', m((72,125),(80,105),(95,65),(108,45),(105,30)), 18, line=True),
+    f('building', m((98,18),(118,20),(125,-15),(108,-18)), 9),
+    f('trees', m((110,-30),(112,-48),(120,-62)), 18, line=True),
+    f('road', m((-215,100),(-140,20),(-60,-100),(20,-200)), name='College Road', src=ESRI + "'College Road'", line=True),
+    f('church', m((215,-175)), name='Cathedral Church of SS Peter and Paul', src=ESRI + "'Cathedral Church of SS Peter And Paul'"),
+    f('church', m((228,120)), name="All Saints' Church", src=ESRI + "'All Saints' Church'")])

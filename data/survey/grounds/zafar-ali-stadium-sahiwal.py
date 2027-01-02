@@ -1,0 +1,17 @@
+GROUND = dict(half=110, field='altered', field_note='A running track has been laid round the field, and the grass inside it is too narrow for cricket.',
+  ring_note='The track covers the edge of the old field, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen inside the track, and no source found says how the pitch lay.',
+  features=[
+    f('building', m((-38,97),(-60,87),(-78,60),(-83,40),(-80,22),(-73,22),(-75,50),(-62,75),(-35,90)), 5),
+    f('building', m((-73,-40),(-72,-60),(-55,-88),(-30,-100),(-10,-100),(-10,-95),(-40,-88),(-60,-65),(-65,-40)), 5),
+    f('building', m((-90,15),(-74,15),(-68,-30),(-84,-33)), 9),
+    f('building', m((2,100),(20,95),(19,89),(5,92)), 5),
+    f('building', m((-87,-78),(-72,-73),(-63,-92),(-78,-98)), 9),
+    f('building', m((50,18),(64,20),(64,8),(55,8)), 5),
+    f('building', m((85,-50),(98,-48),(95,-72),(82,-72)), 5),
+    f('trees', m((38,80),(60,85),(63,50),(50,30),(38,35)), 18),
+    f('trees', m((48,-10),(75,-10),(78,-50),(62,-75),(50,-50)), 18),
+    f('other', m((-10,80),(20,65),(33,30),(40,-40),(35,-70),(10,-88),(-20,-88),(-45,-65),(-58,0),(-60,45),(-45,70))),
+    f('other', m((-14,174)), name='Hockey Stadium', src=ESRI + "'Hockey Stadium'"),
+    f('road', m((-92,76),(60,132),(300,212)), name='Church Road', src=ESRI + "'Church Road'", line=True),
+    f('road', m((-48,300),(35,190),(60,140),(82,-12),(70,-90),(56,-148)), line=True)])

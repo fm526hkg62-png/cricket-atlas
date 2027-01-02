@@ -1,0 +1,61 @@
+{
+ "description": {
+  "text": "Chatsworth was laid out south of Durban in the 1950s and 1960s, and Indian families were made to move here from other parts of the city. More than 9,000 people came to the oval on a December day in 1998, when the West Indians were the visitors. Patrick Compton called it the first major international match at Chatsworth, and the biggest crowd of the season in the province. The Indians were due in October 2001, but that game was abandoned.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chatsworth,_KwaZulu-Natal",
+   "https://i.imgci.com/link_to_database/ARCHIVE/1998-99/WI_IN_RSA/SCORECARDS/WI_KZN_OD_16DEC1998_COMPTON_MR.html",
+   "https://en.wikipedia.org/wiki/Chatsworth_Stadium",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Chatsworth",
+    "https://en.wikipedia.org/wiki/Chatsworth,_KwaZulu-Natal"
+   ],
+   [
+    "the oval",
+    "https://i.imgci.com/link_to_database/ARCHIVE/1998-99/WI_IN_RSA/SCORECARDS/WI_KZN_OD_16DEC1998_COMPTON_MR.html"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "neighbour",
+   "name": "Chatsworth Stadium",
+   "ll": "-29.909931,30.877047",
+   "feature": "f9",
+   "text": "The football ground next door. Manning Rangers moved here in 1985, and were the first champions of South Africa's Premier Soccer League.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Chatsworth_Stadium",
+    "https://en.wikipedia.org/wiki/Manning_Rangers_F.C."
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees",
+   "ll": "-29.908875,30.878114",
+   "feature": "f5",
+   "text": "These trees stand along the edge of the field. The name of Umhlatuzana, the river of this side of Chatsworth, was given in the 1940s to a new town advertised for Indian people only.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Chatsworth,_KwaZulu-Natal"
+   ]
+  },
+  {
+   "kind": "railway",
+   "name": "Chatsglen station",
+   "ll": "-29.906960,30.884440",
+   "feature": null,
+   "text": "One of the stations on the Chatsworth line, which goes beside the highway to the middle of Durban.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Chatsglen'",
+    "https://en.wikipedia.org/wiki/Chatsworth,_KwaZulu-Natal"
+   ]
+  }
+ ],
+ "notes": []
+}

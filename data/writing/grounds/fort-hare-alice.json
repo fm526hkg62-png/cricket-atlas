@@ -1,0 +1,87 @@
+{
+ "description": {
+  "text": "The Tyhume River bends round two green ovals at the edge of the University of Fort Hare, with trees all along its bank. A British fort of the frontier wars gave the place its name, and the college opened beside it in 1916. Nelson Mandela was a student here, and so were Oliver Tambo and Desmond Tutu. The Pakistanis came for a single day in December 2002, twelve days before the first Test, and a Border Invitation XI beat them by five wickets. Of the two ovals, the pin marks the main one.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/University_of_Fort_Hare",
+   "https://en.wikipedia.org/wiki/Tyhume_River",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the Tyhume River",
+    "https://en.wikipedia.org/wiki/Tyhume_River"
+   ],
+   [
+    "the University of Fort Hare",
+    "Esri World Topo Map: 'University of Fort Hare'"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "water",
+   "name": "The Tyhume River",
+   "ll": "-32.780293,26.852504",
+   "feature": "f6",
+   "text": "The trees on this side follow the river. It rises in the forests of Hogsback, in the Amatola Mountains, and reaches the Indian Ocean by way of the Keiskamma.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Tyhume_River"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The University of Fort Hare",
+   "ll": "-32.787500,26.847500",
+   "feature": null,
+   "text": "From 1916 to 1959 students came here from all over sub-Saharan Africa for a university education. Julius Nyerere, Kenneth Kaunda and Seretse Khama were among them, and each went home to lead his country.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/University_of_Fort_Hare"
+   ],
+   "photo": {
+    "title": "FortHareUniversityStewartHall.JPG",
+    "caption": "Stewart Hall, 2016"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The old fort",
+   "ll": "-32.786940,26.848610",
+   "feature": null,
+   "text": "Fort Hare was built on the east bank of the river for British troops and named after Major-General John Hare. Some of its ruins can still be seen, and the graves of soldiers who died there.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alice,_South_Africa",
+    "https://en.wikipedia.org/wiki/University_of_Fort_Hare"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Lovedale",
+   "ll": "-32.775000,26.839000",
+   "feature": null,
+   "text": "A mission founded in 1824 by the Glasgow Missionary Society and named after John Love, its secretary. Its school taught black and white pupils together, and taught them long before there was a college at Fort Hare.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lovedale_(South_Africa)",
+    "https://en.wikipedia.org/wiki/Alice,_South_Africa"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "Victoria Hospital",
+   "ll": "-32.777000,26.846000",
+   "feature": null,
+   "text": "The hospital of Alice, built in 1898 and made over between 2006 and 2011. The town and its district were both named for the family of Queen Victoria: Alice was her second daughter.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alice,_South_Africa"
+   ]
+  }
+ ],
+ "notes": []
+}

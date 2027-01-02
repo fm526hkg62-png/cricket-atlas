@@ -1,0 +1,87 @@
+{
+ "description": {
+  "text": "The main line from Bloemfontein to Durban runs past Bethlehem's sports park, and steam engines were still kept in the depot here in 1979. The town lies north of the Rooiberg mountains, over 5,000 feet up, where the winters are frosty and the summers mild. The name means house of bread in Hebrew, and wheat is grown in the country round about. MCC came in January 1923, between the second Test and the third, and won by an innings. The records name only the town, and the pin marks the cricket field of the park.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bethlehem,_South_Africa",
+   "OpenStreetMap: 'Bethlehem'",
+   "https://commons.wikimedia.org/wiki/File:008._1979-08._Bethlehem_Depot_on_a_gloomy_winter_morning_(Class_25NC)_(5369283307).jpg",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "the main line from Bloemfontein to Durban",
+    "https://en.wikipedia.org/wiki/Bethlehem,_South_Africa"
+   ],
+   [
+    "the Rooiberg mountains",
+    "https://en.wikipedia.org/wiki/Bethlehem,_South_Africa"
+   ],
+   [
+    "the sports park",
+    "Atlas records: grounds.csv"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "railway",
+   "name": "Bethlehem station",
+   "ll": "-28.224390,28.302320",
+   "feature": null,
+   "text": "The station stands on the line between Bloemfontein and Durban. In August 1979, when this picture was taken, steam engines of Class 25NC were still at work from the depot.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Bethlehem,_South_Africa",
+    "OpenStreetMap: 'Bethlehem'"
+   ],
+   "photo": {
+    "title": "008. 1979-08. Bethlehem Depot on a gloomy winter morning (Class 25NC) (5369283307).jpg",
+    "caption": "A Class 25NC engine at Bethlehem depot, August 1979"
+   }
+  },
+  {
+   "kind": "church",
+   "name": "The Dutch Reformed church",
+   "ll": "-28.233610,28.310830",
+   "feature": null,
+   "text": "President Jan Brand laid the cornerstone of an earlier church in 1880. That one had to be pulled down, and President M. T. Steyn laid the cornerstone of this one on 12 April 1910.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dutch_Reformed_Church,_Bethlehem"
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "Pretorius Kloof",
+   "ll": "-28.242240,28.312300",
+   "feature": null,
+   "text": "A small rocky gorge inside the town, kept as a park. The Jordaan runs through it, with pools under the cliffs.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "OpenStreetMap: 'Pretorius Kloof'"
+   ],
+   "photo": {
+    "title": "Jordaanrivier in Pretoriuskloof, Bethlehem, a.jpg",
+    "caption": "The Jordaan in Pretorius Kloof"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees by Commissioner Street",
+   "ll": "-28.225325,28.305321",
+   "feature": "f4",
+   "text": "A row of trees on this side of the field. Commissioner Street, Golf Street and Cambridge Street go round the park, and the town's golf course is over the road.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Commissioner St'",
+    "Esri World Topo Map: 'Golf St'",
+    "Esri World Topo Map: 'Cambridge St'",
+    "Esri World Topo Map: 'Bethlehem Golf & Country Club'"
+   ]
+  }
+ ],
+ "notes": []
+}

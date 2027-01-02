@@ -1,0 +1,16 @@
+GROUND = dict(half=130, field='altered', field_note='The field is open grass in the park today, without a cricket square. Its pavilion came down in 1960.',
+  pitch_note='No pitch can be seen in the grass today, and no plan, photograph or names of the ends that would fix it have been found.',
+  features=[
+    f('other', m((-82,-82),(-68,-66),(-50,-64),(-42,-80),(-52,-100),(-80,-98)), name='Crystal Palace Playground', src=OSM + "'Crystal Palace Playground'"),
+    f('other', m((-65,-33)), name='Site of the old pavilion', src=OS10 + "'Pavilion'"),
+    f('building', m((-52,82),(-46,86),(-42,80),(-48,74)), 4),
+    f('building', m((100,55),(118,62),(130,38),(112,30)), 6),
+    f('trees', m((-120,70),(-85,85),(-68,70),(-75,50),(-110,35)), 18),
+    f('trees', m((-120,20),(-90,25),(-92,5),(-115,0)), 18),
+    f('trees', m((-105,-20),(-85,-25),(-80,-52),(-100,-50),(-118,-60),(-120,-30)), 18),
+    f('trees', m((50,120),(62,88),(82,60),(86,0),(84,-40),(84,-90),(90,-125)), 18, line=True),
+    f('trees', m((110,0),(125,0),(128,-90),(92,-85),(92,-30)), 18),
+    f('trees', m((-60,-125),(-95,-95),(-115,-95),(-125,-128)), 18),
+    f('road', m((-22,130),(-35,85),(-62,40),(-80,0),(-84,-55),(-102,-92)), line=True),
+    f('road', m((55,128),(75,88),(88,50),(92,-10),(86,-60),(86,-120)), line=True),
+    f('road', m((15,258),(85,165),(140,60),(170,-30),(175,-150),(185,-255)), name='Crystal Palace Park Road', src=ESRI + "'Crystal Palace Park Road'", line=True)])

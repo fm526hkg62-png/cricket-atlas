@@ -1,0 +1,86 @@
+{
+ "description": {
+  "text": "Mount Currie rises behind the town of Kokstad, and this field lies below it at about 4,200 feet, on the outer slopes of the Drakensberg. Adam Kok III led the Griqua people over those mountains in the 1860s, and the town has his name. The country round it is given to cattle and cheese. The New Zealanders of 1961-62 stopped here for two days in January, between the third Test and the fourth, on their way from East London to Pietermaritzburg. No source places the ground, so the pin is on the most likely field.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kokstad",
+   "https://en.wikipedia.org/wiki/Adam_Kok_III",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Mount Currie",
+    "https://en.wikipedia.org/wiki/Kokstad"
+   ],
+   [
+    "the Drakensberg",
+    "https://en.wikipedia.org/wiki/Kokstad"
+   ],
+   [
+    "Adam Kok III and the Griqua people",
+    "https://en.wikipedia.org/wiki/Kokstad"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "hills",
+   "name": "Mount Currie",
+   "ll": "-30.473130,29.419590",
+   "feature": null,
+   "text": "The mountain behind the town, 2,224 metres high. The Griquas named it after Sir Walter Currie, who had supported their move to this country, and they lived on it before there was a town.",
+   "basis": "map",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kokstad",
+    "OpenStreetMap: 'Mount Currie'"
+   ]
+  },
+  {
+   "kind": "church",
+   "name": "St Patrick's Cathedral",
+   "ll": "-30.545930,29.421530",
+   "feature": null,
+   "text": "The Roman Catholic cathedral of Kokstad. Soldiers of the Cape Mounted Riflemen built the first small chapel for the parish in 1884. The cornerstone of this church was laid on 27 February 1924, and it was finished within the year.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/St._Patrick's_Cathedral,_Kokstad"
+   ],
+   "photo": {
+    "title": "Catholic Church, Kokstad.jpg",
+    "caption": "The cathedral and its palms"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The Kokstad Museum",
+   "ll": "-30.547100,29.424750",
+   "feature": null,
+   "text": "The museum of East Griqualand, in Main Street. William Dower, the missionary who came to the Griquas in 1869, wrote down the town's beginnings in The Early Annals of Kokstad, printed in 1902.",
+   "basis": "map",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Kokstad",
+    "OpenStreetMap: 'Kokstad Museum'"
+   ],
+   "photo": {
+    "title": "East Griqualand Museum.jpg",
+    "caption": "The museum in Main Street"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Kokstad Rugby Club",
+   "ll": "-30.552440,29.418319",
+   "feature": "f11",
+   "text": "The town's rugby club plays across Elliot Street from this field. Barclay Street and Hawthorne Street run along two of the other sides.",
+   "basis": "map",
+   "sources": [
+    "OpenStreetMap: 'Kokstad Rugby Club'",
+    "Esri World Topo Map: 'Barclay St'",
+    "Esri World Topo Map: 'Elliot St'",
+    "Esri World Topo Map: 'Hawthorne St'"
+   ]
+  }
+ ],
+ "notes": []
+}

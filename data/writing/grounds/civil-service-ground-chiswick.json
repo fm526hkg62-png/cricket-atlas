@@ -1,0 +1,87 @@
+{
+ "description": {
+  "text": "The clerks of the Civil Service had this field in a bend of the Thames at Chiswick, and King George V came to open it in 1926. That September the Australians finished off an Ashes summer with a draw here, and the West Indians had another in June 1928, in the week of their first Test match. All of this had been orchards and meadow. Three times, for a new town, a gasworks and a power station, it was very nearly lost, and the playing fields and allotments are there because the schemes fell through.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/King%27s_House_Sports_Ground",
+   "https://en.wikipedia.org/wiki/Dukes_Meadows",
+   "Esri World Topo Map: 'River Thames'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Thames",
+    "Esri World Topo Map: 'River Thames'"
+   ],
+   [
+    "the playing fields and allotments",
+    "https://en.wikipedia.org/wiki/Dukes_Meadows"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "water",
+   "name": "The River Thames",
+   "ll": "51.476228,-0.252177",
+   "feature": "f12",
+   "text": "The Boat Race comes round this bend towards the finish, and the riverside here at Dukes Meadows is a popular place to watch it from.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Chiswick",
+    "Esri World Topo Map: 'River Thames'"
+   ]
+  },
+  {
+   "kind": "railway",
+   "name": "Barnes Bridge",
+   "ll": "51.472920,-0.253600",
+   "feature": null,
+   "text": "Joseph Locke's first bridge was opened in August 1849, and its iron arches are still beside the newer one that carries the trains. The line comes down to it along the edge of the playing fields.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Barnes_Railway_Bridge"
+   ],
+   "photo": {
+    "title": "Barnes Rail Bridge - geograph.org.uk - 2133811.jpg",
+    "caption": "The two bridges from the Chiswick bank in October 2010"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The bandstand in Dukes Meadows",
+   "ll": "51.476499,-0.252315",
+   "feature": null,
+   "text": "The council bought the riverside from the Duke of Devonshire in 1923 and made a promenade of it, with a bandstand and shelters. It was paid for by digging out the gravel.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Dukes_Meadows"
+   ],
+   "photo": {
+    "title": "Bandstand and shelters, Chiswick - geograph.org.uk - 1813538.jpg",
+    "caption": "The bandstand, with its shelters, in April 2010"
+   }
+  },
+  {
+   "kind": "now",
+   "name": "The playing fields",
+   "ll": "51.478000,-0.254000",
+   "feature": null,
+   "text": "King's House School has run the ground since 2010, and there are goals and all-weather pitches on it beside the cricket squares.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/King%27s_House_Sports_Ground"
+   ],
+   "photo": {
+    "title": "King's House Sports Ground.jpg",
+    "caption": "The ground from the riverside road in 2021"
+   }
+  }
+ ],
+ "notes": []
+}

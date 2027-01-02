@@ -1,0 +1,155 @@
+{
+ "description": {
+  "text": "The MCG stands among the old trees of Yarra Park, a short walk from the middle of Melbourne, with the railway along its southern edge and the Yarra River just beyond. James Lillywhite's side played Victoria here on Boxing Day in 1876, and came back in March for the first of all Test matches. The atlas has 106 tours with a game on this ground, out of 125 to Australia. The walk through the park, with the light towers rising ahead over the trees, is part of the day.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground",
+   "https://en.wikipedia.org/wiki/Yarra_Park",
+   "Esri World Topo Map: 'Yarra Park'",
+   "Esri World Topo Map: 'Yarra'",
+   "Esri World Topo Map: 'Brunton Ave'",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "Yarra Park",
+    "Esri World Topo Map: 'Yarra Park'"
+   ],
+   [
+    "Yarra River",
+    "Esri World Topo Map: 'Yarra'"
+   ],
+   [
+    "light towers",
+    "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "trees",
+   "name": "The trees of Yarra Park",
+   "ll": "-37.818300,144.984300",
+   "feature": null,
+   "text": "Paths between old trees lead across the park to the gates. When the first English side to tour Australia finished here in 1862, the players planted an elm outside the ground.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Yarra_Park",
+    "Esri World Topo Map: 'Yarra Park'"
+   ],
+   "photo": {
+    "title": "Trees in winter outside MCG.JPG",
+    "caption": "Bare winter trees in Yarra Park, with the stands behind"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "Punt Road Oval",
+   "ll": "-37.822120,144.988200",
+   "feature": null,
+   "text": "A second oval shares the park with the great one. The cricket ground's first members' stand, a wooden one of 1854, was sold to the Richmond club in 1881 for £55.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground",
+    "https://en.wikipedia.org/wiki/Punt_Road_Oval",
+    "Esri World Topo Map: 'Punt Road Oval'"
+   ],
+   "photo": {
+    "title": "Richmond Punt Road Oval 001.JPG",
+    "caption": "Punt Road Oval in September 2011"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The railway and Botanic Gardens station",
+   "ll": "-37.821288,144.983006",
+   "feature": "f6",
+   "text": "Trains for the eastern suburbs run close by. In 1859 Botanic Gardens station was opened here for the cricket and the gardens, with trains on Wednesday afternoons, Saturdays and Sundays only. It had shut by about 1862.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Botanic_Gardens_railway_station,_Melbourne"
+   ],
+   "photo": {
+    "title": "AFL Grand Final 2010 on the Melbourne Cricket Ground.jpg",
+    "caption": "The ground and the railway from the air, on football's grand final day in 2010"
+   }
+  },
+  {
+   "kind": "stand",
+   "name": "The Shane Warne Stand",
+   "ll": "-37.820900,144.984000",
+   "feature": "f2",
+   "text": "This stand was finished in 1992, in time for that year's World Cup, and named after Shane Warne in 2022. In a one-day game in 1999 he put on a helmet and walked over to Bay 13 to ask the crowd there to settle down.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground",
+    "OpenStreetMap: 'Shane Warne Stand'"
+   ]
+  },
+  {
+   "kind": "scoreboard",
+   "name": "The city end scoreboard",
+   "ll": "-37.820300,144.982240",
+   "feature": null,
+   "text": "Australia's first full-colour video scoreboard was put up here in 1982. It caught fire before a football match in August 1999, and a new screen took over the next year.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground"
+   ]
+  },
+  {
+   "kind": "pavilion",
+   "name": "The Members' Stand of 1928",
+   "ll": "-37.818950,144.983300",
+   "feature": null,
+   "text": "The stand of 1928 for the club's members lasted here for three quarters of a century. It came down between 2003 and 2005, and the one that took its place was ready for the Commonwealth Games of 2006.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Melbourne_Cricket_Ground"
+   ],
+   "gone": true
+  }
+ ],
+ "notes": [
+  {
+   "about": "wind",
+   "text": "In summer the wind in Melbourne is more often from the south, particularly in the afternoon. That is the sea breeze, which brings relief on many hot days.",
+   "sources": [
+    "https://www.emelbourne.net.au/biogs/EM00360b.htm"
+   ],
+   "sea_breeze": {
+    "months": [
+     12,
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "text": "The old square was of soil from Merri Creek. Drop-in pitches took over in 1996: each is a slab of black soil 35 centimetres deep, tended outside the stands during the football season and set down by crane for the summer.",
+   "year": 1996,
+   "sources": [
+    "https://www.espncricinfo.com/story/1960-peebles-on-australian-cricket-grounds-67716",
+    "https://www.mcg.org.au/about/stadium-operations/portable-cricket-pitches"
+   ]
+  },
+  {
+   "about": "pitch",
+   "kind": "reputation",
+   "text": "ESPNcricinfo wrote in December 2021 that the drop-ins had reached their low point with the flat pitch of the 2017–18 Ashes Test. Matt Page, the curator since then, had left more grass on them and new trays had been built, and the bowler Scott Boland found the carry much better.",
+   "year": 2021,
+   "sources": [
+    "https://africa.espn.com/cricket/story/_/id/32927398/aus-vs-eng-3rd-mens-ashes-test-melbourne-mcgs-massive-journey-ashes-nadir"
+   ]
+  }
+ ]
+}

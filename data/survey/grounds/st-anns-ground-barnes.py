@@ -1,0 +1,17 @@
+GROUND = dict(half=130, field='lost', field_note="Streets of houses cover the cricket field today, and the grounds of St Ann's House round it.",
+  pitch_note='The field is built over, and no plan, photograph or names of the ends that would fix the pitch have been found.',
+  features=[
+    f('building', m((-100,97),(-82,88),(36,28),(26,13),(-92,76)), 9),
+    f('building', m((-26,98),(-6,92),(38,58),(32,44),(-14,76)), 9),
+    f('building', m((-112,30),(-98,34),(0,-28),(-6,-38),(-104,14)), 9),
+    f('building', m((-96,-28),(-80,-26),(20,-96),(8,-104),(-98,-44)), 9),
+    f('building', m((60,88),(80,90),(74,30),(58,32)), 9),
+    f('building', m((42,10),(50,14),(84,-8),(78,-20),(44,0)), 9),
+    f('building', m((10,-40),(24,-30),(60,-80),(44,-90)), 9),
+    f('road', m((-135,125),(-60,85),(40,32),(90,5),(200,8)), name='Gerard Road', src=ESRI + "'Gerard Road'", line=True),
+    f('road', m((-155,30),(-60,-15),(0,-50),(35,-90),(75,-200)), name='Nassau Road', src=ESRI + "'Nassau Road'", line=True),
+    f('road', m((95,215),(55,100),(40,30),(0,-48)), name='Lowther Road', src=ESRI + "'Lowther Road'", line=True),
+    f('road', m((-85,258),(-135,130),(-160,25),(-205,-70),(-258,-200)), name='Lonsdale Road', src=ESRI + "'Lonsdale Road'", line=True),
+    f('road', m((-205,-62),(-120,-110),(-65,-155)), name='Lyric Road', src=ESRI + "'Lyric Road'", line=True),
+    f('water', m((-145,258),(-152,100),(-165,25),(-200,-50),(-258,-165),(-258,258)), name='River Thames', src=W + "St_Ann's_Ground"),
+    f('other', m((-165,-140)), name="Site of St Ann's House", src=OS6 + "'St. Anns'")])

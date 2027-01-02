@@ -1,0 +1,32 @@
+{
+ "description": {
+  "text": "Ian Healy Oval is in Mercer Park at Wavell Heights, about four and a half miles north of the middle of Brisbane, and Kedron Brook runs along the edge of the park. It is named after the wicketkeeper who joined the Northern Suburbs club in 1982, and who retired with more dismissals in Tests than any keeper before him. England's touring party met the England Lions here in a match of four days from 30 November 2021, the week before the first Ashes Test. Rain took the first two days, and the game was drawn.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ian_Healy_Oval",
+   "https://en.wikipedia.org/wiki/Ian_Healy",
+   "https://en.wikipedia.org/wiki/Wavell_Heights",
+   "https://en.wikipedia.org/wiki/English_cricket_team_in_Australia_in_2021–22",
+   "Distance measured from the ground's pin to Brisbane General Post Office",
+   "https://en.wikipedia.org/wiki/Northern_Suburbs_District_Cricket_Club",
+   "Esri World Topo Map: 'Mercer Park'",
+   "Esri World Topo Map: 'Kedron Brook'",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Ian Healy Oval",
+    "https://en.wikipedia.org/wiki/Ian_Healy_Oval"
+   ],
+   [
+    "Mercer Park",
+    "Esri World Topo Map: 'Mercer Park'"
+   ],
+   [
+    "Kedron Brook",
+    "Esri World Topo Map: 'Kedron Brook'"
+   ]
+  ]
+ },
+ "spots": [],
+ "notes": []
+}

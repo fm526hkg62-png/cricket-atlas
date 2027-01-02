@@ -1,0 +1,65 @@
+{
+ "description": {
+  "text": "Two chemical works stood on this bank of the Tyne in the nineteenth century, and the town made an athletics stadium of the land in 1955. Cricket has been played in it by a touring side only once. On 25 August 1992 a pitch was put down in the middle of the running track, and the Pakistanis, in the last days of a tour on which they had won the Test series, beat Durham by 58 runs. Durham were in their first season as a first-class county and had no ground of their own yet.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gateshead_International_Stadium",
+   "https://en.wikipedia.org/wiki/Durham_County_Cricket_Club",
+   "https://en.wikipedia.org/wiki/Riverside_Ground_(County_Durham)",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the stadium and its running track",
+    "https://en.wikipedia.org/wiki/Gateshead_International_Stadium"
+   ],
+   [
+    "the chemical works",
+    "https://en.wikipedia.org/wiki/Gateshead_International_Stadium"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The Tyne and Wear Stand",
+   "ll": "54.960951,-1.580615",
+   "feature": "f1",
+   "text": "The steep main stand was built in 1981 and seats 3,300 people under its roof.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://en.wikipedia.org/wiki/Gateshead_International_Stadium"
+   ]
+  },
+  {
+   "kind": "stand",
+   "name": "The East Stand",
+   "ll": "54.961278,-1.578660",
+   "feature": "f2",
+   "text": "Red seats in the open air, with a floodlight mast at each end, face the main stand over the track.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Gateshead_International_Stadium"
+   ],
+   "photo": {
+    "title": "Gateshead International Stadium.jpg",
+    "caption": "Football inside the running track in August 2025"
+   }
+  },
+  {
+   "kind": "neighbour",
+   "name": "The chemical works",
+   "ll": "54.961100,-1.579700",
+   "feature": null,
+   "text": "One works opened here in 1827 and another in 1834. Both had gone by the time the Youth Stadium, as it was first called, was opened by Jim Peters, the marathon runner, in August 1955.",
+   "basis": "source",
+   "gone": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gateshead_International_Stadium"
+   ]
+  }
+ ],
+ "notes": []
+}

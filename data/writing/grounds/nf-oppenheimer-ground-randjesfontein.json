@@ -1,0 +1,61 @@
+{
+ "description": {
+  "text": "Tall trees shut in this smooth green field at Randjesfontein, an estate of large houses halfway between Johannesburg and Pretoria. It belongs to the Oppenheimers, a family made rich by diamonds and gold. Between 1992 and 2004 fourteen tours of South Africa began here, each with a day's cricket against Nicky Oppenheimer's own eleven. In 1994 there was no toss. The visitors batted first by custom, and declared when they thought they had enough.",
+  "sources": [
+   "https://wbhs.org.za/?p=15374",
+   "https://i.imgci.com/db/ARCHIVE/1993-94/AUS_IN_RSA/AUS_NICK-OPHMR-XI_10FEB1994_MR",
+   "https://en.wikipedia.org/wiki/Midrand",
+   "https://en.wikipedia.org/wiki/Nicky_Oppenheimer",
+   "Esri World Imagery (aerial): trees, water and open ground only",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Randjesfontein",
+    "https://en.wikipedia.org/wiki/Midrand"
+   ],
+   [
+    "the Oppenheimers",
+    "https://wbhs.org.za/?p=15374"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The clubhouse",
+   "ll": "-25.938895,28.158611",
+   "feature": "f1",
+   "text": "The clubhouse has a library of more than 18,000 books, every one of them about cricket. A bat that W. G. Grace once used is in one of the cases. Boys of Wynberg, a school in Cape Town, wrote of both after playing here.",
+   "basis": "source",
+   "sources": [
+    "https://wbhs.org.za/?p=15374"
+   ]
+  },
+  {
+   "kind": "trees",
+   "name": "The trees",
+   "ll": "-25.938669,28.159809",
+   "feature": "f6",
+   "text": "A dense screen of trees between the field and the estate. One of the schoolboys' party thought that somebody had dropped an English county ground into Africa.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://wbhs.org.za/?p=15374"
+   ]
+  },
+  {
+   "kind": "sightscreen",
+   "name": "The sightscreen",
+   "ll": "-25.937713,28.159439",
+   "feature": "f3",
+   "text": "In February 1994 Matthew Hayden and Dean Jones began Australia's tour at the crease here. Hayden was the first of three wickets for Jacob Malao, a left-arm spinner brought on by the cricket board's development programme, and then it rained.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "https://i.imgci.com/db/ARCHIVE/1993-94/AUS_IN_RSA/AUS_NICK-OPHMR-XI_10FEB1994_MR"
+   ]
+  }
+ ],
+ "notes": []
+}

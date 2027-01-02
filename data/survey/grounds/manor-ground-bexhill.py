@@ -1,0 +1,15 @@
+GROUND = dict(half=130, field='altered', field_note='The ground is a school playing field with football goals today, and no cricket square can be seen.',
+  pitch_note='Nothing that would fix the pitch of the 1890s has been found, so no pitch line is drawn. One worn strip of a later time lies in the eastern half of the field, pointing nearly north and south.',
+  features=[
+    f('building', m((84,90),(122,90),(122,65),(84,65)), 9),
+    f('trees', m((28,-38),(50,-27),(68,-30),(70,-40),(50,-42)), 18),
+    f('trees', m((-62,-40),(-30,-38),(0,-38),(0,-46),(-62,-48)), 18),
+    f('trees', m((76,-38),(108,-26),(110,-38)), 18),
+    f('building', m((-105,-3),(-55,55),(-45,47),(-99,-12)), 9),
+    f('building', m((-47,60),(-30,76),(-21,68),(-38,52)), 9),
+    f('building', m((28,-66),(118,-56),(118,-62),(28,-72)), 6),
+    f('building', m((-70,-66),(-18,-66),(-18,-78),(-70,-78)), 6),
+    f('building', m((240,55),(258,55),(258,20),(240,20)), 9, "St Richard's Catholic College", ESRI + "'St Richard's Roman Catholic College'"),
+    f('road', m((-3,258),(-8,130),(-15,70),(-50,30),(-85,-8),(-88,-45),(-100,-68)), name='Dorset Road', src=ESRI + "'Dorset Road'", line=True),
+    f('road', m((-88,-60),(0,-54),(120,-46),(258,-36)), name='Ashdown Road', src=ESRI + "'Ashdown Road'", line=True),
+    f('railway', m((-258,-155),(-130,-135),(0,-118),(130,-102),(258,-88)), line=True)])

@@ -1,0 +1,107 @@
+{
+ "description": {
+  "text": "Sir Harry Waechter gave this field to the people of Guildford in 1911, though militiamen had drilled on a cricket ground in Woodbridge Road since the 1850s. The trains to London pass the Railway End on a bank above the trees, and the River Wey goes by on the west side, past the old barge yard at Dapdune Wharf. The Club Cricket Conference met the Indians here in 1946, the South Africans in 1947 and the New Zealanders in 1949, all in one-day games, and all three were drawn.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford",
+   "https://en.wikipedia.org/wiki/Dapdune_Wharf",
+   "Esri World Topo Map: 'River Wey'",
+   "Esri World Topo Map: 'Woodbridge Road'",
+   "Atlas records: matches.csv, tests.csv, internationals.csv"
+  ],
+  "names": [
+   [
+    "the Railway End",
+    "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford"
+   ],
+   [
+    "the River Wey",
+    "Esri World Topo Map: 'River Wey'"
+   ],
+   [
+    "Dapdune Wharf",
+    "https://en.wikipedia.org/wiki/Dapdune_Wharf"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "pavilion",
+   "name": "The pavilion",
+   "ll": "51.242075,-0.577151",
+   "feature": "f1",
+   "text": "Surrey first played here in July 1938, and the pavilion was new that year. It was largely rebuilt eighty years later and opened again in time for the first league match of May 2018.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://www.guildford-dragon.com/revamped-cricket-pavilion-at-woodbridge-road-sports-ground-is-officially-open/",
+    "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford"
+   ],
+   "photo": {
+    "title": "Guildford Cricket Club - geograph.org.uk - 934837.jpg",
+    "caption": "The pavilion in August 2008, before it was rebuilt"
+   }
+  },
+  {
+   "kind": "railway",
+   "name": "The railway",
+   "ll": "51.244221,-0.577437",
+   "feature": "f8",
+   "text": "The line crosses Woodbridge Road on a brick arch and runs along this end of the ground, which is called the Railway End after it.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford"
+   ],
+   "photo": {
+    "title": "Railway Bridge over Woodbridge Road - geograph.org.uk - 4480450.jpg",
+    "caption": "The bridge over Woodbridge Road in April 2015"
+   }
+  },
+  {
+   "kind": "water",
+   "name": "Dapdune Wharf",
+   "ll": "51.243450,-0.578582",
+   "feature": "f11",
+   "text": "Barges for the River Wey were built at this yard in the early years of the last century. Three of them are left in the world, and two are kept here by the National Trust.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "photo",
+    "https://en.wikipedia.org/wiki/Dapdune_Wharf"
+   ],
+   "photo": {
+    "title": "Dapdune Wharf - geograph.org.uk - 7670174.jpg",
+    "caption": "A boat passing the wharf in December 2023"
+   }
+  },
+  {
+   "kind": "marquee",
+   "name": "The marquees",
+   "ll": "51.242650,-0.576400",
+   "feature": null,
+   "text": "White marquees go up when the county comes out from London for its week at Guildford. In 1957 the Queen was here too, for the seven hundredth birthday of the town's charter, and met the two sides.",
+   "basis": "photo",
+   "sources": [
+    "photo",
+    "https://en.wikipedia.org/wiki/Sports_Ground,_Woodbridge_Road,_Guildford"
+   ],
+   "photo": {
+    "title": "One-day cricket at Guildford - geograph.org.uk - 4997109.jpg",
+    "caption": "Marquees behind the fielders in June 2016"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "about": "pitch",
+   "kind": "soil",
+   "year": 2011,
+   "text": "Bill Clutterbuck, the groundsman, said in December 2011 that he dressed the square each autumn with Ongar Surrey loam.",
+   "sources": [
+    "https://www.pitchcare.com/blogs/news/bill-clutterbuck-the-legend-at-guildford-cricket-club"
+   ]
+  }
+ ]
+}

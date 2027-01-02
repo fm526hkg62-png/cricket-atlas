@@ -1,0 +1,63 @@
+{
+ "description": {
+  "text": "Shepparton packs its fruit into tins a few streets from Deakin Reserve, where cricket has been played since 1875. In 1887 the newspaper grumbled that the tree stumps had been cleared from the pitch but not from the outfield. The ground took the name of Alfred Deakin, who brought irrigation to the valley, in 1947, the year its old grandstand burned down. Another was ready for 12 December 1962, when MCC played a Victorian Country XII here. The Pakistanis came ten years later, and nobody tripped over a stump.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deakin_Reserve",
+   "https://www.sheppnews.com.au/pics-from-the-past/pics-from-the-past-deakin-reserve/",
+   "https://en.wikipedia.org/wiki/SPC_Australia",
+   "Atlas records: matches.csv, tests.csv"
+  ],
+  "names": [
+   [
+    "Deakin Reserve",
+    "https://en.wikipedia.org/wiki/Deakin_Reserve"
+   ],
+   [
+    "the grandstand",
+    "https://www.sheppnews.com.au/pics-from-the-past/pics-from-the-past-deakin-reserve/"
+   ]
+  ]
+ },
+ "spots": [
+  {
+   "kind": "stand",
+   "name": "The J. G. B. McDonald grandstand",
+   "ll": "-36.376214,145.407897",
+   "feature": "f2",
+   "text": "Built in 1962, in time for the English touring team in December. The one before it had burned down in 1947.",
+   "basis": "source",
+   "sources": [
+    "https://www.sheppnews.com.au/pics-from-the-past/pics-from-the-past-deakin-reserve/"
+   ]
+  },
+  {
+   "kind": "neighbour",
+   "name": "The fruit cannery",
+   "ll": "-36.375784,145.414105",
+   "feature": null,
+   "text": "Fruit growers of the Goulburn Valley founded the Shepparton Fruit Preserving Company as a co-operative in 1917.",
+   "basis": "photo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SPC_Australia",
+    "photo"
+   ],
+   "photo": {
+    "title": "Shepparton SPC Factory 001.JPG",
+    "caption": "The factory in October 2012"
+   }
+  },
+  {
+   "kind": "trees",
+   "name": "The trees on Nixon Street",
+   "ll": "-36.377611,145.408385",
+   "feature": "f8",
+   "text": "A few trees shade the grass between the boundary and Nixon Street.",
+   "basis": "aerial",
+   "sources": [
+    "aerial",
+    "Esri World Topo Map: 'Nixon St'"
+   ]
+  }
+ ],
+ "notes": []
+}

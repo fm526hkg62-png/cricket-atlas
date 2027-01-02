@@ -1,0 +1,18 @@
+GROUND = dict(half=130, field='present',
+  square=m((-22,10),(10,18),(17,-5),(-12,-14)), bearing=164.0, within=3,
+  note='The worn strips of the square can be seen, and a strip of matting beside them. ' + MID, ends=[],
+  features=[
+    f('building', m((-97,42),(-90,50),(-76,50),(-68,10),(-64,-4),(-80,-9),(-86,10)), 6),
+    f('sightscreen', m((-30,66),(-20,68)), 4, line=True),
+    f('sightscreen', m((7,-67),(18,-62)), 4, line=True),
+    f('other', m((63,-32),(74,-32),(84,-62),(73,-65))),
+    f('other', m((-20,-110),(66,-70),(86,-116),(0,-155))),
+    f('trees', m((-60,56),(-20,72),(20,88),(50,98)), 6, line=True),
+    f('trees', m((58,84),(68,92),(78,80),(86,45),(86,15),(70,20),(70,50),(64,72)), 9),
+    f('trees', m((64,10),(66,-30)), 9, line=True),
+    f('trees', m((-58,-48),(-48,-46),(-46,-62),(-60,-62)), 9),
+    f('building', m((-110,-20),(-60,-22),(-58,-32),(-108,-38)), 9),
+    f('road', m((-235,-30),(-90,-12)), name='The Grove', src=ESRI + "'The Grove'", line=True),
+    f('road', m((-56,-60),(-45,-120),(-30,-195)), name='St Giles Avenue', src=ESRI + "'St Giles Avenue'", line=True),
+    f('road', m((-150,115),(-100,95),(0,135),(120,188)), name='Mainwaring Road', src=ESRI + "'Mainwaring Road'", line=True),
+    f('road', m((-20,-258),(-22,-205),(0,-180),(140,-115),(260,-60)), name='Wragby Road', src=ESRI + "'Wragby Road'", line=True)])
