@@ -81,7 +81,7 @@ def by_land_and_sea(a, b, country, date, reach=90):
     if len(out) > 1 and out[-1][0] in ('rail', 'road') and miles(out[-1][3]) < 14 and out[-2][0] == 'sea': out[-2][3] += out[-1][3][1:]; out[-2][2] = out[-1][2]; out = out[:-1]
     return [(p[0], p[1], p[2], p[3]) for p in out]
 # ---- the roads
-_grid, _road, _comp, _of, _at = {}, {}, {}, {}, {}
+_grid, _road, _comp, _of, _at, _more = {}, {}, {}, {}, {}, set()
 COST = {'Major Highway': 1, 'Beltway': 1, 'Bypass': 1, 'Secondary Highway': 1.12, 'Road': 1.25, 'Unknown': 1.25}
 BRIDGES = [((-2.75, 51.55, -2.61, 51.625), 1966), ((-0.60, 53.60, -0.30, 53.78), 1981)]      # the Severn and the Humber, closed to the road before
 BOX = [(-11, 49.8, 2, 59), (113, -44, 154, -10), (166, -47.5, 179, -34), (16, -35, 41, -15), (66, 5, 97, 37), (-62.5, 5, -56, 12), (-79, 17.5, -76, 18.7), (51, 22, 57, 26.5), (-82, 24, -80, 27)]
@@ -114,7 +114,7 @@ def roads():
         for p, q in zip(r, r[1:]):
             n = max(1, math.ceil(max(abs(p[0] - q[0]), abs(p[1] - q[1])))); last = None
             for i in range(n + 1):
-                c = (round(p[0] + (q[0] - p[0]) * i / n), round(p[1] + (q[1] - p[1]) * i / n)); _road.setdefault(c, {}); _at.setdefault(c, (c[0] * STEP, c[1] * STEP))
+                c = (round(p[0] + (q[0] - p[0]) * i / n), round(p[1] + (q[1] - p[1]) * i / n)); _more.update({c} - set(_road)); _road.setdefault(c, {}); _at.setdefault(c, (c[0] * STEP, c[1] * STEP))
                 if last is not None and c != last: _road[last][c] = _road[c][last] = hav(_at[last], _at[c])
                 last = c
     for c in _road:
@@ -138,7 +138,7 @@ def near_road(p, big=400):
     for r in (1, 2, 3):
         N = [(hav(p, _at[n]), n) for i in range(-r, r + 1) for j in range(-r, r + 1) for n in _grid.get((c[0] + i, c[1] + j), ()) if _comp[_of[n]] >= big]
         if N: break
-    return sorted(N)[:6]
+    N.sort(); return N[:6] + [x for x in N[6:200] if x[1] not in _more][:4] if any(n in _more for _, n in N[:6]) else N[:6]
 def thin(p, tol=.009):
     if len(p) < 3: return p
     a, b = p[0], p[-1]; k = math.cos(math.radians(a[1])); dx, dy = (b[0] - a[0]) * k, b[1] - a[1]; L = math.hypot(dx, dy) or 1e-9

@@ -1,4 +1,4 @@
-"""Main roads that Natural Earth's map does not have, or has with a gap: Wikipedia article, country, towns in order. Drawn from town to town, so they show the course and not the bends. The towns are those the article names, except for the A284 and the A421, where they are the writer's own knowledge."""
+"""Main roads that Natural Earth's map does not have, or has with a gap: Wikipedia article, country, towns in order. Drawn from town to town, so they show the course and not the bends. The towns are those the article names, except for Droitwich on the A38, the A284, the A421 and the road by Halls Gap, where they are the writer's own knowledge."""
 ROADS = [
  ('A38 road', 'uk', 'Birmingham|Bromsgrove|Droitwich Spa|Worcester, England|Tewkesbury|Gloucester|Thornbury, Gloucestershire|Bristol'),
  ('A48 road', 'uk', 'Gloucester|Lydney|Chepstow|Newport, Wales|Cardiff'),

@@ -9,11 +9,12 @@ R = lambda f: list(csv.DictReader(open(SITE + f, encoding='utf-8')))
 G = {g['id']: g for g in R('grounds.csv')}
 def pin(i): return [round(float(G[i]['lon']), 5), round(float(G[i]['lat']), 5)]
 def all_stops():
+    """the stops of every tour in the page's order (stopsOf in site/js/trip.js): by first day; on one day tour games, then internationals, then the Test, each in the order of its file"""
     S = collections.defaultdict(list)
     for r in R('matches.csv'): S[r['tour_id']].append((r['start_date'], r['end_date'], r['id'], r['ground_id'], 'w'))
-    for r in R('tests.csv'): S[r['tour_id']].append((r['start_date'], r['end_date'], r['tour_id'] + '-T' + r['no'], r['ground_id'], 'T'))
     for r in R('internationals.csv'): S[r['tour_id']].append((r['start_date'], r['end_date'], r['id'], r['ground_id'], 'i'))
-    return {t: sorted(s) for t, s in S.items()}
+    for r in R('tests.csv'): S[r['tour_id']].append((r['start_date'], r['end_date'], r['tour_id'] + '-T' + r['no'], r['ground_id'], 'T'))
+    return {t: sorted(s, key=lambda x: (x[0], x[4] == 'T')) for t, s in S.items()}
 APART = 'Two English sides toured that season. These two games belong to different sides, so nobody made this journey.'
 SIDE = {r['id']: 'Shrewsbury' if 'Shrewsbury' in r['team_a'] + r['team_b'] else 'Vernon' if 'Vernon' in r['team_a'] + r['team_b'] else '' for r in R('matches.csv') if r['tour_id'] == 'england-in-australia-1887-88'}
 def name(x, date):
