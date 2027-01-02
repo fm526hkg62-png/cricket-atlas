@@ -142,7 +142,6 @@ alexandra-athletic-ground-crewe,57,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 alexandra-memorial-ground-umzinto,203,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 alexandra-sports-club-harare,1478,Africa/Harare,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 allan-border-field-brisbane,4,Australia/Brisbane,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
-amar-singh-club-ground-srinagar,1585,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 antelope-ground-southampton,14,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 aorangi-oval-timaru,61,Pacific/Auckland,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,linz
 archdeacon-meadow-gloucester,11,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
@@ -176,7 +175,7 @@ bent-gate-haslingden,200,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ter
 berea-park-pretoria,1333,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 berri-oval,18,Australia/Adelaide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 bert-sutcliffe-oval-lincoln,14,Pacific/Auckland,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,linz
-bksp-no-1-ground-savar,9,Asia/Dhaka,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
+bksp-no-1-ground-savar,10,Asia/Dhaka,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 bksp-no-3-ground-savar,8,Asia/Dhaka,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 bksp-no-4-ground-savar,9,Asia/Dhaka,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 blacktown-international-sportspark-sydney,34,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
@@ -274,7 +273,7 @@ driffield-town-cricket-club-driffield,19,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,
 drummoyne-oval-sydney,4,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 dy-patil-stadium-navi-mumbai,11,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 eagle-farm-racecourse-brisbane,13,Australia/Brisbane,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
-ealing-cricket-club-ground,65,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
+ealing-cricket-club-ground,40,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 east-melbourne-cricket-ground,7,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 east-rand-proprietary-mines-ground-boksburg,1617,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 east-road-longsight,57,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
@@ -334,7 +333,7 @@ horntye-park-hastings,74,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ter
 howe-park-singleton,39,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 hurst-park-east-molesey,7,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 hutt-recreation-ground-lower-hutt,4,Pacific/Auckland,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,linz
-ian-healy-oval-brisbane,6,Australia/Brisbane,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
+ian-healy-oval-brisbane,11,Australia/Brisbane,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 icc-academy-ground-dubai,22,Asia/Dubai,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 ind-coope-ground-burton,48,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 indian-gymkhana-osterley,26,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
@@ -405,7 +404,7 @@ melbourne-park-kingston,19,America/Jamaica,2020-2024,29.0,28.9,29.3,29.6,30.5,31
 melville-oval-hamilton,185,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 memorial-oval-euroa,174,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 memorial-park-port-pirie,3,Australia/Adelaide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
-merchant-taylors-school-northwood,56,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
+merchant-taylors-school-northwood,53,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 merrylands-oval-sydney,9,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 merton-college-ground-oxford,59,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 michelin-ground-stoke-on-trent,104,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
@@ -421,10 +420,10 @@ municipal-gardens-ground-hyderabad,19,Asia/Karachi,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 murgon-showground,312,Australia/Brisbane,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 mutare-sports-club-mutare,1092,Africa/Harare,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 nahar-singh-stadium-faridabad,202,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
-nambour-showground,12,Australia/Brisbane,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
+nambour-showground,9,Australia/Brisbane,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 narrandera-park,158,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 narrogin-racecourse,347,Australia/Perth,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
-national-bank-sports-complex-karachi,3,Asia/Karachi,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
+national-bank-sports-complex-karachi,11,Asia/Karachi,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 nda-ground-dehra-dun,625,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 nda-ground-khadakvasla,588,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 nehru-stadium-guwahati,52,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
@@ -473,7 +472,7 @@ pirates-cricket-club-ground-kimberley,1237,Africa/Johannesburg,,,,,,,,,,,,,,,,,,
 pithwala-stadium-surat,4,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 place-of-water-alice,530,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 playground-whitehaven,7,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
-police-park-ground-colombo,4,Asia/Colombo,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
+police-park-ground-colombo,8,Asia/Colombo,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 police-recreation-ground-st-johns,15,America/Antigua,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 police-sports-ground-kirkee,557,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 poona-club-ground-pune,564,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
@@ -596,7 +595,7 @@ town-camden,63,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 town-candelo,99,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 town-cricket-club-ground-hull,2,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 town-cunderdin,217,Australia/Perth,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
-town-eshowe,528,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
+town-eshowe,509,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 town-fochville,1546,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 town-gawler,45,Australia/Adelaide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 town-glen-innes,1088,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
@@ -632,7 +631,7 @@ university-oval-sydney,20,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 university-stadium-thiruvananthapuram,37,Asia/Kolkata,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 uxbridge-cricket-club-ground-uxbridge,58,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 uyanwatte-stadium-matara,3,Asia/Colombo,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
-valentines-park-ilford,15,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
+valentines-park-ilford,14,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 vansittart-park-mount-gambier,41,Australia/Adelaide,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 victoria-barracks-sydney,57,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 victoria-ground-cheltenham,68,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
@@ -648,20 +647,20 @@ waitaki-boys-high-school-oamaru,11,Pacific/Auckland,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 walker-ground-southgate,69,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 wally-wilson-oval-cape-town,22,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 wangaratta-showgrounds,146,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
-wardown-park-luton,112,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
+wardown-park-luton,117,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 wattle-flat-castlemaine,317,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 welagedara-stadium-kurunegala,120,Asia/Colombo,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 wembley-park-cricket-ground,33,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 west-bridgford-nottingham,24,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 west-cliff-preston,6,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
-west-oval-geelong,32,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
+west-oval-geelong,21,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 west-rand-consolidated-mines-krugersdorp,1684,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 western-oval-broken-hill,318,Australia/Broken_Hill,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 whangarei-high-school-ground,9,Pacific/Auckland,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,linz
 white-swan-ground-yeadon,196,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 williamstown-cricket-ground,6,Australia/Melbourne,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ga
 willowmoore-park-benoni,1641,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
-wilton-park-beaconsfield,112,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
+wilton-park-beaconsfield,113,Europe/London,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,terrain
 windward-park-lucas-street,43,America/Barbados,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 witrand-cricket-field-potchefstroom,1369,Africa/Johannesburg,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
 wolseley-park-gunnedah,264,Australia/Sydney,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,copernicus
