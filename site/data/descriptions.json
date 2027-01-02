@@ -1412,9 +1412,12 @@
   ]
  },
  "athletic-oval-toowoomba": {
-  "text": "Toowoomba is a cool, leafy city on the very edge of the high ground west of Brisbane, where the land drops away to the coast. This old ground is in its northern streets, with rows of trees along the boundary. Touring sides came up here seven times between 1894 and 1963.",
+  "text": "Toowoomba is a cool, leafy city on the very edge of the high ground west of Brisbane, where the land drops away to the coast. This old ground is in Arthur Street, with the trees of Queens Park just to the west. It has been a home of rugby league since 1919, and a stadium for that game stands on it now. The last touring cricketers in the atlas's list came in December 1963.",
   "sources": [
    "https://en.wikipedia.org/wiki/Toowoomba",
+   "https://en.wikipedia.org/wiki/Clive_Berghofer_Stadium",
+   "https://monumentaustralia.org.au/themes/culture/sport/display/92738-centenary-of-rugby-league",
+   "Atlas records: matches.csv",
    "map",
    "aerial"
   ]
