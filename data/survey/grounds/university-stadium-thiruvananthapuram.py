@@ -1,0 +1,16 @@
+GROUND = dict(pin=(76.951203, 8.507856), half=110, field='altered', field_note='A football field of bare earth with a running track round it fills the stadium today.',
+  ring_note='The running track covers the edge of the old field, so no boundary is drawn.',
+  pitch_note='No cricket square can be seen inside the track, and no source found says how the pitch lay.',
+  features=[
+    f('building', m((-60,66),(-71,67),(-82,60),(-90,25),(-91,0),(-68,-2),(-66,20),(-58,62)), 20),
+    f('building', m((-86,-5),(-68,-8),(-74,-44),(-88,-30)), 6),
+    f('trees', m((-50,95),(-20,92),(30,88),(50,65),(60,40),(75,10),(68,-10),(95,0),(100,95),(20,108),(-50,108)), 18),
+    f('trees', m((50,-60),(65,-20),(90,-20),(85,-95),(60,-80)), 18),
+    f('trees', m((-50,-75),(-30,-90),(10,-95),(40,-88),(45,-110),(-60,-110)), 18),
+    f('building', m((-275,-65),(-180,-55),(-160,-165),(-265,-185)), 20),
+    f('building', m((130,55),(195,45),(192,10),(130,5)), 20),
+    f('building', m((-215,178),(-195,195),(-110,160),(-130,140)), 9, name='Mascot Hotel', src=OSM + "'Mascot'"),
+    f('church', m((118,160),(130,160),(130,144),(118,144)), 9, name='Mateer Memorial Church', src=OSM + "'Mateer Memorial Church, Trivandrum'"),
+    f('road', m((-114,70),(-104,-20),(-80,-120),(-40,-220)), name='C. S. I. Church Road', src=ESRI + "'C. S. I. Church Road'", line=True),
+    f('road', m((92,80),(76,-60),(52,-240)), name='M. G. Road', src=ESRI + "'M. G. Road'", line=True),
+    f('road', m((-100,76),(-40,110),(60,100),(220,88),(300,60)), line=True)])
